@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-11-28T11:20:01-07:00",
+ "updated_az": "2026-11-28T15:20:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -162,7 +162,7 @@
        "kind": "mismatch",
        "team": "ORL",
        "tone": "up",
-       "text": "Anthony Black (ORL, 5.1 ast): WSH allows 7.9 assists to PG/SG (+18% vs avg), game pace -1%."
+       "text": "Tristan da Silva (ORL, 14.2 pts): WSH allows 23.9 points to SF/PF (+10% vs avg), game pace -1%."
       },
       {
        "kind": "mismatch",
@@ -275,7 +275,29 @@
        "team": "ORL",
        "pos": "SG",
        "name": "Anthony Black",
-       "status": "Day-To-Day"
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
+       "pos": "PF",
+       "name": "Anthony Davis",
+       "status": "Out"
+      }
+     ],
+     "next": [
+      {
+       "team": "WSH",
+       "pos": "PF",
+       "out": "Anthony Davis",
+       "status": "Out",
+       "backup": "Khris Middleton",
+       "def": "ORL",
+       "rank": 11,
+       "n": 30,
+       "v": 21.7,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -814,6 +836,12 @@
      "changes": [
       {
        "team": "CHI",
+       "pos": "PG",
+       "name": "Josh Giddey",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "CHI",
        "pos": "SG",
        "name": "Norman Powell",
        "status": "Out"
@@ -1113,6 +1141,24 @@
        "pos": "PF",
        "name": "Aday Mara",
        "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "SG",
+       "name": "Tyler Herro",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "SF",
+       "name": "Jaime Jaquez Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "PF",
+       "name": "Kyle Kuzma",
+       "status": "Out"
       }
      ],
      "next": [
@@ -1129,6 +1175,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "MIL",
+       "pos": "SG",
+       "out": "Tyler Herro",
+       "status": "Out",
+       "backup": "Brayden Burries",
+       "def": "OKC",
+       "rank": 11,
+       "n": 30,
+       "v": 21.5,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -1400,15 +1460,15 @@
      "changes": [
       {
        "team": "PHI",
-       "pos": "SF",
-       "name": "Jaylen Brown",
-       "status": "Out"
+       "pos": "SG",
+       "name": "Kentavious Caldwell-Pope",
+       "status": "Day-To-Day"
       },
       {
        "team": "PHI",
        "pos": "SF",
-       "name": "Dean Wade",
-       "status": "Day-To-Day"
+       "name": "Jaylen Brown",
+       "status": "Out"
       },
       {
        "team": "PHI",
@@ -1443,7 +1503,7 @@
        "pos": "PF",
        "out": "LeBron James",
        "status": "Out",
-       "backup": "Dean Wade",
+       "backup": "Jabari Walker",
        "def": "HOU",
        "rank": 16,
        "n": 30,
@@ -1791,6 +1851,12 @@
        "pos": "WR",
        "name": "Tee Higgins",
        "status": "Questionable"
+      },
+      {
+       "team": "CIN",
+       "pos": "WR",
+       "name": "Andrei Iosivas",
+       "status": "Questionable"
       }
      ],
      "next": [
@@ -2116,6 +2182,12 @@
        "pos": "DE",
        "name": "Shelby Harris",
        "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "CB",
+       "name": "Dru Phillips",
+       "status": "Questionable"
       },
       {
        "team": "IND",
@@ -3801,9 +3873,9 @@
      "changes": [
       {
        "team": "NE",
-       "pos": "WR",
-       "name": "A.J. Brown",
-       "status": "Out"
+       "pos": "LG",
+       "name": "Alijah Vera-Tucker",
+       "status": "Questionable"
       },
       {
        "team": "NE",
@@ -3849,20 +3921,6 @@
       }
      ],
      "next": [
-      {
-       "team": "NE",
-       "pos": "WR",
-       "out": "A.J. Brown",
-       "status": "Out",
-       "backup": "Efton Chism III",
-       "def": "LAC",
-       "rank": 26,
-       "n": 32,
-       "v": 35.4,
-       "yds": 158.3,
-       "unit": "pts",
-       "sleeper": true
-      },
       {
        "team": "LAC",
        "pos": "QB",
@@ -5423,12 +5481,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "VGK on the second night of a back-to-back, MTL rested 2 days."
-      },
-      {
-       "kind": "mismatch",
-       "team": "VGK",
-       "tone": "down",
-       "text": "Victor Olofsson (VGK, 13 pts in 14 gp): likely goalie Jacob Fowler 0.911 sv% (16 starts, lg 0.891), MTL allows 27.9 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -5661,14 +5713,6 @@
       }
      ],
      "stories": [],
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "D",
-       "name": "Erik Cernak",
-       "status": "Day-To-Day"
-      }
-     ],
      "grid": {
       "TB": {
        "n": 32,
@@ -6810,14 +6854,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "OTT on the second night of a back-to-back, CAR rested 2 days."
-      }
-     ],
-     "changes": [
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "Nikolaj Ehlers",
-       "status": "Day-To-Day"
       }
      ],
      "grid": {
