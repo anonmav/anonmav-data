@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-11-29T09:50:01-07:00",
+ "updated_az": "2026-11-29T11:20:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -544,7 +544,23 @@
        "team": "MEM",
        "pos": "C",
        "name": "Zach Edey",
-       "status": "Day-To-Day"
+       "status": "Out"
+      }
+     ],
+     "next": [
+      {
+       "team": "MEM",
+       "pos": "C",
+       "out": "Zach Edey",
+       "status": "Out",
+       "backup": "Isaiah Stewart",
+       "def": "LAL",
+       "rank": 10,
+       "n": 30,
+       "v": 19.7,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -2923,17 +2939,10 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "CIN",
        "tone": "up",
-       "text": "Tee Higgins (CIN) draws Quincy Riley on 47% of routes. ACE 74 est., edge."
+       "text": "Ja'Marr Chase (CIN) draws Martin Emerson on 53% of routes. ACE 73 est., edge."
       },
       {
        "kind": "mismatch",
@@ -2942,15 +2951,7 @@
        "text": "Noah Fant (NO) draws Demetrius Knight Jr. on 50% of routes. ACE 40 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "NO": {
        "n": 32,
@@ -3086,27 +3087,21 @@
       },
       {
        "team": "NO",
-       "pos": "TE",
-       "name": "Noah Fant",
-       "status": "Questionable"
+       "pos": "RT",
+       "name": "Taliese Fuaga",
+       "status": "Out"
       },
       {
        "team": "NO",
-       "pos": "RT",
-       "name": "Taliese Fuaga",
-       "status": "Questionable"
+       "pos": "NT",
+       "name": "Nathan Shepherd",
+       "status": "Out"
       },
       {
        "team": "CIN",
        "pos": "WR",
        "name": "Tee Higgins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "WR",
-       "name": "Andrei Iosivas",
-       "status": "Questionable"
+       "status": "Out"
       },
       {
        "team": "CIN",
@@ -3131,18 +3126,18 @@
        "sleeper": true
       },
       {
-       "team": "NO",
-       "pos": "TE",
-       "out": "Noah Fant",
-       "status": "Questionable",
-       "backup": "Oscar Delp",
-       "def": "CIN",
-       "rank": 23,
+       "team": "CIN",
+       "pos": "WR",
+       "out": "Tee Higgins",
+       "status": "Out",
+       "backup": "Colbie Young",
+       "def": "NO",
+       "rank": 8,
        "n": 32,
-       "v": 14.7,
-       "yds": 75.2,
+       "v": 28.6,
+       "yds": 144.3,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     },
@@ -3443,7 +3438,7 @@
        "team": "NYG",
        "pos": "CB",
        "name": "Dru Phillips",
-       "status": "Questionable"
+       "status": "Out"
       },
       {
        "team": "IND",
@@ -3772,6 +3767,12 @@
        "team": "NYJ",
        "pos": "WR",
        "name": "Omar Cooper Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "NYJ",
+       "pos": "LB",
+       "name": "Trevin Wallace",
        "status": "Out"
       },
       {
@@ -4119,19 +4120,13 @@
        "team": "MIN",
        "pos": "LB",
        "name": "Blake Cashman",
-       "status": "Questionable"
+       "status": "Out"
       },
       {
        "team": "MIN",
        "pos": "CB",
        "name": "Isaiah Rodgers",
        "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "S",
-       "name": "Harrison Smith",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -4469,12 +4464,6 @@
      "changes": [
       {
        "team": "TEN",
-       "pos": "LT",
-       "name": "Dan Moore Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
        "pos": "CB",
        "name": "Cor'Dale Flott",
        "status": "Out"
@@ -4490,12 +4479,6 @@
        "pos": "RB",
        "name": "Bhayshul Tuten",
        "status": "Out"
-      },
-      {
-       "team": "JAX",
-       "pos": "C",
-       "name": "Robert Hainsey",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -4851,6 +4834,12 @@
        "pos": "DE",
        "name": "Danielle Hunter",
        "status": "Out"
+      },
+      {
+       "team": "HOU",
+       "pos": "LB",
+       "name": "Wade Woodaz",
+       "status": "Questionable"
       }
      ],
      "next": [
@@ -5510,6 +5499,12 @@
       }
      },
      "changes": [
+      {
+       "team": "WSH",
+       "pos": "C",
+       "name": "Lucas Patrick",
+       "status": "Questionable"
+      },
       {
        "team": "WSH",
        "pos": "CB",
