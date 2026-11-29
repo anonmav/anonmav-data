@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-11-29T09:32:26-07:00",
+ "pulled_az": "2026-11-29T15:31:24-07:00",
  "slate": "2026-11-29",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
@@ -3217,78 +3217,78 @@
   "sleeper_flags": {
    "card": "Sleeper flags",
    "summary": {
-    "wins": 13,
-    "losses": 10,
-    "pending": 112,
+    "wins": 17,
+    "losses": 28,
+    "pending": 90,
     "void": 17,
-    "n_graded": 23,
-    "hit_rate": 56.5,
-    "record": "13-10 (112 pending)"
+    "n_graded": 45,
+    "hit_rate": 37.8,
+    "record": "17-28 (90 pending)"
    },
    "by_slate": [
     {
-     "wins": 0,
-     "losses": 0,
-     "pending": 12,
+     "wins": 1,
+     "losses": 3,
+     "pending": 8,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (12 pending)",
+     "n_graded": 4,
+     "hit_rate": 25.0,
+     "record": "1-3 (8 pending)",
      "slate": "2026-11-29",
      "n": 12
     },
     {
-     "wins": 0,
-     "losses": 0,
-     "pending": 11,
+     "wins": 1,
+     "losses": 3,
+     "pending": 7,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (11 pending)",
+     "n_graded": 4,
+     "hit_rate": 25.0,
+     "record": "1-3 (7 pending)",
      "slate": "2026-11-28",
      "n": 11
     },
     {
-     "wins": 0,
-     "losses": 0,
-     "pending": 11,
+     "wins": 1,
+     "losses": 3,
+     "pending": 7,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (11 pending)",
+     "n_graded": 4,
+     "hit_rate": 25.0,
+     "record": "1-3 (7 pending)",
      "slate": "2026-11-27",
      "n": 11
     },
     {
-     "wins": 1,
-     "losses": 0,
-     "pending": 13,
+     "wins": 2,
+     "losses": 4,
+     "pending": 8,
      "void": 1,
-     "n_graded": 1,
-     "hit_rate": 100.0,
-     "record": "1-0 (13 pending)",
+     "n_graded": 6,
+     "hit_rate": 33.3,
+     "record": "2-4 (8 pending)",
      "slate": "2026-11-26",
      "n": 15
     },
     {
      "wins": 0,
-     "losses": 0,
-     "pending": 9,
+     "losses": 3,
+     "pending": 6,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (9 pending)",
+     "n_graded": 3,
+     "hit_rate": 0.0,
+     "record": "0-3 (6 pending)",
      "slate": "2026-11-25",
      "n": 9
     },
     {
      "wins": 0,
-     "losses": 0,
-     "pending": 9,
+     "losses": 2,
+     "pending": 7,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (9 pending)",
+     "n_graded": 2,
+     "hit_rate": 0.0,
+     "record": "0-2 (7 pending)",
      "slate": "2026-11-24",
      "n": 9
     },
@@ -3394,13 +3394,13 @@
    ],
    "by_leg_type": [
     {
-     "wins": 11,
-     "losses": 10,
+     "wins": 15,
+     "losses": 28,
      "pending": 0,
      "void": 0,
-     "n_graded": 21,
-     "hit_rate": 52.4,
-     "record": "11-10",
+     "n_graded": 43,
+     "hit_rate": 34.9,
+     "record": "15-28",
      "key": "nfl:receiving_yards"
     },
     {
@@ -3426,11 +3426,11 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 67,
+     "pending": 45,
      "void": 17,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (67 pending)",
+     "record": "0-0 (45 pending)",
      "key": "nfl:other"
     }
    ],
@@ -4864,7 +4864,12 @@
      "status": "Questionable",
      "def": "CIN",
      "rank": 23,
-     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE."
+     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:32-07:00"
     },
     {
      "kind": "sleeper",
@@ -4878,7 +4883,12 @@
      "status": "Doubtful",
      "def": "ATL",
      "rank": 26,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 26 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:32-07:00"
     },
     {
      "kind": "sleeper",
@@ -4948,7 +4958,12 @@
      "status": "Questionable",
      "def": "CIN",
      "rank": 23,
-     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE."
+     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:33-07:00"
     },
     {
      "kind": "sleeper",
@@ -4962,7 +4977,12 @@
      "status": "Doubtful",
      "def": "ATL",
      "rank": 26,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 26 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:33-07:00"
     },
     {
      "kind": "sleeper",
@@ -4990,7 +5010,12 @@
      "status": "Questionable",
      "def": "TEN",
      "rank": 32,
-     "text": "Travis Hunter next up at WR if Jakobi Meyers sits; TEN ranks 32 vs WR."
+     "text": "Travis Hunter next up at WR if Jakobi Meyers sits; TEN ranks 32 vs WR.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "sleeper",
@@ -5046,7 +5071,12 @@
      "status": "Questionable",
      "def": "CIN",
      "rank": 23,
-     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE."
+     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "sleeper",
@@ -5060,7 +5090,12 @@
      "status": "Doubtful",
      "def": "ATL",
      "rank": 26,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 26 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "sleeper",
@@ -5074,7 +5109,12 @@
      "status": "Questionable",
      "def": "TEN",
      "rank": 32,
-     "text": "Travis Hunter next up at WR if Jakobi Meyers sits; TEN ranks 32 vs WR."
+     "text": "Travis Hunter next up at WR if Jakobi Meyers sits; TEN ranks 32 vs WR.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "sleeper",
@@ -5179,7 +5219,12 @@
      "status": "Doubtful",
      "def": "ATL",
      "rank": 27,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5193,7 +5238,12 @@
      "status": "Questionable",
      "def": "TEN",
      "rank": 32,
-     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR."
+     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR.",
+     "grade": "win",
+     "result": 58.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5277,7 +5327,12 @@
      "status": "Questionable",
      "def": "CIN",
      "rank": 23,
-     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE."
+     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5291,7 +5346,12 @@
      "status": "Doubtful",
      "def": "ATL",
      "rank": 27,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5305,7 +5365,12 @@
      "status": "Questionable",
      "def": "TEN",
      "rank": 32,
-     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR."
+     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR.",
+     "grade": "win",
+     "result": 58.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5319,7 +5384,12 @@
      "status": "Questionable",
      "def": "TEN",
      "rank": 32,
-     "text": "Travis Hunter next up at WR if Jakobi Meyers sits; TEN ranks 32 vs WR."
+     "text": "Travis Hunter next up at WR if Jakobi Meyers sits; TEN ranks 32 vs WR.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5417,7 +5487,12 @@
      "status": "Out",
      "def": "CIN",
      "rank": 23,
-     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE."
+     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5431,7 +5506,12 @@
      "status": "Out",
      "def": "ATL",
      "rank": 27,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5445,7 +5525,12 @@
      "status": "Out",
      "def": "TEN",
      "rank": 32,
-     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR."
+     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR.",
+     "grade": "win",
+     "result": 58.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "sleeper",
@@ -5543,7 +5628,12 @@
      "status": "Questionable",
      "def": "CIN",
      "rank": 23,
-     "text": "Oscar Delp next up at TE if Noah Fant sits; CIN ranks 23 vs TE."
+     "text": "Oscar Delp next up at TE if Noah Fant sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "sleeper",
@@ -5585,7 +5675,12 @@
      "status": "Out",
      "def": "CIN",
      "rank": 23,
-     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE."
+     "text": "Noah Fant next up at TE if Juwan Johnson sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 9.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "sleeper",
@@ -5599,7 +5694,12 @@
      "status": "Questionable",
      "def": "CIN",
      "rank": 23,
-     "text": "Oscar Delp next up at TE if Noah Fant sits; CIN ranks 23 vs TE."
+     "text": "Oscar Delp next up at TE if Noah Fant sits; CIN ranks 23 vs TE.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "sleeper",
@@ -5613,7 +5713,12 @@
      "status": "Out",
      "def": "ATL",
      "rank": 27,
-     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR."
+     "text": "Myles Price next up at WR if Jordan Addison sits; ATL ranks 27 vs WR.",
+     "grade": "loss",
+     "result": 0.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "sleeper",
@@ -5627,7 +5732,12 @@
      "status": "Out",
      "def": "TEN",
      "rank": 32,
-     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR."
+     "text": "Josh Cameron next up at WR if Parker Washington sits; TEN ranks 32 vs WR.",
+     "grade": "win",
+     "result": 58.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "sleeper",
@@ -5718,67 +5828,67 @@
   "contrarian_tags": {
    "card": "Contrarian tags",
    "summary": {
-    "wins": 40,
-    "losses": 18,
-    "pending": 156,
+    "wins": 59,
+    "losses": 26,
+    "pending": 138,
     "void": 0,
-    "n_graded": 58,
-    "hit_rate": 69.0,
-    "record": "40-18 (156 pending)"
+    "n_graded": 85,
+    "hit_rate": 69.4,
+    "record": "59-26 (138 pending)"
    },
    "by_slate": [
     {
-     "wins": 0,
-     "losses": 0,
+     "wins": 5,
+     "losses": 4,
      "pending": 11,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (11 pending)",
+     "n_graded": 9,
+     "hit_rate": 55.6,
+     "record": "5-4 (11 pending)",
      "slate": "2026-11-29",
-     "n": 11
+     "n": 20
     },
     {
-     "wins": 0,
+     "wins": 2,
      "losses": 0,
-     "pending": 14,
+     "pending": 12,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (14 pending)",
+     "n_graded": 2,
+     "hit_rate": 100.0,
+     "record": "2-0 (12 pending)",
      "slate": "2026-11-28",
      "n": 14
     },
     {
-     "wins": 1,
-     "losses": 1,
-     "pending": 15,
+     "wins": 4,
+     "losses": 2,
+     "pending": 11,
      "void": 0,
-     "n_graded": 2,
-     "hit_rate": 50.0,
-     "record": "1-1 (15 pending)",
+     "n_graded": 6,
+     "hit_rate": 66.7,
+     "record": "4-2 (11 pending)",
      "slate": "2026-11-27",
      "n": 17
     },
     {
-     "wins": 5,
-     "losses": 2,
-     "pending": 20,
+     "wins": 10,
+     "losses": 3,
+     "pending": 14,
      "void": 0,
-     "n_graded": 7,
-     "hit_rate": 71.4,
-     "record": "5-2 (20 pending)",
+     "n_graded": 13,
+     "hit_rate": 76.9,
+     "record": "10-3 (14 pending)",
      "slate": "2026-11-26",
      "n": 27
     },
     {
-     "wins": 5,
-     "losses": 2,
-     "pending": 13,
+     "wins": 9,
+     "losses": 4,
+     "pending": 7,
      "void": 0,
-     "n_graded": 7,
-     "hit_rate": 71.4,
-     "record": "5-2 (13 pending)",
+     "n_graded": 13,
+     "hit_rate": 69.2,
+     "record": "9-4 (7 pending)",
      "slate": "2026-11-25",
      "n": 20
     },
@@ -5895,13 +6005,13 @@
    ],
    "by_leg_type": [
     {
-     "wins": 26,
-     "losses": 8,
-     "pending": 58,
+     "wins": 45,
+     "losses": 16,
+     "pending": 40,
      "void": 0,
-     "n_graded": 34,
-     "hit_rate": 76.5,
-     "record": "26-8 (58 pending)",
+     "n_graded": 61,
+     "hit_rate": 73.8,
+     "record": "45-16 (40 pending)",
      "key": "nfl:other"
     },
     {
@@ -7501,7 +7611,10 @@
      "effect": "hurts",
      "busy_team": "NO",
      "action_share_gap": 14,
-     "text": "NO TE Juwan Johnson listed Questionable on the injury report."
+     "text": "NO TE Juwan Johnson listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CIN",
+     "graded_az": "2026-11-29T15:31:33-07:00"
     },
     {
      "kind": "contrarian",
@@ -7512,7 +7625,10 @@
      "effect": "hurts",
      "busy_team": "NYG",
      "action_share_gap": 34,
-     "text": "NYG TE Isaiah Likely listed Questionable on the injury report."
+     "text": "NYG TE Isaiah Likely listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "NYG",
+     "graded_az": "2026-11-29T15:31:33-07:00"
     },
     {
      "kind": "contrarian",
@@ -7523,7 +7639,10 @@
      "effect": "hurts",
      "busy_team": "NYJ",
      "action_share_gap": 20,
-     "text": "NYJ WR Isaiah Williams listed Questionable on the injury report."
+     "text": "NYJ WR Isaiah Williams listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "NYJ",
+     "graded_az": "2026-11-29T15:31:33-07:00"
     },
     {
      "kind": "contrarian",
@@ -7534,7 +7653,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 56,
-     "text": "BAL RB Derrick Henry listed Questionable on the injury report."
+     "text": "BAL RB Derrick Henry listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7631,7 +7753,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 56,
-     "text": "BAL WR Rashod Bateman listed Questionable on the injury report."
+     "text": "BAL WR Rashod Bateman listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7642,7 +7767,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 56,
-     "text": "BAL WR Zay Flowers listed Questionable on the injury report."
+     "text": "BAL WR Zay Flowers listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7753,7 +7881,10 @@
      "effect": "hurts",
      "busy_team": "NO",
      "action_share_gap": 14,
-     "text": "NO TE Juwan Johnson listed Questionable on the injury report."
+     "text": "NO TE Juwan Johnson listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CIN",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7764,7 +7895,10 @@
      "effect": "hurts",
      "busy_team": "NYG",
      "action_share_gap": 36,
-     "text": "NYG TE Isaiah Likely listed Questionable on the injury report."
+     "text": "NYG TE Isaiah Likely listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "NYG",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7775,7 +7909,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 56,
-     "text": "BAL WR Rashod Bateman listed Questionable on the injury report."
+     "text": "BAL WR Rashod Bateman listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7786,7 +7923,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 56,
-     "text": "BAL WR Zay Flowers listed Questionable on the injury report."
+     "text": "BAL WR Zay Flowers listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7797,7 +7937,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 56,
-     "text": "BAL RB Derrick Henry listed Questionable on the injury report."
+     "text": "BAL RB Derrick Henry listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:34-07:00"
     },
     {
      "kind": "contrarian",
@@ -7930,7 +8073,10 @@
      "effect": "helps",
      "busy_team": "MIA",
      "action_share_gap": 20,
-     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
+     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25.",
+     "grade": "win",
+     "result": "NYJ",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "contrarian",
@@ -8043,7 +8189,10 @@
      "effect": "hurts",
      "busy_team": "NO",
      "action_share_gap": 10,
-     "text": "NO TE Juwan Johnson listed Questionable on the injury report."
+     "text": "NO TE Juwan Johnson listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CIN",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "contrarian",
@@ -8054,7 +8203,10 @@
      "effect": "hurts",
      "busy_team": "NYG",
      "action_share_gap": 40,
-     "text": "NYG TE Isaiah Likely listed Questionable on the injury report."
+     "text": "NYG TE Isaiah Likely listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "NYG",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "contrarian",
@@ -8065,7 +8217,10 @@
      "effect": "helps",
      "busy_team": "MIA",
      "action_share_gap": 20,
-     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
+     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25.",
+     "grade": "win",
+     "result": "NYJ",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "contrarian",
@@ -8076,7 +8231,10 @@
      "effect": "hurts",
      "busy_team": "BAL",
      "action_share_gap": 44,
-     "text": "BAL RB Derrick Henry listed Questionable on the injury report."
+     "text": "BAL RB Derrick Henry listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "contrarian",
@@ -8222,7 +8380,10 @@
      "effect": "helps",
      "busy_team": "MIA",
      "action_share_gap": 32,
-     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
+     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25.",
+     "grade": "win",
+     "result": "NYJ",
+     "graded_az": "2026-11-29T15:31:35-07:00"
     },
     {
      "kind": "contrarian",
@@ -8321,7 +8482,10 @@
      "effect": "hurts",
      "busy_team": "NO",
      "action_share_gap": 12,
-     "text": "NO TE Noah Fant listed Questionable on the injury report."
+     "text": "NO TE Noah Fant listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CIN",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "contrarian",
@@ -8387,7 +8551,10 @@
      "effect": "hurts",
      "busy_team": "NO",
      "action_share_gap": 12,
-     "text": "NO TE Noah Fant listed Questionable on the injury report."
+     "text": "NO TE Noah Fant listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CIN",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "contrarian",
@@ -8398,7 +8565,10 @@
      "effect": "helps",
      "busy_team": "MIA",
      "action_share_gap": 24,
-     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
+     "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25.",
+     "grade": "win",
+     "result": "NYJ",
+     "graded_az": "2026-11-29T15:31:36-07:00"
     },
     {
      "kind": "contrarian",
@@ -8454,6 +8624,126 @@
      "busy_team": "GS",
      "action_share_gap": 40,
      "text": "Revenge spot: LAC lost 124-112 to GS on November 1."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "NYG @ IND",
+     "team": "NYG",
+     "effect": "hurts",
+     "busy_team": "NYG",
+     "action_share_gap": 24,
+     "text": "NYG on a short week (0 days since last game).",
+     "grade": "loss",
+     "result": "NYG",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "NYG @ IND",
+     "team": "IND",
+     "effect": "helps",
+     "busy_team": "NYG",
+     "action_share_gap": 24,
+     "text": "Revenge spot: IND lost 34-30 to NYG on November 29.",
+     "grade": "loss",
+     "result": "NYG",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "NYJ @ MIA",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 50,
+     "text": "MIA on a short week (0 days since last game).",
+     "grade": "win",
+     "result": "NYJ",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "ATL @ MIN",
+     "team": "MIN",
+     "effect": "hurts",
+     "busy_team": "MIN",
+     "action_share_gap": 32,
+     "text": "MIN on a short week (0 days since last game).",
+     "grade": "loss",
+     "result": "MIN",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "ATL @ MIN",
+     "team": "ATL",
+     "effect": "helps",
+     "busy_team": "MIN",
+     "action_share_gap": 32,
+     "text": "Revenge spot: ATL lost 28-14 to MIN on November 29.",
+     "grade": "loss",
+     "result": "MIN",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "TEN @ JAX",
+     "team": "TEN",
+     "effect": "hurts",
+     "busy_team": "TEN",
+     "action_share_gap": 42,
+     "text": "TEN on a short week (0 days since last game).",
+     "grade": "win",
+     "result": "JAX",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "BAL @ HOU",
+     "team": "BAL",
+     "effect": "hurts",
+     "busy_team": "BAL",
+     "action_share_gap": 36,
+     "text": "BAL on a short week (0 days since last game).",
+     "grade": "win",
+     "result": "HOU",
+     "graded_az": "2026-11-29T15:31:37-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "SEA @ SF",
+     "team": "SEA",
+     "effect": "hurts",
+     "busy_team": "SEA",
+     "action_share_gap": 18,
+     "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nfl",
+     "game": "LV @ CLE",
+     "team": "LV",
+     "effect": "hurts",
+     "busy_team": "LV",
+     "action_share_gap": 66,
+     "text": "LV TE Brock Bowers listed Questionable on the injury report."
     }
    ]
   }
