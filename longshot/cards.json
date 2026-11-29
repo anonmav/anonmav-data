@@ -1,1080 +1,10 @@
 {
- "updated_az": "2026-11-29T15:20:02-07:00",
+ "updated_az": "2026-11-29T16:50:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-11-29",
    "games": {
-    "MIA @ CLE": {
-     "trend": {
-      "MIA": {
-       "games": [
-        {
-         "d": "2026-11-17",
-         "opp": "HOU",
-         "home": true,
-         "w": true,
-         "s": "128-110",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-19",
-         "opp": "MIL",
-         "home": true,
-         "w": true,
-         "s": "137-130",
-         "line": -11.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "OKC",
-         "home": true,
-         "w": true,
-         "s": "123-113",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-25",
-         "opp": "PHI",
-         "home": false,
-         "w": false,
-         "s": "104-111",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "NY",
-         "home": false,
-         "w": true,
-         "s": "108-105",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        2,
-        0
-       ]
-      },
-      "CLE": {
-       "games": [
-        {
-         "d": "2026-11-17",
-         "opp": "CHI",
-         "home": true,
-         "w": true,
-         "s": "126-115",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-19",
-         "opp": "MEM",
-         "home": true,
-         "w": false,
-         "s": "121-124",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-21",
-         "opp": "IND",
-         "home": true,
-         "w": true,
-         "s": "128-119",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "CHI",
-         "home": false,
-         "w": false,
-         "s": "108-122",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "NY",
-         "home": false,
-         "w": false,
-         "s": "102-121",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        2
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "CLE",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: CLE lost 133-121 to MIA on November 13."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CLE",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: CLE lost 133-121 to MIA on November 13."
-      }
-     ],
-     "grid": {
-      "MIA": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 29.9,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 24.7,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 20.2,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 21.4,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 19.5,
-         "rank": 9,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "105.3 possessions (4th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "CLE": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.8,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 23.4,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 20.2,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 23.3,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 22.7,
-         "rank": 25,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.4 possessions (7th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "CLE",
-       "pos": "PF",
-       "name": "Evan Mobley",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "CLE",
-       "pos": "PF",
-       "out": "Evan Mobley",
-       "status": "Out",
-       "backup": "Jaylon Tyson",
-       "def": "MIA",
-       "rank": 11,
-       "n": 30,
-       "v": 21.4,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "LAL @ MEM": {
-     "trend": {
-      "LAL": {
-       "games": [
-        {
-         "d": "2026-11-18",
-         "opp": "CHA",
-         "home": true,
-         "w": true,
-         "s": "118-114",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-19",
-         "opp": "UTAH",
-         "home": true,
-         "w": false,
-         "s": "97-109",
-         "line": -11.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-21",
-         "opp": "SAC",
-         "home": true,
-         "w": true,
-         "s": "106-104",
-         "line": -14.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "UTAH",
-         "home": true,
-         "w": true,
-         "s": "109-94",
-         "line": -13.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "SA",
-         "home": false,
-         "w": false,
-         "s": "96-99",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        3,
-        1
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      },
-      "MEM": {
-       "games": [
-        {
-         "d": "2026-11-20",
-         "opp": "GS",
-         "home": true,
-         "w": true,
-         "s": "126-98",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "95-104",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "CHA",
-         "home": false,
-         "w": true,
-         "s": "117-111",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "LAC",
-         "home": true,
-         "w": true,
-         "s": "115-97",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "MIN",
-         "home": false,
-         "w": true,
-         "s": "114-109",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        3,
-        0
-       ],
-       "dog": [
-        1,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "MEM",
-       "tone": "up",
-       "text": "Cam Spencer (MEM, 5.6 ast): LAL allows 7.2 assists to PG/SG (+7% vs avg)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "LAL",
-       "tone": "down",
-       "text": "Walker Kessler (LAL, 10.9 reb): MEM allows 13.1 rebounds to C (-10% vs avg)."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "LAL": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 25.6,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 23.6,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 21.0,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 19.9,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 19.7,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.3 possessions (8th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "MEM": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.6,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 21.8,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 20.0,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 20.8,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 20.2,
-         "rank": 14,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.5 possessions (15th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MEM",
-       "pos": "C",
-       "name": "Zach Edey",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "MEM",
-       "pos": "C",
-       "out": "Zach Edey",
-       "status": "Out",
-       "backup": "Isaiah Stewart",
-       "def": "LAL",
-       "rank": 10,
-       "n": 30,
-       "v": 19.7,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "BOS @ SA": {
-     "trend": {
-      "BOS": {
-       "games": [
-        {
-         "d": "2026-11-19",
-         "opp": "DEN",
-         "home": false,
-         "w": false,
-         "s": "101-105",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "SAC",
-         "home": false,
-         "w": false,
-         "s": "96-97",
-         "line": -12.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-23",
-         "opp": "GS",
-         "home": false,
-         "w": false,
-         "s": "87-88",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-25",
-         "opp": "WSH",
-         "home": false,
-         "w": true,
-         "s": "131-116",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "ATL",
-         "home": true,
-         "w": false,
-         "s": "86-87",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        1,
-        4
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "SA": {
-       "games": [
-        {
-         "d": "2026-11-20",
-         "opp": "LAC",
-         "home": true,
-         "w": true,
-         "s": "124-112",
-         "line": -15.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "NO",
-         "home": true,
-         "w": true,
-         "s": "114-91",
-         "line": -19.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "SAC",
-         "home": false,
-         "w": true,
-         "s": "123-107",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "POR",
-         "home": false,
-         "w": false,
-         "s": "111-116",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "LAL",
-         "home": true,
-         "w": true,
-         "s": "99-96",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "SA",
-       "tone": "up",
-       "text": "Victor Wembanyama (SA, 12.7 reb): BOS allows 9.7 rebounds to SF/PF (+6% vs avg), game pace -2%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "BOS",
-       "tone": "down",
-       "text": "Jayson Tatum (BOS, 26.9 pts): SA allows 18.6 points to SF/PF (-14% vs avg), game pace -2%."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "BOS": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 21.4,
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 20.4,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 21.1,
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 19.6,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 18.7,
-         "rank": 4,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "99.6 possessions (28th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "SA": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 27.4,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 19.4,
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 17.3,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 19.8,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 21.3,
-         "rank": 20,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.0 possessions (21st fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
-    "PHX @ UTAH": {
-     "trend": {
-      "PHX": {
-       "games": [
-        {
-         "d": "2026-11-19",
-         "opp": "SAC",
-         "home": false,
-         "w": true,
-         "s": "128-107",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-21",
-         "opp": "UTAH",
-         "home": false,
-         "w": true,
-         "s": "111-101",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "NO",
-         "home": false,
-         "w": true,
-         "s": "123-119",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "HOU",
-         "home": false,
-         "w": false,
-         "s": "104-116",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "DAL",
-         "home": true,
-         "w": false,
-         "s": "109-113",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        3,
-        1
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      },
-      "UTAH": {
-       "games": [
-        {
-         "d": "2026-11-19",
-         "opp": "LAL",
-         "home": false,
-         "w": true,
-         "s": "109-97",
-         "line": 11.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-21",
-         "opp": "PHX",
-         "home": true,
-         "w": false,
-         "s": "101-111",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-23",
-         "opp": "DAL",
-         "home": true,
-         "w": false,
-         "s": "114-116",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "LAL",
-         "home": false,
-         "w": false,
-         "s": "94-109",
-         "line": 13.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "DEN",
-         "home": true,
-         "w": false,
-         "s": "107-120",
-         "line": 9.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "UTAH",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: UTAH lost 111-101 to PHX on November 20."
-      },
-      {
-       "kind": "mismatch",
-       "team": "UTAH",
-       "tone": "up",
-       "text": "Jaxson Hayes (UTAH, 6.3 reb): PHX allows 17.4 rebounds to C (+19% vs avg)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "UTAH",
-       "tone": "down",
-       "text": "Keyonte George (UTAH, 6.6 ast): PHX allows 6.0 assists to PG/SG (-11% vs avg)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "UTAH",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: UTAH lost 111-101 to PHX on November 20."
-      }
-     ],
-     "grid": {
-      "PHX": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 29.7,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 21.5,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 16.8,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 22.2,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 24.2,
-         "rank": 30,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.4 possessions (20th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "UTAH": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 29.3,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 20.2,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 18.9,
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 24.4,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 19.9,
-         "rank": 11,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.3 possessions (9th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "ORL @ DET": {
      "trend": {
       "ORL": {
@@ -1528,7 +458,7 @@
        "kind": "mismatch",
        "team": "NY",
        "tone": "up",
-       "text": "Karl-Anthony Towns (NY, 13.4 reb): ATL allows 15.4 rebounds to C (+5% vs avg)."
+       "text": "OG Anunoby (NY, 16.3 pts): ATL allows 22.9 points to SF/PF (+6% vs avg)."
       },
       {
        "kind": "mismatch",
@@ -2066,13 +996,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "NO",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NO F Zion Williamson listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "POR",
        "tone": "up",
@@ -2085,15 +1008,7 @@
        "text": "Jeremiah Fears (NO, 5.6 ast): POR allows 5.3 assists to PG/SG (-21% vs avg), game pace +2%."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NO",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NO F Zion Williamson listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "NO": {
        "n": 30,
@@ -2795,3347 +1710,6 @@
   "nfl": {
    "day": "2026-11-29",
    "games": {
-    "NO @ CIN": {
-     "trend": {
-      "NO": {
-       "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "PIT",
-         "home": true,
-         "w": false,
-         "s": "10-16",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "CLE",
-         "home": true,
-         "w": true,
-         "s": "23-22",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "CAR",
-         "home": true,
-         "w": false,
-         "s": "17-20",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "CHI",
-         "home": false,
-         "w": false,
-         "s": "13-21",
-         "line": 12.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "CIN",
-         "home": false,
-         "w": false,
-         "s": "9-19",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        0,
-        4
-       ]
-      },
-      "CIN": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "TEN",
-         "home": true,
-         "w": true,
-         "s": "43-36",
-         "line": -13.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "ATL",
-         "home": false,
-         "w": true,
-         "s": "34-17",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-16",
-         "opp": "PIT",
-         "home": true,
-         "w": true,
-         "s": "38-18",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "WSH",
-         "home": false,
-         "w": false,
-         "s": "20-22",
-         "line": -6.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "NO",
-         "home": true,
-         "w": true,
-         "s": "19-9",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "NO",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NO on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "NO",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NO lost 19-9 to CIN on November 29."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NO",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NO on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "NO",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NO lost 19-9 to CIN on November 29."
-      }
-     ],
-     "grid": {
-      "NO": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 16.5,
-         "yds": 260.3,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 28.5,
-         "yds": 149.2,
-         "rank": 32,
-         "tier": "green"
-        },
-        {
-         "k": "WR",
-         "v": 28.6,
-         "yds": 144.3,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 15.7,
-         "yds": 64.1,
-         "rank": 27,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "9.3 y/tgt",
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "S",
-         "v": "12.4 y/tgt",
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "14.7%",
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.6 ypc",
-         "rank": 23,
-         "tier": "green"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 38% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "CIN": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 17.4,
-         "yds": 273.8,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 21.0,
-         "yds": 120.6,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 30.2,
-         "yds": 142.1,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 14.7,
-         "yds": 75.2,
-         "rank": 23,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.7 y/tgt",
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "12.5 y/tgt",
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "14.9%",
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "5.2 ypc",
-         "rank": 32,
-         "tier": "green"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 17% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "NO",
-       "pos": "TE",
-       "name": "Juwan Johnson",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "RT",
-       "name": "Taliese Fuaga",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "NT",
-       "name": "Nathan Shepherd",
-       "status": "Out"
-      },
-      {
-       "team": "CIN",
-       "pos": "WR",
-       "name": "Tee Higgins",
-       "status": "Out"
-      },
-      {
-       "team": "CIN",
-       "pos": "QB",
-       "name": "Joe Burrow",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "RG",
-       "name": "Dalton Risner",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "NO",
-       "pos": "TE",
-       "out": "Juwan Johnson",
-       "status": "Out",
-       "backup": "Noah Fant",
-       "def": "CIN",
-       "rank": 23,
-       "n": 32,
-       "v": 14.7,
-       "yds": 75.2,
-       "unit": "pts",
-       "sleeper": true
-      },
-      {
-       "team": "CIN",
-       "pos": "WR",
-       "out": "Tee Higgins",
-       "status": "Out",
-       "backup": "Colbie Young",
-       "def": "NO",
-       "rank": 8,
-       "n": 32,
-       "v": 28.6,
-       "yds": 144.3,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "NYG @ IND": {
-     "trend": {
-      "NYG": {
-       "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "HOU",
-         "home": false,
-         "w": true,
-         "s": "27-21",
-         "line": 10.0,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "PHI",
-         "home": false,
-         "w": true,
-         "s": "19-11",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-13",
-         "opp": "WSH",
-         "home": true,
-         "w": false,
-         "s": "21-24",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "JAX",
-         "home": true,
-         "w": true,
-         "s": "23-18",
-         "line": 6.0,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "IND",
-         "home": false,
-         "w": true,
-         "s": "34-30",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        2,
-        0
-       ]
-      },
-      "IND": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "JAX",
-         "home": false,
-         "w": false,
-         "s": "7-42",
-         "line": 10.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "DAL",
-         "home": true,
-         "w": false,
-         "s": "23-27",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "MIA",
-         "home": true,
-         "w": true,
-         "s": "24-22",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-20",
-         "opp": "HOU",
-         "home": false,
-         "w": false,
-         "s": "3-26",
-         "line": 12.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "NYG",
-         "home": true,
-         "w": false,
-         "s": "30-34",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        0,
-        4
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "NYG",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYG on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "IND on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: IND lost 34-30 to NYG on November 29."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NYG",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYG on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "IND on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: IND lost 34-30 to NYG on November 29."
-      }
-     ],
-     "grid": {
-      "NYG": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 18.0,
-         "yds": 234.3,
-         "rank": 22,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 18.7,
-         "yds": 110.4,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 32.6,
-         "yds": 141.5,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 12.0,
-         "yds": 44.5,
-         "rank": 13,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "7.4 y/tgt",
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "8.7 y/tgt",
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "13.3%",
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.7 ypc",
-         "rank": 26,
-         "tier": "green"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 38% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "IND": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 19.2,
-         "yds": 254.7,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 24.5,
-         "yds": 150.9,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "WR",
-         "v": 30.4,
-         "yds": 152.1,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 13.4,
-         "yds": 45.5,
-         "rank": 18,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.3 y/tgt",
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "13.0 y/tgt",
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "14.0%",
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.9 ypc",
-         "rank": 28,
-         "tier": "green"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 21% of dropbacks (avg 31%)",
-       "games": 11
-      }
-     },
-     "changes": [
-      {
-       "team": "NYG",
-       "pos": "DE",
-       "name": "Shelby Harris",
-       "status": "Out"
-      },
-      {
-       "team": "NYG",
-       "pos": "CB",
-       "name": "Dru Phillips",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "QB",
-       "name": "Anthony Richardson Sr.",
-       "status": "New starter",
-       "prev": "Daniel Jones"
-      },
-      {
-       "team": "IND",
-       "pos": "RT",
-       "name": "Jalen Travis",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "DE",
-       "name": "Arden Key",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "CB",
-       "name": "Charvarius Ward",
-       "status": "Out"
-      }
-     ]
-    },
-    "NYJ @ MIA": {
-     "trend": {
-      "NYJ": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "LV",
-         "home": true,
-         "w": false,
-         "s": "33-38",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "KC",
-         "home": false,
-         "w": false,
-         "s": "12-35",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "BUF",
-         "home": true,
-         "w": false,
-         "s": "12-31",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "27-24",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "MIA",
-         "home": false,
-         "w": true,
-         "s": "23-12",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        1,
-        1
-       ],
-       "dog": [
-        1,
-        2
-       ]
-      },
-      "MIA": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "NE",
-         "home": true,
-         "w": false,
-         "s": "19-24",
-         "line": 7.0,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "DET",
-         "home": true,
-         "w": false,
-         "s": "9-19",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "IND",
-         "home": false,
-         "w": false,
-         "s": "22-24",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "BUF",
-         "home": false,
-         "w": false,
-         "s": "9-26",
-         "line": 16.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "NYJ",
-         "home": true,
-         "w": false,
-         "s": "12-23",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        0,
-        5
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        0,
-        5
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "NYJ",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYJ on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIA on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIA lost 23-12 to NYJ on November 29."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NYJ",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYJ on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIA on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIA lost 23-12 to NYJ on November 29."
-      }
-     ],
-     "grid": {
-      "NYJ": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 19.1,
-         "yds": 220.4,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 24.1,
-         "yds": 142.8,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "WR",
-         "v": 28.5,
-         "yds": 121.8,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 13.4,
-         "yds": 60.2,
-         "rank": 19,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.1 y/tgt",
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "10.4 y/tgt",
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "15.8%",
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.6 ypc",
-         "rank": 24,
-         "tier": "green"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 36% of dropbacks (avg 31%)",
-       "games": 11
-      },
-      "MIA": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 16.5,
-         "yds": 233.0,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 26.3,
-         "yds": 145.8,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "WR",
-         "v": 26.9,
-         "yds": 129.0,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 15.3,
-         "yds": 58.5,
-         "rank": 26,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "9.9 y/tgt",
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "S",
-         "v": "13.0 y/tgt",
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "15.0%",
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.3 ypc",
-         "rank": 17,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 22% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "NYJ",
-       "pos": "WR",
-       "name": "Omar Cooper Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "NYJ",
-       "pos": "DE",
-       "name": "David Bailey",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYJ",
-       "pos": "LB",
-       "name": "Trevin Wallace",
-       "status": "Out"
-      },
-      {
-       "team": "MIA",
-       "pos": "WR",
-       "name": "Malik Washington",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "RT",
-       "name": "Austin Jackson",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "LB",
-       "name": "Willie Gay Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "CB",
-       "name": "JuJu Brents",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "NYJ",
-       "pos": "WR",
-       "out": "Omar Cooper Jr.",
-       "status": "Out",
-       "backup": "Malik McClain",
-       "def": "MIA",
-       "rank": 4,
-       "n": 32,
-       "v": 26.9,
-       "yds": 129.0,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "MIA",
-       "pos": "WR",
-       "out": "Malik Washington",
-       "status": "Questionable",
-       "backup": "Kevin Coleman Jr.",
-       "def": "NYJ",
-       "rank": 7,
-       "n": 32,
-       "v": 28.5,
-       "yds": 121.8,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "ATL @ MIN": {
-     "trend": {
-      "ATL": {
-       "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "SF",
-         "home": true,
-         "w": true,
-         "s": "29-20",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "TB",
-         "home": false,
-         "w": false,
-         "s": "0-16",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "CIN",
-         "home": true,
-         "w": false,
-         "s": "17-34",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "KC",
-         "home": true,
-         "w": false,
-         "s": "13-35",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "14-28",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      },
-      "MIN": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "DET",
-         "home": false,
-         "w": false,
-         "s": "15-19",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-10",
-         "opp": "BUF",
-         "home": true,
-         "w": false,
-         "s": "6-23",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "GB",
-         "home": false,
-         "w": true,
-         "s": "30-10",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-23",
-         "opp": "SF",
-         "home": false,
-         "w": false,
-         "s": "10-35",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "ATL",
-         "home": true,
-         "w": true,
-         "s": "28-14",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        1,
-        3
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "ATL on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: ATL lost 28-14 to MIN on November 29."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "ATL on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: ATL lost 28-14 to MIN on November 29."
-      }
-     ],
-     "grid": {
-      "ATL": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 19.1,
-         "yds": 259.9,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 27.4,
-         "yds": 143.7,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "WR",
-         "v": 35.4,
-         "yds": 168.3,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 12.9,
-         "yds": 51.0,
-         "rank": 16,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "9.4 y/tgt",
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "S",
-         "v": "10.1 y/tgt",
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "17.3%",
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "4.6 ypc",
-         "rank": 21,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 25% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "MIN": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 10.5,
-         "yds": 207.7,
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 18.7,
-         "yds": 117.7,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 27.7,
-         "yds": 136.2,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 9.9,
-         "yds": 43.8,
-         "rank": 2,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.8 y/tgt",
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "10.4 y/tgt",
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "25.3%",
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "4.3 ypc",
-         "rank": 16,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 72% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "ATL",
-       "pos": "WR",
-       "name": "Jahan Dotson",
-       "status": "Out"
-      },
-      {
-       "team": "ATL",
-       "pos": "LG",
-       "name": "Matthew Bergeron",
-       "status": "Out"
-      },
-      {
-       "team": "ATL",
-       "pos": "S",
-       "name": "DeMarcco Hellams",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "WR",
-       "name": "Jordan Addison",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "LT",
-       "name": "Christian Darrisaw",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "LB",
-       "name": "Blake Cashman",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "CB",
-       "name": "Isaiah Rodgers",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "ATL",
-       "pos": "WR",
-       "out": "Jahan Dotson",
-       "status": "Out",
-       "backup": "Beaux Collins",
-       "def": "MIN",
-       "rank": 5,
-       "n": 32,
-       "v": 27.7,
-       "yds": 136.2,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "MIN",
-       "pos": "WR",
-       "out": "Jordan Addison",
-       "status": "Out",
-       "backup": "Myles Price",
-       "def": "ATL",
-       "rank": 27,
-       "n": 32,
-       "v": 35.4,
-       "yds": 168.3,
-       "unit": "pts",
-       "sleeper": true
-      }
-     ]
-    },
-    "TEN @ JAX": {
-     "trend": {
-      "TEN": {
-       "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "CLE",
-         "home": true,
-         "w": false,
-         "s": "24-27",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "CIN",
-         "home": false,
-         "w": false,
-         "s": "36-43",
-         "line": 13.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "JAX",
-         "home": true,
-         "w": false,
-         "s": "23-40",
-         "line": 10.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "DAL",
-         "home": false,
-         "w": false,
-         "s": "30-51",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "JAX",
-         "home": false,
-         "w": false,
-         "s": "20-37",
-         "line": 13.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        0,
-        5
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        0,
-        5
-       ]
-      },
-      "JAX": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "IND",
-         "home": true,
-         "w": true,
-         "s": "42-7",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-06",
-         "opp": "BAL",
-         "home": false,
-         "w": true,
-         "s": "33-10",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "TEN",
-         "home": false,
-         "w": true,
-         "s": "40-23",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "NYG",
-         "home": false,
-         "w": false,
-         "s": "18-23",
-         "line": -6.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "TEN",
-         "home": true,
-         "w": true,
-         "s": "37-20",
-         "line": -13.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TEN on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "JAX",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "JAX on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TEN lost 37-20 to JAX on November 29."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TEN on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "JAX",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "JAX on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TEN lost 37-20 to JAX on November 29."
-      }
-     ],
-     "grid": {
-      "TEN": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 21.1,
-         "yds": 304.1,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 22.6,
-         "yds": 132.5,
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 45.2,
-         "yds": 220.6,
-         "rank": 32,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 13.2,
-         "yds": 42.6,
-         "rank": 17,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "12.2 y/tgt",
-         "rank": 32,
-         "tier": "green"
-        },
-        {
-         "k": "S",
-         "v": "11.1 y/tgt",
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "13.5%",
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.3 ypc",
-         "rank": 19,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 26% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "JAX": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 14.3,
-         "yds": 249.9,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 18.2,
-         "yds": 99.2,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 32.2,
-         "yds": 168.3,
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 10.6,
-         "yds": 35.4,
-         "rank": 7,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.8 y/tgt",
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "11.2 y/tgt",
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "14.9%",
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.0 ypc",
-         "rank": 9,
-         "tier": "red"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 31% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "TEN",
-       "pos": "LG",
-       "name": "Chandler Zavala",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "CB",
-       "name": "Cor'Dale Flott",
-       "status": "Out"
-      },
-      {
-       "team": "TEN",
-       "pos": "CB",
-       "name": "Alontae Taylor",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
-       "pos": "WR",
-       "name": "Parker Washington",
-       "status": "Out"
-      },
-      {
-       "team": "JAX",
-       "pos": "TE",
-       "name": "Brenton Strange",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
-       "pos": "RB",
-       "name": "Bhayshul Tuten",
-       "status": "Out"
-      },
-      {
-       "team": "JAX",
-       "pos": "LT",
-       "name": "Walker Little",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
-       "pos": "CB",
-       "name": "Jarrian Jones",
-       "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "JAX",
-       "pos": "WR",
-       "out": "Parker Washington",
-       "status": "Out",
-       "backup": "Josh Cameron",
-       "def": "TEN",
-       "rank": 32,
-       "n": 32,
-       "v": 45.2,
-       "yds": 220.6,
-       "unit": "pts",
-       "sleeper": true
-      },
-      {
-       "team": "JAX",
-       "pos": "TE",
-       "out": "Brenton Strange",
-       "status": "Questionable",
-       "backup": "Nate Boerkircher",
-       "def": "TEN",
-       "rank": 17,
-       "n": 32,
-       "v": 13.2,
-       "yds": 42.6,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "BAL @ HOU": {
-     "trend": {
-      "BAL": {
-       "games": [
-        {
-         "d": "2026-11-01",
-         "opp": "BUF",
-         "home": false,
-         "w": false,
-         "s": "10-36",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-06",
-         "opp": "JAX",
-         "home": true,
-         "w": false,
-         "s": "10-33",
-         "line": 9.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-17",
-         "opp": "LAC",
-         "home": true,
-         "w": false,
-         "s": "20-23",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "CAR",
-         "home": false,
-         "w": false,
-         "s": "33-35",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "HOU",
-         "home": false,
-         "w": false,
-         "s": "23-26",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        0,
-        5
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        0,
-        4
-       ]
-      },
-      "HOU": {
-       "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "NYG",
-         "home": true,
-         "w": false,
-         "s": "21-27",
-         "line": -10.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "44-22",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "CLE",
-         "home": false,
-         "w": false,
-         "s": "24-27",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-20",
-         "opp": "IND",
-         "home": true,
-         "w": true,
-         "s": "26-3",
-         "line": -12.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "BAL",
-         "home": true,
-         "w": true,
-         "s": "26-23",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "BAL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "BAL on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "HOU",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "HOU on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "BAL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BAL lost 26-23 to HOU on November 29."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "BAL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "BAL on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "HOU",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "HOU on a short week (0 days since last game)."
-      },
-      {
-       "kind": "story",
-       "team": "BAL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BAL lost 26-23 to HOU on November 29."
-      }
-     ],
-     "grid": {
-      "BAL": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 17.0,
-         "yds": 251.3,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 20.8,
-         "yds": 106.2,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 32.4,
-         "yds": 163.9,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 14.1,
-         "yds": 54.3,
-         "rank": 21,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.6 y/tgt",
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "12.5 y/tgt",
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "17.1%",
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "3.9 ypc",
-         "rank": 6,
-         "tier": "red"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 33% of dropbacks (avg 31%)",
-       "games": 11
-      },
-      "HOU": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 17.2,
-         "yds": 262.9,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 21.4,
-         "yds": 110.3,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 35.6,
-         "yds": 175.9,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 10.0,
-         "yds": 48.8,
-         "rank": 3,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.5 y/tgt",
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "9.4 y/tgt",
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "16.9%",
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "3.9 ypc",
-         "rank": 7,
-         "tier": "red"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 23% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "BAL",
-       "pos": "RG",
-       "name": "Olaivavega Ioane",
-       "status": "Out"
-      },
-      {
-       "team": "BAL",
-       "pos": "DE",
-       "name": "Nnamdi Madubuike",
-       "status": "Out"
-      },
-      {
-       "team": "BAL",
-       "pos": "S",
-       "name": "Jaylinn Hawkins",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "WR",
-       "name": "Kayshon Boutte",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "LG",
-       "name": "Keylan Rutledge",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "RG",
-       "name": "Ed Ingram",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "DE",
-       "name": "Will Anderson Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "DE",
-       "name": "Danielle Hunter",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "HOU",
-       "pos": "WR",
-       "out": "Kayshon Boutte",
-       "status": "Out",
-       "backup": "Nikko Remigio",
-       "def": "BAL",
-       "rank": 19,
-       "n": 32,
-       "v": 32.4,
-       "yds": 163.9,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "NE @ LAC": {
-     "trend": {
-      "NE": {
-       "games": [
-        {
-         "d": "2026-10-18",
-         "opp": "NYJ",
-         "home": true,
-         "w": true,
-         "s": "26-19",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-10-23",
-         "opp": "CHI",
-         "home": false,
-         "w": false,
-         "s": "24-30",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "MIA",
-         "home": false,
-         "w": true,
-         "s": "24-19",
-         "line": -7.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "GB",
-         "home": true,
-         "w": false,
-         "s": "27-45",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "DET",
-         "home": false,
-         "w": false,
-         "s": "10-35",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        0,
-        5,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        0,
-        2
-       ]
-      },
-      "LAC": {
-       "games": [
-        {
-         "d": "2026-10-18",
-         "opp": "KC",
-         "home": false,
-         "w": false,
-         "s": "6-22",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "LAR",
-         "home": false,
-         "w": false,
-         "s": "9-24",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "HOU",
-         "home": true,
-         "w": false,
-         "s": "22-44",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-17",
-         "opp": "BAL",
-         "home": false,
-         "w": true,
-         "s": "23-20",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "NYJ",
-         "home": true,
-         "w": false,
-         "s": "24-27",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        1,
-        3
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "NE",
-       "tone": "up",
-       "text": "Hunter Henry (NE) draws Elijah Molden on 65% of routes. ACE 64 est., edge."
-      },
-      {
-       "kind": "mismatch",
-       "team": "LAC",
-       "tone": "down",
-       "text": "Oronde Gadsden II (LAC) draws Christian Elliss on 58% of routes. ACE 39 est., tough draw."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "NE": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 17.8,
-         "yds": 265.7,
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 22.1,
-         "yds": 131.8,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 39.3,
-         "yds": 176.6,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 10.5,
-         "yds": 45.7,
-         "rank": 6,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.8 y/tgt",
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "10.5 y/tgt",
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "16.3%",
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "4.2 ypc",
-         "rank": 13,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 36% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "LAC": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 16.5,
-         "yds": 246.8,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 23.9,
-         "yds": 125.8,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "WR",
-         "v": 35.4,
-         "yds": 158.3,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 11.3,
-         "yds": 58.3,
-         "rank": 9,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "9.5 y/tgt",
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "S",
-         "v": "10.9 y/tgt",
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "15.9%",
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.2 ypc",
-         "rank": 12,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 24% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "NE",
-       "pos": "CB",
-       "name": "Carlton Davis III",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "QB",
-       "name": "Justin Herbert",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "LB",
-       "name": "Daiyan Henley",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "CB",
-       "name": "Tarheeb Still",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "LAC",
-       "pos": "QB",
-       "out": "Justin Herbert",
-       "status": "Out",
-       "backup": "DJ Uiagalelei",
-       "def": "NE",
-       "rank": 21,
-       "n": 32,
-       "v": 17.8,
-       "yds": 265.7,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "WSH @ ARI": {
-     "trend": {
-      "WSH": {
-       "games": [
-        {
-         "d": "2026-10-20",
-         "opp": "SF",
-         "home": false,
-         "w": false,
-         "s": "17-23",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-02",
-         "opp": "PHI",
-         "home": true,
-         "w": true,
-         "s": "27-10",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "LAR",
-         "home": true,
-         "w": false,
-         "s": "13-20",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-13",
-         "opp": "NYG",
-         "home": false,
-         "w": true,
-         "s": "24-21",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-24",
-         "opp": "CIN",
-         "home": true,
-         "w": true,
-         "s": "22-20",
-         "line": 6.0,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      },
-      "ARI": {
-       "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "DEN",
-         "home": true,
-         "w": false,
-         "s": "16-30",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-01",
-         "opp": "DAL",
-         "home": false,
-         "w": true,
-         "s": "33-30",
-         "line": 7.0,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "SEA",
-         "home": false,
-         "w": false,
-         "s": "3-17",
-         "line": 9.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "LAR",
-         "home": true,
-         "w": false,
-         "s": "6-34",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "KC",
-         "home": false,
-         "w": false,
-         "s": "7-34",
-         "line": 14.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "WSH",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "WSH WR Treylon Burks listed Questionable on the injury report."
-      },
-      {
-       "kind": "mismatch",
-       "team": "ARI",
-       "tone": "up",
-       "text": "Trey McBride (ARI) draws Jeremy Reaves on 52% of routes. ACE 63 est., edge."
-      },
-      {
-       "kind": "mismatch",
-       "team": "ARI",
-       "tone": "down",
-       "text": "Simi Fehoko (ARI) draws Fabian Moreau on 57% of routes. ACE 31 est., tough draw."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "WSH",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "WSH WR Treylon Burks listed Questionable on the injury report."
-      }
-     ],
-     "grid": {
-      "WSH": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 19.6,
-         "yds": 284.5,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 21.5,
-         "yds": 116.0,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 32.9,
-         "yds": 144.4,
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 20.4,
-         "yds": 80.6,
-         "rank": 32,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "7.0 y/tgt",
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "12.5 y/tgt",
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "14.7%",
-         "rank": 22,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.0 ypc",
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 43% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "ARI": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 21.3,
-         "yds": 257.1,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 22.9,
-         "yds": 144.5,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 32.0,
-         "yds": 147.8,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 17.6,
-         "yds": 54.7,
-         "rank": 30,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "9.5 y/tgt",
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "S",
-         "v": "11.5 y/tgt",
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "14.0%",
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.4 ypc",
-         "rank": 20,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 33% of dropbacks (avg 31%)",
-       "games": 11
-      }
-     },
-     "changes": [
-      {
-       "team": "WSH",
-       "pos": "WR",
-       "name": "Treylon Burks",
-       "status": "Questionable"
-      },
-      {
-       "team": "WSH",
-       "pos": "CB",
-       "name": "Amik Robertson",
-       "status": "Out"
-      },
-      {
-       "team": "ARI",
-       "pos": "QB",
-       "name": "Carson Beck",
-       "status": "New starter",
-       "prev": "Josh Johnson"
-      },
-      {
-       "team": "ARI",
-       "pos": "QB",
-       "name": "Carson Beck",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "ARI",
-       "pos": "QB",
-       "out": "Carson Beck",
-       "status": "Out",
-       "backup": "Josh Johnson",
-       "def": "WSH",
-       "rank": 27,
-       "n": 32,
-       "v": 19.6,
-       "yds": 284.5,
-       "unit": "pts",
-       "sleeper": true
-      }
-     ]
-    },
-    "SEA @ SF": {
-     "trend": {
-      "SEA": {
-       "games": [
-        {
-         "d": "2026-10-16",
-         "opp": "DEN",
-         "home": false,
-         "w": false,
-         "s": "14-17",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-10-26",
-         "opp": "KC",
-         "home": true,
-         "w": true,
-         "s": "20-3",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-03",
-         "opp": "CHI",
-         "home": true,
-         "w": false,
-         "s": "17-34",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "ARI",
-         "home": true,
-         "w": true,
-         "s": "17-3",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "LV",
-         "home": false,
-         "w": true,
-         "s": "21-13",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "SF": {
-       "games": [
-        {
-         "d": "2026-10-20",
-         "opp": "WSH",
-         "home": true,
-         "w": true,
-         "s": "23-17",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-10-25",
-         "opp": "ATL",
-         "home": false,
-         "w": false,
-         "s": "20-29",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-08",
-         "opp": "LV",
-         "home": true,
-         "w": true,
-         "s": "38-17",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "DAL",
-         "home": false,
-         "w": true,
-         "s": "46-40",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-23",
-         "opp": "MIN",
-         "home": true,
-         "w": true,
-         "s": "35-10",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "SEA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
-      },
-      {
-       "kind": "mismatch",
-       "team": "SEA",
-       "tone": "up",
-       "text": "Jaxon Smith-Njigba (SEA) draws Upton Stout on 44% of routes. ACE 81 est., edge."
-      },
-      {
-       "kind": "history",
-       "team": "SEA",
-       "tone": "up",
-       "text": "Jaxon Smith-Njigba (SEA) vs this defense: 3 games, 310 yds, 1 TD (103 yds per game)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "SEA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "SEA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: SEA lost 32-29 to SF on October 11."
-      }
-     ],
-     "grid": {
-      "SEA": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 10.8,
-         "yds": 182.2,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 20.1,
-         "yds": 97.0,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 21.8,
-         "yds": 97.5,
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 11.0,
-         "yds": 43.0,
-         "rank": 8,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "6.9 y/tgt",
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "8.7 y/tgt",
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "20.2%",
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "3.5 ypc",
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 24% of dropbacks (avg 31%)",
-       "games": 10
-      },
-      "SF": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 16.1,
-         "yds": 244.5,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 19.9,
-         "yds": 108.9,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 34.2,
-         "yds": 149.9,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 13.5,
-         "yds": 55.6,
-         "rank": 20,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "6.9 y/tgt",
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "10.7 y/tgt",
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "15.1%",
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "3.5 ypc",
-         "rank": 2,
-         "tier": "red"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 30% of dropbacks (avg 31%)",
-       "games": 10
-      }
-     },
-     "changes": [
-      {
-       "team": "SEA",
-       "pos": "QB",
-       "name": "Sam Darnold",
-       "status": "New starter",
-       "prev": "Drew Lock"
-      },
-      {
-       "team": "SEA",
-       "pos": "LG",
-       "name": "Quenton Nelson",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "RT",
-       "name": "Abraham Lucas",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "DE",
-       "name": "Jarran Reed",
-       "status": "Out"
-      },
-      {
-       "team": "SF",
-       "pos": "QB",
-       "name": "Brock Purdy",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "SF",
-       "pos": "QB",
-       "out": "Brock Purdy",
-       "status": "Out",
-       "backup": "Mac Jones",
-       "def": "SEA",
-       "rank": 2,
-       "n": 32,
-       "v": 10.8,
-       "yds": 182.2,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "LV @ CLE": {
      "trend": {
       "LV": {
@@ -6845,25 +2419,271 @@
    }
   },
   "nhl": {
-   "day": "2026-11-29",
+   "day": "2026-11-30",
    "games": {
-    "MIN @ CHI": {
+    "OTT @ NSH": {
      "trend": {
-      "MIN": {
+      "OTT": {
        "games": [
         {
          "d": "2026-11-22",
-         "opp": "VAN",
-         "home": false,
-         "w": false,
-         "s": "3-4",
+         "opp": "LA",
+         "home": true,
+         "w": true,
+         "s": "4-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-24",
+         "opp": "CGY",
+         "home": true,
+         "w": true,
+         "s": "2-1",
          "line": -1.5,
          "role": "fav",
          "cov": "n"
         },
         {
-         "d": "2026-11-24",
-         "opp": "SJ",
+         "d": "2026-11-26",
+         "opp": "FLA",
+         "home": false,
+         "w": false,
+         "s": "3-5",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "TB",
+         "home": false,
+         "w": true,
+         "s": "6-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "CAR",
+         "home": false,
+         "w": false,
+         "s": "2-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        }
+       ],
+       "wl": [
+        3,
+        2
+       ],
+       "ats": [
+        3,
+        2,
+        0
+       ],
+       "fav": [
+        2,
+        0
+       ],
+       "dog": [
+        1,
+        2
+       ]
+      },
+      "NSH": {
+       "games": [
+        {
+         "d": "2026-11-18",
+         "opp": "MIN",
+         "home": false,
+         "w": false,
+         "s": "3-7",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "PIT",
+         "home": true,
+         "w": true,
+         "s": "4-3",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "DAL",
+         "home": false,
+         "w": true,
+         "s": "3-1",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "UTA",
+         "home": true,
+         "w": false,
+         "s": "5-6",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "DET",
+         "home": false,
+         "w": true,
+         "s": "3-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        3,
+        2
+       ],
+       "ats": [
+        2,
+        3,
+        0
+       ],
+       "fav": [
+        2,
+        0
+       ],
+       "dog": [
+        1,
+        2
+       ]
+      }
+     },
+     "watch": [
+      {
+       "kind": "story",
+       "team": "NSH",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NSH lost 3-2 to OTT on October 10."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NSH",
+       "tone": "down",
+       "text": "Brady Skjei (NSH, 9 pts in 26 gp): likely goalie Linus Ullmark 0.933 sv% (15 starts, lg 0.891), OTT allows 26.5 shots/gm (lg 27.3)."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NSH",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NSH lost 3-2 to OTT on October 10."
+      }
+     ],
+     "grid": {
+      "OTT": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 2.89,
+         "rank": 12,
+         "tier": "yellow"
+        },
+        {
+         "k": "Shots",
+         "v": 26.5,
+         "rank": 11,
+         "tier": "yellow"
+        },
+        {
+         "k": "PK %",
+         "v": 77.0,
+         "rank": 18,
+         "tier": "yellow"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Linus Ullmark 0.933 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      },
+      "NSH": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 2.85,
+         "rank": 9,
+         "tier": "red"
+        },
+        {
+         "k": "Shots",
+         "v": 29.8,
+         "rank": 28,
+         "tier": "green"
+        },
+        {
+         "k": "PK %",
+         "v": 90.0,
+         "rank": 1,
+         "tier": "red"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Juuse Saros 0.914 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      }
+     }
+    },
+    "CAR @ NYR": {
+     "trend": {
+      "CAR": {
+       "games": [
+        {
+         "d": "2026-11-20",
+         "opp": "MTL",
+         "home": true,
+         "w": false,
+         "s": "1-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-21",
+         "opp": "EDM",
+         "home": true,
+         "w": true,
+         "s": "7-4",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "NYR",
          "home": false,
          "w": true,
          "s": "5-2",
@@ -6873,38 +2693,99 @@
         },
         {
          "d": "2026-11-26",
-         "opp": "UTA",
-         "home": true,
-         "w": false,
-         "s": "3-4",
+         "opp": "TB",
+         "home": false,
+         "w": true,
+         "s": "3-1",
          "line": -1.5,
          "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-27",
-         "opp": "COL",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
+         "cov": "c"
         },
         {
          "d": "2026-11-29",
-         "opp": "CHI",
-         "home": false,
-         "w": false,
-         "s": "2-3",
+         "opp": "OTT",
+         "home": true,
+         "w": true,
+         "s": "3-2",
          "line": -1.5,
          "role": "fav",
          "cov": "n"
         }
        ],
        "wl": [
-        1,
-        4
+        4,
+        1
+       ],
+       "ats": [
+        3,
+        2,
+        0
+       ],
+       "fav": [
+        4,
+        1
+       ],
+       "dog": [
+        0,
+        0
+       ]
+      },
+      "NYR": {
+       "games": [
+        {
+         "d": "2026-11-17",
+         "opp": "MTL",
+         "home": true,
+         "w": true,
+         "s": "3-1",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "CAR",
+         "home": true,
+         "w": false,
+         "s": "2-5",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "BUF",
+         "home": false,
+         "w": false,
+         "s": "1-5",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "CHI",
+         "home": false,
+         "w": false,
+         "s": "1-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "CGY",
+         "home": true,
+         "w": true,
+         "s": "1-0",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        2,
+        3
        ],
        "ats": [
         1,
@@ -6913,13 +2794,572 @@
        ],
        "fav": [
         1,
-        4
+        1
        ],
        "dog": [
-        0,
-        0
+        1,
+        2
+       ]
+      }
+     },
+     "watch": [
+      {
+       "kind": "story",
+       "team": "NYR",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NYR lost 5-2 to CAR on November 22."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NYR",
+       "tone": "down",
+       "text": "Noah Laba (NYR, 7 pts in 26 gp): likely goalie Pyotr Kochetkov 0.911 sv% (16 starts, lg 0.891), CAR allows 22.2 shots/gm (lg 27.3)."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NYR",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NYR lost 5-2 to CAR on November 22."
+      }
+     ],
+     "changes": [
+      {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "Nikolaj Ehlers",
+       "status": "Day-To-Day"
+      }
+     ],
+     "grid": {
+      "CAR": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 2.19,
+         "rank": 1,
+         "tier": "red"
+        },
+        {
+         "k": "Shots",
+         "v": 22.2,
+         "rank": 1,
+         "tier": "red"
+        },
+        {
+         "k": "PK %",
+         "v": 82.0,
+         "rank": 7,
+         "tier": "red"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Pyotr Kochetkov 0.911 sv%",
+         "rank": null,
+         "tier": ""
+        }
        ]
       },
+      "NYR": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 2.69,
+         "rank": 4,
+         "tier": "red"
+        },
+        {
+         "k": "Shots",
+         "v": 26.6,
+         "rank": 12,
+         "tier": "yellow"
+        },
+        {
+         "k": "PK %",
+         "v": 88.0,
+         "rank": 3,
+         "tier": "red"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Dylan Garand 0.906 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      }
+     }
+    },
+    "CBJ @ PIT": {
+     "trend": {
+      "CBJ": {
+       "games": [
+        {
+         "d": "2026-11-20",
+         "opp": "CHI",
+         "home": false,
+         "w": true,
+         "s": "4-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "TOR",
+         "home": false,
+         "w": true,
+         "s": "4-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-24",
+         "opp": "NJ",
+         "home": false,
+         "w": false,
+         "s": "2-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "NJ",
+         "home": true,
+         "w": false,
+         "s": "2-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "DET",
+         "home": true,
+         "w": false,
+         "s": "0-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        2,
+        3
+       ],
+       "ats": [
+        4,
+        1,
+        0
+       ],
+       "fav": [
+        1,
+        1
+       ],
+       "dog": [
+        1,
+        2
+       ]
+      },
+      "PIT": {
+       "games": [
+        {
+         "d": "2026-11-21",
+         "opp": "NSH",
+         "home": false,
+         "w": false,
+         "s": "3-4",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-23",
+         "opp": "DAL",
+         "home": false,
+         "w": false,
+         "s": "0-1",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "CGY",
+         "home": true,
+         "w": false,
+         "s": "3-6",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "BUF",
+         "home": false,
+         "w": true,
+         "s": "6-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "TOR",
+         "home": true,
+         "w": true,
+         "s": "3-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        2,
+        3
+       ],
+       "ats": [
+        3,
+        2,
+        0
+       ],
+       "fav": [
+        1,
+        1
+       ],
+       "dog": [
+        1,
+        2
+       ]
+      }
+     },
+     "watch": [
+      {
+       "kind": "story",
+       "team": "PIT",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: PIT lost 3-2 to CBJ on October 9."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CBJ",
+       "tone": "up",
+       "text": "Cole Sillinger (CBJ, 10 pts in 24 gp): likely goalie Arturs Silovs 0.874 sv% (16 starts, lg 0.891), PIT allows 27.5 shots/gm (lg 27.3)."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "PIT",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: PIT lost 3-2 to CBJ on October 9."
+      }
+     ],
+     "grid": {
+      "CBJ": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 3.12,
+         "rank": 16,
+         "tier": "yellow"
+        },
+        {
+         "k": "Shots",
+         "v": 27.9,
+         "rank": 20,
+         "tier": "yellow"
+        },
+        {
+         "k": "PK %",
+         "v": 74.0,
+         "rank": 25,
+         "tier": "green"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Cam Talbot 0.907 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      },
+      "PIT": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 3.5,
+         "rank": 26,
+         "tier": "green"
+        },
+        {
+         "k": "Shots",
+         "v": 27.5,
+         "rank": 18,
+         "tier": "yellow"
+        },
+        {
+         "k": "PK %",
+         "v": 79.0,
+         "rank": 14,
+         "tier": "yellow"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Arturs Silovs 0.874 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      }
+     }
+    },
+    "PHI @ TOR": {
+     "trend": {
+      "PHI": {
+       "games": [
+        {
+         "d": "2026-11-20",
+         "opp": "OTT",
+         "home": false,
+         "w": true,
+         "s": "6-5",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "MTL",
+         "home": false,
+         "w": true,
+         "s": "4-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "WSH",
+         "home": false,
+         "w": false,
+         "s": "3-7",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "VAN",
+         "home": true,
+         "w": true,
+         "s": "5-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "NYI",
+         "home": true,
+         "w": false,
+         "s": "1-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        }
+       ],
+       "wl": [
+        3,
+        2
+       ],
+       "ats": [
+        4,
+        1,
+        0
+       ],
+       "fav": [
+        1,
+        0
+       ],
+       "dog": [
+        2,
+        2
+       ]
+      },
+      "TOR": {
+       "games": [
+        {
+         "d": "2026-11-20",
+         "opp": "LA",
+         "home": true,
+         "w": false,
+         "s": "3-4",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-22",
+         "opp": "CBJ",
+         "home": true,
+         "w": false,
+         "s": "3-4",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-24",
+         "opp": "NYI",
+         "home": false,
+         "w": true,
+         "s": "4-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-27",
+         "opp": "BOS",
+         "home": false,
+         "w": true,
+         "s": "3-1",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "PIT",
+         "home": false,
+         "w": false,
+         "s": "2-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        }
+       ],
+       "wl": [
+        2,
+        3
+       ],
+       "ats": [
+        3,
+        2,
+        0
+       ],
+       "fav": [
+        0,
+        2
+       ],
+       "dog": [
+        2,
+        1
+       ]
+      }
+     },
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "Denver Barkey (PHI, 15 pts in 25 gp): likely goalie Sergei Bobrovsky 0.879 sv% (15 starts, lg 0.891), TOR allows 29.2 shots/gm (lg 27.3)."
+      }
+     ],
+     "stories": [],
+     "grid": {
+      "PHI": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 3.38,
+         "rank": 23,
+         "tier": "green"
+        },
+        {
+         "k": "Shots",
+         "v": 27.5,
+         "rank": 17,
+         "tier": "yellow"
+        },
+        {
+         "k": "PK %",
+         "v": 78.0,
+         "rank": 17,
+         "tier": "yellow"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Joseph Woll 0.889 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      },
+      "TOR": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 3.36,
+         "rank": 21,
+         "tier": "yellow"
+        },
+        {
+         "k": "Shots",
+         "v": 29.2,
+         "rank": 26,
+         "tier": "green"
+        },
+        {
+         "k": "PK %",
+         "v": 82.0,
+         "rank": 8,
+         "tier": "red"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Sergei Bobrovsky 0.879 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      }
+     }
+    },
+    "CHI @ WPG": {
+     "trend": {
       "CHI": {
        "games": [
         {
@@ -6990,59 +3430,118 @@
         4,
         0
        ]
+      },
+      "WPG": {
+       "games": [
+        {
+         "d": "2026-11-22",
+         "opp": "VGK",
+         "home": true,
+         "w": false,
+         "s": "4-5",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-24",
+         "opp": "UTA",
+         "home": true,
+         "w": true,
+         "s": "4-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-26",
+         "opp": "BOS",
+         "home": false,
+         "w": true,
+         "s": "4-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-28",
+         "opp": "NYI",
+         "home": false,
+         "w": true,
+         "s": "3-1",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "NJ",
+         "home": false,
+         "w": false,
+         "s": "1-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        }
+       ],
+       "wl": [
+        3,
+        2
+       ],
+       "ats": [
+        5,
+        0,
+        0
+       ],
+       "fav": [
+        0,
+        0
+       ],
+       "dog": [
+        3,
+        2
+       ]
       }
      },
      "watch": [
       {
        "kind": "story",
-       "team": "MIN",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI on the second night of a back-to-back, WPG rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WPG",
+       "tone": "up",
+       "text": "Mario Ferraro (WPG, 4 pts in 28 gp): likely goalie Spencer Knight 0.895 sv% (21 starts, lg 0.891), CHI allows 30.6 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "story",
+       "team": "CHI",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: MIN lost 3-2 to CHI on November 29."
+       "text": "Revenge spot: CHI lost 5-4 to WPG on November 14."
       }
      ],
      "stories": [
       {
        "kind": "story",
-       "team": "MIN",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI on the second night of a back-to-back, WPG rested 1 day."
+      },
+      {
+       "kind": "story",
+       "team": "CHI",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: MIN lost 3-2 to CHI on November 29."
+       "text": "Revenge spot: CHI lost 5-4 to WPG on November 14."
       }
      ],
      "grid": {
-      "MIN": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.29,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.1,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 15,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Jesper Wallstedt 0.919 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
       "CHI": {
        "n": 32,
        "unit": "per game",
@@ -7074,59 +3573,91 @@
          "tier": ""
         }
        ]
+      },
+      "WPG": {
+       "n": 32,
+       "unit": "per game",
+       "cells": [
+        {
+         "k": "Goals",
+         "v": 3.14,
+         "rank": 17,
+         "tier": "yellow"
+        },
+        {
+         "k": "Shots",
+         "v": 28.2,
+         "rank": 23,
+         "tier": "green"
+        },
+        {
+         "k": "PK %",
+         "v": 74.0,
+         "rank": 24,
+         "tier": "green"
+        }
+       ],
+       "units": [
+        {
+         "k": "Likely goalie",
+         "v": "Stuart Skinner 0.891 sv%",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      }
     },
-    "VAN @ BOS": {
+    "MTL @ UTA": {
      "trend": {
-      "VAN": {
+      "MTL": {
        "games": [
         {
          "d": "2026-11-20",
-         "opp": "SEA",
+         "opp": "CAR",
          "home": false,
-         "w": false,
-         "s": "1-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "MIN",
-         "home": true,
          "w": true,
-         "s": "4-3",
+         "s": "2-1",
          "line": 1.5,
          "role": "dog",
          "cov": "c"
         },
         {
-         "d": "2026-11-23",
-         "opp": "CHI",
+         "d": "2026-11-22",
+         "opp": "PHI",
          "home": true,
          "w": false,
-         "s": "3-6",
-         "line": 1.5,
-         "role": "dog",
+         "s": "3-4",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-24",
+         "opp": "LA",
+         "home": true,
+         "w": false,
+         "s": "1-2",
+         "line": -1.5,
+         "role": "fav",
          "cov": "n"
         },
         {
          "d": "2026-11-26",
-         "opp": "DET",
+         "opp": "COL",
          "home": false,
          "w": false,
-         "s": "1-5",
+         "s": "0-6",
          "line": 1.5,
          "role": "dog",
          "cov": "n"
         },
         {
-         "d": "2026-11-27",
-         "opp": "PHI",
+         "d": "2026-11-28",
+         "opp": "VGK",
          "home": false,
          "w": false,
-         "s": "2-5",
+         "s": "2-6",
          "line": 1.5,
          "role": "dog",
          "cov": "n"
@@ -7143,49 +3674,29 @@
        ],
        "fav": [
         0,
-        0
+        2
        ],
        "dog": [
         1,
-        4
+        2
        ]
       },
-      "BOS": {
+      "UTA": {
        "games": [
         {
-         "d": "2026-11-18",
-         "opp": "LA",
+         "d": "2026-11-22",
+         "opp": "ANA",
          "home": true,
-         "w": false,
-         "s": "0-3",
+         "w": true,
+         "s": "3-2",
          "line": -1.5,
          "role": "fav",
          "cov": "n"
         },
         {
-         "d": "2026-11-19",
-         "opp": "DET",
-         "home": false,
-         "w": true,
-         "s": "4-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "WSH",
-         "home": true,
-         "w": true,
-         "s": "7-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
+         "d": "2026-11-24",
          "opp": "WPG",
-         "home": true,
+         "home": false,
          "w": false,
          "s": "2-4",
          "line": -1.5,
@@ -7193,104 +3704,139 @@
          "cov": "n"
         },
         {
+         "d": "2026-11-26",
+         "opp": "MIN",
+         "home": false,
+         "w": true,
+         "s": "4-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
          "d": "2026-11-27",
-         "opp": "TOR",
-         "home": true,
-         "w": false,
-         "s": "1-3",
+         "opp": "NSH",
+         "home": false,
+         "w": true,
+         "s": "6-5",
          "line": -1.5,
          "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "DAL",
+         "home": false,
+         "w": false,
+         "s": "4-7",
+         "line": 1.5,
+         "role": "dog",
          "cov": "n"
         }
        ],
        "wl": [
-        2,
-        3
+        3,
+        2
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
-        1,
-        3
+        2,
+        1
        ],
        "dog": [
         1,
-        0
+        1
        ]
       }
      },
      "watch": [
       {
-       "kind": "mismatch",
-       "team": "BOS",
+       "kind": "story",
+       "team": "UTA",
+       "effect": "helps",
        "tone": "up",
-       "text": "JJ Peterka (BOS, 16 pts in 25 gp): likely goalie Leevi Merilainen 0.883 sv% (18 starts, lg 0.891), VAN allows 31.0 shots/gm (lg 27.3)."
+       "text": "Revenge spot: UTA lost 5-4 to MTL on November 5."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTA",
+       "tone": "down",
+       "text": "Kailer Yamamoto (UTA, 13 pts in 19 gp): likely goalie Jacob Fowler 0.911 sv% (16 starts, lg 0.891), MTL allows 27.6 shots/gm (lg 27.3)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "UTA",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: UTA lost 5-4 to MTL on November 5."
+      }
+     ],
      "grid": {
-      "VAN": {
+      "MTL": {
        "n": 32,
        "unit": "per game",
        "cells": [
         {
          "k": "Goals",
-         "v": 4.43,
-         "rank": 32,
-         "tier": "green"
+         "v": 3.15,
+         "rank": 18,
+         "tier": "yellow"
         },
         {
          "k": "Shots",
-         "v": 31.0,
-         "rank": 32,
-         "tier": "green"
+         "v": 27.6,
+         "rank": 19,
+         "tier": "yellow"
         },
         {
          "k": "PK %",
-         "v": 59.0,
-         "rank": 32,
-         "tier": "green"
+         "v": 77.0,
+         "rank": 19,
+         "tier": "yellow"
         }
        ],
        "units": [
         {
          "k": "Likely goalie",
-         "v": "Leevi Merilainen 0.883 sv%",
+         "v": "Jacob Fowler 0.911 sv%",
          "rank": null,
          "tier": ""
         }
        ]
       },
-      "BOS": {
+      "UTA": {
        "n": 32,
        "unit": "per game",
        "cells": [
         {
          "k": "Goals",
-         "v": 2.72,
-         "rank": 5,
-         "tier": "red"
+         "v": 3.5,
+         "rank": 27,
+         "tier": "green"
         },
         {
          "k": "Shots",
-         "v": 27.2,
-         "rank": 15,
-         "tier": "yellow"
+         "v": 24.9,
+         "rank": 4,
+         "tier": "red"
         },
         {
          "k": "PK %",
-         "v": 81.0,
-         "rank": 12,
-         "tier": "yellow"
+         "v": 71.0,
+         "rank": 28,
+         "tier": "green"
         }
        ],
        "units": [
         {
          "k": "Likely goalie",
-         "v": "Jeremy Swayman 0.899 sv%",
+         "v": "Karel Vejmelka 0.867 sv%",
          "rank": null,
          "tier": ""
         }
