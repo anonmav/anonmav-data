@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-11-29T07:02:00-07:00",
+ "pulled_az": "2026-11-29T09:32:26-07:00",
  "slate": "2026-11-29",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
@@ -3219,23 +3219,23 @@
    "summary": {
     "wins": 13,
     "losses": 10,
-    "pending": 108,
+    "pending": 112,
     "void": 17,
     "n_graded": 23,
     "hit_rate": 56.5,
-    "record": "13-10 (108 pending)"
+    "record": "13-10 (112 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 8,
+     "pending": 12,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (8 pending)",
+     "record": "0-0 (12 pending)",
      "slate": "2026-11-29",
-     "n": 8
+     "n": 12
     },
     {
      "wins": 0,
@@ -3416,11 +3416,11 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 41,
+     "pending": 45,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (41 pending)",
+     "record": "0-0 (45 pending)",
      "key": "nba:other"
     },
     {
@@ -5656,6 +5656,62 @@
      "def": "LV",
      "rank": 23,
      "text": "Malachi Corley next up at WR if Denzel Boston sits; LV ranks 23 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "ORL @ DET",
+     "team": "DET",
+     "player": "Kevin Huerter",
+     "pos": "SF",
+     "out": "Duncan Robinson",
+     "status": "Out",
+     "def": "ORL",
+     "rank": 28,
+     "text": "Kevin Huerter next up at SF if Duncan Robinson sits; ORL ranks 28 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "ATL @ NY",
+     "team": "NY",
+     "player": "Landry Shamet",
+     "pos": "PF",
+     "out": "OG Anunoby",
+     "status": "Out",
+     "def": "ATL",
+     "rank": 25,
+     "text": "Landry Shamet next up at PF if OG Anunoby sits; ATL ranks 25 vs PF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "NO @ POR",
+     "team": "POR",
+     "player": "Jrue Holiday",
+     "pos": "PG",
+     "out": "Damian Lillard",
+     "status": "Out",
+     "def": "NO",
+     "rank": 26,
+     "text": "Jrue Holiday next up at PG if Damian Lillard sits; NO ranks 26 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "MIN @ SAC",
+     "team": "MIN",
+     "player": "Bones Hyland",
+     "pos": "PG",
+     "out": "LaMelo Ball",
+     "status": "Out",
+     "def": "SAC",
+     "rank": 24,
+     "text": "Bones Hyland next up at PG if LaMelo Ball sits; SAC ranks 24 vs PG."
     }
    ]
   },
@@ -5664,23 +5720,23 @@
    "summary": {
     "wins": 40,
     "losses": 18,
-    "pending": 151,
+    "pending": 156,
     "void": 0,
     "n_graded": 58,
     "hit_rate": 69.0,
-    "record": "40-18 (151 pending)"
+    "record": "40-18 (156 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 6,
+     "pending": 11,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (6 pending)",
+     "record": "0-0 (11 pending)",
      "slate": "2026-11-29",
-     "n": 6
+     "n": 11
     },
     {
      "wins": 0,
@@ -5861,11 +5917,11 @@
     {
      "wins": 4,
      "losses": 1,
-     "pending": 64,
+     "pending": 69,
      "void": 0,
      "n_graded": 5,
      "hit_rate": 80.0,
-     "record": "4-1 (64 pending)",
+     "record": "4-1 (69 pending)",
      "key": "nba:other"
     }
    ],
@@ -8343,6 +8399,61 @@
      "busy_team": "MIA",
      "action_share_gap": 24,
      "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "MIA @ CLE",
+     "team": "CLE",
+     "effect": "helps",
+     "busy_team": "MIA",
+     "action_share_gap": 72,
+     "text": "Revenge spot: CLE lost 133-121 to MIA on November 13."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "PHX @ UTAH",
+     "team": "UTAH",
+     "effect": "helps",
+     "busy_team": "PHX",
+     "action_share_gap": 66,
+     "text": "Revenge spot: UTAH lost 111-101 to PHX on November 20."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "ORL @ DET",
+     "team": "ORL",
+     "effect": "hurts",
+     "busy_team": "ORL",
+     "action_share_gap": 52,
+     "text": "ORL on the second night of a back-to-back, DET rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "DEN @ TOR",
+     "team": "TOR",
+     "effect": "helps",
+     "busy_team": "DEN",
+     "action_share_gap": 42,
+     "text": "Revenge spot: TOR lost 128-109 to DEN on November 4."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-11-29",
+     "sport": "nba",
+     "game": "LAC @ GS",
+     "team": "LAC",
+     "effect": "helps",
+     "busy_team": "GS",
+     "action_share_gap": 40,
+     "text": "Revenge spot: LAC lost 124-112 to GS on November 1."
     }
    ]
   }
