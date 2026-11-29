@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-11-29T11:20:02-07:00",
+ "updated_az": "2026-11-29T15:20:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,12 +157,6 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CLE lost 133-121 to MIA on November 13."
-      },
-      {
-       "kind": "mismatch",
-       "team": "CLE",
-       "tone": "up",
-       "text": "Donovan Mitchell (CLE, 25.0 pts): MIA allows 27.3 points to PG/SG (+14% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -1079,15 +1073,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "UTAH",
-       "pos": "C",
-       "name": "Mo Bamba",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "ORL @ DET": {
      "trend": {
@@ -1362,12 +1348,6 @@
       }
      },
      "changes": [
-      {
-       "team": "ORL",
-       "pos": "SG",
-       "name": "Anthony Black",
-       "status": "Day-To-Day"
-      },
       {
        "team": "DET",
        "pos": "PG",
@@ -1653,29 +1633,23 @@
        "team": "NY",
        "pos": "SG",
        "name": "Josh Hart",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "NY",
-       "pos": "PF",
-       "name": "OG Anunoby",
        "status": "Out"
       }
      ],
      "next": [
       {
        "team": "NY",
-       "pos": "PF",
-       "out": "OG Anunoby",
+       "pos": "SG",
+       "out": "Josh Hart",
        "status": "Out",
-       "backup": "Landry Shamet",
+       "backup": "Miles McBride",
        "def": "ATL",
-       "rank": 25,
+       "rank": 6,
        "n": 30,
-       "v": 23.9,
+       "v": 20.9,
        "yds": null,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     },
@@ -1943,27 +1917,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "TOR",
-       "pos": "PG",
-       "name": "Immanuel Quickley",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "TOR",
-       "pos": "SG",
-       "name": "Ja'Kobe Walter",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "TOR",
-       "pos": "PF",
-       "name": "Collin Murray-Boyles",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "NO @ POR": {
      "trend": {
@@ -2112,6 +2066,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "NO",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NO F Zion Williamson listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "POR",
        "tone": "up",
@@ -2124,7 +2085,15 @@
        "text": "Jeremiah Fears (NO, 5.6 ast): POR allows 5.3 assists to PG/SG (-21% vs avg), game pace +2%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NO",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NO F Zion Williamson listed Out on the injury report."
+      }
+     ],
      "grid": {
       "NO": {
        "n": 30,
@@ -2217,6 +2186,12 @@
      },
      "changes": [
       {
+       "team": "NO",
+       "pos": "PF",
+       "name": "Zion Williamson",
+       "status": "Out"
+      },
+      {
        "team": "POR",
        "pos": "PG",
        "name": "Damian Lillard",
@@ -2224,6 +2199,20 @@
       }
      ],
      "next": [
+      {
+       "team": "NO",
+       "pos": "PF",
+       "out": "Zion Williamson",
+       "status": "Out",
+       "backup": "Derik Queen",
+       "def": "POR",
+       "rank": 13,
+       "n": 30,
+       "v": 21.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "POR",
        "pos": "PG",
@@ -2767,7 +2756,7 @@
        "team": "SAC",
        "pos": "SG",
        "name": "Zach LaVine",
-       "status": "Day-To-Day"
+       "status": "Out"
       }
      ],
      "next": [
@@ -2784,6 +2773,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "SAC",
+       "pos": "SG",
+       "out": "Zach LaVine",
+       "status": "Out",
+       "backup": "Emanuel Sharp",
+       "def": "MIN",
+       "rank": 9,
+       "n": 30,
+       "v": 21.5,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     }
@@ -2796,16 +2799,6 @@
      "trend": {
       "NO": {
        "games": [
-        {
-         "d": "2026-10-18",
-         "opp": "NYG",
-         "home": false,
-         "w": true,
-         "s": "34-27",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
         {
          "d": "2026-10-25",
          "opp": "PIT",
@@ -2845,38 +2838,38 @@
          "line": 12.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "CIN",
+         "home": false,
+         "w": false,
+         "s": "9-19",
+         "line": 8.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
-        2,
-        3
+        1,
+        4
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
-        2,
+        1,
         0
        ],
        "dog": [
         0,
-        3
+        4
        ]
       },
       "CIN": {
        "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "BAL",
-         "home": false,
-         "w": true,
-         "s": "35-13",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "c"
-        },
         {
          "d": "2026-11-01",
          "opp": "TEN",
@@ -2916,6 +2909,16 @@
          "line": -6.0,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "NO",
+         "home": true,
+         "w": true,
+         "s": "19-9",
+         "line": -8.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -2939,19 +2942,50 @@
      },
      "watch": [
       {
-       "kind": "mismatch",
-       "team": "CIN",
-       "tone": "up",
-       "text": "Ja'Marr Chase (CIN) draws Martin Emerson on 53% of routes. ACE 73 est., edge."
+       "kind": "story",
+       "team": "NO",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NO on a short week (0 days since last game)."
       },
       {
-       "kind": "mismatch",
-       "team": "NO",
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
        "tone": "down",
-       "text": "Noah Fant (NO) draws Demetrius Knight Jr. on 50% of routes. ACE 40 est., tough draw."
+       "text": "CIN on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "NO",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NO lost 19-9 to CIN on November 29."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NO",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NO on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "NO",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NO lost 19-9 to CIN on November 29."
+      }
+     ],
      "grid": {
       "NO": {
        "n": 32,
@@ -3105,6 +3139,12 @@
       },
       {
        "team": "CIN",
+       "pos": "QB",
+       "name": "Joe Burrow",
+       "status": "Questionable"
+      },
+      {
+       "team": "CIN",
        "pos": "RG",
        "name": "Dalton Risner",
        "status": "Out"
@@ -3146,16 +3186,6 @@
       "NYG": {
        "games": [
         {
-         "d": "2026-10-18",
-         "opp": "NO",
-         "home": true,
-         "w": false,
-         "s": "27-34",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
          "d": "2026-10-25",
          "opp": "HOU",
          "home": false,
@@ -3194,38 +3224,38 @@
          "line": 6.0,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "IND",
+         "home": false,
+         "w": true,
+         "s": "34-30",
+         "line": -3.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
-        3,
-        2
+        4,
+        1
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
-        1,
+        2,
         1
        ],
        "dog": [
         2,
-        1
+        0
        ]
       },
       "IND": {
        "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "10-16",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "c"
-        },
         {
          "d": "2026-11-01",
          "opp": "JAX",
@@ -3265,6 +3295,16 @@
          "line": 12.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "NYG",
+         "home": true,
+         "w": false,
+         "s": "30-34",
+         "line": 3.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -3272,8 +3312,8 @@
         4
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
@@ -3288,19 +3328,50 @@
      },
      "watch": [
       {
-       "kind": "mismatch",
+       "kind": "story",
        "team": "NYG",
-       "tone": "up",
-       "text": "Malik Nabers (NYG) draws Sauce Gardner on 51% of routes. ACE 70 est., edge."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYG on a short week (0 days since last game)."
       },
       {
-       "kind": "mismatch",
+       "kind": "story",
        "team": "IND",
+       "effect": "hurts",
        "tone": "down",
-       "text": "Deion Burks (IND) draws Paulson Adebo on 52% of routes. ACE 28 est., tough draw."
+       "text": "IND on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: IND lost 34-30 to NYG on November 29."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NYG",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYG on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: IND lost 34-30 to NYG on November 29."
+      }
+     ],
      "grid": {
       "NYG": {
        "n": 32,
@@ -3455,6 +3526,12 @@
       },
       {
        "team": "IND",
+       "pos": "DE",
+       "name": "Arden Key",
+       "status": "Questionable"
+      },
+      {
+       "team": "IND",
        "pos": "CB",
        "name": "Charvarius Ward",
        "status": "Out"
@@ -3465,16 +3542,6 @@
      "trend": {
       "NYJ": {
        "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "MIA",
-         "home": true,
-         "w": false,
-         "s": "25-28",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
         {
          "d": "2026-11-01",
          "opp": "LV",
@@ -3514,20 +3581,30 @@
          "line": 3.0,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "MIA",
+         "home": false,
+         "w": true,
+         "s": "23-12",
+         "line": -6.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
-        1,
-        4
+        2,
+        3
        ],
        "ats": [
-        1,
-        4,
+        2,
+        3,
         0
        ],
        "fav": [
-        0,
-        2
+        1,
+        1
        ],
        "dog": [
         1,
@@ -3536,16 +3613,6 @@
       },
       "MIA": {
        "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "NYJ",
-         "home": false,
-         "w": true,
-         "s": "28-25",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
         {
          "d": "2026-11-01",
          "opp": "NE",
@@ -3585,15 +3652,25 @@
          "line": 16.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "NYJ",
+         "home": true,
+         "w": false,
+         "s": "12-23",
+         "line": 6.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
-        1,
-        4
+        0,
+        5
        ],
        "ats": [
-        3,
         2,
+        3,
         0
        ],
        "fav": [
@@ -3601,8 +3678,8 @@
         0
        ],
        "dog": [
-        1,
-        4
+        0,
+        5
        ]
       }
      },
@@ -3610,30 +3687,46 @@
       {
        "kind": "story",
        "team": "NYJ",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYJ on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "MIA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIA on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "MIA",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
-      },
-      {
-       "kind": "mismatch",
-       "team": "NYJ",
-       "tone": "up",
-       "text": "Garrett Wilson (NYJ) draws Darrell Baker Jr. on 51% of routes. ACE 66 est., edge."
-      },
-      {
-       "kind": "history",
-       "team": "MIA",
-       "tone": "up",
-       "text": "Greg Dulcich (MIA) vs this defense: 2 games, 127 yds, 0 TD (64 yds per game)."
+       "text": "Revenge spot: MIA lost 23-12 to NYJ on November 29."
       }
      ],
      "stories": [
       {
        "kind": "story",
        "team": "NYJ",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYJ on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "MIA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIA on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "MIA",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: NYJ lost 28-25 to MIA on October 25."
+       "text": "Revenge spot: MIA lost 23-12 to NYJ on November 29."
       }
      ],
      "grid": {
@@ -3771,9 +3864,33 @@
       },
       {
        "team": "NYJ",
+       "pos": "DE",
+       "name": "David Bailey",
+       "status": "Questionable"
+      },
+      {
+       "team": "NYJ",
        "pos": "LB",
        "name": "Trevin Wallace",
        "status": "Out"
+      },
+      {
+       "team": "MIA",
+       "pos": "WR",
+       "name": "Malik Washington",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIA",
+       "pos": "RT",
+       "name": "Austin Jackson",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIA",
+       "pos": "LB",
+       "name": "Willie Gay Jr.",
+       "status": "Questionable"
       },
       {
        "team": "MIA",
@@ -3796,6 +3913,20 @@
        "yds": 129.0,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "MIA",
+       "pos": "WR",
+       "out": "Malik Washington",
+       "status": "Questionable",
+       "backup": "Kevin Coleman Jr.",
+       "def": "NYJ",
+       "rank": 7,
+       "n": 32,
+       "v": 28.5,
+       "yds": 121.8,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -3803,16 +3934,6 @@
      "trend": {
       "ATL": {
        "games": [
-        {
-         "d": "2026-10-18",
-         "opp": "CHI",
-         "home": true,
-         "w": false,
-         "s": "23-31",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
         {
          "d": "2026-10-25",
          "opp": "SF",
@@ -3852,6 +3973,16 @@
          "line": 3.0,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "MIN",
+         "home": false,
+         "w": false,
+         "s": "14-28",
+         "line": 6.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -3874,16 +4005,6 @@
       },
       "MIN": {
        "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "IND",
-         "home": true,
-         "w": true,
-         "s": "16-10",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        },
         {
          "d": "2026-11-01",
          "opp": "DET",
@@ -3923,6 +4044,16 @@
          "line": 3.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "ATL",
+         "home": true,
+         "w": true,
+         "s": "28-14",
+         "line": -6.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -3930,8 +4061,8 @@
         3
        ],
        "ats": [
-        1,
-        4,
+        2,
+        3,
         0
        ],
        "fav": [
@@ -3946,19 +4077,50 @@
      },
      "watch": [
       {
-       "kind": "mismatch",
+       "kind": "story",
        "team": "ATL",
-       "tone": "up",
-       "text": "Drake London (ATL) draws Charles Demmings on 49% of routes. ACE 66 est., edge."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ATL on a short week (0 days since last game)."
       },
       {
-       "kind": "mismatch",
-       "team": "ATL",
+       "kind": "story",
+       "team": "MIN",
+       "effect": "hurts",
        "tone": "down",
-       "text": "Michael Penix Jr. (ATL, QB): MIN pressure 25% of dropbacks, his line allows 9% (lg 16%)."
+       "text": "MIN on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "ATL",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: ATL lost 28-14 to MIN on November 29."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "ATL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ATL on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "MIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIN on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "ATL",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: ATL lost 28-14 to MIN on November 29."
+      }
+     ],
      "grid": {
       "ATL": {
        "n": 32,
@@ -4165,16 +4327,6 @@
       "TEN": {
        "games": [
         {
-         "d": "2026-10-18",
-         "opp": "IND",
-         "home": false,
-         "w": true,
-         "s": "26-20",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
          "d": "2026-10-25",
          "opp": "CLE",
          "home": true,
@@ -4213,15 +4365,25 @@
          "line": 7.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "JAX",
+         "home": false,
+         "w": false,
+         "s": "20-37",
+         "line": 13.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
-        1,
-        4
+        0,
+        5
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
@@ -4229,22 +4391,12 @@
         0
        ],
        "dog": [
-        1,
-        4
+        0,
+        5
        ]
       },
       "JAX": {
        "games": [
-        {
-         "d": "2026-10-18",
-         "opp": "HOU",
-         "home": true,
-         "w": false,
-         "s": "31-34",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "n"
-        },
         {
          "d": "2026-11-01",
          "opp": "IND",
@@ -4284,20 +4436,30 @@
          "line": -6.0,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "TEN",
+         "home": true,
+         "w": true,
+         "s": "37-20",
+         "line": -13.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
-        3,
-        2
+        4,
+        1
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
-        3,
-        2
+        4,
+        1
        ],
        "dog": [
         0,
@@ -4309,30 +4471,46 @@
       {
        "kind": "story",
        "team": "TEN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TEN on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "TEN",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: TEN lost 40-23 to JAX on November 15."
-      },
-      {
-       "kind": "mismatch",
-       "team": "TEN",
-       "tone": "up",
-       "text": "Cam Ward (TEN, QB): JAX pressure 15% of dropbacks, his line allows 13% (lg 16%)."
-      },
-      {
-       "kind": "history",
-       "team": "JAX",
-       "tone": "up",
-       "text": "Brenton Strange (JAX) vs this defense: 3 games, 106 yds, 3 TD (35 yds per game)."
+       "text": "Revenge spot: TEN lost 37-20 to JAX on November 29."
       }
      ],
      "stories": [
       {
        "kind": "story",
        "team": "TEN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TEN on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "TEN",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: TEN lost 40-23 to JAX on November 15."
+       "text": "Revenge spot: TEN lost 37-20 to JAX on November 29."
       }
      ],
      "grid": {
@@ -4464,9 +4642,21 @@
      "changes": [
       {
        "team": "TEN",
+       "pos": "LG",
+       "name": "Chandler Zavala",
+       "status": "Questionable"
+      },
+      {
+       "team": "TEN",
        "pos": "CB",
        "name": "Cor'Dale Flott",
        "status": "Out"
+      },
+      {
+       "team": "TEN",
+       "pos": "CB",
+       "name": "Alontae Taylor",
+       "status": "Questionable"
       },
       {
        "team": "JAX",
@@ -4476,9 +4666,27 @@
       },
       {
        "team": "JAX",
+       "pos": "TE",
+       "name": "Brenton Strange",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
        "pos": "RB",
        "name": "Bhayshul Tuten",
        "status": "Out"
+      },
+      {
+       "team": "JAX",
+       "pos": "LT",
+       "name": "Walker Little",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "CB",
+       "name": "Jarrian Jones",
+       "status": "Questionable"
       }
      ],
      "next": [
@@ -4498,15 +4706,15 @@
       },
       {
        "team": "JAX",
-       "pos": "RB",
-       "out": "Bhayshul Tuten",
-       "status": "Out",
-       "backup": "Chris Rodriguez Jr.",
+       "pos": "TE",
+       "out": "Brenton Strange",
+       "status": "Questionable",
+       "backup": "Nate Boerkircher",
        "def": "TEN",
-       "rank": 18,
+       "rank": 17,
        "n": 32,
-       "v": 22.6,
-       "yds": 132.5,
+       "v": 13.2,
+       "yds": 42.6,
        "unit": "pts",
        "sleeper": false
       }
@@ -4516,16 +4724,6 @@
      "trend": {
       "BAL": {
        "games": [
-        {
-         "d": "2026-10-25",
-         "opp": "CIN",
-         "home": true,
-         "w": false,
-         "s": "13-35",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
         {
          "d": "2026-11-01",
          "opp": "BUF",
@@ -4565,6 +4763,16 @@
          "line": 2.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "HOU",
+         "home": false,
+         "w": false,
+         "s": "23-26",
+         "line": 6.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -4572,8 +4780,8 @@
         5
        ],
        "ats": [
-        1,
-        4,
+        2,
+        3,
         0
        ],
        "fav": [
@@ -4587,16 +4795,6 @@
       },
       "HOU": {
        "games": [
-        {
-         "d": "2026-10-18",
-         "opp": "JAX",
-         "home": false,
-         "w": true,
-         "s": "34-31",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
         {
          "d": "2026-10-25",
          "opp": "NYG",
@@ -4636,6 +4834,16 @@
          "line": -12.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "BAL",
+         "home": true,
+         "w": true,
+         "s": "26-23",
+         "line": -6.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -4643,35 +4851,66 @@
         2
        ],
        "ats": [
-        3,
         2,
+        3,
         0
        ],
        "fav": [
-        2,
+        3,
         2
        ],
        "dog": [
-        1,
+        0,
         0
        ]
       }
      },
      "watch": [
       {
-       "kind": "mismatch",
-       "team": "HOU",
-       "tone": "up",
-       "text": "C.J. Stroud (HOU, QB): BAL pressure 17% of dropbacks, his line allows 12% (lg 16%)."
+       "kind": "story",
+       "team": "BAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BAL on a short week (0 days since last game)."
       },
       {
-       "kind": "mismatch",
-       "team": "BAL",
+       "kind": "story",
+       "team": "HOU",
+       "effect": "hurts",
        "tone": "down",
-       "text": "Jacoby Brissett (BAL, QB): HOU pressure 17% of dropbacks, his line allows 17% (lg 16%)."
+       "text": "HOU on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "BAL",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: BAL lost 26-23 to HOU on November 29."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "BAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BAL on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "HOU",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "HOU on a short week (0 days since last game)."
+      },
+      {
+       "kind": "story",
+       "team": "BAL",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: BAL lost 26-23 to HOU on November 29."
+      }
+     ],
      "grid": {
       "BAL": {
        "n": 32,
@@ -4831,15 +5070,21 @@
       },
       {
        "team": "HOU",
-       "pos": "DE",
-       "name": "Danielle Hunter",
-       "status": "Out"
+       "pos": "RG",
+       "name": "Ed Ingram",
+       "status": "Questionable"
       },
       {
        "team": "HOU",
-       "pos": "LB",
-       "name": "Wade Woodaz",
+       "pos": "DE",
+       "name": "Will Anderson Jr.",
        "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "DE",
+       "name": "Danielle Hunter",
+       "status": "Out"
       }
      ],
      "next": [
@@ -5148,24 +5393,6 @@
      "changes": [
       {
        "team": "NE",
-       "pos": "LG",
-       "name": "Alijah Vera-Tucker",
-       "status": "Questionable"
-      },
-      {
-       "team": "NE",
-       "pos": "DE",
-       "name": "Christian Barmore",
-       "status": "Questionable"
-      },
-      {
-       "team": "NE",
-       "pos": "LB",
-       "name": "Dre'Mont Jones",
-       "status": "Questionable"
-      },
-      {
-       "team": "NE",
        "pos": "CB",
        "name": "Carlton Davis III",
        "status": "Out"
@@ -5179,12 +5406,6 @@
       {
        "team": "LAC",
        "pos": "LB",
-       "name": "Tuli Tuipulotu",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
-       "pos": "LB",
        "name": "Daiyan Henley",
        "status": "Out"
       },
@@ -5192,7 +5413,7 @@
        "team": "LAC",
        "pos": "CB",
        "name": "Tarheeb Still",
-       "status": "Questionable"
+       "status": "Out"
       }
      ],
      "next": [
@@ -5359,6 +5580,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH WR Treylon Burks listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "ARI",
        "tone": "up",
@@ -5371,7 +5599,15 @@
        "text": "Simi Fehoko (ARI) draws Fabian Moreau on 57% of routes. ACE 31 est., tough draw."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH WR Treylon Burks listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "WSH": {
        "n": 32,
@@ -5501,8 +5737,8 @@
      "changes": [
       {
        "team": "WSH",
-       "pos": "C",
-       "name": "Lucas Patrick",
+       "pos": "WR",
+       "name": "Treylon Burks",
        "status": "Questionable"
       },
       {
@@ -5690,10 +5926,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "SF",
+       "team": "SEA",
        "effect": "hurts",
        "tone": "down",
-       "text": "SF WR Mike Evans listed Questionable on the injury report."
+       "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -5711,10 +5947,10 @@
      "stories": [
       {
        "kind": "story",
-       "team": "SF",
+       "team": "SEA",
        "effect": "hurts",
        "tone": "down",
-       "text": "SF WR Mike Evans listed Questionable on the injury report."
+       "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -5878,27 +6114,9 @@
       },
       {
        "team": "SF",
-       "pos": "WR",
-       "name": "Mike Evans",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
        "pos": "QB",
        "name": "Brock Purdy",
        "status": "Out"
-      },
-      {
-       "team": "SF",
-       "pos": "LB",
-       "name": "Dre Greenlaw",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "CB",
-       "name": "Upton Stout",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -6634,16 +6852,6 @@
       "MIN": {
        "games": [
         {
-         "d": "2026-11-20",
-         "opp": "CGY",
-         "home": false,
-         "w": true,
-         "s": "4-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
          "d": "2026-11-22",
          "opp": "VAN",
          "home": false,
@@ -6682,20 +6890,30 @@
          "line": -1.5,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "CHI",
+         "home": false,
+         "w": false,
+         "s": "2-3",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
-        2,
-        3
+        1,
+        4
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
-        2,
-        3
+        1,
+        4
        ],
        "dog": [
         0,
@@ -6704,16 +6922,6 @@
       },
       "CHI": {
        "games": [
-        {
-         "d": "2026-11-20",
-         "opp": "CBJ",
-         "home": true,
-         "w": false,
-         "s": "2-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
         {
          "d": "2026-11-21",
          "opp": "CGY",
@@ -6753,15 +6961,25 @@
          "line": 1.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-29",
+         "opp": "MIN",
+         "home": true,
+         "w": true,
+         "s": "3-2",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
-        4,
-        1
+        5,
+        0
        ],
        "ats": [
-        4,
-        1,
+        5,
+        0,
         0
        ],
        "fav": [
@@ -6769,26 +6987,29 @@
         0
        ],
        "dog": [
-        3,
-        1
+        4,
+        0
        ]
       }
      },
      "watch": [
       {
-       "kind": "mismatch",
+       "kind": "story",
        "team": "MIN",
+       "effect": "helps",
        "tone": "up",
-       "text": "Nick Foligno (MIN, 4 pts in 13 gp): likely goalie Spencer Knight 0.895 sv% (21 starts, lg 0.891), CHI allows 30.6 shots/gm (lg 27.3)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "CHI",
-       "tone": "down",
-       "text": "Ryan Greene (CHI, 4 pts in 26 gp): likely goalie Jesper Wallstedt 0.919 sv% (24 starts, lg 0.891), MIN allows 26.1 shots/gm (lg 27.3)."
+       "text": "Revenge spot: MIN lost 3-2 to CHI on November 29."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "MIN",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: MIN lost 3-2 to CHI on November 29."
+      }
+     ],
      "grid": {
       "MIN": {
        "n": 32,
