@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-11-28T15:31:58-07:00",
+ "pulled_az": "2026-11-29T02:34:15-07:00",
  "slate": "2026-11-28",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
@@ -19,22 +19,22 @@
    "card": "Model",
    "summary": {
     "wins": 82,
-    "losses": 27,
-    "pending": 4,
+    "losses": 30,
+    "pending": 1,
     "void": 0,
-    "n_graded": 109,
-    "hit_rate": 75.2,
-    "record": "82-27 (4 pending)"
+    "n_graded": 112,
+    "hit_rate": 73.2,
+    "record": "82-30 (1 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
-     "losses": 0,
-     "pending": 4,
+     "losses": 3,
+     "pending": 1,
      "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (4 pending)",
+     "n_graded": 3,
+     "hit_rate": 0.0,
+     "record": "0-3 (1 pending)",
      "slate": "2026-11-28",
      "n": 4
     },
@@ -306,12 +306,12 @@
    "by_leg_type": [
     {
      "wins": 35,
-     "losses": 13,
-     "pending": 3,
+     "losses": 16,
+     "pending": 0,
      "void": 0,
-     "n_graded": 48,
-     "hit_rate": 72.9,
-     "record": "35-13 (3 pending)",
+     "n_graded": 51,
+     "hit_rate": 68.6,
+     "record": "35-16",
      "key": "nhl:1+ points"
     },
     {
@@ -826,35 +826,51 @@
       "slate": "2026-11-28",
       "status": "pending",
       "wins": 0,
-      "losses": 0,
-      "n_graded": 0,
-      "n_pending": 4,
-      "killers": []
+      "losses": 3,
+      "n_graded": 3,
+      "n_pending": 1,
+      "killers": [
+       {
+        "player": "Robert Thomas",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       },
+       {
+        "player": "Cale Makar",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       },
+       {
+        "player": "Mark Scheifele",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       }
+      ]
      }
     ]
    },
    "note": "Official model record. The November 14 morning ticket included Jamal Murray Over 2.5 threes, a loss. A later swap to rebounds is not counted.",
    "site_reshuffle_summary": {
     "wins": 79,
-    "losses": 30,
-    "pending": 4,
-    "void": 0,
-    "n_graded": 109,
-    "hit_rate": 72.5,
-    "record": "79-30 (4 pending)"
+    "losses": 33,
+    "pending": 0,
+    "void": 1,
+    "n_graded": 112,
+    "hit_rate": 70.5,
+    "record": "79-33"
    },
    "site_reshuffle_parlay": {
     "label": "model site ticket, later reshuffles, not official",
     "wins": 7,
-    "losses": 17,
-    "pending": 1,
-    "n_decided": 24,
-    "hit_rate": 29.2,
-    "record": "7-17 (1 pending)",
+    "losses": 18,
+    "pending": 0,
+    "n_decided": 25,
+    "hit_rate": 28.0,
+    "record": "7-18",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
-      "slates_killed": 13
+      "slates_killed": 14
      },
      {
       "key": "nba:threes",
@@ -1271,24 +1287,40 @@
      },
      {
       "slate": "2026-11-28",
-      "status": "pending",
+      "status": "loss",
       "wins": 0,
-      "losses": 0,
-      "n_graded": 0,
-      "n_pending": 4,
-      "killers": []
+      "losses": 3,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Robert Thomas",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       },
+       {
+        "player": "Mark Scheifele",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       },
+       {
+        "player": "Cale Makar",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       }
+      ]
      }
     ]
    },
    "site_reshuffle_by_leg_type": [
     {
      "wins": 34,
-     "losses": 14,
-     "pending": 3,
+     "losses": 17,
+     "pending": 0,
      "void": 0,
-     "n_graded": 48,
-     "hit_rate": 70.8,
-     "record": "34-14 (3 pending)",
+     "n_graded": 51,
+     "hit_rate": 66.7,
+     "record": "34-17",
      "key": "nhl:1+ points"
     },
     {
@@ -1304,11 +1336,11 @@
     {
      "wins": 11,
      "losses": 2,
-     "pending": 1,
-     "void": 0,
+     "pending": 0,
+     "void": 1,
      "n_graded": 13,
      "hit_rate": 84.6,
-     "record": "11-2 (1 pending)",
+     "record": "11-2",
      "key": "nba:assists"
     },
     {
@@ -1394,12 +1426,12 @@
    ],
    "model_era_summary": {
     "wins": 51,
-    "losses": 23,
-    "pending": 4,
+    "losses": 26,
+    "pending": 1,
     "void": 0,
-    "n_graded": 74,
-    "hit_rate": 68.9,
-    "record": "51-23 (4 pending)"
+    "n_graded": 77,
+    "hit_rate": 66.2,
+    "record": "51-26 (1 pending)"
    },
    "model_era_parlay": {
     "label": "model ticket as posted",
@@ -1714,10 +1746,26 @@
       "slate": "2026-11-28",
       "status": "pending",
       "wins": 0,
-      "losses": 0,
-      "n_graded": 0,
-      "n_pending": 4,
-      "killers": []
+      "losses": 3,
+      "n_graded": 3,
+      "n_pending": 1,
+      "killers": [
+       {
+        "player": "Robert Thomas",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       },
+       {
+        "player": "Cale Makar",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       },
+       {
+        "player": "Mark Scheifele",
+        "label": "Over 0.5 points",
+        "leg_type": "nhl:1+ points"
+       }
+      ]
      }
     ]
    }
@@ -1725,23 +1773,23 @@
   "deep_floor": {
    "card": "Deep Floor",
    "summary": {
-    "wins": 85,
-    "losses": 17,
-    "pending": 4,
-    "void": 0,
-    "n_graded": 102,
-    "hit_rate": 83.3,
-    "record": "85-17 (4 pending)"
+    "wins": 86,
+    "losses": 18,
+    "pending": 1,
+    "void": 1,
+    "n_graded": 104,
+    "hit_rate": 82.7,
+    "record": "86-18 (1 pending)"
    },
    "by_slate": [
     {
-     "wins": 0,
-     "losses": 0,
-     "pending": 3,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (3 pending)",
+     "wins": 1,
+     "losses": 1,
+     "pending": 0,
+     "void": 1,
+     "n_graded": 2,
+     "hit_rate": 50.0,
+     "record": "1-1",
      "slate": "2026-11-28",
      "n": 3
     },
@@ -1989,13 +2037,13 @@
      "key": "nhl:1+ points"
     },
     {
-     "wins": 20,
-     "losses": 3,
-     "pending": 4,
-     "void": 0,
-     "n_graded": 23,
-     "hit_rate": 87.0,
-     "record": "20-3 (4 pending)",
+     "wins": 21,
+     "losses": 4,
+     "pending": 1,
+     "void": 1,
+     "n_graded": 25,
+     "hit_rate": 84.0,
+     "record": "21-4 (1 pending)",
      "key": "nba:rebounds"
     },
     {
@@ -2072,19 +2120,19 @@
    "parlay": {
     "label": "Deep Floor card",
     "wins": 10,
-    "losses": 10,
-    "pending": 2,
-    "n_decided": 20,
-    "hit_rate": 50.0,
-    "record": "10-10 (2 pending)",
+    "losses": 11,
+    "pending": 1,
+    "n_decided": 21,
+    "hit_rate": 47.6,
+    "record": "10-11 (1 pending)",
     "killers_by_type": [
      {
-      "key": "nhl:1+ points",
+      "key": "nba:rebounds",
       "slates_killed": 4
      },
      {
-      "key": "nba:rebounds",
-      "slates_killed": 3
+      "key": "nhl:1+ points",
+      "slates_killed": 4
      },
      {
       "key": "nfl:rushing_yards",
@@ -2395,12 +2443,18 @@
      },
      {
       "slate": "2026-11-28",
-      "status": "pending",
-      "wins": 0,
-      "losses": 0,
-      "n_graded": 0,
-      "n_pending": 3,
-      "killers": []
+      "status": "loss",
+      "wins": 1,
+      "losses": 1,
+      "n_graded": 2,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Brandon Miller",
+        "label": "2+ rebounds",
+        "leg_type": "nba:rebounds"
+       }
+      ]
      }
     ]
    },
@@ -2661,11 +2715,17 @@
      {
       "slate": "2026-11-28",
       "status": "pending",
-      "wins": 0,
-      "losses": 0,
-      "n_graded": 0,
-      "n_pending": 3,
-      "killers": []
+      "wins": 1,
+      "losses": 1,
+      "n_graded": 2,
+      "n_pending": 1,
+      "killers": [
+       {
+        "player": "Brandon Miller",
+        "label": "2+ rebounds",
+        "leg_type": "nba:rebounds"
+       }
+      ]
      }
     ]
    }
@@ -2675,24 +2735,13 @@
    "summary": {
     "wins": 24,
     "losses": 9,
-    "pending": 3,
+    "pending": 0,
     "void": 0,
     "n_graded": 33,
     "hit_rate": 72.7,
-    "record": "24-9 (3 pending)"
+    "record": "24-9"
    },
    "by_slate": [
-    {
-     "wins": 0,
-     "losses": 0,
-     "pending": 3,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (3 pending)",
-     "slate": "2026-11-28",
-     "n": 3
-    },
     {
      "wins": 1,
      "losses": 1,
@@ -2808,11 +2857,11 @@
     {
      "wins": 7,
      "losses": 3,
-     "pending": 2,
+     "pending": 0,
      "void": 0,
      "n_graded": 10,
      "hit_rate": 70.0,
-     "record": "7-3 (2 pending)",
+     "record": "7-3",
      "key": "nhl:1+ points"
     },
     {
@@ -2868,11 +2917,11 @@
     {
      "wins": 2,
      "losses": 0,
-     "pending": 1,
+     "pending": 0,
      "void": 0,
      "n_graded": 2,
      "hit_rate": 100.0,
-     "record": "2-0 (1 pending)",
+     "record": "2-0",
      "key": "nhl:assists"
     },
     {
@@ -8267,11 +8316,17 @@
     {
      "slate": "2026-11-28",
      "status": "pending",
-     "wins": 0,
-     "losses": 0,
-     "n_graded": 0,
-     "n_pending": 3,
-     "killers": []
+     "wins": 1,
+     "losses": 1,
+     "n_graded": 2,
+     "n_pending": 1,
+     "killers": [
+      {
+       "player": "Brandon Miller",
+       "label": "2+ rebounds",
+       "leg_type": "nba:rebounds"
+      }
+     ]
     }
    ]
   },
@@ -8443,11 +8498,17 @@
     {
      "slate": "2026-11-28",
      "status": "pending",
-     "wins": 0,
-     "losses": 0,
-     "n_graded": 0,
-     "n_pending": 3,
-     "killers": []
+     "wins": 1,
+     "losses": 1,
+     "n_graded": 2,
+     "n_pending": 1,
+     "killers": [
+      {
+       "player": "Brandon Miller",
+       "label": "2+ rebounds",
+       "leg_type": "nba:rebounds"
+      }
+     ]
     }
    ]
   },
@@ -8559,19 +8620,19 @@
   "deep_floor_card": {
    "label": "Deep Floor card",
    "wins": 10,
-   "losses": 10,
-   "pending": 2,
-   "n_decided": 20,
-   "hit_rate": 50.0,
-   "record": "10-10 (2 pending)",
+   "losses": 11,
+   "pending": 1,
+   "n_decided": 21,
+   "hit_rate": 47.6,
+   "record": "10-11 (1 pending)",
    "killers_by_type": [
     {
-     "key": "nhl:1+ points",
+     "key": "nba:rebounds",
      "slates_killed": 4
     },
     {
-     "key": "nba:rebounds",
-     "slates_killed": 3
+     "key": "nhl:1+ points",
+     "slates_killed": 4
     },
     {
      "key": "nfl:rushing_yards",
@@ -8882,12 +8943,18 @@
     },
     {
      "slate": "2026-11-28",
-     "status": "pending",
-     "wins": 0,
-     "losses": 0,
-     "n_graded": 0,
-     "n_pending": 3,
-     "killers": []
+     "status": "loss",
+     "wins": 1,
+     "losses": 1,
+     "n_graded": 2,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Brandon Miller",
+       "label": "2+ rebounds",
+       "leg_type": "nba:rebounds"
+      }
+     ]
     }
    ]
   },
@@ -9204,25 +9271,41 @@
      "slate": "2026-11-28",
      "status": "pending",
      "wins": 0,
-     "losses": 0,
-     "n_graded": 0,
-     "n_pending": 4,
-     "killers": []
+     "losses": 3,
+     "n_graded": 3,
+     "n_pending": 1,
+     "killers": [
+      {
+       "player": "Robert Thomas",
+       "label": "Over 0.5 points",
+       "leg_type": "nhl:1+ points"
+      },
+      {
+       "player": "Cale Makar",
+       "label": "Over 0.5 points",
+       "leg_type": "nhl:1+ points"
+      },
+      {
+       "player": "Mark Scheifele",
+       "label": "Over 0.5 points",
+       "leg_type": "nhl:1+ points"
+      }
+     ]
     }
    ]
   },
   "model_site": {
    "label": "model site ticket, later reshuffles, not official",
    "wins": 7,
-   "losses": 17,
-   "pending": 1,
-   "n_decided": 24,
-   "hit_rate": 29.2,
-   "record": "7-17 (1 pending)",
+   "losses": 18,
+   "pending": 0,
+   "n_decided": 25,
+   "hit_rate": 28.0,
+   "record": "7-18",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
-     "slates_killed": 13
+     "slates_killed": 14
     },
     {
      "key": "nba:threes",
@@ -9639,12 +9722,28 @@
     },
     {
      "slate": "2026-11-28",
-     "status": "pending",
+     "status": "loss",
      "wins": 0,
-     "losses": 0,
-     "n_graded": 0,
-     "n_pending": 4,
-     "killers": []
+     "losses": 3,
+     "n_graded": 3,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Robert Thomas",
+       "label": "Over 0.5 points",
+       "leg_type": "nhl:1+ points"
+      },
+      {
+       "player": "Mark Scheifele",
+       "label": "Over 0.5 points",
+       "leg_type": "nhl:1+ points"
+      },
+      {
+       "player": "Cale Makar",
+       "label": "Over 0.5 points",
+       "leg_type": "nhl:1+ points"
+      }
+     ]
     }
    ]
   }
@@ -9653,12 +9752,12 @@
   "model_first_posted": [
    {
     "wins": 35,
-    "losses": 13,
-    "pending": 3,
+    "losses": 16,
+    "pending": 0,
     "void": 0,
-    "n_graded": 48,
-    "hit_rate": 72.9,
-    "record": "35-13 (3 pending)",
+    "n_graded": 51,
+    "hit_rate": 68.6,
+    "record": "35-16",
     "key": "nhl:1+ points"
    },
    {
@@ -9765,12 +9864,12 @@
   "model_era_first_posted": [
    {
     "wins": 25,
-    "losses": 12,
-    "pending": 3,
+    "losses": 15,
+    "pending": 0,
     "void": 0,
-    "n_graded": 37,
-    "hit_rate": 67.6,
-    "record": "25-12 (3 pending)",
+    "n_graded": 40,
+    "hit_rate": 62.5,
+    "record": "25-15",
     "key": "nhl:1+ points"
    },
    {
@@ -9837,12 +9936,12 @@
   "model_site": [
    {
     "wins": 34,
-    "losses": 14,
-    "pending": 3,
+    "losses": 17,
+    "pending": 0,
     "void": 0,
-    "n_graded": 48,
-    "hit_rate": 70.8,
-    "record": "34-14 (3 pending)",
+    "n_graded": 51,
+    "hit_rate": 66.7,
+    "record": "34-17",
     "key": "nhl:1+ points"
    },
    {
@@ -9858,11 +9957,11 @@
    {
     "wins": 11,
     "losses": 2,
-    "pending": 1,
-    "void": 0,
+    "pending": 0,
+    "void": 1,
     "n_graded": 13,
     "hit_rate": 84.6,
-    "record": "11-2 (1 pending)",
+    "record": "11-2",
     "key": "nba:assists"
    },
    {
@@ -9958,13 +10057,13 @@
     "key": "nhl:1+ points"
    },
    {
-    "wins": 20,
-    "losses": 3,
-    "pending": 4,
-    "void": 0,
-    "n_graded": 23,
-    "hit_rate": 87.0,
-    "record": "20-3 (4 pending)",
+    "wins": 21,
+    "losses": 4,
+    "pending": 1,
+    "void": 1,
+    "n_graded": 25,
+    "hit_rate": 84.0,
+    "record": "21-4 (1 pending)",
     "key": "nba:rebounds"
    },
    {
@@ -10040,13 +10139,13 @@
   ],
   "featured_parlay": [
    {
-    "wins": 20,
-    "losses": 3,
-    "pending": 4,
+    "wins": 21,
+    "losses": 4,
+    "pending": 2,
     "void": 0,
-    "n_graded": 23,
-    "hit_rate": 87.0,
-    "record": "20-3 (4 pending)",
+    "n_graded": 25,
+    "hit_rate": 84.0,
+    "record": "21-4 (2 pending)",
     "key": "nba:rebounds"
    },
    {
@@ -10104,11 +10203,11 @@
    {
     "wins": 7,
     "losses": 3,
-    "pending": 2,
+    "pending": 0,
     "void": 0,
     "n_graded": 10,
     "hit_rate": 70.0,
-    "record": "7-3 (2 pending)",
+    "record": "7-3",
     "key": "nhl:1+ points"
    },
    {
@@ -10164,11 +10263,11 @@
    {
     "wins": 2,
     "losses": 0,
-    "pending": 1,
+    "pending": 0,
     "void": 0,
     "n_graded": 2,
     "hit_rate": 100.0,
-    "record": "2-0 (1 pending)",
+    "record": "2-0",
     "key": "nhl:assists"
    },
    {
