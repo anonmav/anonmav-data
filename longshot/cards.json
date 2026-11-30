@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-11-30T11:20:01-07:00",
+ "updated_az": "2026-11-30T15:20:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -531,6 +531,24 @@
      },
      "changes": [
       {
+       "team": "DEN",
+       "pos": "PG",
+       "name": "Jamal Murray",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "DEN",
+       "pos": "SG",
+       "name": "Christian Braun",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "DEN",
+       "pos": "PF",
+       "name": "Aaron Gordon",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "DET",
        "pos": "PG",
        "name": "Cade Cunningham",
@@ -538,9 +556,21 @@
       },
       {
        "team": "DET",
+       "pos": "SG",
+       "name": "Kevin Huerter",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "DET",
        "pos": "SF",
        "name": "Duncan Robinson",
        "status": "Out"
+      },
+      {
+       "team": "DET",
+       "pos": "C",
+       "name": "Paul Reed",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1375,6 +1405,12 @@
      },
      "changes": [
       {
+       "team": "BOS",
+       "pos": "PF",
+       "name": "Paul George",
+       "status": "Out"
+      },
+      {
        "team": "DAL",
        "pos": "SG",
        "name": "Caleb Martin",
@@ -1385,6 +1421,22 @@
        "pos": "C",
        "name": "Daniel Gafford",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "BOS",
+       "pos": "PF",
+       "out": "Paul George",
+       "status": "Out",
+       "backup": "Sam Hauser",
+       "def": "DAL",
+       "rank": 30,
+       "n": 30,
+       "v": 24.7,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -1655,6 +1707,30 @@
      },
      "changes": [
       {
+       "team": "SA",
+       "pos": "SG",
+       "name": "Keldon Johnson",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "SA",
+       "pos": "SF",
+       "name": "Dylan Harper",
+       "status": "Out"
+      },
+      {
+       "team": "SA",
+       "pos": "C",
+       "name": "Victor Wembanyama",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "SF",
+       "name": "Jaime Jaquez Jr.",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "MIL",
        "pos": "C",
        "name": "Myles Turner",
@@ -1663,18 +1739,32 @@
      ],
      "next": [
       {
-       "team": "MIL",
-       "pos": "C",
-       "out": "Myles Turner",
+       "team": "SA",
+       "pos": "SF",
+       "out": "Dylan Harper",
        "status": "Out",
-       "backup": "Kel'el Ware",
-       "def": "SA",
-       "rank": 17,
+       "backup": "Harrison Barnes",
+       "def": "MIL",
+       "rank": 23,
        "n": 30,
-       "v": 21.1,
+       "v": 22.7,
        "yds": null,
        "unit": "pts",
-       "sleeper": false
+       "sleeper": true
+      },
+      {
+       "team": "SA",
+       "pos": "C",
+       "out": "Victor Wembanyama",
+       "status": "Out",
+       "backup": "Luke Kornet",
+       "def": "MIL",
+       "rank": 28,
+       "n": 30,
+       "v": 23.5,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -1940,15 +2030,57 @@
      "changes": [
       {
        "team": "NO",
-       "pos": "PF",
-       "name": "Zion Williamson",
-       "status": "Day-To-Day"
+       "pos": "SG",
+       "name": "Trey Murphy III",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "SF",
+       "name": "Herbert Jones",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "C",
+       "name": "Yves Missi",
+       "status": "Out"
       },
       {
        "team": "SAC",
        "pos": "SG",
        "name": "Zach LaVine",
-       "status": "Day-To-Day"
+       "status": "Out"
+      }
+     ],
+     "next": [
+      {
+       "team": "NO",
+       "pos": "SG",
+       "out": "Trey Murphy III",
+       "status": "Out",
+       "backup": "Saddiq Bey",
+       "def": "SAC",
+       "rank": 26,
+       "n": 30,
+       "v": 23.6,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
+      {
+       "team": "NO",
+       "pos": "SF",
+       "out": "Herbert Jones",
+       "status": "Out",
+       "backup": "Saddiq Bey",
+       "def": "SAC",
+       "rank": 18,
+       "n": 30,
+       "v": 22.0,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     }
@@ -2302,16 +2434,6 @@
       "OTT": {
        "games": [
         {
-         "d": "2026-11-22",
-         "opp": "LA",
-         "home": true,
-         "w": true,
-         "s": "4-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
          "d": "2026-11-24",
          "opp": "CGY",
          "home": true,
@@ -2350,6 +2472,16 @@
          "line": 1.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-11-30",
+         "opp": "NSH",
+         "home": false,
+         "w": true,
+         "s": "3-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -2357,8 +2489,8 @@
         2
        ],
        "ats": [
-        3,
         2,
+        3,
         0
        ],
        "fav": [
@@ -2372,16 +2504,6 @@
       },
       "NSH": {
        "games": [
-        {
-         "d": "2026-11-18",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "3-7",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
         {
          "d": "2026-11-21",
          "opp": "PIT",
@@ -2421,6 +2543,16 @@
          "line": -1.5,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-11-30",
+         "opp": "OTT",
+         "home": true,
+         "w": false,
+         "s": "2-3",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -2428,8 +2560,8 @@
         2
        ],
        "ats": [
-        2,
         3,
+        2,
         0
        ],
        "fav": [
@@ -2448,13 +2580,7 @@
        "team": "NSH",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: NSH lost 3-2 to OTT on October 10."
-      },
-      {
-       "kind": "mismatch",
-       "team": "NSH",
-       "tone": "down",
-       "text": "Brady Skjei (NSH, 9 pts in 26 gp): likely goalie Linus Ullmark 0.933 sv% (15 starts, lg 0.891), OTT allows 26.5 shots/gm (lg 27.3)."
+       "text": "Revenge spot: NSH lost 3-2 to OTT on November 30."
       }
      ],
      "stories": [
@@ -2463,7 +2589,7 @@
        "team": "NSH",
        "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: NSH lost 3-2 to OTT on October 10."
+       "text": "Revenge spot: NSH lost 3-2 to OTT on November 30."
       }
      ],
      "grid": {
