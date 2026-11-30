@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-11-29T15:31:40-07:00",
+ "pulled_az": "2026-11-30T02:35:53-07:00",
  "start": "2026-11-17",
  "note": "High Floor forward test. Started November 17, 2026 at 0-0. Singles only, locked at publish, graded daily.",
  "rule": [
@@ -11,38 +11,38 @@
   "Floor scores, market chances and defense ranks are estimates. No stakes or profit are tracked. Not betting advice."
  ],
  "summary": {
-  "wins": 19,
+  "wins": 22,
   "losses": 20,
   "void": 1,
-  "pending": 3,
-  "graded": 39,
+  "pending": 0,
+  "graded": 42,
   "target": 300,
-  "hit_rate": 48.7,
-  "market_avg_pct": 58.2,
-  "gap_pts": -9.5
+  "hit_rate": 52.4,
+  "market_avg_pct": 58.0,
+  "gap_pts": -5.6
  },
  "splits": {
   "soft_matchup": {
-   "wins": 6,
+   "wins": 7,
    "losses": 3,
    "void": 1,
-   "pending": 1,
-   "graded": 9,
+   "pending": 0,
+   "graded": 10,
    "target": 300,
-   "hit_rate": 66.7,
-   "market_avg_pct": 60.1,
-   "gap_pts": 6.6
+   "hit_rate": 70.0,
+   "market_avg_pct": 60.2,
+   "gap_pts": 9.8
   },
   "other_matchup": {
-   "wins": 13,
+   "wins": 15,
    "losses": 17,
    "void": 0,
-   "pending": 2,
-   "graded": 30,
+   "pending": 0,
+   "graded": 32,
    "target": 300,
-   "hit_rate": 43.3,
-   "market_avg_pct": 57.6,
-   "gap_pts": -14.3
+   "hit_rate": 46.9,
+   "market_avg_pct": 57.2,
+   "gap_pts": -10.3
   },
   "no_rank": {
    "wins": 0,
@@ -58,15 +58,15 @@
  },
  "by_sport": {
   "nba": {
-   "wins": 2,
+   "wins": 3,
    "losses": 4,
    "void": 0,
-   "pending": 1,
-   "graded": 6,
+   "pending": 0,
+   "graded": 7,
    "target": 300,
-   "hit_rate": 33.3,
-   "market_avg_pct": 51.7,
-   "gap_pts": -18.4
+   "hit_rate": 42.9,
+   "market_avg_pct": 51.4,
+   "gap_pts": -8.5
   },
   "nhl": {
    "wins": 14,
@@ -80,15 +80,15 @@
    "gap_pts": -11.6
   },
   "nfl": {
-   "wins": 3,
+   "wins": 5,
    "losses": 1,
    "void": 0,
-   "pending": 2,
-   "graded": 4,
+   "pending": 0,
+   "graded": 6,
    "target": 300,
-   "hit_rate": 75.0,
-   "market_avg_pct": 55.5,
-   "gap_pts": 19.5
+   "hit_rate": 83.3,
+   "market_avg_pct": 56.3,
+   "gap_pts": 27.0
   }
  },
  "days": [
@@ -191,10 +191,10 @@
   {
    "slate": "2026-11-29",
    "legs": 3,
-   "wins": 0,
+   "wins": 3,
    "losses": 0,
    "void": 0,
-   "pending": 3
+   "pending": 0
   }
  ],
  "losses": [
@@ -2630,7 +2630,10 @@
    },
    "def_logged_az": "2026-11-29T07:02:15-07:00",
    "would_exclude": [],
-   "flags_checked_az": "2026-11-29T07:02:16-07:00"
+   "flags_checked_az": "2026-11-29T07:02:16-07:00",
+   "grade": "win",
+   "result": 1.0,
+   "graded_az": "2026-11-30T02:30:58-07:00"
   },
   {
    "id": "2026-11-29:nba:4869780:points",
@@ -2684,7 +2687,10 @@
     "soft": false,
     "text": "POR defense vs C 19 of 30 on points allowed (30 = softest)"
    },
-   "def_logged_az": "2026-11-29T07:20:46-07:00"
+   "def_logged_az": "2026-11-29T07:20:46-07:00",
+   "grade": "win",
+   "result": 22.0,
+   "graded_az": "2026-11-30T02:30:14-07:00"
   },
   {
    "id": "2026-11-29:nfl:3117251:anytimeTD",
@@ -2738,7 +2744,10 @@
    },
    "def_logged_az": "2026-11-29T07:02:15-07:00",
    "would_exclude": [],
-   "flags_checked_az": "2026-11-29T07:02:16-07:00"
+   "flags_checked_az": "2026-11-29T07:02:16-07:00",
+   "grade": "win",
+   "result": 1.0,
+   "graded_az": "2026-11-30T02:31:01-07:00"
   }
  ],
  "split_note": "Soft matchup means the opponent ranks in the softest ten of the league at the position (team level for NHL). Ranks are estimates."
