@@ -1,16 +1,16 @@
 {
- "pulled_az": "2026-11-24T07:00:01-07:00",
+ "pulled_az": "2026-11-30T16:45:01-07:00",
  "model_status": {
   "beats_market": true,
-  "calibrated_logloss": 0.6694,
-  "market_logloss": 0.6702,
-  "n_train": 4104,
+  "calibrated_logloss": 0.6681,
+  "market_logloss": 0.6692,
+  "n_train": 5570,
   "text": "Model beats the market on recent graded legs."
  },
  "weights_version": "default-2026-11-09",
- "graded": 5419,
- "hits": 2514,
- "hit_rate": 0.464,
+ "graded": 7183,
+ "hits": 3317,
+ "hit_rate": 0.462,
  "bands": [
   {
    "band": "90+",
@@ -23,38 +23,38 @@
   },
   {
    "band": "80-89",
-   "legs": 23,
-   "hits": 18,
-   "hit_rate": 0.783,
-   "avg_model": 0.743,
-   "avg_market": 0.67,
+   "legs": 29,
+   "hits": 22,
+   "hit_rate": 0.759,
+   "avg_model": 0.73,
+   "avg_market": 0.671,
    "early": true
   },
   {
    "band": "70-79",
-   "legs": 221,
-   "hits": 141,
-   "hit_rate": 0.638,
-   "avg_model": 0.67,
-   "avg_market": 0.613,
+   "legs": 308,
+   "hits": 194,
+   "hit_rate": 0.63,
+   "avg_model": 0.657,
+   "avg_market": 0.614,
    "early": false
   },
   {
    "band": "60-69",
-   "legs": 605,
-   "hits": 336,
-   "hit_rate": 0.555,
-   "avg_model": 0.599,
+   "legs": 795,
+   "hits": 438,
+   "hit_rate": 0.551,
+   "avg_model": 0.59,
    "avg_market": 0.557,
    "early": false
   },
   {
    "band": "<60",
-   "legs": 4570,
-   "hits": 2019,
-   "hit_rate": 0.442,
-   "avg_model": 0.432,
-   "avg_market": 0.448,
+   "legs": 6051,
+   "hits": 2663,
+   "hit_rate": 0.44,
+   "avg_model": 0.435,
+   "avg_market": 0.447,
    "early": false
   }
  ],
@@ -83,7 +83,14 @@
   "2026-11-20",
   "2026-11-21",
   "2026-11-22",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-11-30"
  ],
  "note": "Nov 3 to 8 are a back-fill: the players we rated those days, re-scored with our starting weights against that day's real consensus line, then graded from the box score."
 }
