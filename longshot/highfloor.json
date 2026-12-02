@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-02T07:01:52-07:00",
+ "pulled_az": "2026-12-02T07:21:03-07:00",
  "slate": "2026-12-02",
  "status": "locked",
  "start": "2026-11-17",
@@ -37,7 +37,7 @@
    "consensus_odds": -127,
    "market_pct": 52,
    "score": 62.1,
-   "pos": null,
+   "pos": "F",
    "injury": null,
    "cushion": {
     "threshold": 7,
@@ -51,7 +51,27 @@
    "thin": false,
    "posted_az": "2026-12-02T07:00:02-07:00",
    "would_exclude": [],
-   "flags_checked_az": "2026-12-02T07:01:51-07:00"
+   "flags_checked_az": "2026-12-02T07:01:51-07:00",
+   "def": {
+    "level": "position",
+    "opp": "BOS",
+    "n": 30,
+    "cells": [
+     {
+      "k": "SF",
+      "rank": 16,
+      "tier": "yellow"
+     },
+     {
+      "k": "PF",
+      "rank": 8,
+      "tier": "red"
+     }
+    ],
+    "soft": false,
+    "text": "BOS defense vs SF 16 and PF 8 of 30 on points allowed (30 = softest)"
+   },
+   "def_logged_az": "2026-12-02T07:21:01-07:00"
   },
   {
    "id": "2026-12-02:nba:3157465:points",
@@ -76,7 +96,7 @@
    "consensus_odds": -105,
    "market_pct": 48,
    "score": 53.3,
-   "pos": null,
+   "pos": "F",
    "injury": null,
    "cushion": {
     "threshold": 12,
@@ -90,7 +110,27 @@
    "thin": false,
    "posted_az": "2026-12-02T07:00:02-07:00",
    "would_exclude": [],
-   "flags_checked_az": "2026-12-02T07:01:51-07:00"
+   "flags_checked_az": "2026-12-02T07:01:51-07:00",
+   "def": {
+    "level": "position",
+    "opp": "MEM",
+    "n": 30,
+    "cells": [
+     {
+      "k": "SF",
+      "rank": 7,
+      "tier": "red"
+     },
+     {
+      "k": "PF",
+      "rank": 5,
+      "tier": "red"
+     }
+    ],
+    "soft": false,
+    "text": "MEM defense vs SF 7 and PF 5 of 30 on points allowed (30 = softest)"
+   },
+   "def_logged_az": "2026-12-02T07:21:02-07:00"
   }
  ],
  "empty_note": "No legs met the rule at lock time today. That is a valid result."
