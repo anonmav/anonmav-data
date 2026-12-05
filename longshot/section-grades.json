@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-05T15:30:57-07:00",
+ "pulled_az": "2026-12-05T16:17:22-07:00",
  "slate": "2026-12-05",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
@@ -3102,13 +3102,24 @@
    "summary": {
     "wins": 24,
     "losses": 9,
-    "pending": 0,
+    "pending": 2,
     "void": 0,
     "n_graded": 33,
     "hit_rate": 72.7,
-    "record": "24-9"
+    "record": "24-9 (2 pending)"
    },
    "by_slate": [
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 2,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (2 pending)",
+     "slate": "2026-12-05",
+     "n": 2
+    },
     {
      "wins": 1,
      "losses": 1,
@@ -3224,11 +3235,11 @@
     {
      "wins": 7,
      "losses": 3,
-     "pending": 0,
+     "pending": 1,
      "void": 0,
      "n_graded": 10,
      "hit_rate": 70.0,
-     "record": "7-3",
+     "record": "7-3 (1 pending)",
      "key": "nhl:1+ points"
     },
     {
@@ -3254,11 +3265,11 @@
     {
      "wins": 2,
      "losses": 0,
-     "pending": 0,
+     "pending": 1,
      "void": 0,
      "n_graded": 2,
      "hit_rate": 100.0,
-     "record": "2-0",
+     "record": "2-0 (1 pending)",
      "key": "nba:assists"
     },
     {
@@ -6520,12 +6531,12 @@
    "card": "Contrarian tags",
    "summary": {
     "wins": 59,
-    "losses": 33,
-    "pending": 157,
+    "losses": 35,
+    "pending": 155,
     "void": 0,
-    "n_graded": 92,
-    "hit_rate": 64.1,
-    "record": "59-33 (157 pending)"
+    "n_graded": 94,
+    "hit_rate": 62.8,
+    "record": "59-35 (155 pending)"
    },
    "by_slate": [
     {
@@ -6673,23 +6684,23 @@
     },
     {
      "wins": 7,
-     "losses": 2,
-     "pending": 8,
+     "losses": 3,
+     "pending": 7,
      "void": 0,
-     "n_graded": 9,
-     "hit_rate": 77.8,
-     "record": "7-2 (8 pending)",
+     "n_graded": 10,
+     "hit_rate": 70.0,
+     "record": "7-3 (7 pending)",
      "slate": "2026-11-19",
      "n": 17
     },
     {
      "wins": 4,
-     "losses": 1,
-     "pending": 5,
+     "losses": 2,
+     "pending": 4,
      "void": 0,
-     "n_graded": 5,
-     "hit_rate": 80.0,
-     "record": "4-1 (5 pending)",
+     "n_graded": 6,
+     "hit_rate": 66.7,
+     "record": "4-2 (4 pending)",
      "slate": "2026-11-18",
      "n": 10
     },
@@ -6740,12 +6751,12 @@
     },
     {
      "wins": 10,
-     "losses": 9,
-     "pending": 42,
+     "losses": 11,
+     "pending": 40,
      "void": 0,
-     "n_graded": 19,
-     "hit_rate": 52.6,
-     "record": "10-9 (42 pending)",
+     "n_graded": 21,
+     "hit_rate": 47.6,
+     "record": "10-11 (40 pending)",
      "key": "nhl:other"
     },
     {
@@ -7154,7 +7165,10 @@
      "effect": "hurts",
      "busy_team": "BOS",
      "action_share_gap": 48,
-     "text": "BOS on the second night of a back-to-back, DET rested 3 days."
+     "text": "BOS on the second night of a back-to-back, DET rested 3 days.",
+     "grade": "loss",
+     "result": "BOS",
+     "graded_az": "2026-12-05T16:17:29-07:00"
     },
     {
      "kind": "contrarian",
@@ -7290,7 +7304,10 @@
      "effect": "hurts",
      "busy_team": "BOS",
      "action_share_gap": 48,
-     "text": "BOS on the second night of a back-to-back, DET rested 3 days."
+     "text": "BOS on the second night of a back-to-back, DET rested 3 days.",
+     "grade": "loss",
+     "result": "BOS",
+     "graded_az": "2026-12-05T16:17:29-07:00"
     },
     {
      "kind": "contrarian",
@@ -12176,11 +12193,11 @@
    {
     "wins": 7,
     "losses": 3,
-    "pending": 0,
+    "pending": 1,
     "void": 0,
     "n_graded": 10,
     "hit_rate": 70.0,
-    "record": "7-3",
+    "record": "7-3 (1 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -12206,11 +12223,11 @@
    {
     "wins": 2,
     "losses": 0,
-    "pending": 0,
+    "pending": 1,
     "void": 0,
     "n_graded": 2,
     "hit_rate": 100.0,
-    "record": "2-0",
+    "record": "2-0 (1 pending)",
     "key": "nba:assists"
    },
    {
