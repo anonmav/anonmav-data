@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-04T15:31:01-07:00",
+ "pulled_az": "2026-12-05T02:45:29-07:00",
  "slate": "2026-12-04",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
@@ -963,26 +963,26 @@
    },
    "note": "Official model record. The November 14 morning ticket included Jamal Murray Over 2.5 threes, a loss. A later swap to rebounds is not counted.",
    "site_reshuffle_summary": {
-    "wins": 87,
-    "losses": 38,
+    "wins": 86,
+    "losses": 36,
     "pending": 0,
-    "void": 1,
-    "n_graded": 125,
-    "hit_rate": 69.6,
-    "record": "87-38"
+    "void": 4,
+    "n_graded": 122,
+    "hit_rate": 70.5,
+    "record": "86-36"
    },
    "site_reshuffle_parlay": {
     "label": "model site ticket, later reshuffles, not official",
     "wins": 8,
-    "losses": 21,
+    "losses": 20,
     "pending": 0,
-    "n_decided": 29,
-    "hit_rate": 27.6,
-    "record": "8-21",
+    "n_decided": 28,
+    "hit_rate": 28.6,
+    "record": "8-20",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
-      "slates_killed": 15
+      "slates_killed": 14
      },
      {
       "key": "nba:threes",
@@ -1468,46 +1468,25 @@
      },
      {
       "slate": "2026-12-02",
-      "status": "loss",
-      "wins": 1,
-      "losses": 2,
-      "n_graded": 3,
+      "status": "empty",
+      "wins": 0,
+      "losses": 0,
+      "n_graded": 0,
       "n_pending": 0,
-      "killers": [
-       {
-        "player": "Robert Thomas",
-        "label": "Over 0.5 points",
-        "leg_type": "nhl:1+ points"
-       },
-       {
-        "player": "Mark Scheifele",
-        "label": "Over 0.5 points",
-        "leg_type": "nhl:1+ points"
-       }
-      ]
+      "killers": []
      }
     ]
    },
    "site_reshuffle_by_leg_type": [
     {
      "wins": 36,
-     "losses": 19,
+     "losses": 17,
      "pending": 0,
-     "void": 0,
-     "n_graded": 55,
-     "hit_rate": 65.5,
-     "record": "36-19",
+     "void": 2,
+     "n_graded": 53,
+     "hit_rate": 67.9,
+     "record": "36-17",
      "key": "nhl:1+ points"
-    },
-    {
-     "wins": 15,
-     "losses": 3,
-     "pending": 0,
-     "void": 1,
-     "n_graded": 18,
-     "hit_rate": 83.3,
-     "record": "15-3",
-     "key": "nba:assists"
     },
     {
      "wins": 9,
@@ -1518,6 +1497,16 @@
      "hit_rate": 50.0,
      "record": "9-9",
      "key": "nba:threes"
+    },
+    {
+     "wins": 14,
+     "losses": 3,
+     "pending": 0,
+     "void": 2,
+     "n_graded": 17,
+     "hit_rate": 82.4,
+     "record": "14-3",
+     "key": "nba:assists"
     },
     {
      "wins": 6,
@@ -11228,15 +11217,15 @@
   "model_site": {
    "label": "model site ticket, later reshuffles, not official",
    "wins": 8,
-   "losses": 21,
+   "losses": 20,
    "pending": 0,
-   "n_decided": 29,
-   "hit_rate": 27.6,
-   "record": "8-21",
+   "n_decided": 28,
+   "hit_rate": 28.6,
+   "record": "8-20",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
-     "slates_killed": 15
+     "slates_killed": 14
     },
     {
      "key": "nba:threes",
@@ -11722,23 +11711,12 @@
     },
     {
      "slate": "2026-12-02",
-     "status": "loss",
-     "wins": 1,
-     "losses": 2,
-     "n_graded": 3,
+     "status": "empty",
+     "wins": 0,
+     "losses": 0,
+     "n_graded": 0,
      "n_pending": 0,
-     "killers": [
-      {
-       "player": "Robert Thomas",
-       "label": "Over 0.5 points",
-       "leg_type": "nhl:1+ points"
-      },
-      {
-       "player": "Mark Scheifele",
-       "label": "Over 0.5 points",
-       "leg_type": "nhl:1+ points"
-      }
-     ]
+     "killers": []
     }
    ]
   }
@@ -11931,23 +11909,13 @@
   "model_site": [
    {
     "wins": 36,
-    "losses": 19,
+    "losses": 17,
     "pending": 0,
-    "void": 0,
-    "n_graded": 55,
-    "hit_rate": 65.5,
-    "record": "36-19",
+    "void": 2,
+    "n_graded": 53,
+    "hit_rate": 67.9,
+    "record": "36-17",
     "key": "nhl:1+ points"
-   },
-   {
-    "wins": 15,
-    "losses": 3,
-    "pending": 0,
-    "void": 1,
-    "n_graded": 18,
-    "hit_rate": 83.3,
-    "record": "15-3",
-    "key": "nba:assists"
    },
    {
     "wins": 9,
@@ -11958,6 +11926,16 @@
     "hit_rate": 50.0,
     "record": "9-9",
     "key": "nba:threes"
+   },
+   {
+    "wins": 14,
+    "losses": 3,
+    "pending": 0,
+    "void": 2,
+    "n_graded": 17,
+    "hit_rate": 82.4,
+    "record": "14-3",
+    "key": "nba:assists"
    },
    {
     "wins": 6,
