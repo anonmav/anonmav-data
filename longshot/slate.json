@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-06T16:31:42+00:00",
+ "pulled_utc": "2026-12-06T16:40:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -1613,7 +1613,7 @@
      "fg3": 0.4
     }
    ],
-   "roster_utc": "2026-12-06T16:31:47+00:00",
+   "roster_utc": "2026-12-06T16:40:09+00:00",
    "rosters_checked": 14,
    "teams": 14
   },
@@ -3244,7 +3244,7 @@
      "sog": 1.8275862068965518
     }
    ],
-   "roster_utc": "2026-12-06T16:31:51+00:00",
+   "roster_utc": "2026-12-06T16:40:13+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
@@ -3288,7 +3288,7 @@
      "wx": {
       "cond": "Rain",
       "temp_f": 52,
-      "wind_mph": 10,
+      "wind_mph": 9,
       "gust_mph": 18,
       "src": "Open-Meteo"
      },
@@ -3313,10 +3313,10 @@
      "wx": {
       "cond": "Rain",
       "temp_f": 59,
-      "wind_mph": 14,
+      "wind_mph": 16,
       "gust_mph": 28,
       "src": "Open-Meteo",
-      "flag": "gusts 28 mph"
+      "flag": "wind 16 mph, gusts 28 mph"
      },
      "move": {
       "spread": -2.5,
@@ -3340,7 +3340,7 @@
      "wx": {
       "cond": "Thunderstorms",
       "temp_f": 71,
-      "wind_mph": 10,
+      "wind_mph": 11,
       "gust_mph": 25,
       "src": "Open-Meteo",
       "flag": "gusts 25 mph"
@@ -3354,8 +3354,8 @@
      "event_id": "401873099",
      "game": "GB @ NO",
      "start_utc": "2026-12-06T18:00Z",
-     "line": "GB -6",
-     "total": 45.5,
+     "line": "GB -6.5",
+     "total": 44.5,
      "teams": [
       "GB",
       "NO"
@@ -3363,7 +3363,10 @@
      "line_open": "GB -4.5",
      "total_open": 45.5,
      "indoor": true,
-     "city": "New Orleans, LA"
+     "city": "New Orleans, LA",
+     "move": {
+      "spread": -2.0
+     }
     },
     {
      "event_id": "401873095",
@@ -3406,8 +3409,8 @@
      "city": "Tampa, FL",
      "wx": {
       "cond": "Mostly sunny",
-      "temp_f": 83,
-      "wind_mph": 8,
+      "temp_f": 82,
+      "wind_mph": 7,
       "gust_mph": 12,
       "src": "Open-Meteo"
      },
@@ -3433,7 +3436,7 @@
      "wx": {
       "cond": "Snow",
       "temp_f": 35,
-      "wind_mph": 4,
+      "wind_mph": 2,
       "gust_mph": 7,
       "src": "Open-Meteo"
      },
@@ -3496,7 +3499,7 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 42,
-      "wind_mph": 5,
+      "wind_mph": 6,
       "gust_mph": 10,
       "src": "Open-Meteo"
      },
@@ -3522,10 +3525,10 @@
      "wx": {
       "cond": "Rain",
       "temp_f": 60,
-      "wind_mph": 16,
+      "wind_mph": 14,
       "gust_mph": 35,
       "src": "Open-Meteo",
-      "flag": "wind 16 mph, gusts 35 mph"
+      "flag": "gusts 35 mph"
      },
      "move": {
       "total": -5.0
@@ -4995,7 +4998,7 @@
      "pos": "WR",
      "game": "CIN @ CLE",
      "start_utc": "2026-12-06T18:00Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 10.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -5071,6 +5074,49 @@
      "u_snap": 61.0,
      "u_tgt": 16.7,
      "u_ay": 35.1
+    },
+    {
+     "id": "5092508",
+     "player": "Colbie Young",
+     "team": "CIN",
+     "pos": "WR",
+     "game": "CIN @ CLE",
+     "start_utc": "2026-12-06T18:00Z",
+     "injury": "Active",
+     "gp": 9.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 0.4444444444444444,
+     "rec_ypg": 1.6,
+     "td": 2.0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 10,
+       "snap": 44.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 11,
+       "snap": 38.0,
+       "tgt": 5.0,
+       "ay": 5.7,
+       "t": 2
+      },
+      {
+       "w": 12,
+       "snap": 63.0,
+       "tgt": 5.6,
+       "ay": 0.5,
+       "t": 1
+      }
+     ],
+     "u_snap": 48.3,
+     "u_tgt": 5.3,
+     "u_ay": 3.1
     },
     {
      "id": "3116164",
@@ -5700,7 +5746,7 @@
      "pos": "QB",
      "game": "WSH @ TEN",
      "start_utc": "2026-12-06T18:00Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 11.0,
      "pass_ypg": 201.4,
      "rush_ypg": 17.9,
@@ -5800,7 +5846,7 @@
      "pos": "WR",
      "game": "WSH @ TEN",
      "start_utc": "2026-12-06T18:00Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -6621,7 +6667,7 @@
      "pos": "WR",
      "game": "SF @ NYG",
      "start_utc": "2026-12-06T18:00Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 8.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -6949,7 +6995,7 @@
      "pos": "WR",
      "game": "SF @ NYG",
      "start_utc": "2026-12-06T18:00Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -7117,7 +7163,7 @@
      "pos": "QB",
      "game": "LAC @ TB",
      "start_utc": "2026-12-06T18:00Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 10.0,
      "pass_ypg": 185.1,
      "rush_ypg": 27.3,
@@ -11053,7 +11099,7 @@
     }
    ],
    "week": 13,
-   "roster_utc": "2026-12-06T16:32:13+00:00",
+   "roster_utc": "2026-12-06T16:40:47+00:00",
    "rosters_checked": 26,
    "teams": 26
   }
