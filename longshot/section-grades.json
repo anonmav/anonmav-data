@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-06T06:30:52-07:00",
- "slate": "2026-12-05",
+ "pulled_az": "2026-12-06T07:02:23-07:00",
+ "slate": "2026-12-06",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
  "methodology": "Legs are never swapped after posting.",
@@ -20,13 +20,24 @@
    "summary": {
     "wins": 90,
     "losses": 35,
-    "pending": 1,
+    "pending": 7,
     "void": 0,
     "n_graded": 125,
     "hit_rate": 72.0,
-    "record": "90-35 (1 pending)"
+    "record": "90-35 (7 pending)"
    },
    "by_slate": [
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 6,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (6 pending)",
+     "slate": "2026-12-06",
+     "n": 6
+    },
     {
      "wins": 1,
      "losses": 2,
@@ -351,11 +362,11 @@
     {
      "wins": 37,
      "losses": 18,
-     "pending": 0,
+     "pending": 3,
      "void": 0,
      "n_graded": 55,
      "hit_rate": 67.3,
-     "record": "37-18",
+     "record": "37-18 (3 pending)",
      "key": "nhl:1+ points"
     },
     {
@@ -381,11 +392,11 @@
     {
      "wins": 6,
      "losses": 1,
-     "pending": 0,
+     "pending": 3,
      "void": 0,
      "n_graded": 7,
      "hit_rate": 85.7,
-     "record": "6-1",
+     "record": "6-1 (3 pending)",
      "key": "nfl:anytimetd"
     },
     {
@@ -463,10 +474,10 @@
     "label": "model ticket as posted",
     "wins": 8,
     "losses": 20,
-    "pending": 1,
+    "pending": 2,
     "n_decided": 28,
     "hit_rate": 28.6,
-    "record": "8-20 (1 pending)",
+    "record": "8-20 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -958,6 +969,15 @@
         "leg_type": "nhl:1+ points"
        }
       ]
+     },
+     {
+      "slate": "2026-12-06",
+      "status": "pending",
+      "wins": 0,
+      "losses": 0,
+      "n_graded": 0,
+      "n_pending": 6,
+      "killers": []
      }
     ]
    },
@@ -1592,20 +1612,20 @@
    "model_era_summary": {
     "wins": 59,
     "losses": 31,
-    "pending": 1,
+    "pending": 7,
     "void": 0,
     "n_graded": 90,
     "hit_rate": 65.6,
-    "record": "59-31 (1 pending)"
+    "record": "59-31 (7 pending)"
    },
    "model_era_parlay": {
     "label": "model ticket as posted",
     "wins": 4,
     "losses": 17,
-    "pending": 1,
+    "pending": 2,
     "n_decided": 21,
     "hit_rate": 19.0,
-    "record": "4-17 (1 pending)",
+    "record": "4-17 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1999,6 +2019,15 @@
         "leg_type": "nhl:1+ points"
        }
       ]
+     },
+     {
+      "slate": "2026-12-06",
+      "status": "pending",
+      "wins": 0,
+      "losses": 0,
+      "n_graded": 0,
+      "n_pending": 6,
+      "killers": []
      }
     ]
    }
@@ -3509,13 +3538,24 @@
    "summary": {
     "wins": 17,
     "losses": 31,
-    "pending": 118,
+    "pending": 125,
     "void": 17,
     "n_graded": 48,
     "hit_rate": 35.4,
-    "record": "17-31 (118 pending)"
+    "record": "17-31 (125 pending)"
    },
    "by_slate": [
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 7,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (7 pending)",
+     "slate": "2026-12-06",
+     "n": 7
+    },
     {
      "wins": 0,
      "losses": 0,
@@ -3750,21 +3790,21 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 63,
+     "pending": 66,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (63 pending)",
+     "record": "0-0 (66 pending)",
      "key": "nba:other"
     },
     {
      "wins": 0,
      "losses": 0,
-     "pending": 55,
+     "pending": 59,
      "void": 17,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (55 pending)",
+     "record": "0-0 (59 pending)",
      "key": "nfl:other"
     }
    ],
@@ -6605,6 +6645,104 @@
      "def": "HOU",
      "rank": 28,
      "text": "Max Hurleman next up at WR if Michael Pittman Jr. sits; HOU ranks 28 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nba",
+     "game": "MIL @ UTAH",
+     "team": "UTAH",
+     "player": "Josh Okogie",
+     "pos": "SF",
+     "out": "Josh Green",
+     "status": "Out",
+     "def": "MIL",
+     "rank": 24,
+     "text": "Josh Okogie next up at SF if Josh Green sits; MIL ranks 24 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nba",
+     "game": "LAC @ MIN",
+     "team": "MIN",
+     "player": "Terrence Shannon Jr.",
+     "pos": "PG",
+     "out": "LaMelo Ball",
+     "status": "Out",
+     "def": "LAC",
+     "rank": 22,
+     "text": "Terrence Shannon Jr. next up at PG if LaMelo Ball sits; LAC ranks 22 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nba",
+     "game": "SAC @ DEN",
+     "team": "SAC",
+     "player": "Emanuel Sharp",
+     "pos": "SG",
+     "out": "Zach LaVine",
+     "status": "Out",
+     "def": "DEN",
+     "rank": 23,
+     "text": "Emanuel Sharp next up at SG if Zach LaVine sits; DEN ranks 23 vs SG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "DET @ ATL",
+     "team": "ATL",
+     "player": "Andy Dalton",
+     "pos": "QB",
+     "out": "Michael Penix Jr.",
+     "status": "Questionable",
+     "def": "DET",
+     "rank": 31,
+     "text": "Andy Dalton next up at QB if Michael Penix Jr. sits; DET ranks 31 vs QB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "WSH @ TEN",
+     "team": "WSH",
+     "player": "Van Jefferson",
+     "pos": "WR",
+     "out": "Antonio Williams",
+     "status": "Out",
+     "def": "TEN",
+     "rank": 32,
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; TEN ranks 32 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "PHI @ ARI",
+     "team": "PHI",
+     "player": "Johnny Mundt",
+     "pos": "TE",
+     "out": "Dallas Goedert",
+     "status": "Out",
+     "def": "ARI",
+     "rank": 29,
+     "text": "Johnny Mundt next up at TE if Dallas Goedert sits; ARI ranks 29 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "HOU @ PIT",
+     "team": "PIT",
+     "player": "Max Hurleman",
+     "pos": "WR",
+     "out": "Michael Pittman Jr.",
+     "status": "Questionable",
+     "def": "HOU",
+     "rank": 28,
+     "text": "Max Hurleman next up at WR if Michael Pittman Jr. sits; HOU ranks 28 vs WR."
     }
    ]
   },
@@ -6613,13 +6751,24 @@
    "summary": {
     "wins": 59,
     "losses": 35,
-    "pending": 160,
+    "pending": 168,
     "void": 0,
     "n_graded": 94,
     "hit_rate": 62.8,
-    "record": "59-35 (160 pending)"
+    "record": "59-35 (168 pending)"
    },
    "by_slate": [
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 8,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (8 pending)",
+     "slate": "2026-12-06",
+     "n": 8
+    },
     {
      "wins": 0,
      "losses": 0,
@@ -6834,21 +6983,21 @@
     {
      "wins": 45,
      "losses": 23,
-     "pending": 39,
+     "pending": 46,
      "void": 0,
      "n_graded": 68,
      "hit_rate": 66.2,
-     "record": "45-23 (39 pending)",
+     "record": "45-23 (46 pending)",
      "key": "nfl:other"
     },
     {
      "wins": 10,
      "losses": 11,
-     "pending": 42,
+     "pending": 43,
      "void": 0,
      "n_graded": 21,
      "hit_rate": 47.6,
-     "record": "10-11 (42 pending)",
+     "record": "10-11 (43 pending)",
      "key": "nhl:other"
     },
     {
@@ -9939,6 +10088,94 @@
      "busy_team": "MIN",
      "action_share_gap": 70,
      "text": "Revenge spot: PHI lost 4-2 to MIN on November 3."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "DET @ ATL",
+     "team": "ATL",
+     "effect": "hurts",
+     "busy_team": "ATL",
+     "action_share_gap": 24,
+     "text": "ATL QB Michael Penix Jr. listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "CIN @ CLE",
+     "team": "CLE",
+     "effect": "hurts",
+     "busy_team": "CLE",
+     "action_share_gap": 28,
+     "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "GB @ NO",
+     "team": "GB",
+     "effect": "hurts",
+     "busy_team": "GB",
+     "action_share_gap": 24,
+     "text": "GB WR Matthew Golden listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "GB @ NO",
+     "team": "GB",
+     "effect": "hurts",
+     "busy_team": "GB",
+     "action_share_gap": 24,
+     "text": "GB WR Christian Watson listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "SF @ NYG",
+     "team": "NYG",
+     "effect": "hurts",
+     "busy_team": "NYG",
+     "action_share_gap": 24,
+     "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "BUF @ NE",
+     "team": "BUF",
+     "effect": "helps",
+     "busy_team": "NE",
+     "action_share_gap": 26,
+     "text": "Revenge spot: BUF lost 29-26 to NE on October 4."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nfl",
+     "game": "HOU @ PIT",
+     "team": "HOU",
+     "effect": "hurts",
+     "busy_team": "HOU",
+     "action_share_gap": 26,
+     "text": "HOU WR Tank Dell listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nhl",
+     "game": "WPG @ ANA",
+     "team": "WPG",
+     "effect": "helps",
+     "busy_team": "ANA",
+     "action_share_gap": 46,
+     "text": "Revenge spot: WPG lost 5-1 to ANA on October 9."
     }
    ]
   }
@@ -10978,10 +11215,10 @@
    "label": "model ticket as posted",
    "wins": 4,
    "losses": 17,
-   "pending": 1,
+   "pending": 2,
    "n_decided": 21,
    "hit_rate": 19.0,
-   "record": "4-17 (1 pending)",
+   "record": "4-17 (2 pending)",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -11375,6 +11612,15 @@
        "leg_type": "nhl:1+ points"
       }
      ]
+    },
+    {
+     "slate": "2026-12-06",
+     "status": "pending",
+     "wins": 0,
+     "losses": 0,
+     "n_graded": 0,
+     "n_pending": 6,
+     "killers": []
     }
    ]
   },
@@ -11890,11 +12136,11 @@
    {
     "wins": 37,
     "losses": 18,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 55,
     "hit_rate": 67.3,
-    "record": "37-18",
+    "record": "37-18 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -11920,11 +12166,11 @@
    {
     "wins": 6,
     "losses": 1,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 7,
     "hit_rate": 85.7,
-    "record": "6-1",
+    "record": "6-1 (3 pending)",
     "key": "nfl:anytimetd"
    },
    {
@@ -12002,11 +12248,11 @@
    {
     "wins": 27,
     "losses": 17,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 44,
     "hit_rate": 61.4,
-    "record": "27-17",
+    "record": "27-17 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -12032,11 +12278,11 @@
    {
     "wins": 6,
     "losses": 1,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 7,
     "hit_rate": 85.7,
-    "record": "6-1",
+    "record": "6-1 (3 pending)",
     "key": "nfl:anytimetd"
    },
    {
