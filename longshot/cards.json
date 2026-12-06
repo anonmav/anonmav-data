@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T09:50:50-07:00",
+ "updated_az": "2026-12-06T10:00:49-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2866,12 +2866,6 @@
        "pos": "S",
        "name": "Kaevon Merriweather",
        "status": "Out"
-      },
-      {
-       "team": "CHI",
-       "pos": "OT",
-       "name": "Darnell Wright",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -3635,14 +3629,14 @@
       },
       {
        "team": "TEN",
-       "pos": "CB",
-       "name": "Jaylon Jones",
+       "pos": "S",
+       "name": "Terrell Burgess",
        "status": "Out"
       },
       {
        "team": "TEN",
-       "pos": "S",
-       "name": "Terrell Burgess",
+       "pos": "CB",
+       "name": "Jaylon Jones",
        "status": "Out"
       },
       {
@@ -3665,14 +3659,14 @@
       },
       {
        "team": "WSH",
-       "pos": "OT",
-       "name": "Esa Pole",
+       "pos": "RB",
+       "name": "Robert Henry Jr.",
        "status": "Out"
       },
       {
        "team": "WSH",
-       "pos": "RB",
-       "name": "Robert Henry Jr.",
+       "pos": "OT",
+       "name": "Esa Pole",
        "status": "Out"
       },
       {
@@ -3846,13 +3840,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "GB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "GB WR Matthew Golden listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "GB",
        "tone": "up",
@@ -3865,22 +3852,7 @@
        "text": "Jordyn Tyson (NO) draws Keisean Nixon on 39% of routes. ACE 39 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "GB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "GB WR Matthew Golden listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "GB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "GB WR Christian Watson listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "GB": {
        "n": 32,
@@ -4033,6 +4005,30 @@
        "status": "Out"
       },
       {
+       "team": "NO",
+       "pos": "CB",
+       "name": "Quincy Riley",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "OT",
+       "name": "Easton Kilty",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "OT",
+       "name": "Asim Richards",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "LB",
+       "name": "Jaylan Ford",
+       "status": "Out"
+      },
+      {
        "team": "GB",
        "pos": "DT",
        "name": "Jordon Riley",
@@ -4061,30 +4057,6 @@
        "pos": "G",
        "name": "Mekhi Becton",
        "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "CB",
-       "name": "Quincy Riley",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "RB",
-       "name": "Josh Jacobs",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "WR",
-       "name": "Matthew Golden",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "WR",
-       "name": "Christian Watson",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -4428,6 +4400,18 @@
        "status": "Out"
       },
       {
+       "team": "NYG",
+       "pos": "TE",
+       "name": "Theo Johnson",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "OT",
+       "name": "J.C. Davis",
+       "status": "Out"
+      },
+      {
        "team": "SF",
        "pos": "QB",
        "name": "Kurtis Rourke",
@@ -4451,18 +4435,6 @@
        "name": "Brock Purdy",
        "status": "New starter",
        "prev": "Mac Jones"
-      },
-      {
-       "team": "NYG",
-       "pos": "CB",
-       "name": "Deonte Banks",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "DT",
-       "name": "DeForest Buckner",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -8034,13 +8006,42 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI C Ryan Greene listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "EDM",
        "tone": "up",
        "text": "Alex Formenton (EDM, 5 pts in 31 gp): likely goalie Spencer Knight 0.891 sv% (23 starts, lg 0.892), CHI allows 30.4 shots/gm (lg 27.3)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI C Ryan Greene listed Out on the injury report."
+      }
+     ],
+     "changes": [
+      {
+       "team": "CHI",
+       "pos": "C",
+       "name": "Ryan Greene",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
+       "pos": "D",
+       "name": "Kevin Korchinski",
+       "status": "Out"
+      }
+     ],
      "grid": {
       "EDM": {
        "n": 32,
@@ -8106,15 +8107,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "CHI",
-       "pos": "D",
-       "name": "Kevin Korchinski",
-       "status": "Out"
-      }
-     ]
+     }
     },
     "WPG @ ANA": {
      "trend": {
