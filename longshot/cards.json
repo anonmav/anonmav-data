@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T09:40:50-07:00",
+ "updated_az": "2026-12-06T09:50:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2284,13 +2284,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "ATL QB Michael Penix Jr. listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "ATL",
        "tone": "up",
@@ -2303,15 +2296,7 @@
        "text": "Jared Goff (DET, QB): ATL pressure 18% of dropbacks, his line allows 16% (lg 16%)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "ATL QB Michael Penix Jr. listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "DET": {
        "n": 32,
@@ -2440,9 +2425,39 @@
      },
      "changes": [
       {
+       "team": "DET",
+       "pos": "DE",
+       "name": "Derrick Moore",
+       "status": "Out"
+      },
+      {
        "team": "ATL",
        "pos": "WR",
        "name": "Jahan Dotson",
+       "status": "Out"
+      },
+      {
+       "team": "ATL",
+       "pos": "QB",
+       "name": "Jack Strand",
+       "status": "Out"
+      },
+      {
+       "team": "ATL",
+       "pos": "OL",
+       "name": "Cameron Williams",
+       "status": "Out"
+      },
+      {
+       "team": "ATL",
+       "pos": "CB",
+       "name": "Robert Longerbeam",
+       "status": "Out"
+      },
+      {
+       "team": "ATL",
+       "pos": "S",
+       "name": "Darren Hall",
        "status": "Out"
       },
       {
@@ -2454,62 +2469,20 @@
       {
        "team": "DET",
        "pos": "CB",
+       "name": "Nick Whiteside",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
+       "pos": "CB",
        "name": "Ennis Rakestraw Jr.",
        "status": "Out"
       },
       {
        "team": "DET",
-       "pos": "RG",
-       "name": "Tate Ratledge",
-       "status": "Questionable"
-      },
-      {
-       "team": "DET",
-       "pos": "DE",
-       "name": "Derrick Moore",
-       "status": "Questionable"
-      },
-      {
-       "team": "DET",
-       "pos": "DE",
-       "name": "DJ Wonnum",
-       "status": "Questionable"
-      },
-      {
-       "team": "DET",
-       "pos": "S",
-       "name": "Brian Branch",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "QB",
-       "name": "Michael Penix Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "LG",
-       "name": "Matthew Bergeron",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "LB",
-       "name": "Cameron Thomas",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "S",
-       "name": "DeMarcco Hellams",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "WR",
-       "name": "Zachariah Branch",
-       "status": "Questionable"
+       "pos": "CB",
+       "name": "Keith Abney II",
+       "status": "Out"
       }
      ],
      "next": [
@@ -2526,20 +2499,6 @@
        "yds": 152.6,
        "unit": "pts",
        "sleeper": false
-      },
-      {
-       "team": "ATL",
-       "pos": "QB",
-       "out": "Michael Penix Jr.",
-       "status": "Questionable",
-       "backup": "Andy Dalton",
-       "def": "DET",
-       "rank": 31,
-       "n": 32,
-       "v": 21.0,
-       "yds": 288.1,
-       "unit": "pts",
-       "sleeper": true
       }
      ]
     },
@@ -2862,32 +2821,56 @@
       },
       {
        "team": "CHI",
-       "pos": "RT",
-       "name": "Darnell Wright",
-       "status": "Questionable"
+       "pos": "CB",
+       "name": "Kyler Gordon",
+       "status": "Out"
       },
       {
        "team": "CHI",
-       "pos": "CB",
-       "name": "Kyler Gordon",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Case Keenum",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
+       "pos": "DT",
+       "name": "Jayden Loving",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
+       "pos": "G",
+       "name": "Jordan McFadden",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
+       "pos": "LB",
+       "name": "Keyshaun Elliott",
+       "status": "Out"
+      },
+      {
+       "team": "JAX",
+       "pos": "DT",
+       "name": "Albert Regis",
+       "status": "Out"
+      },
+      {
+       "team": "JAX",
+       "pos": "S",
+       "name": "Jalen Huskey",
+       "status": "Out"
       },
       {
        "team": "JAX",
        "pos": "S",
        "name": "Kaevon Merriweather",
-       "status": "Questionable"
+       "status": "Out"
       },
       {
-       "team": "JAX",
-       "pos": "S",
-       "name": "Caleb Ransaw",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
-       "pos": "G",
-       "name": "Patrick Mekari",
+       "team": "CHI",
+       "pos": "OT",
+       "name": "Darnell Wright",
        "status": "Questionable"
       }
      ],
@@ -3095,20 +3078,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CIN WR Tee Higgins listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "CLE",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -3240,6 +3209,12 @@
      "changes": [
       {
        "team": "CIN",
+       "pos": "WR",
+       "name": "Tee Higgins",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
        "pos": "LB",
        "name": "Demetrius Knight Jr.",
        "status": "Out"
@@ -3281,6 +3256,12 @@
        "status": "Out"
       },
       {
+       "team": "CLE",
+       "pos": "C",
+       "name": "Parker Brailsford",
+       "status": "Out"
+      },
+      {
        "team": "CIN",
        "pos": "C",
        "name": "Connor Lew",
@@ -3305,18 +3286,6 @@
        "status": "Out"
       },
       {
-       "team": "CIN",
-       "pos": "WR",
-       "name": "Tee Higgins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "QB",
-       "name": "Joe Burrow",
-       "status": "Questionable"
-      },
-      {
        "team": "CLE",
        "pos": "QB",
        "name": "Shedeur Sanders",
@@ -3329,27 +3298,13 @@
        "team": "CIN",
        "pos": "WR",
        "out": "Tee Higgins",
-       "status": "Questionable",
+       "status": "Out",
        "backup": "Dohnte Meyers",
        "def": "CLE",
        "rank": 9,
        "n": 32,
        "v": 29.3,
        "yds": 138.0,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "CIN",
-       "pos": "QB",
-       "out": "Joe Burrow",
-       "status": "Questionable",
-       "backup": "Joe Flacco",
-       "def": "CLE",
-       "rank": 9,
-       "n": 32,
-       "v": 14.6,
-       "yds": 229.8,
        "unit": "pts",
        "sleeper": false
       }
@@ -3668,6 +3623,18 @@
       },
       {
        "team": "TEN",
+       "pos": "DT",
+       "name": "John Franklin-Myers",
+       "status": "Out"
+      },
+      {
+       "team": "TEN",
+       "pos": "CB",
+       "name": "Alontae Taylor",
+       "status": "Out"
+      },
+      {
+       "team": "TEN",
        "pos": "CB",
        "name": "Jaylon Jones",
        "status": "Out"
@@ -3680,32 +3647,38 @@
       },
       {
        "team": "WSH",
+       "pos": "G",
+       "name": "Tanoa Togiai",
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
+       "pos": "QB",
+       "name": "Athan Kaliakmanis",
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
        "pos": "WR",
        "name": "Luke McCaffrey",
        "status": "Out"
       },
       {
        "team": "WSH",
+       "pos": "OT",
+       "name": "Esa Pole",
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
+       "pos": "RB",
+       "name": "Robert Henry Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
        "pos": "C",
        "name": "Lucas Patrick",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "WR",
-       "name": "Carnell Tate",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "DT",
-       "name": "John Franklin-Myers",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "CB",
-       "name": "Alontae Taylor",
        "status": "Questionable"
       }
      ],
@@ -3723,20 +3696,6 @@
        "yds": 216.4,
        "unit": "pts",
        "sleeper": true
-      },
-      {
-       "team": "TEN",
-       "pos": "WR",
-       "out": "Carnell Tate",
-       "status": "Questionable",
-       "backup": "Xavier Restrepo",
-       "def": "WSH",
-       "rank": 16,
-       "n": 32,
-       "v": 31.4,
-       "yds": 138.9,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -4050,21 +4009,63 @@
      },
      "changes": [
       {
+       "team": "GB",
+       "pos": "RG",
+       "name": "Kevin Zeitler",
+       "status": "Out"
+      },
+      {
        "team": "NO",
        "pos": "QB",
        "name": "Tyler Shough",
        "status": "Out"
       },
       {
-       "team": "GB",
-       "pos": "WR",
-       "name": "Christian Watson",
-       "status": "Questionable"
+       "team": "NO",
+       "pos": "NT",
+       "name": "Nathan Shepherd",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "CB",
+       "name": "Martin Emerson Jr.",
+       "status": "Out"
       },
       {
        "team": "GB",
-       "pos": "WR",
-       "name": "Matthew Golden",
+       "pos": "DT",
+       "name": "Jordon Riley",
+       "status": "Out"
+      },
+      {
+       "team": "GB",
+       "pos": "CB",
+       "name": "Benjamin St-Juste",
+       "status": "Out"
+      },
+      {
+       "team": "GB",
+       "pos": "G",
+       "name": "Donovan Jennings",
+       "status": "Out"
+      },
+      {
+       "team": "GB",
+       "pos": "RB",
+       "name": "MarShawn Lloyd",
+       "status": "Out"
+      },
+      {
+       "team": "GB",
+       "pos": "G",
+       "name": "Mekhi Becton",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "CB",
+       "name": "Quincy Riley",
        "status": "Questionable"
       },
       {
@@ -4075,79 +4076,29 @@
       },
       {
        "team": "GB",
-       "pos": "RG",
-       "name": "Kevin Zeitler",
+       "pos": "WR",
+       "name": "Matthew Golden",
        "status": "Questionable"
       },
       {
        "team": "GB",
-       "pos": "LB",
-       "name": "Lukas Van Ness",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "LB",
-       "name": "Zaire Franklin",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "CB",
-       "name": "Keisean Nixon",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "CB",
-       "name": "Javon Bullard",
-       "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "CB",
-       "name": "Martin Emerson Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "CB",
-       "name": "Quincy Riley",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "TE",
-       "name": "Jonnu Smith",
+       "pos": "WR",
+       "name": "Christian Watson",
        "status": "Questionable"
       }
      ],
      "next": [
       {
-       "team": "GB",
-       "pos": "WR",
-       "out": "Christian Watson",
-       "status": "Questionable",
-       "backup": "Bo Melton",
-       "def": "NO",
-       "rank": 7,
+       "team": "NO",
+       "pos": "QB",
+       "out": "Tyler Shough",
+       "status": "Out",
+       "backup": "Spencer Rattler",
+       "def": "GB",
+       "rank": 4,
        "n": 32,
-       "v": 27.8,
-       "yds": 138.5,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "GB",
-       "pos": "WR",
-       "out": "Matthew Golden",
-       "status": "Questionable",
-       "backup": "J. Michael Sturdivant",
-       "def": "NO",
-       "rank": 7,
-       "n": 32,
-       "v": 27.8,
-       "yds": 138.5,
+       "v": 12.7,
+       "yds": 232.7,
        "unit": "pts",
        "sleeper": false
       }
@@ -4300,13 +4251,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "SF",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SF QB Mac Jones listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "SF",
        "tone": "up",
@@ -4319,15 +4263,7 @@
        "text": "Darnell Mooney (NYG) draws Deommodore Lenoir on 51% of routes. ACE 29 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "SF",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SF QB Mac Jones listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "SF": {
        "n": 32,
@@ -4462,9 +4398,27 @@
        "status": "Out"
       },
       {
+       "team": "SF",
+       "pos": "RG",
+       "name": "Dominick Puni",
+       "status": "Out"
+      },
+      {
        "team": "NYG",
        "pos": "RB",
        "name": "Cam Skattebo",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "RG",
+       "name": "Francis Mauigoa",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "LB",
+       "name": "Abdul Carter",
        "status": "Out"
       },
       {
@@ -4476,26 +4430,32 @@
       {
        "team": "SF",
        "pos": "QB",
+       "name": "Kurtis Rourke",
+       "status": "Out"
+      },
+      {
+       "team": "SF",
+       "pos": "DE",
+       "name": "Khalid Kareem",
+       "status": "Out"
+      },
+      {
+       "team": "SF",
+       "pos": "CB",
+       "name": "Ephesians Prysock",
+       "status": "Out"
+      },
+      {
+       "team": "SF",
+       "pos": "QB",
        "name": "Brock Purdy",
        "status": "New starter",
        "prev": "Mac Jones"
       },
       {
-       "team": "SF",
-       "pos": "WR",
-       "name": "Mike Evans",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "QB",
-       "name": "Mac Jones",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "RG",
-       "name": "Dominick Puni",
+       "team": "NYG",
+       "pos": "CB",
+       "name": "Deonte Banks",
        "status": "Questionable"
       },
       {
@@ -4503,47 +4463,9 @@
        "pos": "DT",
        "name": "DeForest Buckner",
        "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "WR",
-       "name": "Malik Nabers",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "RG",
-       "name": "Francis Mauigoa",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "LB",
-       "name": "Abdul Carter",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "CB",
-       "name": "Deonte Banks",
-       "status": "Questionable"
       }
      ],
      "next": [
-      {
-       "team": "SF",
-       "pos": "WR",
-       "out": "Mike Evans",
-       "status": "Questionable",
-       "backup": "Jordan Watkins",
-       "def": "NYG",
-       "rank": 13,
-       "n": 32,
-       "v": 30.7,
-       "yds": 136.8,
-       "unit": "pts",
-       "sleeper": false
-      },
       {
        "team": "SF",
        "pos": "WR",
@@ -4555,6 +4477,20 @@
        "n": 32,
        "v": 30.7,
        "yds": 136.8,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "NYG",
+       "pos": "RB",
+       "out": "Cam Skattebo",
+       "status": "Out",
+       "backup": "Devin Singletary",
+       "def": "SF",
+       "rank": 4,
+       "n": 32,
+       "v": 19.4,
+       "yds": 108.5,
        "unit": "pts",
        "sleeper": false
       }
@@ -4843,6 +4779,12 @@
      "changes": [
       {
        "team": "LAC",
+       "pos": "LG",
+       "name": "Logan Taylor",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
        "pos": "LB",
        "name": "Daiyan Henley",
        "status": "Out"
@@ -4885,12 +4827,6 @@
       },
       {
        "team": "LAC",
-       "pos": "G",
-       "name": "Logan Taylor",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
        "pos": "RB",
        "name": "Kimani Vidal",
        "status": "Out"
@@ -4916,45 +4852,15 @@
       {
        "team": "LAC",
        "pos": "QB",
-       "name": "Justin Herbert",
-       "status": "New starter",
-       "prev": "DJ Uiagalelei"
-      },
-      {
-       "team": "LAC",
-       "pos": "WR",
-       "name": "Tre' Harris",
-       "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "LAC",
-       "pos": "WR",
-       "out": "Tre' Harris",
-       "status": "Questionable",
-       "backup": "KeAndre Lambert-Smith",
-       "def": "TB",
-       "rank": 17,
-       "n": 32,
-       "v": 31.6,
-       "yds": 148.7,
-       "unit": "pts",
-       "sleeper": false
+       "name": "Jake Browning",
+       "status": "Out"
       },
       {
        "team": "LAC",
        "pos": "QB",
-       "out": "Justin Herbert",
-       "status": "Questionable",
-       "backup": "DJ Uiagalelei",
-       "def": "TB",
-       "rank": 7,
-       "n": 32,
-       "v": 13.7,
-       "yds": 250.7,
-       "unit": "pts",
-       "sleeper": false
+       "name": "Justin Herbert",
+       "status": "New starter",
+       "prev": "DJ Uiagalelei"
       }
      ]
     },
@@ -5247,14 +5153,14 @@
      "changes": [
       {
        "team": "MIA",
-       "pos": "P",
-       "name": "Bradley Pinion",
+       "pos": "RT",
+       "name": "Austin Jackson",
        "status": "Out"
       },
       {
        "team": "MIA",
-       "pos": "OT",
-       "name": "Austin Jackson",
+       "pos": "P",
+       "name": "Bradley Pinion",
        "status": "Out"
       },
       {
