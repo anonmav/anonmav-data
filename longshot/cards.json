@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T15:50:27-07:00",
+ "updated_az": "2026-12-06T16:00:34-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -303,12 +303,6 @@
        "pos": "F",
        "name": "Paolo Banchero",
        "status": "Out"
-      },
-      {
-       "team": "CLE",
-       "pos": "C",
-       "name": "Jarrett Allen",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -581,6 +575,12 @@
      "changes": [
       {
        "team": "NY",
+       "pos": "PF",
+       "name": "OG Anunoby",
+       "status": "Out"
+      },
+      {
+       "team": "NY",
        "pos": "G",
        "name": "Jordan Clarkson",
        "status": "Out"
@@ -617,15 +617,25 @@
       },
       {
        "team": "NY",
-       "pos": "PF",
-       "name": "OG Anunoby",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "NY",
        "pos": "G",
        "name": "Jaden Akins",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "NY",
+       "pos": "PF",
+       "out": "OG Anunoby",
+       "status": "Out",
+       "backup": "Landry Shamet",
+       "def": "WSH",
+       "rank": 20,
+       "n": 30,
+       "v": 23.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -910,6 +920,12 @@
       },
       {
        "team": "MIN",
+       "pos": "SF",
+       "name": "Jaden McDaniels",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
        "pos": "G",
        "name": "Jaylen Clark",
        "status": "Out"
@@ -943,12 +959,6 @@
        "pos": "G",
        "name": "Jordan Miller",
        "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "SF",
-       "name": "Jaden McDaniels",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -965,6 +975,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "MIN",
+       "pos": "SF",
+       "out": "Jaden McDaniels",
+       "status": "Out",
+       "backup": "Jonathan Kuminga",
+       "def": "LAC",
+       "rank": 9,
+       "n": 30,
+       "v": 19.8,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
