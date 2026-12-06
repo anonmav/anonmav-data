@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T12:40:40-07:00",
+ "updated_az": "2026-12-06T12:50:48-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1552,7 +1552,7 @@
       },
       {
        "team": "MIN",
-       "pos": "F",
+       "pos": "SF",
        "name": "Jaden McDaniels",
        "status": "Day-To-Day"
       }
@@ -2444,12 +2444,6 @@
       },
       {
        "team": "DEN",
-       "pos": "G",
-       "name": "Nick Gargiulo",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
        "pos": "S",
        "name": "Taylor Rapp",
        "status": "Out"
@@ -2663,13 +2657,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "PHI",
        "tone": "up",
@@ -2682,15 +2669,7 @@
        "text": "Simi Fehoko (ARI) draws Riq Woolen on 56% of routes. ACE 37 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "PHI": {
        "n": 32,
@@ -2855,6 +2834,24 @@
        "status": "Out"
       },
       {
+       "team": "ARI",
+       "pos": "LB",
+       "name": "Eku Leota",
+       "status": "Out"
+      },
+      {
+       "team": "ARI",
+       "pos": "G",
+       "name": "Jon Gaines II",
+       "status": "Out"
+      },
+      {
+       "team": "ARI",
+       "pos": "QB",
+       "name": "Joey Aguilar",
+       "status": "Out"
+      },
+      {
        "team": "PHI",
        "pos": "QB",
        "name": "Cole Payton",
@@ -2873,12 +2870,6 @@
        "status": "Out"
       },
       {
-       "team": "PHI",
-       "pos": "WR",
-       "name": "DeVonta Smith",
-       "status": "Questionable"
-      },
-      {
        "team": "ARI",
        "pos": "LB",
        "name": "Zaven Collins",
@@ -2889,35 +2880,9 @@
        "pos": "CB",
        "name": "Max Melton",
        "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "LB",
-       "name": "Eku Leota",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "G",
-       "name": "Jon Gaines II",
-       "status": "Questionable"
       }
      ],
      "next": [
-      {
-       "team": "PHI",
-       "pos": "WR",
-       "out": "DeVonta Smith",
-       "status": "Questionable",
-       "backup": "Elijah Moore",
-       "def": "ARI",
-       "rank": 15,
-       "n": 32,
-       "v": 31.3,
-       "yds": 145.2,
-       "unit": "pts",
-       "sleeper": false
-      },
       {
        "team": "PHI",
        "pos": "TE",
@@ -2929,6 +2894,20 @@
        "n": 32,
        "v": 16.7,
        "yds": 52.5,
+       "unit": "pts",
+       "sleeper": true
+      },
+      {
+       "team": "ARI",
+       "pos": "QB",
+       "out": "Carson Beck",
+       "status": "Out",
+       "backup": "Kedon Slovis",
+       "def": "PHI",
+       "rank": 26,
+       "n": 32,
+       "v": 18.8,
+       "yds": 261.0,
        "unit": "pts",
        "sleeper": true
       }
