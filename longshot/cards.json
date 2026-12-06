@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T09:30:53-07:00",
+ "updated_az": "2026-12-06T09:40:50-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -3070,10 +3070,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "CLE",
+       "team": "CIN",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+       "text": "CIN WR Tee Higgins listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -3091,6 +3091,13 @@
      "stories": [
       {
        "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN WR Tee Higgins listed Out on the injury report."
+      },
+      {
+       "kind": "story",
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
@@ -3102,13 +3109,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CIN QB Joe Burrow listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -3252,8 +3252,56 @@
       },
       {
        "team": "CLE",
+       "pos": "QB",
+       "name": "Taylen Green",
+       "status": "Out"
+      },
+      {
+       "team": "CLE",
+       "pos": "WR",
+       "name": "Jimmy Horn Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "CLE",
+       "pos": "CB",
+       "name": "Noah Igbinoghene",
+       "status": "Out"
+      },
+      {
+       "team": "CLE",
+       "pos": "LB",
+       "name": "Justin Jefferson",
+       "status": "Out"
+      },
+      {
+       "team": "CLE",
        "pos": "DE",
        "name": "Derek Barnett",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "C",
+       "name": "Connor Lew",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "OT",
+       "name": "Brian Parker II",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "DT",
+       "name": "Landon Robinson",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "CB",
+       "name": "Jalen Davis",
        "status": "Out"
       },
       {
@@ -3274,12 +3322,6 @@
        "name": "Shedeur Sanders",
        "status": "New starter",
        "prev": "Deshaun Watson"
-      },
-      {
-       "team": "CLE",
-       "pos": "WR",
-       "name": "Denzel Boston",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -3460,13 +3502,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TEN WR Carnell Tate listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "WSH",
        "tone": "up",
@@ -3479,15 +3514,7 @@
        "text": "Calvin Ridley (TEN) draws Rasul Douglas on 43% of routes. ACE 39 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TEN WR Carnell Tate listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "WSH": {
        "n": 32,
@@ -3640,6 +3667,18 @@
        "status": "Out"
       },
       {
+       "team": "TEN",
+       "pos": "CB",
+       "name": "Jaylon Jones",
+       "status": "Out"
+      },
+      {
+       "team": "TEN",
+       "pos": "S",
+       "name": "Terrell Burgess",
+       "status": "Out"
+      },
+      {
        "team": "WSH",
        "pos": "WR",
        "name": "Luke McCaffrey",
@@ -3667,12 +3706,6 @@
        "team": "TEN",
        "pos": "CB",
        "name": "Alontae Taylor",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "S",
-       "name": "Terrell Burgess",
        "status": "Questionable"
       }
      ],
@@ -4268,10 +4301,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "NYG",
+       "team": "SF",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+       "text": "SF QB Mac Jones listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -4287,20 +4320,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "NYG",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "SF",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SF WR Mike Evans listed Questionable on the injury report."
-      },
       {
        "kind": "story",
        "team": "SF",
@@ -4835,9 +4854,51 @@
        "status": "Out"
       },
       {
+       "team": "TB",
+       "pos": "QB",
+       "name": "Easton Stick",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "DE",
+       "name": "Elijah Roberts",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "S",
+       "name": "JJ Roberts",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "G",
+       "name": "Billy Schrauth",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "DT",
+       "name": "DeMonte Capehart",
+       "status": "Out"
+      },
+      {
        "team": "LAC",
        "pos": "G",
        "name": "Logan Taylor",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
+       "pos": "RB",
+       "name": "Kimani Vidal",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
+       "pos": "RB",
+       "name": "Jaleel McLaughlin",
        "status": "Out"
       },
       {
@@ -4848,8 +4909,8 @@
       },
       {
        "team": "LAC",
-       "pos": "RB",
-       "name": "Kimani Vidal",
+       "pos": "LB",
+       "name": "Bud Dupree",
        "status": "Out"
       },
       {
@@ -4863,36 +4924,6 @@
        "team": "LAC",
        "pos": "WR",
        "name": "Tre' Harris",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
-       "pos": "RT",
-       "name": "Travis Burke",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
-       "pos": "CB",
-       "name": "Tarheeb Still",
-       "status": "Questionable"
-      },
-      {
-       "team": "TB",
-       "pos": "WR",
-       "name": "Jalen McMillan",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
-       "pos": "TE",
-       "name": "David Njoku",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
-       "pos": "LB",
-       "name": "Bud Dupree",
        "status": "Questionable"
       }
      ],
