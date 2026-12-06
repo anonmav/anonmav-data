@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-06T07:02:23-07:00",
+ "pulled_az": "2026-12-06T09:32:13-07:00",
  "slate": "2026-12-06",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
@@ -985,20 +985,20 @@
    "site_reshuffle_summary": {
     "wins": 86,
     "losses": 36,
-    "pending": 0,
+    "pending": 6,
     "void": 4,
     "n_graded": 122,
     "hit_rate": 70.5,
-    "record": "86-36"
+    "record": "86-36 (6 pending)"
    },
    "site_reshuffle_parlay": {
     "label": "model site ticket, later reshuffles, not official",
     "wins": 8,
     "losses": 20,
-    "pending": 0,
+    "pending": 1,
     "n_decided": 28,
     "hit_rate": 28.6,
-    "record": "8-20",
+    "record": "8-20 (1 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1494,6 +1494,15 @@
       "n_graded": 0,
       "n_pending": 0,
       "killers": []
+     },
+     {
+      "slate": "2026-12-06",
+      "status": "pending",
+      "wins": 0,
+      "losses": 0,
+      "n_graded": 0,
+      "n_pending": 6,
+      "killers": []
      }
     ]
    },
@@ -1501,11 +1510,11 @@
     {
      "wins": 36,
      "losses": 17,
-     "pending": 0,
+     "pending": 3,
      "void": 2,
      "n_graded": 53,
      "hit_rate": 67.9,
-     "record": "36-17",
+     "record": "36-17 (3 pending)",
      "key": "nhl:1+ points"
     },
     {
@@ -1531,11 +1540,11 @@
     {
      "wins": 6,
      "losses": 1,
-     "pending": 0,
+     "pending": 3,
      "void": 0,
      "n_graded": 7,
      "hit_rate": 85.7,
-     "record": "6-1",
+     "record": "6-1 (3 pending)",
      "key": "nfl:anytimetd"
     },
     {
@@ -6751,23 +6760,23 @@
    "summary": {
     "wins": 59,
     "losses": 35,
-    "pending": 168,
+    "pending": 170,
     "void": 0,
     "n_graded": 94,
     "hit_rate": 62.8,
-    "record": "59-35 (168 pending)"
+    "record": "59-35 (170 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 8,
+     "pending": 10,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (8 pending)",
+     "record": "0-0 (10 pending)",
      "slate": "2026-12-06",
-     "n": 8
+     "n": 10
     },
     {
      "wins": 0,
@@ -6993,11 +7002,11 @@
     {
      "wins": 10,
      "losses": 11,
-     "pending": 43,
+     "pending": 45,
      "void": 0,
      "n_graded": 21,
      "hit_rate": 47.6,
-     "record": "10-11 (43 pending)",
+     "record": "10-11 (45 pending)",
      "key": "nhl:other"
     },
     {
@@ -10176,6 +10185,28 @@
      "busy_team": "ANA",
      "action_share_gap": 46,
      "text": "Revenge spot: WPG lost 5-1 to ANA on October 9."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nhl",
+     "game": "NSH @ STL",
+     "team": "NSH",
+     "effect": "hurts",
+     "busy_team": "NSH",
+     "action_share_gap": 48,
+     "text": "NSH on the second night of a back-to-back, STL rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-06",
+     "sport": "nhl",
+     "game": "NSH @ STL",
+     "team": "STL",
+     "effect": "helps",
+     "busy_team": "NSH",
+     "action_share_gap": 48,
+     "text": "Revenge spot: STL lost 3-1 to NSH on November 7."
     }
    ]
   }
@@ -11628,10 +11659,10 @@
    "label": "model site ticket, later reshuffles, not official",
    "wins": 8,
    "losses": 20,
-   "pending": 0,
+   "pending": 1,
    "n_decided": 28,
    "hit_rate": 28.6,
-   "record": "8-20",
+   "record": "8-20 (1 pending)",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -12127,6 +12158,15 @@
      "n_graded": 0,
      "n_pending": 0,
      "killers": []
+    },
+    {
+     "slate": "2026-12-06",
+     "status": "pending",
+     "wins": 0,
+     "losses": 0,
+     "n_graded": 0,
+     "n_pending": 6,
+     "killers": []
     }
    ]
   }
@@ -12320,11 +12360,11 @@
    {
     "wins": 36,
     "losses": 17,
-    "pending": 0,
+    "pending": 3,
     "void": 2,
     "n_graded": 53,
     "hit_rate": 67.9,
-    "record": "36-17",
+    "record": "36-17 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -12350,11 +12390,11 @@
    {
     "wins": 6,
     "losses": 1,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 7,
     "hit_rate": 85.7,
-    "record": "6-1",
+    "record": "6-1 (3 pending)",
     "key": "nfl:anytimetd"
    },
    {
