@@ -1,0 +1,33 @@
+{
+ "pulled_az": "2026-12-05T16:17:05-07:00",
+ "slate": "2026-12-05",
+ "tz": "Arizona (MST)",
+ "card": "Deep Floor",
+ "note": "Conservative listed thresholds. A pick needs a Floor Score of 90 or better. Floor Scores are estimates.",
+ "methodology": "Legs are never swapped after posting.",
+ "sources": [
+  {
+   "name": "ESPN",
+   "use": "schedules, game odds, injuries, team leaders, player game logs, box scores",
+   "url": "https://www.espn.com"
+  },
+  {
+   "name": "Prediction market",
+   "use": "listed N+ player prop thresholds and implied chance, shown as a whole percent only"
+  }
+ ],
+ "thresholds": {
+  "green": 90,
+  "yellow": 75
+ },
+ "top": {
+  "nba": [],
+  "nhl": [],
+  "nfl": []
+ },
+ "top_note": {
+  "nba": "No legs reached a Floor Score of 90 on this slate.",
+  "nhl": "No legs reached a Floor Score of 90 on this slate.",
+  "nfl": "No listed Deep Floor thresholds for this sport on today's slate yet, so there are no legs to show."
+ }
+}
