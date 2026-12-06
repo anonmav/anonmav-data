@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T10:30:50-07:00",
+ "updated_az": "2026-12-06T10:40:53-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -3052,17 +3052,10 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "CIN",
        "tone": "up",
-       "text": "Tee Higgins (CIN) draws Tyson Campbell on 47% of routes. ACE 69 est., edge."
+       "text": "Ja'Marr Chase (CIN) draws Denzel Ward on 53% of routes. ACE 65 est., edge."
       },
       {
        "kind": "history",
@@ -3071,15 +3064,7 @@
        "text": "Ja'Marr Chase (CIN) vs this defense: 2 games, 122 yds, 1 TD (61 yds per game)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "CIN": {
        "n": 32,
@@ -4805,6 +4790,12 @@
       },
       {
        "team": "LAC",
+       "pos": "LB",
+       "name": "Bud Dupree",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
        "pos": "QB",
        "name": "Jake Browning",
        "status": "Out"
@@ -4825,12 +4816,6 @@
        "team": "LAC",
        "pos": "WR",
        "name": "Derius Davis",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "LB",
-       "name": "Bud Dupree",
        "status": "Out"
       },
       {
@@ -8012,42 +7997,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "CHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CHI C Ryan Greene listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "EDM",
        "tone": "up",
        "text": "Alex Formenton (EDM, 5 pts in 31 gp): likely goalie Spencer Knight 0.891 sv% (23 starts, lg 0.892), CHI allows 30.4 shots/gm (lg 27.3)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CHI C Ryan Greene listed Out on the injury report."
-      }
-     ],
-     "changes": [
-      {
-       "team": "CHI",
-       "pos": "C",
-       "name": "Ryan Greene",
-       "status": "Out"
-      },
-      {
-       "team": "CHI",
-       "pos": "D",
-       "name": "Kevin Korchinski",
-       "status": "Out"
-      }
-     ],
+     "stories": [],
      "grid": {
       "EDM": {
        "n": 32,
@@ -8113,7 +8069,21 @@
         }
        ]
       }
-     }
+     },
+     "changes": [
+      {
+       "team": "CHI",
+       "pos": "C",
+       "name": "Ryan Greene",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
+       "pos": "D",
+       "name": "Kevin Korchinski",
+       "status": "Out"
+      }
+     ]
     },
     "WPG @ ANA": {
      "trend": {
