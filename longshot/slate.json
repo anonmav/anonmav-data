@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-06T09:45:53+00:00",
+ "pulled_utc": "2026-12-06T09:50:17+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -13,7 +13,11 @@
      "teams": [
       "PHX",
       "HOU"
-     ]
+     ],
+     "line_open": "HOU -8.5",
+     "total_open": 220.5,
+     "indoor": true,
+     "city": "Houston, TX"
     },
     {
      "event_id": "401937097",
@@ -24,7 +28,11 @@
      "teams": [
       "MIL",
       "UTAH"
-     ]
+     ],
+     "line_open": "UTAH -2.5",
+     "total_open": 232.5,
+     "indoor": true,
+     "city": "Salt Lake City, UT"
     },
     {
      "event_id": "401937098",
@@ -35,7 +43,11 @@
      "teams": [
       "ORL",
       "CLE"
-     ]
+     ],
+     "line_open": "CLE -3.5",
+     "total_open": 221.5,
+     "indoor": true,
+     "city": "Cleveland, OH"
     },
     {
      "event_id": "401937099",
@@ -46,7 +58,11 @@
      "teams": [
       "WSH",
       "NY"
-     ]
+     ],
+     "line_open": "NY -12.5",
+     "total_open": 215.5,
+     "indoor": true,
+     "city": "New York, NY"
     },
     {
      "event_id": "401937100",
@@ -57,7 +73,11 @@
      "teams": [
       "LAC",
       "MIN"
-     ]
+     ],
+     "line_open": "MIN -7.5",
+     "total_open": 221.5,
+     "indoor": true,
+     "city": "Minneapolis, MN"
     },
     {
      "event_id": "401937101",
@@ -68,7 +88,11 @@
      "teams": [
       "LAL",
       "OKC"
-     ]
+     ],
+     "line_open": "LAL -2.5",
+     "total_open": 223.5,
+     "indoor": true,
+     "city": "Oklahoma City, OK"
     },
     {
      "event_id": "401937102",
@@ -79,7 +103,11 @@
      "teams": [
       "SAC",
       "DEN"
-     ]
+     ],
+     "line_open": "DEN -14.5",
+     "total_open": 228.5,
+     "indoor": true,
+     "city": "Denver, CO"
     }
    ],
    "players": [
@@ -1584,7 +1612,7 @@
      "fg3": 0.4
     }
    ],
-   "roster_utc": "2026-12-06T09:45:55+00:00",
+   "roster_utc": "2026-12-06T09:50:22+00:00",
    "rosters_checked": 14,
    "teams": 14
   },
@@ -1600,7 +1628,11 @@
      "teams": [
       "SJ",
       "PIT"
-     ]
+     ],
+     "line_open": "PIT -1.5",
+     "total_open": 6.5,
+     "indoor": true,
+     "city": "Pittsburgh, PA"
     },
     {
      "event_id": "401892872",
@@ -1611,7 +1643,11 @@
      "teams": [
       "NSH",
       "STL"
-     ]
+     ],
+     "line_open": "STL -1.5",
+     "total_open": 6.5,
+     "indoor": true,
+     "city": "St. Louis, MO"
     },
     {
      "event_id": "401892873",
@@ -1622,7 +1658,11 @@
      "teams": [
       "OTT",
       "MTL"
-     ]
+     ],
+     "line_open": "MTL -1.5",
+     "total_open": 5.5,
+     "indoor": true,
+     "city": "Montreal, QC"
     },
     {
      "event_id": "401892874",
@@ -1633,7 +1673,11 @@
      "teams": [
       "EDM",
       "CHI"
-     ]
+     ],
+     "line_open": "EDM -1.5",
+     "total_open": 6.5,
+     "indoor": true,
+     "city": "Chicago, IL"
     },
     {
      "event_id": "401892875",
@@ -1644,7 +1688,11 @@
      "teams": [
       "WPG",
       "ANA"
-     ]
+     ],
+     "line_open": "ANA -1.5",
+     "total_open": 6.5,
+     "indoor": true,
+     "city": "Anaheim, CA"
     },
     {
      "event_id": "401892876",
@@ -1655,7 +1703,11 @@
      "teams": [
       "BUF",
       "SEA"
-     ]
+     ],
+     "line_open": "BUF -1.5",
+     "total_open": 6.5,
+     "indoor": true,
+     "city": "Seattle, WA"
     }
    ],
    "players": [
@@ -3160,7 +3212,7 @@
      "sog": 1.93
     }
    ],
-   "roster_utc": "2026-12-06T09:45:59+00:00",
+   "roster_utc": "2026-12-06T09:50:25+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
@@ -3176,7 +3228,11 @@
      "teams": [
       "DET",
       "ATL"
-     ]
+     ],
+     "line_open": "DET -3.5",
+     "total_open": 47.5,
+     "indoor": true,
+     "city": "Atlanta, GA"
     },
     {
      "event_id": "401873100",
@@ -3187,7 +3243,18 @@
      "teams": [
       "JAX",
       "CHI"
-     ]
+     ],
+     "line_open": "CHI -2.5",
+     "total_open": 47.5,
+     "indoor": false,
+     "city": "Chicago, IL",
+     "wx": {
+      "cond": "Rain",
+      "temp_f": 51,
+      "wind_mph": 10,
+      "gust_mph": 20,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873097",
@@ -3198,7 +3265,18 @@
      "teams": [
       "CIN",
       "CLE"
-     ]
+     ],
+     "line_open": "CIN -4.5",
+     "total_open": 45.5,
+     "indoor": false,
+     "city": "Cleveland, OH",
+     "wx": {
+      "cond": "Cloudy",
+      "temp_f": 59,
+      "wind_mph": 9,
+      "gust_mph": 20,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873102",
@@ -3209,7 +3287,18 @@
      "teams": [
       "WSH",
       "TEN"
-     ]
+     ],
+     "line_open": "WSH -1.5",
+     "total_open": 46.5,
+     "indoor": false,
+     "city": "Nashville, TN",
+     "wx": {
+      "cond": "Thunderstorms",
+      "temp_f": 71,
+      "wind_mph": 12,
+      "gust_mph": 28,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873099",
@@ -3220,7 +3309,11 @@
      "teams": [
       "GB",
       "NO"
-     ]
+     ],
+     "line_open": "GB -4.5",
+     "total_open": 45.5,
+     "indoor": true,
+     "city": "New Orleans, LA"
     },
     {
      "event_id": "401873095",
@@ -3231,7 +3324,18 @@
      "teams": [
       "SF",
       "NYG"
-     ]
+     ],
+     "line_open": "SF -3",
+     "total_open": 47.5,
+     "indoor": false,
+     "city": "East Rutherford, NJ",
+     "wx": {
+      "cond": "Intermittent clouds",
+      "temp_f": 48,
+      "wind_mph": 7,
+      "gust_mph": 14,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873101",
@@ -3242,7 +3346,18 @@
      "teams": [
       "LAC",
       "TB"
-     ]
+     ],
+     "line_open": "TB +1.5",
+     "total_open": 46.5,
+     "indoor": false,
+     "city": "Tampa, FL",
+     "wx": {
+      "cond": "Mostly sunny",
+      "temp_f": 83,
+      "wind_mph": 9,
+      "gust_mph": 14,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873103",
@@ -3253,7 +3368,18 @@
      "teams": [
       "MIA",
       "DEN"
-     ]
+     ],
+     "line_open": "DEN -9.5",
+     "total_open": 42.5,
+     "indoor": false,
+     "city": "Denver, CO",
+     "wx": {
+      "cond": "Snow",
+      "temp_f": 35,
+      "wind_mph": 3,
+      "gust_mph": 9,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873104",
@@ -3264,7 +3390,11 @@
      "teams": [
       "PHI",
       "ARI"
-     ]
+     ],
+     "line_open": "PHI -8.5",
+     "total_open": 43.5,
+     "indoor": true,
+     "city": "Glendale, AZ"
     },
     {
      "event_id": "401873106",
@@ -3275,7 +3405,11 @@
      "teams": [
       "CAR",
       "MIN"
-     ]
+     ],
+     "line_open": "MIN -3.5",
+     "total_open": 42.5,
+     "indoor": true,
+     "city": "Minneapolis, MN"
     },
     {
      "event_id": "401873105",
@@ -3286,7 +3420,18 @@
      "teams": [
       "BUF",
       "NE"
-     ]
+     ],
+     "line_open": "BUF +1.5",
+     "total_open": 48.5,
+     "indoor": false,
+     "city": "Foxborough, MA",
+     "wx": {
+      "cond": "Intermittent clouds",
+      "temp_f": 42,
+      "wind_mph": 5,
+      "gust_mph": 12,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873107",
@@ -3297,7 +3442,18 @@
      "teams": [
       "HOU",
       "PIT"
-     ]
+     ],
+     "line_open": "HOU -1.5",
+     "total_open": 41.5,
+     "indoor": false,
+     "city": "Pittsburgh, PA",
+     "wx": {
+      "cond": "Rain",
+      "temp_f": 58,
+      "wind_mph": 12,
+      "gust_mph": 29,
+      "src": "Open-Meteo"
+     }
     },
     {
      "event_id": "401873108",
@@ -3308,7 +3464,18 @@
      "teams": [
       "DAL",
       "SEA"
-     ]
+     ],
+     "line_open": "SEA -4.5",
+     "total_open": 48.5,
+     "indoor": false,
+     "city": "Seattle, WA",
+     "wx": {
+      "cond": "Intermittent clouds",
+      "temp_f": 50,
+      "wind_mph": 9,
+      "gust_mph": 20,
+      "src": "Open-Meteo"
+     }
     }
    ],
    "players": [
@@ -6463,7 +6630,7 @@
     }
    ],
    "week": 13,
-   "roster_utc": "2026-12-06T09:46:10+00:00",
+   "roster_utc": "2026-12-06T09:50:44+00:00",
    "rosters_checked": 26,
    "teams": 26
   }
