@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T17:00:36-07:00",
+ "updated_az": "2026-12-06T17:10:27-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1073,13 +1073,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "PIT",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PIT TE Pat Freiermuth listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "HOU",
        "tone": "up",
@@ -1092,15 +1085,7 @@
        "text": "Xavier Hutchinson (HOU) draws Jalen Ramsey on 45% of routes. ACE 38 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "PIT",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PIT TE Pat Freiermuth listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "HOU": {
        "n": 32,
@@ -1248,6 +1233,30 @@
       },
       {
        "team": "PIT",
+       "pos": "WR",
+       "name": "Kaden Wetjen",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
+       "pos": "DT",
+       "name": "Esezi Otomewo",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
+       "pos": "RB",
+       "name": "Eli Heidenreich",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
+       "pos": "QB",
+       "name": "Drew Allar",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
        "pos": "CB",
        "name": "Brandin Echols",
        "status": "Out"
@@ -1286,24 +1295,6 @@
        "team": "HOU",
        "pos": "WR",
        "name": "Tank Dell",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "WR",
-       "name": "Marvin Harrison Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "PIT",
-       "pos": "WR",
-       "name": "Michael Pittman Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "PIT",
-       "pos": "TE",
-       "name": "Pat Freiermuth",
        "status": "Questionable"
       }
      ],
@@ -1951,241 +1942,6 @@
        "team": "OTT",
        "pos": "LW",
        "name": "Warren Foegele",
-       "status": "Out"
-      }
-     ]
-    },
-    "EDM @ CHI": {
-     "trend": {
-      "EDM": {
-       "games": [
-        {
-         "d": "2026-11-25",
-         "opp": "VGK",
-         "home": true,
-         "w": false,
-         "s": "3-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-28",
-         "opp": "SEA",
-         "home": true,
-         "w": false,
-         "s": "2-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "SEA",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-02",
-         "opp": "BUF",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-04",
-         "opp": "WSH",
-         "home": true,
-         "w": true,
-         "s": "4-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        3,
-        1
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      },
-      "CHI": {
-       "games": [
-        {
-         "d": "2026-11-27",
-         "opp": "NYR",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "MIN",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-01",
-         "opp": "WPG",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-04",
-         "opp": "NSH",
-         "home": false,
-         "w": false,
-         "s": "0-6",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-05",
-         "opp": "STL",
-         "home": false,
-         "w": false,
-         "s": "0-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        3,
-        2
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "EDM",
-       "tone": "up",
-       "text": "Alex Formenton (EDM, 5 pts in 31 gp): likely goalie Spencer Knight 0.891 sv% (23 starts, lg 0.891), CHI allows 30.4 shots/gm (lg 27.3)."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "EDM": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.87,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.2,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 15,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Devon Levi 0.899 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "CHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.67,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 30.4,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 80.0,
-         "rank": 12,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Spencer Knight 0.891 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "CHI",
-       "pos": "C",
-       "name": "Ryan Greene",
-       "status": "Out"
-      },
-      {
-       "team": "CHI",
-       "pos": "D",
-       "name": "Kevin Korchinski",
        "status": "Out"
       }
      ]
