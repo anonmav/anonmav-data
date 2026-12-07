@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T19:30:24-07:00",
+ "updated_az": "2026-12-06T20:00:26-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1697,7 +1697,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NYI",
+       "tone": "down",
+       "text": "Bo Horvat (NYI, 24 pts in 29 gp): likely goalie Mackenzie Blackwood 0.906 sv% (19 starts, lg 0.891), COL allows 27.0 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "COL": {
@@ -1944,6 +1951,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CBJ lost 3-1 to TB on November 12."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CBJ",
+       "tone": "down",
+       "text": "Cole Sillinger (CBJ, 11 pts in 27 gp): likely goalie Andrei Vasilevskiy 0.898 sv% (21 starts, lg 0.891), TB allows 24.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -1953,6 +1966,32 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CBJ lost 3-1 to TB on November 12."
+      }
+     ],
+     "changes": [
+      {
+       "team": "TB",
+       "pos": "D",
+       "name": "Emil Lilleberg",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Nikita Kucherov",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Sam O'Reilly",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "TB",
+       "pos": "C",
+       "name": "Anthony Cirelli",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -2020,33 +2059,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "D",
-       "name": "Emil Lilleberg",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Nikita Kucherov",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "TB",
-       "pos": "C",
-       "name": "Anthony Cirelli",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Sam O'Reilly",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "NJ @ NYR": {
      "trend": {
@@ -2200,6 +2213,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NYR lost 7-1 to NJ on October 15."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NYR",
+       "tone": "down",
+       "text": "Oliver Bjorkstrand (NYR, 11 pts in 22 gp): likely goalie Connor Hellebuyck 0.911 sv% (14 starts, lg 0.891), NJ allows 26.1 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -2450,6 +2469,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: VAN lost 3-0 to WSH on December 1."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "up",
+       "text": "Ilya Protas (WSH, 14 pts in 27 gp): likely goalie Leevi Merilainen 0.880 sv% (20 starts, lg 0.891), VAN allows 30.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
