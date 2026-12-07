@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-07T10:30:31-07:00",
+ "updated_az": "2026-12-07T11:00:24-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1177,6 +1177,18 @@
        "status": "Out"
       },
       {
+       "team": "NO",
+       "pos": "F",
+       "name": "Karlo Matkovic",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
+       "pos": "G",
+       "name": "Bennedict Mathurin",
+       "status": "Out"
+      },
+      {
        "team": "GS",
        "pos": "G",
        "name": "Gary Payton II",
@@ -1199,18 +1211,6 @@
        "pos": "F",
        "name": "Jimmy Butler III",
        "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "G",
-       "name": "Bennedict Mathurin",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "NO",
-       "pos": "F",
-       "name": "Karlo Matkovic",
-       "status": "Day-To-Day"
       },
       {
        "team": "NO",
@@ -1846,15 +1846,15 @@
       },
       {
        "team": "COL",
-       "pos": "G",
-       "name": "Mackenzie Blackwood",
+       "pos": "C",
+       "name": "Fedor Svechkov",
        "status": "Out"
       },
       {
        "team": "COL",
-       "pos": "C",
-       "name": "Fedor Svechkov",
-       "status": "Day-To-Day"
+       "pos": "G",
+       "name": "Mackenzie Blackwood",
+       "status": "Out"
       }
      ]
     },
@@ -2006,66 +2006,25 @@
      "watch": [
       {
        "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB RW Sam O'Reilly listed Out on the injury report."
+       "team": "CBJ",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: CBJ lost 3-1 to TB on November 12."
       },
       {
        "kind": "mismatch",
        "team": "CBJ",
        "tone": "down",
        "text": "Cole Sillinger (CBJ, 11 pts in 27 gp): likely goalie Andrei Vasilevskiy 0.898 sv% (21 starts, lg 0.891), TB allows 24.5 shots/gm (lg 27.3)."
-      },
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB RW Nikita Kucherov listed Out on the injury report."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB RW Sam O'Reilly listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB RW Nikita Kucherov listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "CBJ",
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CBJ lost 3-1 to TB on November 12."
-      }
-     ],
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Sam O'Reilly",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Nikita Kucherov",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "C",
-       "name": "Anthony Cirelli",
-       "status": "Out"
       }
      ],
      "grid": {
@@ -2133,7 +2092,27 @@
         }
        ]
       }
-     }
+     },
+     "changes": [
+      {
+       "team": "TB",
+       "pos": "C",
+       "name": "Anthony Cirelli",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Sam O'Reilly",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Nikita Kucherov",
+       "status": "Out"
+      }
+     ]
     },
     "NJ @ NYR": {
      "trend": {
