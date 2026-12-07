@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-06T20:30:26-07:00",
+ "updated_az": "2026-12-06T21:00:28-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: IND lost 145-125 to MIA on October 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "up",
+       "text": "Aaron Nesmith (IND, 10.9 pts): MIA allows 26.3 points to PG/SG (+11% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -436,7 +442,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Jakob Poeltl (TOR, 7.3 reb): CHA allows 11.8 rebounds to C (-19% vs avg), game pace -3%."
+      }
+     ],
      "stories": [],
      "grid": {
       "CHA": {
@@ -713,6 +726,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BKN lost 137-107 to CHI on November 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "up",
+       "text": "Josh Giddey (CHI, 9.2 ast): BKN allows 7.2 assists to PG/SG (+8% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "down",
+       "text": "Nic Claxton (CHI, 4.2 reb): BKN allows 12.7 rebounds to C (-13% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -1015,6 +1040,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: GS lost 115-94 to NO on November 16."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "up",
+       "text": "Brandin Podziemski (GS, 16.5 pts): NO allows 27.0 points to PG/SG (+13% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Draymond Green (GS, 5.8 ast): NO allows 3.9 assists to SF/PF (-8% vs avg), game pace +1%."
       }
      ],
      "stories": [
