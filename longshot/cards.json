@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-08T11:30:49-07:00",
+ "updated_az": "2026-12-08T12:00:47-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -450,28 +450,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "MEM",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MEM G Ty Jerome listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "SA",
        "tone": "down",
        "text": "Stephon Castle (SA, 6.5 ast): MEM allows 5.8 assists to PG/SG (-14% vs avg)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "MEM",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MEM G Ty Jerome listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "SA": {
        "n": 30,
@@ -935,6 +920,12 @@
      },
      "changes": [
       {
+       "team": "MIN",
+       "pos": "LB",
+       "name": "Andrew Van Ginkel",
+       "status": "Out"
+      },
+      {
        "team": "NE",
        "pos": "QB",
        "name": "Drake Maye",
@@ -957,12 +948,6 @@
        "pos": "LG",
        "name": "Joe Huber",
        "status": "Questionable"
-      },
-      {
-       "team": "MIN",
-       "pos": "LB",
-       "name": "Andrew Van Ginkel",
-       "status": "Doubtful"
       },
       {
        "team": "MIN",
@@ -5867,12 +5852,6 @@
        "pos": "RW",
        "name": "Mark Stone",
        "status": "Day-To-Day"
-      },
-      {
-       "team": "VGK",
-       "pos": "C",
-       "name": "Nic Dowd",
-       "status": "Day-To-Day"
       }
      ]
     },
@@ -6570,12 +6549,6 @@
        "team": "CAR",
        "pos": "LW",
        "name": "Andrei Svechnikov",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "NYR",
-       "pos": "RW",
-       "name": "Eeli Tolvanen",
        "status": "Day-To-Day"
       }
      ],
@@ -7759,46 +7732,24 @@
       {
        "kind": "story",
        "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN C Yakov Trenin listed Out on the injury report."
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: MIN lost 4-3 to EDM on October 20."
       },
       {
        "kind": "mismatch",
        "team": "EDM",
        "tone": "down",
        "text": "Alex Formenton (EDM, 6 pts in 32 gp): likely goalie Jesper Wallstedt 0.915 sv% (26 starts, lg 0.891), MIN allows 25.6 shots/gm (lg 27.3)."
-      },
-      {
-       "kind": "story",
-       "team": "MIN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIN lost 4-3 to EDM on October 20."
       }
      ],
      "stories": [
       {
        "kind": "story",
        "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN C Yakov Trenin listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "MIN",
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 4-3 to EDM on October 20."
-      }
-     ],
-     "changes": [
-      {
-       "team": "MIN",
-       "pos": "C",
-       "name": "Yakov Trenin",
-       "status": "Out"
       }
      ],
      "grid": {
