@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-08T15:30:02+00:00",
+ "pulled_utc": "2026-12-08T16:00:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -983,7 +983,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-08T15:30:05+00:00",
+   "roster_utc": "2026-12-08T16:00:05+00:00",
    "rosters_checked": 4,
    "teams": 4
   },
@@ -2854,7 +2854,7 @@
      "sog": 1.8
     }
    ],
-   "roster_utc": "2026-12-08T15:30:10+00:00",
+   "roster_utc": "2026-12-08T16:00:11+00:00",
    "rosters_checked": 20,
    "teams": 20
   },
@@ -2929,7 +2929,7 @@
      "indoor": false,
      "city": "Cleveland, OH",
      "wx": {
-      "cond": "Rain",
+      "cond": "Cloudy",
       "temp_f": 50,
       "wind_mph": 14,
       "gust_mph": 30,
@@ -3041,7 +3041,7 @@
      "event_id": "401873113",
      "game": "HOU @ WSH",
      "start_utc": "2026-12-13T18:00Z",
-     "line": "HOU -2.5",
+     "line": "HOU -3",
      "total": 44.5,
      "teams": [
       "HOU",
@@ -3100,7 +3100,7 @@
      "city": "Baltimore, MD",
      "wx": {
       "cond": "Intermittent clouds",
-      "temp_f": 54,
+      "temp_f": 56,
       "wind_mph": 8,
       "gust_mph": 14,
       "src": "Open-Meteo"
@@ -4387,7 +4387,7 @@
      "pos": "RB",
      "game": "ATL @ CLE",
      "start_utc": "2026-12-13T18:00Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 6.0,
      "pass_ypg": null,
      "rush_ypg": 4.7,
@@ -4691,48 +4691,6 @@
      "u_ay": null
     },
     {
-     "id": "4832800",
-     "player": "Denzel Boston",
-     "team": "CLE",
-     "pos": "WR",
-     "game": "ATL @ CLE",
-     "start_utc": "2026-12-13T18:00Z",
-     "injury": "Active",
-     "gp": 11.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 3.090909090909091,
-     "rec_ypg": 49.3,
-     "td": 3.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 10,
-       "snap": 85.0,
-       "tgt": 5.0,
-       "ay": 6.6,
-       "t": 2
-      },
-      {
-       "w": 12,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": 46.0,
-       "tgt": 5.0,
-       "ay": 16.3,
-       "t": 1
-      }
-     ],
-     "u_snap": 65.5,
-     "u_tgt": 5.0,
-     "u_ay": 11.4
-    },
-    {
      "id": "4870653",
      "player": "KC Concepcion",
      "team": "CLE",
@@ -4746,7 +4704,7 @@
      "rec_pg": 4.0,
      "rec_ypg": 50.3,
      "td": 3.0,
-     "depth": "WR2",
+     "depth": "WR1",
      "l3": [
       {
        "w": 10,
@@ -4773,6 +4731,48 @@
      "u_snap": 83.7,
      "u_tgt": 18.9,
      "u_ay": 30.5
+    },
+    {
+     "id": "4832800",
+     "player": "Denzel Boston",
+     "team": "CLE",
+     "pos": "WR",
+     "game": "ATL @ CLE",
+     "start_utc": "2026-12-13T18:00Z",
+     "injury": "Active",
+     "gp": 11.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 3.090909090909091,
+     "rec_ypg": 49.3,
+     "td": 3.0,
+     "depth": "WR2",
+     "l3": [
+      {
+       "w": 10,
+       "snap": 85.0,
+       "tgt": 5.0,
+       "ay": 6.6,
+       "t": 2
+      },
+      {
+       "w": 12,
+       "snap": null,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 13,
+       "snap": 46.0,
+       "tgt": 5.0,
+       "ay": 16.3,
+       "t": 1
+      }
+     ],
+     "u_snap": 65.5,
+     "u_tgt": 5.0,
+     "u_ay": 11.4
     },
     {
      "id": "4241463",
@@ -11396,7 +11396,7 @@
     }
    ],
    "week": 14,
-   "roster_utc": "2026-12-08T15:30:45+00:00",
+   "roster_utc": "2026-12-08T16:00:44+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
