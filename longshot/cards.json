@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-07T20:30:43-07:00",
+ "updated_az": "2026-12-07T21:00:49-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -5751,6 +5751,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MTL lost 6-2 to VGK on November 28."
+      },
+      {
+       "kind": "mismatch",
+       "team": "VGK",
+       "tone": "down",
+       "text": "Victor Olofsson (VGK, 16 pts in 18 gp): likely goalie Jacob Fowler 0.913 sv% (19 starts, lg 0.891), MTL allows 26.7 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -6013,6 +6019,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: OTT lost 6-3 to ANA on November 1."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OTT",
+       "tone": "up",
+       "text": "Fabian Zetterlund (OTT, 13 pts in 32 gp): likely goalie Lukas Dostal 0.853 sv% (16 starts, lg 0.891), ANA allows 25.5 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ANA",
+       "tone": "down",
+       "text": "Frank Vatrano (ANA, 8 pts in 16 gp): likely goalie Linus Ullmark 0.931 sv% (18 starts, lg 0.891), OTT allows 26.7 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -6251,6 +6269,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: FLA lost 4-1 to BOS on November 8."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "JJ Peterka (BOS, 22 pts in 28 gp): likely goalie Jacob Markstrom 0.900 sv% (17 starts, lg 0.891), FLA allows 25.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -6491,6 +6515,12 @@
        "text": "NYR on the second night of a back-to-back, CAR rested 2 days."
       },
       {
+       "kind": "mismatch",
+       "team": "NYR",
+       "tone": "down",
+       "text": "Oliver Bjorkstrand (NYR, 11 pts in 22 gp): likely goalie Pyotr Kochetkov 0.910 sv% (17 starts, lg 0.891), CAR allows 22.7 shots/gm (lg 27.3)."
+      },
+      {
        "kind": "story",
        "team": "NYR",
        "effect": "helps",
@@ -6512,6 +6542,26 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NYR lost 5-0 to CAR on November 30."
+      }
+     ],
+     "changes": [
+      {
+       "team": "NYR",
+       "pos": "RW",
+       "name": "Eeli Tolvanen",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "Nikolaj Ehlers",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "Andrei Svechnikov",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -6579,27 +6629,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "NYR",
-       "pos": "RW",
-       "name": "Eeli Tolvanen",
-       "status": "Out"
-      },
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "Nikolaj Ehlers",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "Andrei Svechnikov",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "PHI @ WPG": {
      "trend": {
@@ -6746,7 +6776,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "Denver Barkey (PHI, 16 pts in 28 gp): likely goalie Stuart Skinner 0.886 sv% (22 starts, lg 0.891), WPG allows 28.3 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "PHI": {
@@ -6975,6 +7012,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: PIT lost 5-3 to CHI on October 13."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PIT",
+       "tone": "up",
+       "text": "Trevor van Riemsdyk (PIT, 2 pts in 15 gp): likely goalie Spencer Knight 0.892 sv% (24 starts, lg 0.891), CHI allows 30.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -6984,6 +7027,26 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: PIT lost 5-3 to CHI on October 13."
+      }
+     ],
+     "changes": [
+      {
+       "team": "CHI",
+       "pos": "D",
+       "name": "Kevin Korchinski",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
+       "pos": "C",
+       "name": "Ryan Greene",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "PIT",
+       "pos": "C",
+       "name": "Hendrix Lapierre",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -7051,27 +7114,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "CHI",
-       "pos": "D",
-       "name": "Kevin Korchinski",
-       "status": "Out"
-      },
-      {
-       "team": "PIT",
-       "pos": "C",
-       "name": "Hendrix Lapierre",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CHI",
-       "pos": "C",
-       "name": "Ryan Greene",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "COL @ STL": {
      "trend": {
@@ -7227,6 +7270,12 @@
        "text": "COL on the second night of a back-to-back, STL rested 1 day."
       },
       {
+       "kind": "mismatch",
+       "team": "STL",
+       "tone": "down",
+       "text": "Pavel Buchnevich (STL, 15 pts in 26 gp): likely goalie Mackenzie Blackwood 0.906 sv% (19 starts, lg 0.891), COL allows 27.0 shots/gm (lg 27.3)."
+      },
+      {
        "kind": "story",
        "team": "STL",
        "effect": "helps",
@@ -7248,6 +7297,26 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: STL lost 6-1 to COL on October 3."
+      }
+     ],
+     "changes": [
+      {
+       "team": "COL",
+       "pos": "C",
+       "name": "Fedor Svechkov",
+       "status": "Out"
+      },
+      {
+       "team": "COL",
+       "pos": "G",
+       "name": "Mackenzie Blackwood",
+       "status": "Out"
+      },
+      {
+       "team": "STL",
+       "pos": "LW",
+       "name": "Pavel Buchnevich",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -7315,27 +7384,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "COL",
-       "pos": "C",
-       "name": "Fedor Svechkov",
-       "status": "Out"
-      },
-      {
-       "team": "COL",
-       "pos": "G",
-       "name": "Mackenzie Blackwood",
-       "status": "Out"
-      },
-      {
-       "team": "STL",
-       "pos": "LW",
-       "name": "Pavel Buchnevich",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "NSH @ CGY": {
      "trend": {
@@ -7482,7 +7531,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NSH",
+       "tone": "up",
+       "text": "Brady Skjei (NSH, 12 pts in 30 gp): likely goalie Dustin Wolf 0.873 sv% (16 starts, lg 0.891), CGY allows 29.4 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "NSH": {
@@ -7711,6 +7767,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 4-3 to EDM on October 20."
+      },
+      {
+       "kind": "mismatch",
+       "team": "EDM",
+       "tone": "down",
+       "text": "Alex Formenton (EDM, 6 pts in 32 gp): likely goalie Jesper Wallstedt 0.915 sv% (26 starts, lg 0.891), MIN allows 25.6 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -7720,6 +7782,14 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 4-3 to EDM on October 20."
+      }
+     ],
+     "changes": [
+      {
+       "team": "MIN",
+       "pos": "C",
+       "name": "Yakov Trenin",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -7787,15 +7857,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "MIN",
-       "pos": "C",
-       "name": "Yakov Trenin",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "SEA @ SJ": {
      "trend": {
@@ -7949,6 +8011,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SEA lost 4-3 to SJ on November 21."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SJ",
+       "tone": "up",
+       "text": "Macklin Celebrini (SJ, 41 pts in 31 gp): likely goalie Joey Daccord 0.876 sv% (14 starts, lg 0.891), SEA allows 29.6 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
