@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-07T07:01:32-07:00",
- "slate": "2026-12-07",
+ "pulled_az": "2026-12-08T07:01:48-07:00",
+ "slate": "2026-12-08",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
  "methodology": "Legs are never swapped after posting.",
@@ -18,13 +18,13 @@
   "model": {
    "card": "Model",
    "summary": {
-    "wins": 94,
-    "losses": 37,
+    "wins": 96,
+    "losses": 38,
     "pending": 4,
     "void": 0,
-    "n_graded": 131,
-    "hit_rate": 71.8,
-    "record": "94-37 (4 pending)"
+    "n_graded": 134,
+    "hit_rate": 71.6,
+    "record": "96-38 (4 pending)"
    },
    "by_slate": [
     {
@@ -35,6 +35,17 @@
      "n_graded": 0,
      "hit_rate": null,
      "record": "0-0 (3 pending)",
+     "slate": "2026-12-08",
+     "n": 3
+    },
+    {
+     "wins": 2,
+     "losses": 1,
+     "pending": 0,
+     "void": 0,
+     "n_graded": 3,
+     "hit_rate": 66.7,
+     "record": "2-1",
      "slate": "2026-12-07",
      "n": 3
     },
@@ -371,23 +382,23 @@
    ],
    "by_leg_type": [
     {
-     "wins": 38,
+     "wins": 39,
      "losses": 20,
-     "pending": 1,
+     "pending": 3,
      "void": 0,
-     "n_graded": 58,
-     "hit_rate": 65.5,
-     "record": "38-20 (1 pending)",
+     "n_graded": 59,
+     "hit_rate": 66.1,
+     "record": "39-20 (3 pending)",
      "key": "nhl:1+ points"
     },
     {
-     "wins": 17,
+     "wins": 18,
      "losses": 1,
-     "pending": 2,
+     "pending": 1,
      "void": 0,
-     "n_graded": 18,
-     "hit_rate": 94.4,
-     "record": "17-1 (2 pending)",
+     "n_graded": 19,
+     "hit_rate": 94.7,
+     "record": "18-1 (1 pending)",
      "key": "nba:assists"
     },
     {
@@ -402,12 +413,12 @@
     },
     {
      "wins": 9,
-     "losses": 1,
-     "pending": 1,
+     "losses": 2,
+     "pending": 0,
      "void": 0,
-     "n_graded": 10,
-     "hit_rate": 90.0,
-     "record": "9-1 (1 pending)",
+     "n_graded": 11,
+     "hit_rate": 81.8,
+     "record": "9-2",
      "key": "nfl:anytimetd"
     },
     {
@@ -484,11 +495,11 @@
    "parlay": {
     "label": "model ticket as posted",
     "wins": 8,
-    "losses": 21,
+    "losses": 22,
     "pending": 2,
-    "n_decided": 29,
-    "hit_rate": 27.6,
-    "record": "8-21 (2 pending)",
+    "n_decided": 30,
+    "hit_rate": 26.7,
+    "record": "8-22 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -503,6 +514,10 @@
       "slates_killed": 3
      },
      {
+      "key": "nfl:anytimetd",
+      "slates_killed": 2
+     },
+     {
       "key": "nba:rebounds",
       "slates_killed": 1
      },
@@ -512,10 +527,6 @@
      },
      {
       "key": "nfl:rushing_yards",
-      "slates_killed": 1
-     },
-     {
-      "key": "nfl:anytimetd",
       "slates_killed": 1
      },
      {
@@ -1003,6 +1014,21 @@
      },
      {
       "slate": "2026-12-07",
+      "status": "loss",
+      "wins": 2,
+      "losses": 1,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Jaxon Smith-Njigba",
+        "label": "Anytime TD",
+        "leg_type": "nfl:anytimetd"
+       }
+      ]
+     },
+     {
+      "slate": "2026-12-08",
       "status": "pending",
       "wins": 0,
       "losses": 0,
@@ -1014,22 +1040,22 @@
    },
    "note": "Official model record. The November 14 morning ticket included Jamal Murray Over 2.5 threes, a loss. A later swap to rebounds is not counted.",
    "site_reshuffle_summary": {
-    "wins": 90,
-    "losses": 38,
+    "wins": 92,
+    "losses": 39,
     "pending": 0,
     "void": 4,
-    "n_graded": 128,
-    "hit_rate": 70.3,
-    "record": "90-38"
+    "n_graded": 131,
+    "hit_rate": 70.2,
+    "record": "92-39"
    },
    "site_reshuffle_parlay": {
     "label": "model site ticket, later reshuffles, not official",
     "wins": 8,
-    "losses": 21,
+    "losses": 22,
     "pending": 0,
-    "n_decided": 29,
-    "hit_rate": 27.6,
-    "record": "8-21",
+    "n_decided": 30,
+    "hit_rate": 26.7,
+    "record": "8-22",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1048,6 +1074,10 @@
       "slates_killed": 3
      },
      {
+      "key": "nfl:anytimetd",
+      "slates_killed": 2
+     },
+     {
       "key": "nba:rebounds",
       "slates_killed": 1
      },
@@ -1057,10 +1087,6 @@
      },
      {
       "key": "nfl:rushing_yards",
-      "slates_killed": 1
-     },
-     {
-      "key": "nfl:anytimetd",
       "slates_killed": 1
      }
     ],
@@ -1545,19 +1571,44 @@
         "leg_type": "nhl:1+ points"
        }
       ]
+     },
+     {
+      "slate": "2026-12-07",
+      "status": "loss",
+      "wins": 2,
+      "losses": 1,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Jaxon Smith-Njigba",
+        "label": "Anytime TD",
+        "leg_type": "nfl:anytimetd"
+       }
+      ]
      }
     ]
    },
    "site_reshuffle_by_leg_type": [
     {
-     "wins": 37,
+     "wins": 38,
      "losses": 19,
      "pending": 0,
      "void": 2,
-     "n_graded": 56,
-     "hit_rate": 66.1,
-     "record": "37-19",
+     "n_graded": 57,
+     "hit_rate": 66.7,
+     "record": "38-19",
      "key": "nhl:1+ points"
+    },
+    {
+     "wins": 15,
+     "losses": 3,
+     "pending": 0,
+     "void": 2,
+     "n_graded": 18,
+     "hit_rate": 83.3,
+     "record": "15-3",
+     "key": "nba:assists"
     },
     {
      "wins": 9,
@@ -1570,23 +1621,13 @@
      "key": "nba:threes"
     },
     {
-     "wins": 14,
-     "losses": 3,
-     "pending": 0,
-     "void": 2,
-     "n_graded": 17,
-     "hit_rate": 82.4,
-     "record": "14-3",
-     "key": "nba:assists"
-    },
-    {
      "wins": 9,
-     "losses": 1,
+     "losses": 2,
      "pending": 0,
      "void": 0,
-     "n_graded": 10,
-     "hit_rate": 90.0,
-     "record": "9-1",
+     "n_graded": 11,
+     "hit_rate": 81.8,
+     "record": "9-2",
      "key": "nfl:anytimetd"
     },
     {
@@ -1661,22 +1702,22 @@
     }
    ],
    "model_era_summary": {
-    "wins": 63,
-    "losses": 33,
+    "wins": 65,
+    "losses": 34,
     "pending": 4,
     "void": 0,
-    "n_graded": 96,
-    "hit_rate": 65.6,
-    "record": "63-33 (4 pending)"
+    "n_graded": 99,
+    "hit_rate": 65.7,
+    "record": "65-34 (4 pending)"
    },
    "model_era_parlay": {
     "label": "model ticket as posted",
     "wins": 4,
-    "losses": 18,
+    "losses": 19,
     "pending": 2,
-    "n_decided": 22,
-    "hit_rate": 18.2,
-    "record": "4-18 (2 pending)",
+    "n_decided": 23,
+    "hit_rate": 17.4,
+    "record": "4-19 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1692,7 +1733,7 @@
      },
      {
       "key": "nfl:anytimetd",
-      "slates_killed": 1
+      "slates_killed": 2
      },
      {
       "key": "nba:assists",
@@ -2093,6 +2134,21 @@
      },
      {
       "slate": "2026-12-07",
+      "status": "loss",
+      "wins": 2,
+      "losses": 1,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Jaxon Smith-Njigba",
+        "label": "Anytime TD",
+        "leg_type": "nfl:anytimetd"
+       }
+      ]
+     },
+     {
+      "slate": "2026-12-08",
       "status": "pending",
       "wins": 0,
       "losses": 0,
@@ -3609,23 +3665,34 @@
    "summary": {
     "wins": 19,
     "losses": 31,
-    "pending": 121,
+    "pending": 128,
     "void": 23,
     "n_graded": 50,
     "hit_rate": 38.0,
-    "record": "19-31 (121 pending)"
+    "record": "19-31 (128 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 2,
+     "pending": 3,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (2 pending)",
+     "record": "0-0 (3 pending)",
+     "slate": "2026-12-08",
+     "n": 3
+    },
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 6,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (6 pending)",
      "slate": "2026-12-07",
-     "n": 2
+     "n": 6
     },
     {
      "wins": 1,
@@ -3872,21 +3939,21 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 70,
+     "pending": 71,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (70 pending)",
+     "record": "0-0 (71 pending)",
      "key": "nba:other"
     },
     {
      "wins": 0,
      "losses": 0,
-     "pending": 51,
+     "pending": 57,
      "void": 23,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (51 pending)",
+     "record": "0-0 (57 pending)",
      "key": "nfl:other"
     }
    ],
@@ -6903,6 +6970,104 @@
      "def": "NO",
      "rank": 30,
      "text": "De'Anthony Melton next up at PG if Stephen Curry sits; NO ranks 30 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-07",
+     "sport": "nba",
+     "game": "BKN @ CHI",
+     "team": "CHI",
+     "player": "Buddy Hield",
+     "pos": "SG",
+     "out": "Norman Powell",
+     "status": "Out",
+     "def": "BKN",
+     "rank": 26,
+     "text": "Buddy Hield next up at SG if Norman Powell sits; BKN ranks 26 vs SG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-07",
+     "sport": "nfl",
+     "game": "MIN @ NE",
+     "team": "MIN",
+     "player": "Cody White",
+     "pos": "WR",
+     "out": "Jordan Addison",
+     "status": "Questionable",
+     "def": "NE",
+     "rank": 29,
+     "text": "Cody White next up at WR if Jordan Addison sits; NE ranks 29 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-07",
+     "sport": "nfl",
+     "game": "CHI @ MIA",
+     "team": "CHI",
+     "player": "Sam Roush",
+     "pos": "TE",
+     "out": "Colston Loveland",
+     "status": "Out",
+     "def": "MIA",
+     "rank": 24,
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-07",
+     "sport": "nfl",
+     "game": "HOU @ WSH",
+     "team": "WSH",
+     "player": "Van Jefferson",
+     "pos": "WR",
+     "out": "Antonio Williams",
+     "status": "Out",
+     "def": "HOU",
+     "rank": 26,
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-08",
+     "sport": "nfl",
+     "game": "MIN @ NE",
+     "team": "MIN",
+     "player": "Cody White",
+     "pos": "WR",
+     "out": "Jordan Addison",
+     "status": "Questionable",
+     "def": "NE",
+     "rank": 29,
+     "text": "Cody White next up at WR if Jordan Addison sits; NE ranks 29 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-08",
+     "sport": "nfl",
+     "game": "CHI @ MIA",
+     "team": "CHI",
+     "player": "Sam Roush",
+     "pos": "TE",
+     "out": "Colston Loveland",
+     "status": "Out",
+     "def": "MIA",
+     "rank": 24,
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-08",
+     "sport": "nfl",
+     "game": "HOU @ WSH",
+     "team": "WSH",
+     "player": "Van Jefferson",
+     "pos": "WR",
+     "out": "Antonio Williams",
+     "status": "Out",
+     "def": "HOU",
+     "rank": 26,
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
     }
    ]
   },
@@ -6911,23 +7076,34 @@
    "summary": {
     "wins": 61,
     "losses": 40,
-    "pending": 171,
+    "pending": 189,
     "void": 0,
     "n_graded": 101,
     "hit_rate": 60.4,
-    "record": "61-40 (171 pending)"
+    "record": "61-40 (189 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 4,
+     "pending": 8,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (4 pending)",
+     "record": "0-0 (8 pending)",
+     "slate": "2026-12-08",
+     "n": 8
+    },
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 14,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (14 pending)",
      "slate": "2026-12-07",
-     "n": 4
+     "n": 14
     },
     {
      "wins": 2,
@@ -7154,31 +7330,31 @@
     {
      "wins": 47,
      "losses": 28,
-     "pending": 39,
+     "pending": 43,
      "void": 0,
      "n_graded": 75,
      "hit_rate": 62.7,
-     "record": "47-28 (39 pending)",
+     "record": "47-28 (43 pending)",
      "key": "nfl:other"
     },
     {
      "wins": 10,
      "losses": 11,
-     "pending": 49,
+     "pending": 62,
      "void": 0,
      "n_graded": 21,
      "hit_rate": 47.6,
-     "record": "10-11 (49 pending)",
+     "record": "10-11 (62 pending)",
      "key": "nhl:other"
     },
     {
      "wins": 4,
      "losses": 1,
-     "pending": 83,
+     "pending": 84,
      "void": 0,
      "n_graded": 5,
      "hit_rate": 80.0,
-     "record": "4-1 (83 pending)",
+     "record": "4-1 (84 pending)",
      "key": "nba:other"
     }
    ],
@@ -10478,6 +10654,204 @@
      "busy_team": "NJ",
      "action_share_gap": 64,
      "text": "Revenge spot: NYR lost 7-1 to NJ on October 15."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nba",
+     "game": "GS @ NO",
+     "team": "GS",
+     "effect": "helps",
+     "busy_team": "NO",
+     "action_share_gap": 26,
+     "text": "Revenge spot: GS lost 115-94 to NO on November 16."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "WSH @ VAN",
+     "team": "VAN",
+     "effect": "helps",
+     "busy_team": "WSH",
+     "action_share_gap": 10,
+     "text": "Revenge spot: VAN lost 3-0 to WSH on December 1."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "effect": "helps",
+     "busy_team": "LV",
+     "action_share_gap": 52,
+     "text": "Revenge spot: LAC lost 26-14 to LV on September 20."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nfl",
+     "game": "LAR @ SF",
+     "team": "LAR",
+     "effect": "helps",
+     "busy_team": "SF",
+     "action_share_gap": 50,
+     "text": "Revenge spot: LAR lost 27-7 to SF on September 10."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "VGK @ MTL",
+     "team": "MTL",
+     "effect": "helps",
+     "busy_team": "VGK",
+     "action_share_gap": 44,
+     "text": "Revenge spot: MTL lost 6-2 to VGK on November 28."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "BOS @ FLA",
+     "team": "FLA",
+     "effect": "helps",
+     "busy_team": "BOS",
+     "action_share_gap": 38,
+     "text": "Revenge spot: FLA lost 4-1 to BOS on November 8."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "NYR @ CAR",
+     "team": "NYR",
+     "effect": "helps",
+     "busy_team": "CAR",
+     "action_share_gap": 80,
+     "text": "Revenge spot: NYR lost 5-0 to CAR on November 30."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "CHI @ PIT",
+     "team": "PIT",
+     "effect": "helps",
+     "busy_team": "CHI",
+     "action_share_gap": 72,
+     "text": "Revenge spot: PIT lost 5-3 to CHI on October 13."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "COL @ STL",
+     "team": "COL",
+     "effect": "hurts",
+     "busy_team": "COL",
+     "action_share_gap": 42,
+     "text": "COL on the second night of a back-to-back, STL rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-07",
+     "sport": "nhl",
+     "game": "COL @ STL",
+     "team": "STL",
+     "effect": "helps",
+     "busy_team": "COL",
+     "action_share_gap": 42,
+     "text": "Revenge spot: STL lost 6-1 to COL on October 3."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "effect": "helps",
+     "busy_team": "LV",
+     "action_share_gap": 54,
+     "text": "Revenge spot: LAC lost 26-14 to LV on September 20."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nfl",
+     "game": "LAR @ SF",
+     "team": "LAR",
+     "effect": "helps",
+     "busy_team": "SF",
+     "action_share_gap": 52,
+     "text": "Revenge spot: LAR lost 27-7 to SF on September 10."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nhl",
+     "game": "VGK @ MTL",
+     "team": "MTL",
+     "effect": "helps",
+     "busy_team": "VGK",
+     "action_share_gap": 56,
+     "text": "Revenge spot: MTL lost 6-2 to VGK on November 28."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nhl",
+     "game": "BOS @ FLA",
+     "team": "FLA",
+     "effect": "helps",
+     "busy_team": "BOS",
+     "action_share_gap": 20,
+     "text": "Revenge spot: FLA lost 4-1 to BOS on November 8."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nhl",
+     "game": "NYR @ CAR",
+     "team": "NYR",
+     "effect": "helps",
+     "busy_team": "CAR",
+     "action_share_gap": 74,
+     "text": "Revenge spot: NYR lost 5-0 to CAR on November 30."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nhl",
+     "game": "CHI @ PIT",
+     "team": "PIT",
+     "effect": "helps",
+     "busy_team": "CHI",
+     "action_share_gap": 72,
+     "text": "Revenge spot: PIT lost 5-3 to CHI on October 13."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nhl",
+     "game": "COL @ STL",
+     "team": "COL",
+     "effect": "hurts",
+     "busy_team": "COL",
+     "action_share_gap": 48,
+     "text": "COL on the second night of a back-to-back, STL rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-08",
+     "sport": "nhl",
+     "game": "COL @ STL",
+     "team": "STL",
+     "effect": "helps",
+     "busy_team": "COL",
+     "action_share_gap": 48,
+     "text": "Revenge spot: STL lost 6-1 to COL on October 3."
     }
    ]
   }
@@ -11516,11 +11890,11 @@
   "model_first_posted": {
    "label": "model ticket as posted",
    "wins": 4,
-   "losses": 18,
+   "losses": 19,
    "pending": 2,
-   "n_decided": 22,
-   "hit_rate": 18.2,
-   "record": "4-18 (2 pending)",
+   "n_decided": 23,
+   "hit_rate": 17.4,
+   "record": "4-19 (2 pending)",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -11536,7 +11910,7 @@
     },
     {
      "key": "nfl:anytimetd",
-     "slates_killed": 1
+     "slates_killed": 2
     },
     {
      "key": "nba:assists",
@@ -11937,6 +12311,21 @@
     },
     {
      "slate": "2026-12-07",
+     "status": "loss",
+     "wins": 2,
+     "losses": 1,
+     "n_graded": 3,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Jaxon Smith-Njigba",
+       "label": "Anytime TD",
+       "leg_type": "nfl:anytimetd"
+      }
+     ]
+    },
+    {
+     "slate": "2026-12-08",
      "status": "pending",
      "wins": 0,
      "losses": 0,
@@ -11949,11 +12338,11 @@
   "model_site": {
    "label": "model site ticket, later reshuffles, not official",
    "wins": 8,
-   "losses": 21,
+   "losses": 22,
    "pending": 0,
-   "n_decided": 29,
-   "hit_rate": 27.6,
-   "record": "8-21",
+   "n_decided": 30,
+   "hit_rate": 26.7,
+   "record": "8-22",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -11972,6 +12361,10 @@
      "slates_killed": 3
     },
     {
+     "key": "nfl:anytimetd",
+     "slates_killed": 2
+    },
+    {
      "key": "nba:rebounds",
      "slates_killed": 1
     },
@@ -11981,10 +12374,6 @@
     },
     {
      "key": "nfl:rushing_yards",
-     "slates_killed": 1
-    },
-    {
-     "key": "nfl:anytimetd",
      "slates_killed": 1
     }
    ],
@@ -12469,6 +12858,21 @@
        "leg_type": "nhl:1+ points"
       }
      ]
+    },
+    {
+     "slate": "2026-12-07",
+     "status": "loss",
+     "wins": 2,
+     "losses": 1,
+     "n_graded": 3,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Jaxon Smith-Njigba",
+       "label": "Anytime TD",
+       "leg_type": "nfl:anytimetd"
+      }
+     ]
     }
    ]
   }
@@ -12476,23 +12880,23 @@
  "leg_types": {
   "model_first_posted": [
    {
-    "wins": 38,
+    "wins": 39,
     "losses": 20,
-    "pending": 1,
+    "pending": 3,
     "void": 0,
-    "n_graded": 58,
-    "hit_rate": 65.5,
-    "record": "38-20 (1 pending)",
+    "n_graded": 59,
+    "hit_rate": 66.1,
+    "record": "39-20 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
-    "wins": 17,
+    "wins": 18,
     "losses": 1,
-    "pending": 2,
+    "pending": 1,
     "void": 0,
-    "n_graded": 18,
-    "hit_rate": 94.4,
-    "record": "17-1 (2 pending)",
+    "n_graded": 19,
+    "hit_rate": 94.7,
+    "record": "18-1 (1 pending)",
     "key": "nba:assists"
    },
    {
@@ -12507,12 +12911,12 @@
    },
    {
     "wins": 9,
-    "losses": 1,
-    "pending": 1,
+    "losses": 2,
+    "pending": 0,
     "void": 0,
-    "n_graded": 10,
-    "hit_rate": 90.0,
-    "record": "9-1 (1 pending)",
+    "n_graded": 11,
+    "hit_rate": 81.8,
+    "record": "9-2",
     "key": "nfl:anytimetd"
    },
    {
@@ -12588,13 +12992,13 @@
   ],
   "model_era_first_posted": [
    {
-    "wins": 28,
+    "wins": 29,
     "losses": 19,
-    "pending": 1,
+    "pending": 3,
     "void": 0,
-    "n_graded": 47,
-    "hit_rate": 59.6,
-    "record": "28-19 (1 pending)",
+    "n_graded": 48,
+    "hit_rate": 60.4,
+    "record": "29-19 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -12608,23 +13012,23 @@
     "key": "nba:threes"
    },
    {
-    "wins": 10,
+    "wins": 11,
     "losses": 1,
-    "pending": 2,
+    "pending": 1,
     "void": 0,
-    "n_graded": 11,
-    "hit_rate": 90.9,
-    "record": "10-1 (2 pending)",
+    "n_graded": 12,
+    "hit_rate": 91.7,
+    "record": "11-1 (1 pending)",
     "key": "nba:assists"
    },
    {
     "wins": 9,
-    "losses": 1,
-    "pending": 1,
+    "losses": 2,
+    "pending": 0,
     "void": 0,
-    "n_graded": 10,
-    "hit_rate": 90.0,
-    "record": "9-1 (1 pending)",
+    "n_graded": 11,
+    "hit_rate": 81.8,
+    "record": "9-2",
     "key": "nfl:anytimetd"
    },
    {
@@ -12660,14 +13064,24 @@
   ],
   "model_site": [
    {
-    "wins": 37,
+    "wins": 38,
     "losses": 19,
     "pending": 0,
     "void": 2,
-    "n_graded": 56,
-    "hit_rate": 66.1,
-    "record": "37-19",
+    "n_graded": 57,
+    "hit_rate": 66.7,
+    "record": "38-19",
     "key": "nhl:1+ points"
+   },
+   {
+    "wins": 15,
+    "losses": 3,
+    "pending": 0,
+    "void": 2,
+    "n_graded": 18,
+    "hit_rate": 83.3,
+    "record": "15-3",
+    "key": "nba:assists"
    },
    {
     "wins": 9,
@@ -12680,23 +13094,13 @@
     "key": "nba:threes"
    },
    {
-    "wins": 14,
-    "losses": 3,
-    "pending": 0,
-    "void": 2,
-    "n_graded": 17,
-    "hit_rate": 82.4,
-    "record": "14-3",
-    "key": "nba:assists"
-   },
-   {
     "wins": 9,
-    "losses": 1,
+    "losses": 2,
     "pending": 0,
     "void": 0,
-    "n_graded": 10,
-    "hit_rate": 90.0,
-    "record": "9-1",
+    "n_graded": 11,
+    "hit_rate": 81.8,
+    "record": "9-2",
     "key": "nfl:anytimetd"
    },
    {
