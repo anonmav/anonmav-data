@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-07T19:30:44-07:00",
+ "updated_az": "2026-12-07T20:00:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -6342,16 +6342,6 @@
       "NYR": {
        "games": [
         {
-         "d": "2026-11-27",
-         "opp": "CHI",
-         "home": false,
-         "w": false,
-         "s": "1-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-11-29",
          "opp": "CGY",
          "home": true,
@@ -6390,6 +6380,16 @@
          "line": 1.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-08",
+         "opp": "NJ",
+         "home": true,
+         "w": false,
+         "s": "2-9",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -6403,11 +6403,11 @@
        ],
        "fav": [
         2,
-        1
+        0
        ],
        "dog": [
         0,
-        2
+        3
        ]
       },
       "CAR": {
@@ -6486,12 +6486,26 @@
       {
        "kind": "story",
        "team": "NYR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYR on the second night of a back-to-back, CAR rested 2 days."
+      },
+      {
+       "kind": "story",
+       "team": "NYR",
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NYR lost 5-0 to CAR on November 30."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "NYR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYR on the second night of a back-to-back, CAR rested 2 days."
+      },
       {
        "kind": "story",
        "team": "NYR",
@@ -6567,6 +6581,12 @@
       }
      },
      "changes": [
+      {
+       "team": "NYR",
+       "pos": "RW",
+       "name": "Eeli Tolvanen",
+       "status": "Out"
+      },
       {
        "team": "CAR",
        "pos": "LW",
