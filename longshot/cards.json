@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T06:00:37-07:00",
+ "updated_az": "2026-12-09T06:31:04-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "down",
+       "text": "Karl-Anthony Towns (NY, 13.3 reb): CHA allows 11.9 rebounds to C (-19% vs avg), game pace -3%."
+      }
+     ],
      "stories": [],
      "grid": {
       "NY": {
@@ -160,7 +167,7 @@
         {
          "k": "PG",
          "v": 21.8,
-         "rank": 4,
+         "rank": 3,
          "tier": "red"
         },
         {
@@ -414,7 +421,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "up",
+       "text": "Franz Wagner (ORL, 7.8 ast): CHI allows 5.0 assists to SF/PF (+17% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "CHI": {
@@ -719,6 +733,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: WSH lost 114-101 to IND on November 11."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "up",
+       "text": "Andrew Nembhard (IND, 7.4 ast): WSH allows 7.8 assists to PG/SG (+17% vs avg)."
       }
      ],
      "stories": [
@@ -762,7 +782,7 @@
         {
          "k": "C",
          "v": 22.0,
-         "rank": 23,
+         "rank": 25,
          "tier": "green"
         }
        ],
@@ -788,7 +808,7 @@
         {
          "k": "SG",
          "v": 21.4,
-         "rank": 9,
+         "rank": 8,
          "tier": "red"
         },
         {
@@ -813,7 +833,7 @@
        "units": [
         {
          "k": "Pace",
-         "v": "102.1 possessions (16th fastest)",
+         "v": "102.1 possessions (15th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -1023,6 +1043,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DET lost 112-106 to PHI on November 4."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "Joel Embiid (PHI, 9.1 reb): DET allows 15.5 rebounds to C (+5% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "Kentavious Caldwell-Pope (PHI, 2.6 reb): DET allows 5.2 rebounds to PG/SG (-15% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -1343,6 +1375,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NO lost 145-111 to BKN on November 11."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NO",
+       "tone": "up",
+       "text": "Jeremiah Fears (NO, 5.6 ast): BKN allows 7.3 assists to PG/SG (+9% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "down",
+       "text": "Julius Randle (BKN, 22.0 pts): NO allows 20.4 points to SF/PF (-7% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -1386,7 +1430,7 @@
         {
          "k": "C",
          "v": 22.2,
-         "rank": 25,
+         "rank": 26,
          "tier": "green"
         }
        ],
@@ -1672,7 +1716,7 @@
         {
          "k": "C",
          "v": 21.7,
-         "rank": 22,
+         "rank": 23,
          "tier": "green"
         }
        ],
@@ -2236,7 +2280,7 @@
         {
          "k": "PG",
          "v": 27.0,
-         "rank": 23,
+         "rank": 22,
          "tier": "green"
         },
         {
@@ -2254,7 +2298,7 @@
         {
          "k": "PF",
          "v": 21.1,
-         "rank": 7,
+         "rank": 8,
          "tier": "red"
         },
         {
@@ -2549,6 +2593,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: PHX lost 125-114 to OKC on October 26."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "up",
+       "text": "Isaiah Hartenstein (OKC, 11.1 reb): PHX allows 17.2 rebounds to C (+17% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHX",
+       "tone": "down",
+       "text": "Collin Gillespie (PHX, 3.8 ast): OKC allows 6.3 assists to PG/SG (-6% vs avg)."
       }
      ],
      "stories": [
@@ -2863,6 +2919,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DEN lost 134-114 to GS on October 26."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "up",
+       "text": "Yaxel Lendeborg (GS, 18.9 pts): DEN allows 24.1 points to SF/PF (+11% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Brandin Podziemski (GS, 16.3 pts): DEN allows 22.2 points to PG/SG (-6% vs avg)."
       }
      ],
      "stories": [
@@ -3155,6 +3223,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: UTAH lost 109-94 to LAL on November 23."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "up",
+       "text": "Keyonte George (UTAH, 6.3 ast): LAL allows 7.3 assists to PG/SG (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Brice Sensabaugh (UTAH, 11.4 pts): LAL allows 20.7 points to SF/PF (-5% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3198,7 +3278,7 @@
         {
          "k": "C",
          "v": 19.2,
-         "rank": 7,
+         "rank": 8,
          "tier": "red"
         }
        ],
@@ -3236,7 +3316,7 @@
         {
          "k": "PF",
          "v": 20.5,
-         "rank": 4,
+         "rank": 3,
          "tier": "red"
         },
         {
@@ -3289,7 +3369,7 @@
       },
       {
        "team": "LAL",
-       "pos": "SG",
+       "pos": "PG",
        "name": "Austin Reaves",
        "status": "Day-To-Day"
       }
@@ -3463,6 +3543,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SAC lost 116-98 to MIN on November 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Ayo Dosunmu (MIN, 17.9 pts): SAC allows 25.3 points to PG/SG (+7% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "down",
+       "text": "Darius Acuff Jr. (SAC, 6.9 ast): MIN allows 6.2 assists to PG/SG (-7% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3488,13 +3580,13 @@
         {
          "k": "SG",
          "v": 21.3,
-         "rank": 8,
+         "rank": 7,
          "tier": "red"
         },
         {
          "k": "SF",
          "v": 18.4,
-         "rank": 5,
+         "rank": 6,
          "tier": "red"
         },
         {
@@ -3603,7 +3695,7 @@
       },
       {
        "team": "MIN",
-       "pos": "PF",
+       "pos": "SF",
        "name": "Jaden McDaniels",
        "status": "Day-To-Day"
       }
@@ -3777,6 +3869,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAC lost 116-104 to HOU on November 23."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "Alperen Sengun (HOU, 7.2 ast): LAC allows 4.5 assists to C (+7% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "down",
+       "text": "Darius Garland (LAC, 6.7 ast): HOU allows 6.2 assists to PG/SG (-8% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -4052,20 +4156,32 @@
      "watch": [
       {
        "kind": "story",
-       "team": "MIN",
+       "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "MIN on a short week (4 days since last game), NE had 4."
+       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
       },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Justin Jefferson (MIN) draws Charles Woods on 50% of routes. ACE 73 est., edge."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NE",
+       "tone": "down",
+       "text": "Tommy DeVito (NE, QB): MIN pressure 24% of dropbacks, his line allows 15% (lg 16%)."
+      }
+     ],
+     "stories": [
       {
        "kind": "story",
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE on a short week (4 days since last game), MIN had 4."
-      }
-     ],
-     "stories": [
+       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "MIN",
@@ -4427,8 +4543,36 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "KC",
+       "tone": "up",
+       "text": "Travis Kelce (KC) draws Jordan Battle on 58% of routes. ACE 69 est., edge."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CIN",
+       "tone": "down",
+       "text": "Andrei Iosivas (CIN) draws Kristian Fulton on 49% of routes. ACE 31 est., tough draw."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "KC": {
        "n": 32,
@@ -4767,7 +4911,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "up",
+       "text": "Andy Dalton (ATL, QB): CLE pressure 18% of dropbacks, his line allows 9% (lg 16%)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "down",
+       "text": "Chris Blair (ATL) draws Denzel Ward on 48% of routes. ACE 25 est., tough draw."
+      }
+     ],
      "stories": [],
      "grid": {
       "ATL": {
@@ -5127,8 +5284,36 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "DET",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "up",
+       "text": "Amon-Ra St. Brown (DET) draws Joshua Williams on 47% of routes. ACE 82 est., edge."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TEN",
+       "tone": "down",
+       "text": "Tony Pollard (TEN, RB): DET allows 3.79 yds/carry (-0.32 vs avg), RB share 82% L3."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "DET",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "TEN": {
        "n": 32,
@@ -5479,8 +5664,43 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "MIA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "up",
+       "text": "Caleb Williams (CHI, QB): MIA pressure 15% of dropbacks, his line allows 13% (lg 16%)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Kyle McCord (MIA, QB): CHI pressure 17% of dropbacks, his line allows 17% (lg 16%)."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "MIA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI QB Caleb Williams listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "CHI": {
        "n": 32,
@@ -5839,7 +6059,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "up",
+       "text": "Bo Nix (DEN, QB): NYJ pressure 16% of dropbacks, his line allows 10% (lg 16%)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NYJ",
+       "tone": "down",
+       "text": "Geno Smith (NYJ, QB): DEN pressure 21% of dropbacks, his line allows 18% (lg 16%)."
+      }
+     ],
      "stories": [],
      "grid": {
       "DEN": {
@@ -6149,7 +6382,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "DeVonta Smith (PHI) draws Sauce Gardner on 54% of routes. ACE 67 est., edge."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "down",
+       "text": "Deion Burks (IND) draws Quinyon Mitchell on 53% of routes. ACE 38 est., tough draw."
+      }
+     ],
      "stories": [],
      "grid": {
       "IND": {
@@ -6507,8 +6753,36 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH QB Jayden Daniels listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "C.J. Stroud (HOU, QB): WSH pressure 15% of dropbacks, his line allows 13% (lg 16%)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "down",
+       "text": "David Montgomery (HOU, RB): WSH allows 3.69 yds/carry (-0.41 vs avg), RB share 54% L3, committee."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH QB Jayden Daniels listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "HOU": {
        "n": 32,
@@ -6875,6 +7149,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NO lost 20-17 to CAR on November 15."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CAR",
+       "tone": "up",
+       "text": "Tetairoa McMillan (CAR) draws Kool-Aid McKinstry on 49% of routes. ACE 67 est., edge."
+      },
+      {
+       "kind": "history",
+       "team": "NO",
+       "tone": "up",
+       "text": "Chris Olave (NO) vs this defense: 3 games, 219 yds, 2 TD (73 yds per game)."
       }
      ],
      "stories": [
@@ -7206,7 +7492,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BAL",
+       "tone": "up",
+       "text": "Zay Flowers (BAL) draws Keionte Scott on 46% of routes. ACE 65 est., edge."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BAL",
+       "tone": "down",
+       "text": "Ja'Kobi Lane (BAL) draws Zyon McCollum on 52% of routes. ACE 36 est., tough draw."
+      }
+     ],
      "stories": [],
      "grid": {
       "TB": {
@@ -7509,13 +7808,32 @@
      "watch": [
       {
        "kind": "story",
-       "team": "LAC",
-       "effect": "helps",
+       "team": "LV",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LV TE Brock Bowers listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LV",
        "tone": "up",
-       "text": "Revenge spot: LAC lost 26-14 to LV on September 20."
+       "text": "Brock Bowers (LV) draws Elijah Molden on 57% of routes. ACE 78 est., edge."
+      },
+      {
+       "kind": "history",
+       "team": "LV",
+       "tone": "up",
+       "text": "Brock Bowers (LV) vs this defense: 2 games, 101 yds, 2 TD (50 yds per game)."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "LV",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LV TE Brock Bowers listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "LAC",
@@ -7890,12 +8208,31 @@
       {
        "kind": "story",
        "team": "LAR",
-       "effect": "helps",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAR QB Matthew Stafford listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SF",
        "tone": "up",
-       "text": "Revenge spot: LAR lost 27-7 to SF on September 10."
+       "text": "Brock Purdy (SF, QB): LAR pressure 11% of dropbacks, his line allows 12% (lg 16%)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SF",
+       "tone": "down",
+       "text": "Christian McCaffrey (SF, RB): LAR allows 3.56 yds/carry (-0.50 vs avg), RB share 66% L3."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "LAR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAR QB Matthew Stafford listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "LAR",
@@ -8256,8 +8593,36 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "NYG",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SEA",
+       "tone": "up",
+       "text": "Jaxon Smith-Njigba (SEA) draws Paulson Adebo on 48% of routes. ACE 86 est., edge."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NYG",
+       "tone": "down",
+       "text": "J.J. McCarthy (NYG, QB): SEA pressure 19% of dropbacks, his line allows 18% (lg 16%)."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NYG",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "NYG": {
        "n": 32,
@@ -8380,7 +8745,7 @@
          "tier": "red"
         }
        ],
-       "scheme": "3-4 base, blitzes 23% of dropbacks (avg 31%)",
+       "scheme": "3-4 base, blitzes 25% of dropbacks (avg 31%)",
        "games": 12
       }
      },
@@ -8602,7 +8967,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BUF",
+       "tone": "up",
+       "text": "Josh Allen (BUF, QB): GB pressure 15% of dropbacks, his line allows 13% (lg 16%)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GB",
+       "tone": "down",
+       "text": "Jordan Love (GB, QB): BUF pressure 20% of dropbacks, his line allows 17% (lg 16%)."
+      }
+     ],
      "stories": [],
      "grid": {
       "BUF": {
@@ -8914,7 +9292,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "JAX",
+       "tone": "down",
+       "text": "Brian Thomas Jr. (JAX) draws Jamel Dean on 55% of routes. ACE 32 est., tough draw."
+      }
+     ],
      "stories": [],
      "grid": {
       "PIT": {
@@ -9323,7 +9708,7 @@
         {
          "k": "Goals",
          "v": 2.97,
-         "rank": 15,
+         "rank": 14,
          "tier": "yellow"
         },
         {
@@ -9355,13 +9740,13 @@
         {
          "k": "Goals",
          "v": 2.9,
-         "rank": 13,
+         "rank": 11,
          "tier": "yellow"
         },
         {
          "k": "Shots",
          "v": 26.0,
-         "rank": 10,
+         "rank": 9,
          "tier": "red"
         },
         {
@@ -9558,7 +9943,7 @@
        "kind": "mismatch",
        "team": "TOR",
        "tone": "down",
-       "text": "Nick Paul (TOR, 11 pts in 31 gp): likely goalie Jake Oettinger 0.908 sv% (22 starts, lg 0.891), DAL allows 23.7 shots/gm (lg 27.3)."
+       "text": "Morgan Rielly (TOR, 14 pts in 27 gp): likely goalie Jake Oettinger 0.908 sv% (22 starts, lg 0.891), DAL allows 23.7 shots/gm (lg 27.3)."
       }
      ],
      "stories": [],
@@ -9582,7 +9967,7 @@
         {
          "k": "PK %",
          "v": 82.0,
-         "rank": 9,
+         "rank": 8,
          "tier": "red"
         }
        ],
@@ -9794,7 +10179,7 @@
        "kind": "mismatch",
        "team": "LA",
        "tone": "up",
-       "text": "Erik Haula (LA, 12 pts in 27 gp): likely goalie Yaroslav Askarov 0.891 sv% (21 starts, lg 0.891), SJ allows 30.5 shots/gm (lg 27.3)."
+       "text": "Erik Haula (LA, 12 pts in 27 gp): likely goalie Yaroslav Askarov 0.887 sv% (22 starts, lg 0.891), SJ allows 30.2 shots/gm (lg 27.3)."
       },
       {
        "kind": "story",
@@ -9828,12 +10213,12 @@
         {
          "k": "Goals",
          "v": 3.82,
-         "rank": 31,
+         "rank": 30,
          "tier": "green"
         },
         {
          "k": "Shots",
-         "v": 30.5,
+         "v": 30.2,
          "rank": 31,
          "tier": "green"
         },
@@ -9847,7 +10232,7 @@
        "units": [
         {
          "k": "Likely goalie",
-         "v": "Yaroslav Askarov 0.891 sv%",
+         "v": "Yaroslav Askarov 0.887 sv%",
          "rank": null,
          "tier": ""
         }
@@ -9866,7 +10251,7 @@
         {
          "k": "Shots",
          "v": 27.7,
-         "rank": 19,
+         "rank": 18,
          "tier": "yellow"
         },
         {
