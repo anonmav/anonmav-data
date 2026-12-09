@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T10:30:43-07:00",
+ "updated_az": "2026-12-09T11:00:44-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1673,6 +1673,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CLE lost 124-119 to MIA on November 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "up",
+       "text": "Donovan Mitchell (CLE, 25.3 pts): MIA allows 26.4 points to PG/SG (+11% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -4917,7 +4923,7 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -4933,6 +4939,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "CLE",
@@ -5091,6 +5104,12 @@
        "team": "ATL",
        "pos": "CB",
        "name": "Sydney Brown",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "WR",
+       "name": "Denzel Boston",
        "status": "Questionable"
       },
       {
@@ -5870,6 +5889,12 @@
       },
       {
        "team": "CHI",
+       "pos": "CB",
+       "name": "Josh Blackwell",
+       "status": "Out"
+      },
+      {
+       "team": "CHI",
        "pos": "QB",
        "name": "Caleb Williams",
        "status": "Questionable"
@@ -5908,12 +5933,6 @@
        "team": "MIA",
        "pos": "WR",
        "name": "Jared Wayne",
-       "status": "Questionable"
-      },
-      {
-       "team": "CHI",
-       "pos": "CB",
-       "name": "Josh Blackwell",
        "status": "Questionable"
       }
      ],
@@ -6803,9 +6822,9 @@
       },
       {
        "kind": "mismatch",
-       "team": "HOU",
+       "team": "WSH",
        "tone": "down",
-       "text": "David Montgomery (HOU, RB): WSH allows 3.69 yds/carry (-0.41 vs avg), RB share 54% L3, committee."
+       "text": "Jacory Croskey-Merritt (WSH, RB): HOU allows 3.83 yds/carry (-0.30 vs avg), RB share 53% L3, committee."
       }
      ],
      "stories": [
@@ -7528,6 +7547,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "TB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "BAL",
        "tone": "up",
@@ -7540,7 +7566,15 @@
        "text": "Ja'Kobi Lane (BAL) draws Zyon McCollum on 52% of routes. ACE 36 est., tough draw."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "TB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "TB": {
        "n": 32,
@@ -7690,6 +7724,12 @@
        "team": "BAL",
        "pos": "S",
        "name": "Jaylinn Hawkins",
+       "status": "Questionable"
+      },
+      {
+       "team": "TB",
+       "pos": "WR",
+       "name": "Chris Godwin Jr.",
        "status": "Questionable"
       }
      ]
@@ -9003,6 +9043,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "GB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GB WR Matthew Golden listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "BUF",
        "tone": "up",
@@ -9015,7 +9062,15 @@
        "text": "Jordan Love (GB, QB): BUF pressure 20% of dropbacks, his line allows 17% (lg 16%)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "GB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GB WR Matthew Golden listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "BUF": {
        "n": 32,
@@ -9171,6 +9226,12 @@
        "team": "GB",
        "pos": "RG",
        "name": "Kevin Zeitler",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
+       "pos": "WR",
+       "name": "Matthew Golden",
        "status": "Questionable"
       },
       {
