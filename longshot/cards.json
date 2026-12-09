@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T13:00:41-07:00",
+ "updated_az": "2026-12-09T13:05:43-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -427,6 +427,12 @@
        "team": "ORL",
        "tone": "up",
        "text": "Franz Wagner (ORL, 7.8 ast): CHI allows 5.0 assists to SF/PF (+17% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "down",
+       "text": "Norman Powell (CHI, 20.8 pts): ORL allows 21.9 points to PG/SG (-8% vs avg), game pace +1%."
       }
      ],
      "stories": [],
@@ -7204,10 +7210,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "NO",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NO lost 20-17 to CAR on November 15."
+       "team": "CAR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CAR TE Darren Waller listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -7223,6 +7229,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "CAR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CAR TE Darren Waller listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "NO",
@@ -7374,6 +7387,30 @@
        "team": "NO",
        "pos": "CB",
        "name": "Martin Emerson Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "G",
+       "name": "Damien Lewis",
+       "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "G",
+       "name": "Robert Hunt",
+       "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "TE",
+       "name": "Darren Waller",
+       "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "LB",
+       "name": "Patrick Jones II",
        "status": "Questionable"
       },
       {
