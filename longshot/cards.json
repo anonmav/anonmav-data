@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T14:50:40-07:00",
+ "updated_az": "2026-12-09T15:00:41-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1791,6 +1791,12 @@
        "team": "CLE",
        "pos": "PF",
        "name": "Evan Mobley",
+       "status": "Out"
+      },
+      {
+       "team": "CLE",
+       "pos": "G",
+       "name": "Craig Porter Jr.",
        "status": "Out"
       },
       {
@@ -4554,7 +4560,7 @@
        "team": "CIN",
        "effect": "hurts",
        "tone": "down",
-       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
+       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -4570,6 +4576,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "CIN",
@@ -4727,6 +4740,12 @@
        "team": "CIN",
        "pos": "LB",
        "name": "Demetrius Knight Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "CIN",
+       "pos": "QB",
+       "name": "Joe Burrow",
        "status": "Questionable"
       },
       {
@@ -4938,14 +4957,14 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE WR KC Concepcion listed Questionable on the injury report."
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+       "text": "CLE WR KC Concepcion listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -5114,6 +5133,18 @@
       },
       {
        "team": "CLE",
+       "pos": "WR",
+       "name": "Jerry Jeudy",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DT",
+       "name": "Mason Graham",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
        "pos": "LB",
        "name": "Quincy Williams",
        "status": "Questionable"
@@ -5139,12 +5170,6 @@
       {
        "team": "CLE",
        "pos": "WR",
-       "name": "Jerry Jeudy",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "WR",
        "name": "KC Concepcion",
        "status": "Questionable"
       },
@@ -5158,12 +5183,6 @@
        "team": "CLE",
        "pos": "DE",
        "name": "Derek Barnett",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "CB",
-       "name": "Toriano Pride Jr.",
        "status": "Questionable"
       }
      ],
@@ -6648,26 +6667,44 @@
       },
       {
        "team": "PHI",
-       "pos": "WR",
-       "name": "DeVonta Smith",
+       "pos": "DT",
+       "name": "Byron Young",
        "status": "Questionable"
       },
       {
        "team": "PHI",
        "pos": "CB",
-       "name": "Riq Woolen",
+       "name": "Quinyon Mitchell",
        "status": "Questionable"
       },
       {
-       "team": "IND",
-       "pos": "RB",
-       "name": "Seth McGowan",
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Kenny Moore II",
        "status": "Questionable"
       },
       {
-       "team": "IND",
-       "pos": "TE",
-       "name": "Will Mallory",
+       "team": "PHI",
+       "pos": "LB",
+       "name": "Jalyx Hunt",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "C",
+       "name": "Drew Kendall",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Kelee Ringo",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "WR",
+       "name": "Elijah Moore",
        "status": "Questionable"
       }
      ],
