@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-08T22:30:46-07:00",
+ "updated_az": "2026-12-09T06:00:37-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -9642,16 +9642,6 @@
       "SJ": {
        "games": [
         {
-         "d": "2026-11-29",
-         "opp": "COL",
-         "home": false,
-         "w": false,
-         "s": "3-6",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-02",
          "opp": "NJ",
          "home": false,
@@ -9690,11 +9680,21 @@
          "line": 1.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-09",
+         "opp": "SEA",
+         "home": true,
+         "w": true,
+         "s": "5-4",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
-        1,
-        4
+        2,
+        3
        ],
        "ats": [
         2,
@@ -9702,12 +9702,12 @@
         0
        ],
        "fav": [
-        0,
+        1,
         0
        ],
        "dog": [
         1,
-        4
+        3
        ]
       },
       "LA": {
@@ -9786,18 +9786,32 @@
       {
        "kind": "story",
        "team": "SJ",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: SJ lost 7-2 to LA on November 4."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "SJ on the second night of a back-to-back, LA rested 3 days."
       },
       {
        "kind": "mismatch",
        "team": "LA",
        "tone": "up",
        "text": "Erik Haula (LA, 12 pts in 27 gp): likely goalie Yaroslav Askarov 0.891 sv% (21 starts, lg 0.891), SJ allows 30.5 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "story",
+       "team": "SJ",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: SJ lost 7-2 to LA on November 4."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "SJ",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "SJ on the second night of a back-to-back, LA rested 3 days."
+      },
       {
        "kind": "story",
        "team": "SJ",
