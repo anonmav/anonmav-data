@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-08T20:30:43-07:00",
+ "updated_az": "2026-12-08T21:00:47-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -8970,6 +8970,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DET lost 5-4 to NJ on October 13."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "down",
+       "text": "Kirby Dach (DET, 8 pts in 28 gp): likely goalie Connor Hellebuyck 0.911 sv% (15 starts, lg 0.891), NJ allows 26.0 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -9213,7 +9219,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DAL",
+       "tone": "up",
+       "text": "Thomas Harley (DAL, 17 pts in 29 gp): likely goalie Sergei Bobrovsky 0.881 sv% (16 starts, lg 0.891), TOR allows 29.1 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Nick Paul (TOR, 11 pts in 31 gp): likely goalie Jake Oettinger 0.908 sv% (22 starts, lg 0.891), DAL allows 23.7 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "TOR": {
@@ -9442,6 +9461,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SJ lost 7-2 to LA on November 4."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LA",
+       "tone": "up",
+       "text": "Erik Haula (LA, 12 pts in 27 gp): likely goalie Yaroslav Askarov 0.891 sv% (21 starts, lg 0.891), SJ allows 30.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
