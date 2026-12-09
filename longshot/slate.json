@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-09T16:30:01+00:00",
+ "pulled_utc": "2026-12-09T17:00:02+00:00",
  "sports": {
   "nba": {
    "label": "Thu Dec 10",
@@ -38,7 +38,7 @@
      "game": "IND @ WSH",
      "start_utc": "2026-12-11T00:00Z",
      "line": "IND -5.5",
-     "total": 233.5,
+     "total": 232.5,
      "teams": [
       "IND",
       "WSH"
@@ -174,7 +174,7 @@
      "game": "HOU @ LAC",
      "start_utc": "2026-12-11T03:30Z",
      "line": "HOU -9.5",
-     "total": 220.5,
+     "total": 221.5,
      "teams": [
       "HOU",
       "LAC"
@@ -1687,7 +1687,7 @@
      "fg3": 1.4
     }
    ],
-   "roster_utc": "2026-12-09T16:30:07+00:00",
+   "roster_utc": "2026-12-09T17:00:06+00:00",
    "rosters_checked": 26,
    "teams": 26
   },
@@ -1698,7 +1698,7 @@
      "event_id": "401892891",
      "game": "DET @ NJ",
      "start_utc": "2026-12-10T00:00Z",
-     "line": "NJ -218",
+     "line": "NJ -205",
      "total": 5.5,
      "teams": [
       "DET",
@@ -2739,7 +2739,7 @@
      "pos": "C",
      "game": "DET @ NJ",
      "start_utc": "2026-12-10T00:00Z",
-     "injury": "Day-To-Day",
+     "injury": "Out",
      "gp": 31.0,
      "toi": 15.75,
      "g": 0.25806451612903225,
@@ -3243,7 +3243,7 @@
      "sog": 1.8823529411764706
     }
    ],
-   "roster_utc": "2026-12-09T16:30:11+00:00",
+   "roster_utc": "2026-12-09T17:00:09+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -3334,7 +3334,7 @@
      "event_id": "401873117",
      "game": "TEN @ DET",
      "start_utc": "2026-12-13T18:00Z",
-     "line": "DET -8.5",
+     "line": "DET -9.5",
      "total": 54.5,
      "teams": [
       "TEN",
@@ -3345,6 +3345,7 @@
      "indoor": true,
      "city": "Detroit, MI",
      "move": {
+      "spread": -2.0,
       "total": 7.0
      }
     },
@@ -4695,22 +4696,6 @@
      "u_ay": 13.8
     },
     {
-     "id": "4360423",
-     "player": "Michael Penix Jr.",
-     "team": "ATL",
-     "pos": "QB",
-     "game": "ATL @ CLE",
-     "start_utc": "2026-12-13T18:00Z",
-     "injury": "Out",
-     "gp": 10.0,
-     "pass_ypg": 190.5,
-     "rush_ypg": 11.1,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 11.0,
-     "depth": "QB1"
-    },
-    {
      "id": "14012",
      "player": "Andy Dalton",
      "team": "ATL",
@@ -4724,8 +4709,7 @@
      "rec_pg": 0.0,
      "rec_ypg": 0.0,
      "td": 1.0,
-     "depth": "QB2",
-     "next_up": true
+     "depth": "QB1"
     },
     {
      "id": "4430807",
@@ -8625,45 +8609,45 @@
      "u_ay": null
     },
     {
-     "id": "4430871",
-     "player": "Sean Tucker",
+     "id": "4568024",
+     "player": "Josh Williams",
      "team": "TB",
      "pos": "RB",
      "game": "TB @ BAL",
      "start_utc": "2026-12-13T18:00Z",
      "injury": "Active",
-     "gp": 10.0,
+     "gp": 2.0,
      "pass_ypg": null,
-     "rush_ypg": 8.0,
-     "rec_pg": 0.1,
-     "rec_ypg": 0.9,
-     "td": 2.0,
+     "rush_ypg": null,
+     "rec_pg": null,
+     "rec_ypg": null,
+     "td": 0,
      "depth": "RB2",
      "l3": [
       {
        "w": 11,
-       "snap": 0.0,
+       "snap": null,
        "tgt": null,
        "ay": null,
        "t": null
       },
       {
        "w": 12,
-       "snap": 11.0,
-       "tgt": 2.2,
+       "snap": null,
+       "tgt": null,
        "ay": null,
-       "t": 1
+       "t": null
       },
       {
        "w": 13,
-       "snap": 0.0,
+       "snap": 28.0,
        "tgt": 0.0,
        "ay": null,
        "t": 0
       }
      ],
-     "u_snap": 3.7,
-     "u_tgt": 1.1,
+     "u_snap": 28.0,
+     "u_tgt": 0.0,
      "u_ay": null
     },
     {
@@ -11785,7 +11769,7 @@
     }
    ],
    "week": 14,
-   "roster_utc": "2026-12-09T16:30:42+00:00",
+   "roster_utc": "2026-12-09T17:00:39+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
