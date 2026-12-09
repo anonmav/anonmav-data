@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T12:00:44-07:00",
+ "updated_az": "2026-12-09T12:05:36-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -5102,12 +5102,6 @@
      "changes": [
       {
        "team": "ATL",
-       "pos": "QB",
-       "name": "Michael Penix Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "ATL",
        "pos": "WR",
        "name": "Jahan Dotson",
        "status": "Questionable"
@@ -5189,16 +5183,16 @@
        "sleeper": false
       },
       {
-       "team": "ATL",
-       "pos": "QB",
-       "out": "Michael Penix Jr.",
-       "status": "Out",
-       "backup": "Andy Dalton",
-       "def": "CLE",
-       "rank": 8,
+       "team": "CLE",
+       "pos": "WR",
+       "out": "Denzel Boston",
+       "status": "Questionable",
+       "backup": "Malachi Corley",
+       "def": "ATL",
+       "rank": 22,
        "n": 32,
-       "v": 14.3,
-       "yds": 238.1,
+       "v": 33.3,
+       "yds": 158.4,
        "unit": "pts",
        "sleeper": false
       }
@@ -6985,7 +6979,7 @@
        "team": "HOU",
        "pos": "LT",
        "name": "Aireontae Ersery",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "HOU",
@@ -7716,6 +7710,12 @@
      "changes": [
       {
        "team": "TB",
+       "pos": "WR",
+       "name": "Chris Godwin Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "TB",
        "pos": "S",
        "name": "Antoine Winfield Jr.",
        "status": "Questionable"
@@ -7737,12 +7737,22 @@
        "pos": "S",
        "name": "Jaylinn Hawkins",
        "status": "Questionable"
-      },
+      }
+     ],
+     "next": [
       {
        "team": "TB",
        "pos": "WR",
-       "name": "Chris Godwin Jr.",
-       "status": "Questionable"
+       "out": "Chris Godwin Jr.",
+       "status": "Questionable",
+       "backup": "Tez Johnson",
+       "def": "BAL",
+       "rank": 23,
+       "n": 32,
+       "v": 33.5,
+       "yds": 170.4,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -9224,14 +9234,14 @@
       },
       {
        "team": "GB",
-       "pos": "RG",
-       "name": "Kevin Zeitler",
+       "pos": "WR",
+       "name": "Matthew Golden",
        "status": "Questionable"
       },
       {
        "team": "GB",
-       "pos": "WR",
-       "name": "Matthew Golden",
+       "pos": "RG",
+       "name": "Kevin Zeitler",
        "status": "Questionable"
       },
       {
@@ -9239,6 +9249,22 @@
        "pos": "G",
        "name": "Aaron Banks",
        "status": "Questionable"
+      }
+     ],
+     "next": [
+      {
+       "team": "GB",
+       "pos": "WR",
+       "out": "Matthew Golden",
+       "status": "Questionable",
+       "backup": "Skyy Moore",
+       "def": "BUF",
+       "rank": 9,
+       "n": 32,
+       "v": 30.0,
+       "yds": 139.5,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -9543,12 +9569,6 @@
       },
       {
        "team": "JAX",
-       "pos": "LT",
-       "name": "Cole Van Lanen",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
        "pos": "RT",
        "name": "Wyatt Milum",
        "status": "Questionable"
@@ -9557,6 +9577,12 @@
        "team": "JAX",
        "pos": "S",
        "name": "Kaevon Merriweather",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "OT",
+       "name": "Cole Van Lanen",
        "status": "Questionable"
       },
       {
