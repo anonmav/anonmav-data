@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T10:00:42-07:00",
+ "updated_az": "2026-12-09T10:30:43-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -4913,6 +4913,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "ATL",
        "tone": "up",
@@ -4925,7 +4932,22 @@
        "text": "Chris Blair (ATL) draws Denzel Ward on 48% of routes. ACE 25 est., tough draw."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE RB Quinshon Judkins listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "ATL": {
        "n": 32,
@@ -5069,6 +5091,18 @@
        "team": "ATL",
        "pos": "CB",
        "name": "Sydney Brown",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "TE",
+       "name": "Harold Fannin Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "RB",
+       "name": "Quinshon Judkins",
        "status": "Questionable"
       },
       {
@@ -6574,6 +6608,12 @@
       },
       {
        "team": "IND",
+       "pos": "RB",
+       "name": "Seth McGowan",
+       "status": "Questionable"
+      },
+      {
+       "team": "IND",
        "pos": "DT",
        "name": "Jerry Tillery",
        "status": "Questionable"
@@ -6582,12 +6622,6 @@
        "team": "IND",
        "pos": "TE",
        "name": "Will Mallory",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "RB",
-       "name": "Seth McGowan",
        "status": "Questionable"
       }
      ],
