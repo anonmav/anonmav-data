@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-10T17:00:01+00:00",
+ "pulled_utc": "2026-12-10T17:30:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -39,7 +39,7 @@
      "event_id": "401937109",
      "game": "IND @ WSH",
      "start_utc": "2026-12-11T00:00Z",
-     "line": "IND -4.5",
+     "line": "IND -5.5",
      "total": 233.5,
      "teams": [
       "IND",
@@ -55,7 +55,7 @@
      "game": "DET @ PHI",
      "start_utc": "2026-12-11T00:00Z",
      "line": "PHI -4.5",
-     "total": 213.5,
+     "total": 214.5,
      "teams": [
       "DET",
       "PHI"
@@ -69,13 +69,13 @@
      "event_id": "401937110",
      "game": "NO @ BKN",
      "start_utc": "2026-12-11T00:30Z",
-     "line": "BKN -1.5",
-     "total": 230.5,
+     "line": "NO -1.5",
+     "total": 229.5,
      "teams": [
       "NO",
       "BKN"
      ],
-     "line_open": "BKN -1.5",
+     "line_open": "NO +1.5",
      "total_open": 231.5,
      "indoor": true,
      "city": "Brooklyn, NY"
@@ -85,7 +85,7 @@
      "game": "CLE @ MIA",
      "start_utc": "2026-12-11T00:30Z",
      "line": "MIA -1.5",
-     "total": 234.5,
+     "total": 233.5,
      "teams": [
       "CLE",
       "MIA"
@@ -130,7 +130,7 @@
      "game": "OKC @ PHX",
      "start_utc": "2026-12-11T02:00Z",
      "line": "OKC -3.5",
-     "total": 220.5,
+     "total": 221.5,
      "teams": [
       "OKC",
       "PHX"
@@ -1619,7 +1619,7 @@
      "pos": "G",
      "game": "CHI @ ORL",
      "start_utc": "2026-12-11T00:00Z",
-     "injury": "Day-To-Day",
+     "injury": null,
      "gp": 20.0,
      "min": 28.6,
      "pts": 10.3,
@@ -1898,7 +1898,7 @@
      "fg3": 0.8
     }
    ],
-   "roster_utc": "2026-12-10T17:00:12+00:00",
+   "roster_utc": "2026-12-10T17:30:14+00:00",
    "rosters_checked": 26,
    "teams": 26
   },
@@ -1955,7 +1955,7 @@
      "event_id": "401892897",
      "game": "BOS @ TB",
      "start_utc": "2026-12-11T00:00Z",
-     "line": "TB -155",
+     "line": "TB -166",
      "total": 5.5,
      "teams": [
       "BOS",
@@ -2060,7 +2060,7 @@
      "event_id": "401892904",
      "game": "WSH @ SEA",
      "start_utc": "2026-12-11T02:30Z",
-     "line": "WSH -180",
+     "line": "WSH -192",
      "total": 6.5,
      "teams": [
       "WSH",
@@ -3859,7 +3859,7 @@
      "sog": 1.3103448275862069
     }
    ],
-   "roster_utc": "2026-12-10T17:00:18+00:00",
+   "roster_utc": "2026-12-10T17:30:20+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3910,7 +3910,7 @@
      "wx": {
       "cond": "Rain",
       "temp_f": 47,
-      "wind_mph": 5,
+      "wind_mph": 2,
       "gust_mph": 21,
       "src": "Open-Meteo"
      },
@@ -3935,10 +3935,10 @@
      "wx": {
       "cond": "Rain",
       "temp_f": 51,
-      "wind_mph": 14,
+      "wind_mph": 15,
       "gust_mph": 31,
       "src": "Open-Meteo",
-      "flag": "gusts 31 mph"
+      "flag": "wind 15 mph, gusts 31 mph"
      },
      "move": {
       "total": -5.0
@@ -3980,10 +3980,10 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 81,
-      "wind_mph": 19,
+      "wind_mph": 20,
       "gust_mph": 23,
       "src": "Open-Meteo",
-      "flag": "wind 19 mph"
+      "flag": "wind 20 mph"
      },
      "move": {
       "spread": -10.0,
@@ -4032,7 +4032,7 @@
      "wx": {
       "cond": "Partly sunny",
       "temp_f": 54,
-      "wind_mph": 8,
+      "wind_mph": 9,
       "gust_mph": 14,
       "src": "Open-Meteo"
      },
@@ -4080,7 +4080,7 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 55,
-      "wind_mph": 6,
+      "wind_mph": 5,
       "gust_mph": 10,
       "src": "Open-Meteo"
      },
@@ -4105,7 +4105,7 @@
      "wx": {
       "cond": "Mostly sunny",
       "temp_f": 52,
-      "wind_mph": 9,
+      "wind_mph": 10,
       "gust_mph": 17,
       "src": "Open-Meteo"
      },
@@ -4149,7 +4149,7 @@
      "wx": {
       "cond": "Mostly sunny",
       "temp_f": 57,
-      "wind_mph": 4,
+      "wind_mph": 2,
       "gust_mph": 4,
       "src": "Open-Meteo"
      },
@@ -4175,7 +4175,7 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 48,
-      "wind_mph": 9,
+      "wind_mph": 10,
       "gust_mph": 21,
       "src": "Open-Meteo"
      },
@@ -4225,7 +4225,7 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 71,
-      "wind_mph": 8,
+      "wind_mph": 9,
       "gust_mph": 24,
       "src": "Open-Meteo"
      },
@@ -12382,7 +12382,7 @@
     }
    ],
    "week": 14,
-   "roster_utc": "2026-12-10T17:00:54+00:00",
+   "roster_utc": "2026-12-10T17:30:56+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
