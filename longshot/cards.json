@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-10T15:30:59-07:00",
+ "updated_az": "2026-12-10T15:41:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -152,28 +152,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "NY",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NY F OG Anunoby listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "NY",
        "tone": "down",
        "text": "Karl-Anthony Towns (NY, 13.3 reb): CHA allows 11.9 rebounds to C (-19% vs avg), game pace -3%."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NY",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NY F OG Anunoby listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "NY": {
        "n": 30,
@@ -1213,12 +1198,6 @@
        "pos": "F",
        "name": "Taurean Prince",
        "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "C",
-       "name": "Adem Bona",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -6384,7 +6363,7 @@
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -6405,14 +6384,14 @@
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -9692,6 +9671,13 @@
        "effect": "hurts",
        "tone": "down",
        "text": "JAX WR Parker Washington listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX WR Jakobi Meyers listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -9835,6 +9821,12 @@
       },
       {
        "team": "JAX",
+       "pos": "WR",
+       "name": "Jakobi Meyers",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
        "pos": "TE",
        "name": "Brenton Strange",
        "status": "Questionable"
@@ -9860,19 +9852,19 @@
       {
        "team": "JAX",
        "pos": "S",
-       "name": "Kaevon Merriweather",
+       "name": "Antonio Johnson",
        "status": "Questionable"
       },
       {
        "team": "JAX",
        "pos": "S",
-       "name": "Caleb Ransaw",
+       "name": "Kaevon Merriweather",
        "status": "Questionable"
       },
       {
        "team": "JAX",
-       "pos": "LB",
-       "name": "Jalen McLeod",
+       "pos": "TE",
+       "name": "Quintin Morris",
        "status": "Questionable"
       },
       {
@@ -9898,12 +9890,6 @@
        "pos": "LB",
        "name": "Jack Sawyer",
        "status": "Questionable"
-      },
-      {
-       "team": "PIT",
-       "pos": "CB",
-       "name": "Brandin Echols",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -9923,15 +9909,15 @@
       },
       {
        "team": "JAX",
-       "pos": "TE",
-       "out": "Brenton Strange",
+       "pos": "WR",
+       "out": "Jakobi Meyers",
        "status": "Questionable",
-       "backup": "Nate Boerkircher",
+       "backup": "Travis Hunter",
        "def": "PIT",
        "rank": 10,
        "n": 32,
-       "v": 11.5,
-       "yds": 46.9,
+       "v": 30.2,
+       "yds": 150.8,
        "unit": "pts",
        "sleeper": false
       }
