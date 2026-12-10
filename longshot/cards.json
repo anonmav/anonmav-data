@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-10T06:00:40-07:00",
+ "updated_az": "2026-12-10T06:30:59-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -4519,7 +4519,7 @@
        "kind": "mismatch",
        "team": "KC",
        "tone": "up",
-       "text": "Travis Kelce (KC) draws Jordan Battle on 58% of routes. ACE 69 est., edge."
+       "text": "Travis Kelce (KC) draws Demetrius Knight Jr. on 54% of routes. ACE 69 est., edge."
       },
       {
        "kind": "mismatch",
@@ -6457,6 +6457,13 @@
        "effect": "hurts",
        "tone": "down",
        "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "PHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -8517,6 +8524,13 @@
       },
       {
        "kind": "story",
+       "team": "SF",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "SF WR Deebo Samuel Sr. listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
        "team": "LAR",
        "effect": "helps",
        "tone": "up",
@@ -9721,13 +9735,41 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX TE Brenton Strange listed Questionable on the injury report."
+      },
+      {
+       "kind": "mismatch",
+       "team": "JAX",
+       "tone": "up",
+       "text": "Brenton Strange (JAX) draws Patrick Queen on 53% of routes. ACE 61 est., edge."
+      },
+      {
        "kind": "mismatch",
        "team": "JAX",
        "tone": "down",
-       "text": "Brian Thomas Jr. (JAX) draws Jamel Dean on 55% of routes. ACE 32 est., tough draw."
+       "text": "Chris Rodriguez Jr. (JAX, RB): PIT allows 3.49 yds/carry (-0.56 vs avg), RB share 34% L3, committee."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX TE Brenton Strange listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX WR Parker Washington listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "PIT": {
        "n": 32,
@@ -10173,7 +10215,7 @@
         {
          "k": "Shots",
          "v": 27.8,
-         "rank": 19,
+         "rank": 18,
          "tier": "yellow"
         },
         {
@@ -10370,7 +10412,7 @@
         {
          "k": "Goals",
          "v": 3.84,
-         "rank": 31,
+         "rank": 30,
          "tier": "green"
         },
         {
@@ -10402,7 +10444,7 @@
         {
          "k": "Goals",
          "v": 3.03,
-         "rank": 16,
+         "rank": 15,
          "tier": "yellow"
         },
         {
@@ -10869,7 +10911,7 @@
         {
          "k": "Goals",
          "v": 3.0,
-         "rank": 15,
+         "rank": 14,
          "tier": "yellow"
         },
         {
@@ -10901,8 +10943,8 @@
         {
          "k": "Goals",
          "v": 2.9,
-         "rank": 10,
-         "tier": "red"
+         "rank": 11,
+         "tier": "yellow"
         },
         {
          "k": "Shots",
@@ -11143,7 +11185,7 @@
         {
          "k": "Goals",
          "v": 2.87,
-         "rank": 9,
+         "rank": 10,
          "tier": "red"
         },
         {
@@ -11335,6 +11377,12 @@
        "team": "NYI",
        "tone": "up",
        "text": "Bo Horvat (NYI, 24 pts in 30 gp): likely goalie Dustin Wolf 0.873 sv% (16 starts, lg 0.891), CGY allows 29.5 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CGY",
+       "tone": "down",
+       "text": "Aydar Suniev (CGY, 8 pts in 26 gp): likely goalie Ilya Sorokin 0.918 sv% (21 starts, lg 0.891), NYI allows 29.1 shots/gm (lg 27.3)."
       }
      ],
      "stories": [],
@@ -11844,7 +11892,7 @@
         {
          "k": "PK %",
          "v": 81.0,
-         "rank": 9,
+         "rank": 8,
          "tier": "red"
         }
        ],
@@ -12070,7 +12118,7 @@
         {
          "k": "Goals",
          "v": 3.06,
-         "rank": 17,
+         "rank": 16,
          "tier": "yellow"
         },
         {
@@ -12305,7 +12353,7 @@
         {
          "k": "Shots",
          "v": 29.1,
-         "rank": 24,
+         "rank": 25,
          "tier": "green"
         },
         {
