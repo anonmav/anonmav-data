@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-10T15:00:51-07:00",
+ "updated_az": "2026-12-10T15:10:55-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -266,6 +266,12 @@
      },
      "changes": [
       {
+       "team": "NY",
+       "pos": "PF",
+       "name": "OG Anunoby",
+       "status": "Out"
+      },
+      {
        "team": "CHA",
        "pos": "G",
        "name": "Kon Knueppel",
@@ -279,15 +285,25 @@
       },
       {
        "team": "NY",
-       "pos": "PF",
-       "name": "OG Anunoby",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "NY",
        "pos": "F",
        "name": "Dalton Knecht",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "NY",
+       "pos": "PF",
+       "out": "OG Anunoby",
+       "status": "Out",
+       "backup": "Mohamed Diawara",
+       "def": "CHA",
+       "rank": 1,
+       "n": 30,
+       "v": 19.3,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -3720,12 +3736,6 @@
        "pos": "G",
        "name": "Anthony Edwards",
        "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "PG",
-       "name": "Terrence Shannon Jr.",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -4665,24 +4675,6 @@
      },
      "changes": [
       {
-       "team": "KC",
-       "pos": "RT",
-       "name": "Jaylon Moore",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "WR",
-       "name": "Tee Higgins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "QB",
-       "name": "Joe Burrow",
-       "status": "Questionable"
-      },
-      {
        "team": "CIN",
        "pos": "LB",
        "name": "Demetrius Knight Jr.",
@@ -4693,36 +4685,6 @@
        "pos": "DT",
        "name": "Omarr Norman-Lott",
        "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "CIN",
-       "pos": "WR",
-       "out": "Tee Higgins",
-       "status": "Questionable",
-       "backup": "Dohnte Meyers",
-       "def": "KC",
-       "rank": 1,
-       "n": 32,
-       "v": 21.7,
-       "yds": 113.6,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "CIN",
-       "pos": "QB",
-       "out": "Joe Burrow",
-       "status": "Questionable",
-       "backup": "Joe Flacco",
-       "def": "KC",
-       "rank": 2,
-       "n": 32,
-       "v": 11.3,
-       "yds": 218.9,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -5069,8 +5031,20 @@
       },
       {
        "team": "ATL",
+       "pos": "LG",
+       "name": "Matthew Bergeron",
+       "status": "Questionable"
+      },
+      {
+       "team": "ATL",
        "pos": "NT",
        "name": "Gervon Dexter Sr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "ATL",
+       "pos": "LB",
+       "name": "Kendal Daniels",
        "status": "Questionable"
       },
       {
@@ -5119,18 +5093,6 @@
        "team": "CLE",
        "pos": "C",
        "name": "Elgton Jenkins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "RT",
-       "name": "Tytus Howard",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "DT",
-       "name": "Mason Graham",
        "status": "Questionable"
       }
      ],
@@ -5492,6 +5454,12 @@
        "status": "Questionable"
       },
       {
+       "team": "TEN",
+       "pos": "CB",
+       "name": "Cor'Dale Flott",
+       "status": "Questionable"
+      },
+      {
        "team": "DET",
        "pos": "RB",
        "name": "Jahmyr Gibbs",
@@ -5519,12 +5487,6 @@
        "team": "DET",
        "pos": "CB",
        "name": "Ennis Rakestraw Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "CB",
-       "name": "Cor'Dale Flott",
        "status": "Questionable"
       },
       {
@@ -7049,14 +7011,8 @@
       },
       {
        "team": "WSH",
-       "pos": "C",
-       "name": "Lucas Patrick",
-       "status": "Questionable"
-      },
-      {
-       "team": "WSH",
-       "pos": "RG",
-       "name": "Sam Cosmi",
+       "pos": "DE",
+       "name": "Charles Omenihu",
        "status": "Questionable"
       },
       {
@@ -7073,12 +7029,6 @@
       },
       {
        "team": "WSH",
-       "pos": "DE",
-       "name": "Charles Omenihu",
-       "status": "Questionable"
-      },
-      {
-       "team": "WSH",
        "pos": "WR",
        "name": "Luke McCaffrey",
        "status": "Questionable"
@@ -7087,6 +7037,18 @@
        "team": "WSH",
        "pos": "LB",
        "name": "Jordan Magee",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "WR",
+       "name": "Kayshon Boutte",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "DT",
+       "name": "Kayden McDonald",
        "status": "Questionable"
       }
      ],
@@ -7104,20 +7066,6 @@
        "yds": 175.3,
        "unit": "pts",
        "sleeper": true
-      },
-      {
-       "team": "WSH",
-       "pos": "QB",
-       "out": "Jayden Daniels",
-       "status": "Questionable",
-       "backup": "Marcus Mariota",
-       "def": "HOU",
-       "rank": 16,
-       "n": 32,
-       "v": 16.7,
-       "yds": 264.7,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -7450,14 +7398,14 @@
       },
       {
        "team": "NO",
-       "pos": "LG",
-       "name": "David Edwards",
+       "pos": "CB",
+       "name": "Martin Emerson Jr.",
        "status": "Questionable"
       },
       {
-       "team": "NO",
-       "pos": "CB",
-       "name": "Martin Emerson Jr.",
+       "team": "CAR",
+       "pos": "TE",
+       "name": "Tommy Tremble",
        "status": "Questionable"
       },
       {
@@ -7486,20 +7434,14 @@
       },
       {
        "team": "CAR",
-       "pos": "TE",
-       "name": "Feleipe Franks",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "TE",
-       "name": "Tommy Tremble",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
        "pos": "LB",
        "name": "Devin Lloyd",
+       "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "TE",
+       "name": "Feleipe Franks",
        "status": "Questionable"
       },
       {
@@ -7510,8 +7452,8 @@
       },
       {
        "team": "NO",
-       "pos": "CB",
-       "name": "Quincy Riley",
+       "pos": "RB",
+       "name": "CJ Donaldson",
        "status": "Questionable"
       }
      ],
@@ -7529,6 +7471,20 @@
        "yds": 262.8,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "CAR",
+       "pos": "TE",
+       "out": "Tommy Tremble",
+       "status": "Questionable",
+       "backup": "Darren Waller",
+       "def": "NO",
+       "rank": 25,
+       "n": 32,
+       "v": 14.3,
+       "yds": 59.7,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -7855,12 +7811,6 @@
       },
       {
        "team": "TB",
-       "pos": "DE",
-       "name": "Calijah Kancey",
-       "status": "Questionable"
-      },
-      {
-       "team": "TB",
        "pos": "S",
        "name": "Antoine Winfield Jr.",
        "status": "Questionable"
@@ -7869,12 +7819,6 @@
        "team": "BAL",
        "pos": "WR",
        "name": "Rashod Bateman",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "RG",
-       "name": "Olaivavega Ioane",
        "status": "Questionable"
       },
       {
@@ -7890,9 +7834,9 @@
        "status": "Questionable"
       },
       {
-       "team": "BAL",
-       "pos": "S",
-       "name": "Jaylinn Hawkins",
+       "team": "TB",
+       "pos": "OT",
+       "name": "Justin Skule",
        "status": "Questionable"
       }
      ],
@@ -8268,14 +8212,14 @@
       },
       {
        "team": "LV",
-       "pos": "LB",
-       "name": "Maxx Crosby",
+       "pos": "CB",
+       "name": "Jermod McCoy",
        "status": "Questionable"
       },
       {
        "team": "LV",
-       "pos": "CB",
-       "name": "Jermod McCoy",
+       "pos": "DE",
+       "name": "Maxx Crosby",
        "status": "Questionable"
       },
       {
@@ -9085,12 +9029,6 @@
        "team": "NYG",
        "pos": "RB",
        "name": "Cam Skattebo",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "RG",
-       "name": "Francis Mauigoa",
        "status": "Questionable"
       },
       {
