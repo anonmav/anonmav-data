@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-10T18:30:01+00:00",
+ "pulled_utc": "2026-12-10T19:00:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -25,7 +25,7 @@
      "game": "CHI @ ORL",
      "start_utc": "2026-12-11T00:00Z",
      "line": "ORL -8.5",
-     "total": 222.5,
+     "total": 221.5,
      "teams": [
       "CHI",
       "ORL"
@@ -69,13 +69,13 @@
      "event_id": "401937110",
      "game": "NO @ BKN",
      "start_utc": "2026-12-11T00:30Z",
-     "line": "BKN -1.5",
+     "line": "NO -1.5",
      "total": 229.5,
      "teams": [
       "NO",
       "BKN"
      ],
-     "line_open": "BKN -1.5",
+     "line_open": "NO +1.5",
      "total_open": 231.5,
      "indoor": true,
      "city": "Brooklyn, NY"
@@ -1898,7 +1898,7 @@
      "fg3": 0.8
     }
    ],
-   "roster_utc": "2026-12-10T18:30:05+00:00",
+   "roster_utc": "2026-12-10T19:00:12+00:00",
    "rosters_checked": 26,
    "teams": 26
   },
@@ -3859,7 +3859,7 @@
      "sog": 1.3103448275862069
     }
    ],
-   "roster_utc": "2026-12-10T18:30:14+00:00",
+   "roster_utc": "2026-12-10T19:00:25+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3885,7 +3885,7 @@
       "cond": "Intermittent clouds",
       "temp_f": 34,
       "wind_mph": 5,
-      "gust_mph": 13,
+      "gust_mph": 12,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3911,7 +3911,7 @@
       "cond": "Rain",
       "temp_f": 47,
       "wind_mph": 2,
-      "gust_mph": 21,
+      "gust_mph": 8,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3936,9 +3936,9 @@
       "cond": "Rain",
       "temp_f": 51,
       "wind_mph": 15,
-      "gust_mph": 31,
+      "gust_mph": 34,
       "src": "Open-Meteo",
-      "flag": "wind 15 mph, gusts 31 mph"
+      "flag": "wind 15 mph, gusts 34 mph"
      },
      "move": {
       "total": -5.0
@@ -3981,9 +3981,9 @@
       "cond": "Cloudy",
       "temp_f": 81,
       "wind_mph": 20,
-      "gust_mph": 23,
+      "gust_mph": 25,
       "src": "Open-Meteo",
-      "flag": "wind 20 mph"
+      "flag": "wind 20 mph, gusts 25 mph"
      },
      "move": {
       "spread": -10.0,
@@ -4008,7 +4008,7 @@
       "cond": "Sunny",
       "temp_f": 52,
       "wind_mph": 8,
-      "gust_mph": 13,
+      "gust_mph": 14,
       "src": "Open-Meteo"
      },
      "move": {
@@ -4033,7 +4033,7 @@
       "cond": "Partly sunny",
       "temp_f": 54,
       "wind_mph": 9,
-      "gust_mph": 14,
+      "gust_mph": 17,
       "src": "Open-Meteo"
      },
      "move": {
@@ -4059,7 +4059,7 @@
       "cond": "Partly sunny",
       "temp_f": 54,
       "wind_mph": 10,
-      "gust_mph": 17,
+      "gust_mph": 19,
       "src": "Open-Meteo"
      }
     },
@@ -4081,7 +4081,7 @@
       "cond": "Cloudy",
       "temp_f": 55,
       "wind_mph": 5,
-      "gust_mph": 10,
+      "gust_mph": 12,
       "src": "Open-Meteo"
      },
      "move": {
@@ -4118,7 +4118,7 @@
      "event_id": "401873118",
      "game": "LAC @ LV",
      "start_utc": "2026-12-13T21:05Z",
-     "line": "LV -2.5",
+     "line": "LV -3",
      "total": 43.5,
      "teams": [
       "LAC",
@@ -4129,7 +4129,7 @@
      "indoor": true,
      "city": "Las Vegas, NV",
      "move": {
-      "spread": -8.0
+      "spread": -8.5
      }
     },
     {
@@ -4150,7 +4150,7 @@
       "cond": "Mostly sunny",
       "temp_f": 57,
       "wind_mph": 2,
-      "gust_mph": 4,
+      "gust_mph": 3,
       "src": "Open-Meteo"
      },
      "move": {
@@ -4176,7 +4176,7 @@
       "cond": "Cloudy",
       "temp_f": 48,
       "wind_mph": 10,
-      "gust_mph": 21,
+      "gust_mph": 20,
       "src": "Open-Meteo"
      },
      "move": {
@@ -4226,8 +4226,9 @@
       "cond": "Cloudy",
       "temp_f": 71,
       "wind_mph": 9,
-      "gust_mph": 24,
-      "src": "Open-Meteo"
+      "gust_mph": 26,
+      "src": "Open-Meteo",
+      "flag": "gusts 26 mph"
      },
      "move": {
       "spread": -3.5,
@@ -12382,7 +12383,7 @@
     }
    ],
    "week": 14,
-   "roster_utc": "2026-12-10T18:30:51+00:00",
+   "roster_utc": "2026-12-10T19:00:57+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
