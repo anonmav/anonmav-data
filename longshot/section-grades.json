@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-09T07:00:59-07:00",
- "slate": "2026-12-09",
+ "pulled_az": "2026-12-10T07:02:10-07:00",
+ "slate": "2026-12-10",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
  "methodology": "Legs are never swapped after posting.",
@@ -20,13 +20,24 @@
    "summary": {
     "wins": 99,
     "losses": 38,
-    "pending": 1,
+    "pending": 3,
     "void": 0,
     "n_graded": 137,
     "hit_rate": 72.3,
-    "record": "99-38 (1 pending)"
+    "record": "99-38 (3 pending)"
    },
    "by_slate": [
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 2,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (2 pending)",
+     "slate": "2026-12-10",
+     "n": 2
+    },
     {
      "wins": 3,
      "losses": 0,
@@ -384,11 +395,11 @@
     {
      "wins": 42,
      "losses": 20,
-     "pending": 0,
+     "pending": 2,
      "void": 0,
      "n_graded": 62,
      "hit_rate": 67.7,
-     "record": "42-20",
+     "record": "42-20 (2 pending)",
      "key": "nhl:1+ points"
     },
     {
@@ -496,10 +507,10 @@
     "label": "model ticket as posted",
     "wins": 9,
     "losses": 22,
-    "pending": 1,
+    "pending": 2,
     "n_decided": 31,
     "hit_rate": 29.0,
-    "record": "9-22 (1 pending)",
+    "record": "9-22 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1034,6 +1045,15 @@
       "losses": 0,
       "n_graded": 3,
       "n_pending": 0,
+      "killers": []
+     },
+     {
+      "slate": "2026-12-10",
+      "status": "pending",
+      "wins": 0,
+      "losses": 0,
+      "n_graded": 0,
+      "n_pending": 2,
       "killers": []
      }
     ]
@@ -1713,20 +1733,20 @@
    "model_era_summary": {
     "wins": 68,
     "losses": 34,
-    "pending": 1,
+    "pending": 3,
     "void": 0,
     "n_graded": 102,
     "hit_rate": 66.7,
-    "record": "68-34 (1 pending)"
+    "record": "68-34 (3 pending)"
    },
    "model_era_parlay": {
     "label": "model ticket as posted",
     "wins": 5,
     "losses": 19,
-    "pending": 1,
+    "pending": 2,
     "n_decided": 24,
     "hit_rate": 20.8,
-    "record": "5-19 (1 pending)",
+    "record": "5-19 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -2163,6 +2183,15 @@
       "losses": 0,
       "n_graded": 3,
       "n_pending": 0,
+      "killers": []
+     },
+     {
+      "slate": "2026-12-10",
+      "status": "pending",
+      "wins": 0,
+      "losses": 0,
+      "n_graded": 0,
+      "n_pending": 2,
       "killers": []
      }
     ]
@@ -3674,23 +3703,34 @@
    "summary": {
     "wins": 20,
     "losses": 31,
-    "pending": 136,
+    "pending": 151,
     "void": 23,
     "n_graded": 51,
     "hit_rate": 39.2,
-    "record": "20-31 (136 pending)"
+    "record": "20-31 (151 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 5,
+     "pending": 10,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (5 pending)",
+     "record": "0-0 (10 pending)",
+     "slate": "2026-12-10",
+     "n": 10
+    },
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 10,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (10 pending)",
      "slate": "2026-12-09",
-     "n": 5
+     "n": 10
     },
     {
      "wins": 1,
@@ -3959,21 +3999,21 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 77,
+     "pending": 82,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (77 pending)",
+     "record": "0-0 (82 pending)",
      "key": "nba:other"
     },
     {
      "wins": 0,
      "losses": 0,
-     "pending": 59,
+     "pending": 69,
      "void": 23,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (59 pending)",
+     "record": "0-0 (69 pending)",
      "key": "nfl:other"
     }
    ],
@@ -7219,6 +7259,216 @@
      "def": "HOU",
      "rank": 26,
      "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "TB @ BAL",
+     "team": "TB",
+     "player": "Tez Johnson",
+     "pos": "WR",
+     "out": "Chris Godwin Jr.",
+     "status": "Questionable",
+     "def": "BAL",
+     "rank": 23,
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "player": "Theo Wease Jr.",
+     "pos": "WR",
+     "out": "Tre' Harris",
+     "status": "Questionable",
+     "def": "LV",
+     "rank": 24,
+     "text": "Theo Wease Jr. next up at WR if Tre' Harris sits; LV ranks 24 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "player": "Charlie Kolar",
+     "pos": "TE",
+     "out": "David Njoku",
+     "status": "Questionable",
+     "def": "LV",
+     "rank": 30,
+     "text": "Charlie Kolar next up at TE if David Njoku sits; LV ranks 30 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-09",
+     "sport": "nba",
+     "game": "UTAH @ LAL",
+     "team": "LAL",
+     "player": "Collin Sexton",
+     "pos": "PG",
+     "out": "Luka Doncic",
+     "status": "Out",
+     "def": "UTAH",
+     "rank": 29,
+     "text": "Collin Sexton next up at PG if Luka Doncic sits; UTAH ranks 29 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "CHI @ MIA",
+     "team": "CHI",
+     "player": "Kyle Monangai",
+     "pos": "RB",
+     "out": "D'Andre Swift",
+     "status": "Questionable",
+     "def": "MIA",
+     "rank": 28,
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "DET @ PHI",
+     "team": "PHI",
+     "player": "Jabari Walker",
+     "pos": "SF",
+     "out": "Jaylen Brown",
+     "status": "Out",
+     "def": "DET",
+     "rank": 22,
+     "text": "Jabari Walker next up at SF if Jaylen Brown sits; DET ranks 22 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "TOR @ MIL",
+     "team": "TOR",
+     "player": "Allen Graves",
+     "pos": "SF",
+     "out": "RJ Barrett",
+     "status": "Out",
+     "def": "MIL",
+     "rank": 26,
+     "text": "Allen Graves next up at SF if RJ Barrett sits; MIL ranks 26 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "UTAH @ LAL",
+     "team": "LAL",
+     "player": "Collin Sexton",
+     "pos": "PG",
+     "out": "Luka Doncic",
+     "status": "Out",
+     "def": "UTAH",
+     "rank": 29,
+     "text": "Collin Sexton next up at PG if Luka Doncic sits; UTAH ranks 29 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "MIN @ SAC",
+     "team": "MIN",
+     "player": "Terrence Shannon Jr.",
+     "pos": "PG",
+     "out": "LaMelo Ball",
+     "status": "Out",
+     "def": "SAC",
+     "rank": 24,
+     "text": "Terrence Shannon Jr. next up at PG if LaMelo Ball sits; SAC ranks 24 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "CHI @ MIA",
+     "team": "CHI",
+     "player": "Sam Roush",
+     "pos": "TE",
+     "out": "Colston Loveland",
+     "status": "Out",
+     "def": "MIA",
+     "rank": 24,
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "CHI @ MIA",
+     "team": "CHI",
+     "player": "Kyle Monangai",
+     "pos": "RB",
+     "out": "D'Andre Swift",
+     "status": "Questionable",
+     "def": "MIA",
+     "rank": 28,
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "HOU @ WSH",
+     "team": "WSH",
+     "player": "Van Jefferson",
+     "pos": "WR",
+     "out": "Antonio Williams",
+     "status": "Out",
+     "def": "HOU",
+     "rank": 26,
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "TB @ BAL",
+     "team": "TB",
+     "player": "Tez Johnson",
+     "pos": "WR",
+     "out": "Chris Godwin Jr.",
+     "status": "Questionable",
+     "def": "BAL",
+     "rank": 23,
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "player": "Theo Wease Jr.",
+     "pos": "WR",
+     "out": "Tre' Harris",
+     "status": "Questionable",
+     "def": "LV",
+     "rank": 24,
+     "text": "Theo Wease Jr. next up at WR if Tre' Harris sits; LV ranks 24 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "player": "Charlie Kolar",
+     "pos": "TE",
+     "out": "David Njoku",
+     "status": "Questionable",
+     "def": "LV",
+     "rank": 30,
+     "text": "Charlie Kolar next up at TE if David Njoku sits; LV ranks 30 vs TE."
     }
    ]
   },
@@ -7227,23 +7477,34 @@
    "summary": {
     "wins": 61,
     "losses": 40,
-    "pending": 214,
+    "pending": 247,
     "void": 0,
     "n_graded": 101,
     "hit_rate": 60.4,
-    "record": "61-40 (214 pending)"
+    "record": "61-40 (247 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 15,
+     "pending": 22,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (15 pending)",
+     "record": "0-0 (22 pending)",
+     "slate": "2026-12-10",
+     "n": 22
+    },
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 26,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (26 pending)",
      "slate": "2026-12-09",
-     "n": 15
+     "n": 26
     },
     {
      "wins": 0,
@@ -7492,31 +7753,31 @@
     {
      "wins": 47,
      "losses": 28,
-     "pending": 51,
+     "pending": 69,
      "void": 0,
      "n_graded": 75,
      "hit_rate": 62.7,
-     "record": "47-28 (51 pending)",
+     "record": "47-28 (69 pending)",
      "key": "nfl:other"
     },
     {
      "wins": 10,
      "losses": 11,
-     "pending": 64,
+     "pending": 73,
      "void": 0,
      "n_graded": 21,
      "hit_rate": 47.6,
-     "record": "10-11 (64 pending)",
+     "record": "10-11 (73 pending)",
      "key": "nhl:other"
     },
     {
      "wins": 4,
      "losses": 1,
-     "pending": 99,
+     "pending": 105,
      "void": 0,
      "n_graded": 5,
      "hit_rate": 80.0,
-     "record": "4-1 (99 pending)",
+     "record": "4-1 (105 pending)",
      "key": "nba:other"
     }
    ],
@@ -11289,6 +11550,369 @@
      "busy_team": "SJ",
      "action_share_gap": 30,
      "text": "SJ on the second night of a back-to-back, LA rested 3 days."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "IND @ PHI",
+     "team": "PHI",
+     "effect": "hurts",
+     "busy_team": "PHI",
+     "action_share_gap": 40,
+     "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "HOU @ WSH",
+     "team": "WSH",
+     "effect": "hurts",
+     "busy_team": "WSH",
+     "action_share_gap": 34,
+     "text": "WSH QB Jayden Daniels listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "LAR @ SF",
+     "team": "SF",
+     "effect": "hurts",
+     "busy_team": "SF",
+     "action_share_gap": 46,
+     "text": "SF WR Mike Evans listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "NYG @ SEA",
+     "team": "NYG",
+     "effect": "hurts",
+     "busy_team": "NYG",
+     "action_share_gap": 64,
+     "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nhl",
+     "game": "DET @ NJ",
+     "team": "DET",
+     "effect": "helps",
+     "busy_team": "NJ",
+     "action_share_gap": 56,
+     "text": "Revenge spot: DET lost 5-4 to NJ on October 13."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nba",
+     "game": "OKC @ PHX",
+     "team": "PHX",
+     "effect": "helps",
+     "busy_team": "OKC",
+     "action_share_gap": 22,
+     "text": "Revenge spot: PHX lost 125-114 to OKC on October 26."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nfl",
+     "game": "TB @ BAL",
+     "team": "TB",
+     "effect": "hurts",
+     "busy_team": "TB",
+     "action_share_gap": 12,
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nhl",
+     "game": "VGK @ OTT",
+     "team": "OTT",
+     "effect": "helps",
+     "busy_team": "VGK",
+     "action_share_gap": 12,
+     "text": "Revenge spot: OTT lost 4-1 to VGK on October 27."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nhl",
+     "game": "MIN @ CBJ",
+     "team": "CBJ",
+     "effect": "helps",
+     "busy_team": "MIN",
+     "action_share_gap": 86,
+     "text": "Revenge spot: CBJ lost 2-1 to MIN on October 18."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nhl",
+     "game": "CHI @ WPG",
+     "team": "WPG",
+     "effect": "helps",
+     "busy_team": "CHI",
+     "action_share_gap": 22,
+     "text": "Revenge spot: WPG lost 3-2 to CHI on November 30."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-09",
+     "sport": "nhl",
+     "game": "STL @ UTA",
+     "team": "UTA",
+     "effect": "helps",
+     "busy_team": "STL",
+     "action_share_gap": 26,
+     "text": "Revenge spot: UTA lost 1-0 to STL on November 12."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "IND @ WSH",
+     "team": "WSH",
+     "effect": "helps",
+     "busy_team": "IND",
+     "action_share_gap": 30,
+     "text": "Revenge spot: WSH lost 114-101 to IND on November 11."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "DET @ PHI",
+     "team": "DET",
+     "effect": "helps",
+     "busy_team": "PHI",
+     "action_share_gap": 46,
+     "text": "Revenge spot: DET lost 112-106 to PHI on November 4."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "DEN @ GS",
+     "team": "DEN",
+     "effect": "helps",
+     "busy_team": "GS",
+     "action_share_gap": 20,
+     "text": "Revenge spot: DEN lost 134-114 to GS on October 26."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "UTAH @ LAL",
+     "team": "UTAH",
+     "effect": "helps",
+     "busy_team": "LAL",
+     "action_share_gap": 10,
+     "text": "Revenge spot: UTAH lost 109-94 to LAL on November 23."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nba",
+     "game": "HOU @ LAC",
+     "team": "LAC",
+     "effect": "helps",
+     "busy_team": "HOU",
+     "action_share_gap": 40,
+     "text": "Revenge spot: LAC lost 116-104 to HOU on November 23."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "MIN @ NE",
+     "team": "NE",
+     "effect": "hurts",
+     "busy_team": "NE",
+     "action_share_gap": 22,
+     "text": "NE on a short week (4 days since last game), MIN had 4."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "CHI @ MIA",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 40,
+     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "IND @ PHI",
+     "team": "PHI",
+     "effect": "hurts",
+     "busy_team": "PHI",
+     "action_share_gap": 38,
+     "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "IND @ PHI",
+     "team": "PHI",
+     "effect": "hurts",
+     "busy_team": "PHI",
+     "action_share_gap": 38,
+     "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "HOU @ WSH",
+     "team": "WSH",
+     "effect": "hurts",
+     "busy_team": "WSH",
+     "action_share_gap": 36,
+     "text": "WSH QB Jayden Daniels listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "TB @ BAL",
+     "team": "TB",
+     "effect": "hurts",
+     "busy_team": "TB",
+     "action_share_gap": 12,
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LV",
+     "effect": "hurts",
+     "busy_team": "LV",
+     "action_share_gap": 24,
+     "text": "LV TE Brock Bowers listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAC @ LV",
+     "team": "LAC",
+     "effect": "helps",
+     "busy_team": "LV",
+     "action_share_gap": 24,
+     "text": "Revenge spot: LAC lost 26-14 to LV on September 20."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAR @ SF",
+     "team": "SF",
+     "effect": "hurts",
+     "busy_team": "SF",
+     "action_share_gap": 44,
+     "text": "SF WR Mike Evans listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAR @ SF",
+     "team": "SF",
+     "effect": "hurts",
+     "busy_team": "SF",
+     "action_share_gap": 44,
+     "text": "SF WR Deebo Samuel Sr. listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "LAR @ SF",
+     "team": "LAR",
+     "effect": "helps",
+     "busy_team": "SF",
+     "action_share_gap": 44,
+     "text": "Revenge spot: LAR lost 27-7 to SF on September 10."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "NYG @ SEA",
+     "team": "NYG",
+     "effect": "hurts",
+     "busy_team": "NYG",
+     "action_share_gap": 70,
+     "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nfl",
+     "game": "NYG @ SEA",
+     "team": "NYG",
+     "effect": "hurts",
+     "busy_team": "NYG",
+     "action_share_gap": 70,
+     "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nhl",
+     "game": "EDM @ BUF",
+     "team": "BUF",
+     "effect": "helps",
+     "busy_team": "EDM",
+     "action_share_gap": 46,
+     "text": "Revenge spot: BUF lost 3-2 to EDM on December 1."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nhl",
+     "game": "MIN @ CBJ",
+     "team": "CBJ",
+     "effect": "helps",
+     "busy_team": "MIN",
+     "action_share_gap": 84,
+     "text": "Revenge spot: CBJ lost 2-1 to MIN on October 18."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nhl",
+     "game": "CHI @ WPG",
+     "team": "WPG",
+     "effect": "helps",
+     "busy_team": "CHI",
+     "action_share_gap": 16,
+     "text": "Revenge spot: WPG lost 3-2 to CHI on November 30."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-10",
+     "sport": "nhl",
+     "game": "STL @ UTA",
+     "team": "UTA",
+     "effect": "helps",
+     "busy_team": "STL",
+     "action_share_gap": 92,
+     "text": "Revenge spot: UTA lost 1-0 to STL on November 12."
     }
    ]
   }
@@ -12328,10 +12952,10 @@
    "label": "model ticket as posted",
    "wins": 5,
    "losses": 19,
-   "pending": 1,
+   "pending": 2,
    "n_decided": 24,
    "hit_rate": 20.8,
-   "record": "5-19 (1 pending)",
+   "record": "5-19 (2 pending)",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -12768,6 +13392,15 @@
      "losses": 0,
      "n_graded": 3,
      "n_pending": 0,
+     "killers": []
+    },
+    {
+     "slate": "2026-12-10",
+     "status": "pending",
+     "wins": 0,
+     "losses": 0,
+     "n_graded": 0,
+     "n_pending": 2,
      "killers": []
     }
    ]
@@ -13328,11 +13961,11 @@
    {
     "wins": 42,
     "losses": 20,
-    "pending": 0,
+    "pending": 2,
     "void": 0,
     "n_graded": 62,
     "hit_rate": 67.7,
-    "record": "42-20",
+    "record": "42-20 (2 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -13440,11 +14073,11 @@
    {
     "wins": 32,
     "losses": 19,
-    "pending": 0,
+    "pending": 2,
     "void": 0,
     "n_graded": 51,
     "hit_rate": 62.7,
-    "record": "32-19",
+    "record": "32-19 (2 pending)",
     "key": "nhl:1+ points"
    },
    {
