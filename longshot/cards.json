@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-10T08:30:56-07:00",
+ "updated_az": "2026-12-10T09:00:56-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -846,12 +846,6 @@
       {
        "team": "IND",
        "pos": "G",
-       "name": "Johnny Furphy",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
        "name": "Quenton Jackson",
        "status": "Out"
       },
@@ -1487,14 +1481,20 @@
       },
       {
        "team": "NO",
-       "pos": "G",
-       "name": "Bennedict Mathurin",
+       "pos": "C",
+       "name": "DeAndre Jordan",
        "status": "Day-To-Day"
       },
       {
        "team": "NO",
        "pos": "F",
        "name": "Karlo Matkovic",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "NO",
+       "pos": "G",
+       "name": "Bennedict Mathurin",
        "status": "Day-To-Day"
       },
       {
@@ -7034,7 +7034,7 @@
        "team": "HOU",
        "pos": "RT",
        "name": "Trent Brown",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "HOU",
@@ -10862,14 +10862,35 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "TB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TB RW Sam O'Reilly listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "BOS",
        "tone": "down",
        "text": "JJ Peterka (BOS, 22 pts in 29 gp): likely goalie Andrei Vasilevskiy 0.899 sv% (22 starts, lg 0.891), TB allows 24.4 shots/gm (lg 27.3)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "TB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TB RW Sam O'Reilly listed Out on the injury report."
+      }
+     ],
      "changes": [
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Sam O'Reilly",
+       "status": "Out"
+      },
       {
        "team": "TB",
        "pos": "RW",
@@ -10881,12 +10902,6 @@
        "pos": "C",
        "name": "Anthony Cirelli",
        "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Sam O'Reilly",
-       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -11444,12 +11459,6 @@
        "pos": "D",
        "name": "Ryan Pulock",
        "status": "Out"
-      },
-      {
-       "team": "NYI",
-       "pos": "D",
-       "name": "Adam Pelech",
-       "status": "Day-To-Day"
       }
      ]
     },
