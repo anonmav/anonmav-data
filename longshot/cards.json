@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-10T12:01:01-07:00",
+ "updated_az": "2026-12-10T12:31:11-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -4507,7 +4507,7 @@
        "team": "CIN",
        "effect": "hurts",
        "tone": "down",
-       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
+       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -4528,14 +4528,14 @@
        "team": "CIN",
        "effect": "hurts",
        "tone": "down",
-       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
+       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "CIN",
        "effect": "hurts",
        "tone": "down",
-       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
+       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -6429,7 +6429,7 @@
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -6450,14 +6450,14 @@
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -10385,6 +10385,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "ANA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ANA RW Troy Terry listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "MTL",
        "tone": "up",
@@ -10397,7 +10404,35 @@
        "text": "Frank Vatrano (ANA, 8 pts in 17 gp): likely goalie Jacob Fowler 0.910 sv% (20 starts, lg 0.891), MTL allows 26.8 shots/gm (lg 27.3)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "ANA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ANA RW Troy Terry listed Out on the injury report."
+      }
+     ],
+     "changes": [
+      {
+       "team": "ANA",
+       "pos": "RW",
+       "name": "Troy Terry",
+       "status": "Out"
+      },
+      {
+       "team": "MTL",
+       "pos": "D",
+       "name": "David Reinbacher",
+       "status": "Out"
+      },
+      {
+       "team": "MTL",
+       "pos": "RW",
+       "name": "Ivan Demidov",
+       "status": "Day-To-Day"
+      }
+     ],
      "grid": {
       "ANA": {
        "n": 32,
@@ -10463,21 +10498,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "MTL",
-       "pos": "D",
-       "name": "David Reinbacher",
-       "status": "Out"
-      },
-      {
-       "team": "MTL",
-       "pos": "RW",
-       "name": "Ivan Demidov",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "VGK @ OTT": {
      "trend": {
