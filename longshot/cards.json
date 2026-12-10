@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-09T20:30:50-07:00",
+ "updated_az": "2026-12-09T21:00:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -10122,6 +10122,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BUF lost 3-2 to EDM on December 1."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BUF",
+       "tone": "down",
+       "text": "Zach Benson (BUF, 28 pts in 28 gp): likely goalie Devon Levi 0.902 sv% (19 starts, lg 0.891), EDM allows 26.9 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -10353,7 +10359,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MTL",
+       "tone": "up",
+       "text": "Owen Beck (MTL, 5 pts in 17 gp): likely goalie Lukas Dostal 0.847 sv% (17 starts, lg 0.891), ANA allows 25.6 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ANA",
+       "tone": "down",
+       "text": "Frank Vatrano (ANA, 8 pts in 17 gp): likely goalie Jacob Fowler 0.910 sv% (20 starts, lg 0.891), MTL allows 26.8 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "ANA": {
@@ -10588,6 +10607,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: OTT lost 4-1 to VGK on October 27."
+      },
+      {
+       "kind": "mismatch",
+       "team": "VGK",
+       "tone": "down",
+       "text": "Victor Olofsson (VGK, 18 pts in 19 gp): likely goalie Linus Ullmark 0.932 sv% (19 starts, lg 0.891), OTT allows 26.6 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -10819,8 +10844,35 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "JJ Peterka (BOS, 22 pts in 29 gp): likely goalie Andrei Vasilevskiy 0.899 sv% (22 starts, lg 0.891), TB allows 24.4 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
+     "changes": [
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Nikita Kucherov",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "C",
+       "name": "Anthony Cirelli",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Sam O'Reilly",
+       "status": "Day-To-Day"
+      }
+     ],
      "grid": {
       "BOS": {
        "n": 32,
@@ -10886,27 +10938,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Nikita Kucherov",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "C",
-       "name": "Anthony Cirelli",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Sam O'Reilly",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "PIT @ FLA": {
      "trend": {
@@ -11060,6 +11092,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: FLA lost 4-0 to PIT on October 22."
+      },
+      {
+       "kind": "mismatch",
+       "team": "FLA",
+       "tone": "up",
+       "text": "Seth Jones (FLA, 30 pts in 31 gp): likely goalie Arturs Silovs 0.874 sv% (18 starts, lg 0.891), PIT allows 27.5 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PIT",
+       "tone": "down",
+       "text": "Trevor van Riemsdyk (PIT, 2 pts in 16 gp): likely goalie Jacob Markstrom 0.899 sv% (18 starts, lg 0.891), FLA allows 25.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -11297,7 +11341,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NYI",
+       "tone": "up",
+       "text": "Bo Horvat (NYI, 24 pts in 30 gp): likely goalie Dustin Wolf 0.873 sv% (16 starts, lg 0.891), CGY allows 29.5 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "CGY": {
@@ -11532,6 +11583,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CBJ lost 2-1 to MIN on October 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CBJ",
+       "tone": "down",
+       "text": "Cole Sillinger (CBJ, 11 pts in 28 gp): likely goalie Jesper Wallstedt 0.911 sv% (27 starts, lg 0.891), MIN allows 25.8 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -11762,6 +11819,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: WPG lost 3-2 to CHI on November 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WPG",
+       "tone": "up",
+       "text": "Haydn Fleury (WPG, 3 pts in 15 gp): likely goalie Spencer Knight 0.889 sv% (25 starts, lg 0.891), CHI allows 30.2 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -12231,7 +12294,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NSH",
+       "tone": "up",
+       "text": "Brady Skjei (NSH, 13 pts in 31 gp): likely goalie Leevi Merilainen 0.879 sv% (21 starts, lg 0.891), VAN allows 30.3 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "NSH": {
@@ -12466,6 +12536,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: WSH lost 5-3 to SEA on October 11."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "up",
+       "text": "Ilya Protas (WSH, 15 pts in 28 gp): likely goalie Joey Daccord 0.877 sv% (14 starts, lg 0.891), SEA allows 29.9 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
