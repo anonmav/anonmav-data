@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-10T14:30:54-07:00",
+ "updated_az": "2026-12-10T15:00:51-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -152,13 +152,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "NY",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NY F OG Anunoby listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "NY",
        "tone": "down",
        "text": "Karl-Anthony Towns (NY, 13.3 reb): CHA allows 11.9 rebounds to C (-19% vs avg), game pace -3%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NY",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NY F OG Anunoby listed Out on the injury report."
+      }
+     ],
      "grid": {
       "NY": {
        "n": 30,
@@ -4509,13 +4524,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "KC",
        "tone": "up",
@@ -4528,22 +4536,7 @@
        "text": "Andrei Iosivas (CIN) draws Kristian Fulton on 49% of routes. ACE 31 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN WR Tee Higgins listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "KC": {
        "n": 32,
@@ -4699,12 +4692,6 @@
        "team": "KC",
        "pos": "DT",
        "name": "Omarr Norman-Lott",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
-       "pos": "G",
-       "name": "Joshua Ezeudu",
        "status": "Questionable"
       }
      ],
@@ -7086,6 +7073,12 @@
       },
       {
        "team": "WSH",
+       "pos": "DE",
+       "name": "Charles Omenihu",
+       "status": "Questionable"
+      },
+      {
+       "team": "WSH",
        "pos": "WR",
        "name": "Luke McCaffrey",
        "status": "Questionable"
@@ -7094,12 +7087,6 @@
        "team": "WSH",
        "pos": "LB",
        "name": "Jordan Magee",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "WR",
-       "name": "Nikko Remigio",
        "status": "Questionable"
       }
      ],
@@ -8510,7 +8497,7 @@
        "team": "SF",
        "effect": "hurts",
        "tone": "down",
-       "text": "SF WR Deebo Samuel Sr. listed Questionable on the injury report."
+       "text": "SF WR Mike Evans listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -8531,14 +8518,14 @@
        "team": "SF",
        "effect": "hurts",
        "tone": "down",
-       "text": "SF WR Deebo Samuel Sr. listed Questionable on the injury report."
+       "text": "SF WR Mike Evans listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "SF",
        "effect": "hurts",
        "tone": "down",
-       "text": "SF WR Mike Evans listed Questionable on the injury report."
+       "text": "SF WR Deebo Samuel Sr. listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -8737,14 +8724,14 @@
       },
       {
        "team": "LAR",
-       "pos": "WR",
-       "name": "Tutu Atwell",
+       "pos": "RB",
+       "name": "Kyren Williams",
        "status": "Questionable"
       },
       {
        "team": "LAR",
-       "pos": "RB",
-       "name": "Kyren Williams",
+       "pos": "WR",
+       "name": "Tutu Atwell",
        "status": "Questionable"
       }
      ],
@@ -8930,7 +8917,7 @@
        "team": "NYG",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -8951,14 +8938,14 @@
        "team": "NYG",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "NYG",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
+       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
       }
      ],
      "grid": {
