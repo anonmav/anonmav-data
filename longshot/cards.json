@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-11T14:50:56-07:00",
+ "updated_az": "2026-12-11T15:00:45-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -3689,6 +3689,12 @@
        "status": "Out"
       },
       {
+       "team": "LV",
+       "pos": "DT",
+       "name": "JJ Pegues",
+       "status": "Out"
+      },
+      {
        "team": "LAC",
        "pos": "RB",
        "name": "Kimani Vidal",
@@ -3734,12 +3740,6 @@
        "team": "LV",
        "pos": "LB",
        "name": "Maxx Crosby",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "DT",
-       "name": "JJ Pegues",
        "status": "Questionable"
       },
       {
@@ -4539,12 +4539,6 @@
        "team": "SEA",
        "pos": "LB",
        "name": "Ernest Jones IV",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "RB",
-       "name": "Emanuel Wilson",
        "status": "Questionable"
       },
       {
@@ -6044,10 +6038,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "NYI",
+       "team": "CAR",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYI on the second night of a back-to-back, CAR rested 2 days."
+       "text": "CAR LW Nikolaj Ehlers listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -6058,12 +6052,19 @@
       {
        "kind": "story",
        "team": "NYI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NYI lost 5-3 to CAR on November 5."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYI on the second night of a back-to-back, CAR rested 2 days."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "CAR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CAR LW Nikolaj Ehlers listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "NYI",
@@ -6081,16 +6082,16 @@
      ],
      "changes": [
       {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "Nikolaj Ehlers",
+       "status": "Out"
+      },
+      {
        "team": "NYI",
        "pos": "D",
        "name": "Ryan Pulock",
        "status": "Out"
-      },
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "Nikolaj Ehlers",
-       "status": "Day-To-Day"
       }
      ],
      "grid": {
