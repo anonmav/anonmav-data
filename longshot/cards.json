@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-11T11:30:43-07:00",
+ "updated_az": "2026-12-11T12:00:54-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -455,7 +455,7 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE RB Quinshon Judkins listed Out on the injury report."
+       "text": "CLE WR KC Concepcion listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -476,13 +476,6 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE RB Quinshon Judkins listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "CLE",
-       "effect": "hurts",
-       "tone": "down",
        "text": "CLE WR KC Concepcion listed Questionable on the injury report."
       },
       {
@@ -498,6 +491,13 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE WR Jerry Jeudy listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -628,16 +628,28 @@
      },
      "changes": [
       {
+       "team": "CLE",
+       "pos": "RB",
+       "name": "Quinshon Judkins",
+       "status": "Out"
+      },
+      {
        "team": "ATL",
-       "pos": "WR",
-       "name": "Jahan Dotson",
-       "status": "Questionable"
+       "pos": "CB",
+       "name": "Billy Bowman Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "ATL",
+       "pos": "DE",
+       "name": "LaCale London",
+       "status": "Out"
       },
       {
        "team": "ATL",
        "pos": "WR",
-       "name": "Zachariah Branch",
-       "status": "Questionable"
+       "name": "Beaux Collins",
+       "status": "Out"
       },
       {
        "team": "ATL",
@@ -647,26 +659,8 @@
       },
       {
        "team": "ATL",
-       "pos": "LG",
-       "name": "Matthew Bergeron",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
        "pos": "NT",
        "name": "Gervon Dexter Sr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "LB",
-       "name": "Kendal Daniels",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "S",
-       "name": "DeMarcco Hellams",
        "status": "Questionable"
       },
       {
@@ -701,43 +695,49 @@
       },
       {
        "team": "CLE",
-       "pos": "RB",
-       "name": "Quinshon Judkins",
+       "pos": "C",
+       "name": "Elgton Jenkins",
        "status": "Questionable"
       },
       {
        "team": "CLE",
-       "pos": "C",
-       "name": "Elgton Jenkins",
+       "pos": "RT",
+       "name": "Tytus Howard",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DT",
+       "name": "Mason Graham",
        "status": "Questionable"
       }
      ],
      "next": [
       {
        "team": "ATL",
-       "pos": "WR",
-       "out": "Jahan Dotson",
+       "pos": "TE",
+       "out": "Kyle Pitts Sr.",
        "status": "Questionable",
-       "backup": "Olamide Zaccheaus",
+       "backup": "Charlie Woerner",
        "def": "CLE",
-       "rank": 11,
+       "rank": 22,
        "n": 32,
-       "v": 30.3,
-       "yds": 147.7,
+       "v": 14.1,
+       "yds": 53.6,
        "unit": "pts",
        "sleeper": false
       },
       {
-       "team": "ATL",
+       "team": "CLE",
        "pos": "WR",
-       "out": "Zachariah Branch",
+       "out": "KC Concepcion",
        "status": "Questionable",
-       "backup": "Beaux Collins",
-       "def": "CLE",
-       "rank": 11,
+       "backup": "Tylan Wallace",
+       "def": "ATL",
+       "rank": 22,
        "n": 32,
-       "v": 30.3,
-       "yds": 147.7,
+       "v": 33.3,
+       "yds": 158.4,
        "unit": "pts",
        "sleeper": false
       }
@@ -1046,6 +1046,12 @@
      },
      "changes": [
       {
+       "team": "TEN",
+       "pos": "LT",
+       "name": "Dan Moore Jr.",
+       "status": "Out"
+      },
+      {
        "team": "DET",
        "pos": "OT",
        "name": "Penei Sewell",
@@ -1056,12 +1062,6 @@
        "pos": "DE",
        "name": "Truman Jones",
        "status": "Out"
-      },
-      {
-       "team": "TEN",
-       "pos": "LT",
-       "name": "Dan Moore Jr.",
-       "status": "Questionable"
       },
       {
        "team": "TEN",
@@ -1466,7 +1466,7 @@
        "team": "MIA",
        "pos": "RB",
        "name": "Ollie Gordon II",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "MIA",
@@ -2172,15 +2172,15 @@
      "changes": [
       {
        "team": "IND",
-       "pos": "TE",
-       "name": "Will Mallory",
+       "pos": "DE",
+       "name": "Arden Key",
        "status": "Out"
       },
       {
        "team": "IND",
-       "pos": "DE",
-       "name": "Arden Key",
-       "status": "Questionable"
+       "pos": "TE",
+       "name": "Will Mallory",
+       "status": "Out"
       },
       {
        "team": "PHI",
@@ -2192,7 +2192,7 @@
        "team": "PHI",
        "pos": "TE",
        "name": "Dallas Goedert",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "PHI",
@@ -2274,7 +2274,7 @@
        "team": "PHI",
        "pos": "TE",
        "out": "Dallas Goedert",
-       "status": "Questionable",
+       "status": "Doubtful",
        "backup": "Eli Stowers",
        "def": "IND",
        "rank": 15,
@@ -2596,6 +2596,12 @@
       },
       {
        "team": "WSH",
+       "pos": "DE",
+       "name": "Charles Omenihu",
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
        "pos": "WR",
        "name": "Luke McCaffrey",
        "status": "Out"
@@ -2636,12 +2642,6 @@
        "name": "Jayden Daniels",
        "status": "New starter",
        "prev": "Marcus Mariota"
-      },
-      {
-       "team": "WSH",
-       "pos": "DE",
-       "name": "Charles Omenihu",
-       "status": "Questionable"
       },
       {
        "team": "WSH",
@@ -3008,6 +3008,12 @@
       },
       {
        "team": "CAR",
+       "pos": "LB",
+       "name": "Patrick Jones II",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
        "pos": "OT",
        "name": "Ikem Ekwonu",
        "status": "Out"
@@ -3027,37 +3033,7 @@
       {
        "team": "CAR",
        "pos": "TE",
-       "name": "Tommy Tremble",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "TE",
        "name": "Darren Waller",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "LG",
-       "name": "Damien Lewis",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "RG",
-       "name": "Robert Hunt",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "LB",
-       "name": "Patrick Jones II",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "LB",
-       "name": "Devin Lloyd",
        "status": "Questionable"
       },
       {
@@ -3093,20 +3069,6 @@
        "yds": 262.8,
        "unit": "pts",
        "sleeper": false
-      },
-      {
-       "team": "CAR",
-       "pos": "TE",
-       "out": "Tommy Tremble",
-       "status": "Questionable",
-       "backup": "Darren Waller",
-       "def": "NO",
-       "rank": 25,
-       "n": 32,
-       "v": 14.3,
-       "yds": 59.7,
-       "unit": "pts",
-       "sleeper": true
       }
      ]
     },
@@ -3420,6 +3382,12 @@
      },
      "changes": [
       {
+       "team": "BAL",
+       "pos": "LB",
+       "name": "Trey Hendrickson",
+       "status": "Out"
+      },
+      {
        "team": "TB",
        "pos": "WR",
        "name": "Chris Godwin Jr.",
@@ -3447,12 +3415,6 @@
        "team": "BAL",
        "pos": "DE",
        "name": "Nnamdi Madubuike",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "LB",
-       "name": "Trey Hendrickson",
        "status": "Questionable"
       },
       {
@@ -4477,7 +4439,7 @@
        "team": "NYG",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -4498,14 +4460,14 @@
        "team": "NYG",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
+       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "NYG",
        "effect": "hurts",
        "tone": "down",
-       "text": "NYG RB Cam Skattebo listed Questionable on the injury report."
+       "text": "NYG WR Malik Nabers listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -5500,13 +5462,13 @@
       {
        "team": "PIT",
        "pos": "TE",
-       "name": "Robert Tonyan",
+       "name": "Darnell Washington",
        "status": "Questionable"
       },
       {
        "team": "PIT",
        "pos": "TE",
-       "name": "Darnell Washington",
+       "name": "Robert Tonyan",
        "status": "Questionable"
       },
       {
