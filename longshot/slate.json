@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-11T20:05:01+00:00",
+ "pulled_utc": "2026-12-11T20:20:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -488,7 +488,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-11T20:05:05+00:00",
+   "roster_utc": "2026-12-11T20:20:05+00:00",
    "rosters_checked": 2,
    "teams": 2
   },
@@ -2059,7 +2059,7 @@
      "sog": 1.5714285714285714
     }
    ],
-   "roster_utc": "2026-12-11T20:05:09+00:00",
+   "roster_utc": "2026-12-11T20:20:09+00:00",
    "rosters_checked": 8,
    "teams": 8
   },
@@ -3221,7 +3221,7 @@
      "pos": "QB",
      "game": "ATL @ CLE",
      "start_utc": "2026-12-13T18:00Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 5.0,
      "pass_ypg": 101.6,
      "rush_ypg": 20.6,
@@ -3321,7 +3321,7 @@
      "pos": "RB",
      "game": "ATL @ CLE",
      "start_utc": "2026-12-13T18:00Z",
-     "injury": null,
+     "injury": "Active",
      "gp": 7.0,
      "pass_ypg": null,
      "rush_ypg": 8.0,
@@ -7347,7 +7347,7 @@
      "pos": "WR",
      "game": "TB @ BAL",
      "start_utc": "2026-12-13T18:00Z",
-     "injury": "Questionable",
+     "injury": "Doubtful",
      "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -7423,6 +7423,49 @@
      "u_snap": 49.0,
      "u_tgt": 23.4,
      "u_ay": 59.0
+    },
+    {
+     "id": "4696882",
+     "player": "Devontez Walker",
+     "team": "BAL",
+     "pos": "WR",
+     "game": "TB @ BAL",
+     "start_utc": "2026-12-13T18:00Z",
+     "injury": "Active",
+     "gp": 11.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 0.5454545454545454,
+     "rec_ypg": 15.1,
+     "td": 1.0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 10,
+       "snap": 4.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 11,
+       "snap": 14.0,
+       "tgt": 2.8,
+       "ay": 6.2,
+       "t": 1
+      },
+      {
+       "w": 12,
+       "snap": 31.0,
+       "tgt": 4.8,
+       "ay": 43.6,
+       "t": 1
+      }
+     ],
+     "u_snap": 16.3,
+     "u_tgt": 3.8,
+     "u_ay": 24.9
     },
     {
      "id": "3116365",
@@ -10149,7 +10192,7 @@
     }
    ],
    "week": 14,
-   "roster_utc": "2026-12-11T20:05:32+00:00",
+   "roster_utc": "2026-12-11T20:20:53+00:00",
    "rosters_checked": 28,
    "teams": 28
   }
