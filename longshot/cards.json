@@ -1,297 +1,10 @@
 {
- "updated_az": "2026-12-10T20:30:45-07:00",
+ "updated_az": "2026-12-10T21:00:37-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
-   "day": "2026-12-10",
-   "games": {
-    "HOU @ LAC": {
-     "trend": {
-      "HOU": {
-       "games": [
-        {
-         "d": "2026-11-26",
-         "opp": "PHX",
-         "home": true,
-         "w": true,
-         "s": "116-104",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "PHI",
-         "home": true,
-         "w": true,
-         "s": "131-93",
-         "line": -13.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-01",
-         "opp": "LAL",
-         "home": true,
-         "w": true,
-         "s": "110-105",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-02",
-         "opp": "TOR",
-         "home": true,
-         "w": true,
-         "s": "119-114",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "PHX",
-         "home": true,
-         "w": true,
-         "s": "121-110",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        5,
-        0
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        5,
-        0
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "LAC": {
-       "games": [
-        {
-         "d": "2026-11-28",
-         "opp": "NO",
-         "home": true,
-         "w": false,
-         "s": "104-105",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-30",
-         "opp": "GS",
-         "home": false,
-         "w": false,
-         "s": "103-105",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-02",
-         "opp": "PHX",
-         "home": false,
-         "w": true,
-         "s": "104-94",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-03",
-         "opp": "MIN",
-         "home": true,
-         "w": false,
-         "s": "122-124",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-07",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "104-105",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        1,
-        3
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "LAC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: LAC lost 116-104 to HOU on November 23."
-      },
-      {
-       "kind": "mismatch",
-       "team": "HOU",
-       "tone": "up",
-       "text": "Alperen Sengun (HOU, 7.2 ast): LAC allows 4.5 assists to C (+7% vs avg), game pace -1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "LAC",
-       "tone": "down",
-       "text": "Darius Garland (LAC, 6.7 ast): HOU allows 6.2 assists to PG/SG (-8% vs avg), game pace -1%."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "LAC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: LAC lost 116-104 to HOU on November 23."
-      }
-     ],
-     "grid": {
-      "HOU": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 24.2,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 22.7,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 21.3,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 21.5,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 18.3,
-         "rank": 5,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.2 possessions (26th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "LAC": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.5,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 23.8,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 19.8,
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 22.3,
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 21.0,
-         "rank": 17,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.0 possessions (18th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "LAC",
-       "pos": "C",
-       "name": "Yanic Konan Niederhauser",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "G",
-       "name": "Bradley Beal",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "G",
-       "name": "Jordan Miller",
-       "status": "Out"
-      }
-     ]
-    }
-   }
+   "day": "2026-12-11",
+   "games": {}
   },
   "nfl": {
    "day": "2026-12-13",
@@ -6231,6 +5944,12 @@
        "text": "CGY on the second night of a back-to-back, PHI rested 2 days."
       },
       {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "Denver Barkey (PHI, 17 pts in 29 gp): likely goalie Dustin Wolf 0.873 sv% (16 starts, lg 0.891), CGY allows 29.5 shots/gm (lg 27.3)."
+      },
+      {
        "kind": "story",
        "team": "PHI",
        "effect": "helps",
@@ -6483,6 +6202,12 @@
        "text": "NYI on the second night of a back-to-back, CAR rested 2 days."
       },
       {
+       "kind": "mismatch",
+       "team": "NYI",
+       "tone": "down",
+       "text": "Bo Horvat (NYI, 24 pts in 30 gp): likely goalie Pyotr Kochetkov 0.913 sv% (18 starts, lg 0.891), CAR allows 22.4 shots/gm (lg 27.3)."
+      },
+      {
        "kind": "story",
        "team": "NYI",
        "effect": "helps",
@@ -6504,6 +6229,26 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NYI lost 5-3 to CAR on November 5."
+      }
+     ],
+     "changes": [
+      {
+       "team": "NYI",
+       "pos": "D",
+       "name": "Ryan Pulock",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "Nikolaj Ehlers",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "William Carrier",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -6571,27 +6316,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "NYI",
-       "pos": "D",
-       "name": "Ryan Pulock",
-       "status": "Out"
-      },
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "Nikolaj Ehlers",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "William Carrier",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "LA @ SJ": {
      "trend": {
@@ -6745,6 +6470,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SJ lost 6-3 to LA on December 9."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LA",
+       "tone": "up",
+       "text": "Quinton Byfield (LA, 14 pts in 26 gp): likely goalie Yaroslav Askarov 0.883 sv% (23 starts, lg 0.891), SJ allows 30.2 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
