@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-11T19:00:56-07:00",
+ "updated_az": "2026-12-11T19:30:45-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "up",
+       "text": "Zach Edey (MEM, 7.1 reb): MIL allows 16.6 rebounds to C (+13% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Ryan Rollins (MIL, 4.2 ast): MEM allows 5.8 assists to PG/SG (-13% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "MIL": {
@@ -469,6 +482,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: WSH lost 115-103 to CHA on November 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHA",
+       "tone": "up",
+       "text": "Dennis Schroder (CHA, 4.3 ast): WSH allows 7.9 assists to PG/SG (+18% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Alex Sarr (WSH, 6.2 reb): CHA allows 11.8 rebounds to C (-20% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -755,6 +780,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: ORL lost 121-116 to PHI on November 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "LeBron James (PHI, 6.5 ast): ORL allows 4.7 assists to SF/PF (+10% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "Joel Embiid (PHI, 9.0 reb): ORL allows 12.9 rebounds to C (-12% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -1068,7 +1105,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "up",
+       "text": "Draymond Green (GS, 5.9 ast): CLE allows 4.7 assists to SF/PF (+11% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "down",
+       "text": "Donovan Mitchell (CLE, 25.1 pts): GS allows 22.2 points to PG/SG (-6% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "GS": {
@@ -1193,7 +1243,13 @@
       },
       {
        "team": "GS",
-       "pos": "C",
+       "pos": "PG",
+       "name": "De'Anthony Melton",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "GS",
+       "pos": "PF",
        "name": "Draymond Green",
        "status": "Day-To-Day"
       },
@@ -1207,12 +1263,6 @@
        "team": "CLE",
        "pos": "G",
        "name": "Meleek Thomas",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "De'Anthony Melton",
        "status": "Day-To-Day"
       },
       {
@@ -1375,6 +1425,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NY lost 108-105 to MIA on November 27."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "up",
+       "text": "Jalen Brunson (NY, 25.7 pts): MIA allows 26.1 points to PG/SG (+10% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Bam Adebayo (MIA, 8.4 reb): NY allows 13.2 rebounds to C (-10% vs avg)."
       }
      ],
      "stories": [
@@ -1648,7 +1710,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Rudy Gobert (MIN, 10.2 reb): PHX allows 17.4 rebounds to C (+18% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "down",
+       "text": "Jaden McDaniels (MIN, 17.4 pts): PHX allows 19.4 points to SF/PF (-11% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "MIN": {
@@ -1953,6 +2028,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: UTAH lost 120-107 to DEN on November 27."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "up",
+       "text": "Lauri Markkanen (UTAH, 18.7 pts): DEN allows 24.2 points to SF/PF (+11% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Darryn Peterson (UTAH, 16.4 pts): DEN allows 22.6 points to PG/SG (-5% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -2232,7 +2319,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "POR",
+       "tone": "up",
+       "text": "Deni Avdija (POR, 24.0 pts): ATL allows 23.2 points to SF/PF (+6% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "down",
+       "text": "Dyson Daniels (ATL, 5.6 ast): POR allows 5.3 assists to PG/SG (-21% vs avg), game pace +2%."
+      }
+     ],
      "stories": [],
      "grid": {
       "ATL": {
@@ -3428,14 +3528,14 @@
       },
       {
        "team": "DET",
-       "pos": "C",
-       "name": "Seth McLaughlin",
+       "pos": "CB",
+       "name": "Ennis Rakestraw Jr.",
        "status": "Questionable"
       },
       {
        "team": "DET",
-       "pos": "CB",
-       "name": "Ennis Rakestraw Jr.",
+       "pos": "C",
+       "name": "Seth McLaughlin",
        "status": "Questionable"
       },
       {
@@ -4466,13 +4566,13 @@
       {
        "team": "PHI",
        "pos": "CB",
-       "name": "Riq Woolen",
+       "name": "Kelee Ringo",
        "status": "Out"
       },
       {
        "team": "PHI",
        "pos": "CB",
-       "name": "Kelee Ringo",
+       "name": "Riq Woolen",
        "status": "Out"
       },
       {
@@ -5979,14 +6079,14 @@
       },
       {
        "team": "LV",
-       "pos": "CB",
-       "name": "Darrell Luter Jr.",
+       "pos": "DT",
+       "name": "JJ Pegues",
        "status": "Out"
       },
       {
        "team": "LV",
-       "pos": "DT",
-       "name": "JJ Pegues",
+       "pos": "CB",
+       "name": "Darrell Luter Jr.",
        "status": "Out"
       },
       {
