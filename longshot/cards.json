@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-11T19:30:45-07:00",
+ "updated_az": "2026-12-11T20:00:53-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -7773,25 +7773,47 @@
      "watch": [
       {
        "kind": "story",
-       "team": "SJ",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: SJ lost 6-3 to LA on December 9."
+       "team": "LA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LA RW Quinton Byfield listed Out on the injury report."
       },
       {
        "kind": "mismatch",
        "team": "LA",
        "tone": "up",
        "text": "Quinton Byfield (LA, 14 pts in 26 gp): likely goalie Yaroslav Askarov 0.883 sv% (23 starts, lg 0.891), SJ allows 30.2 shots/gm (lg 27.3)."
-      }
-     ],
-     "stories": [
+      },
       {
        "kind": "story",
        "team": "SJ",
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SJ lost 6-3 to LA on December 9."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "LA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LA RW Quinton Byfield listed Out on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "SJ",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: SJ lost 6-3 to LA on December 9."
+      }
+     ],
+     "changes": [
+      {
+       "team": "LA",
+       "pos": "RW",
+       "name": "Quinton Byfield",
+       "status": "Out"
       }
      ],
      "grid": {
