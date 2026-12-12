@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-12T10:35:38-07:00",
+ "updated_az": "2026-12-12T10:50:57-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1113,6 +1113,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS F Draymond Green listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "GS",
        "tone": "up",
@@ -1125,7 +1132,15 @@
        "text": "Donovan Mitchell (CLE, 25.1 pts): GS allows 22.2 points to PG/SG (-6% vs avg), game pace +1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS F Draymond Green listed Out on the injury report."
+      }
+     ],
      "grid": {
       "GS": {
        "n": 30,
@@ -8516,32 +8531,6 @@
        "text": "Revenge spot: MIN lost 5-2 to WPG on October 13."
       }
      ],
-     "changes": [
-      {
-       "team": "MIN",
-       "pos": "LW",
-       "name": "Nick Foligno",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "D",
-       "name": "Jonas Brodin",
-       "status": "Out"
-      },
-      {
-       "team": "WPG",
-       "pos": "D",
-       "name": "Mario Ferraro",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "WPG",
-       "pos": "LW",
-       "name": "Alex Iafallo",
-       "status": "Day-To-Day"
-      }
-     ],
      "grid": {
       "WPG": {
        "n": 32,
@@ -8607,7 +8596,27 @@
         }
        ]
       }
-     }
+     },
+     "changes": [
+      {
+       "team": "MIN",
+       "pos": "LW",
+       "name": "Nick Foligno",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "D",
+       "name": "Jonas Brodin",
+       "status": "Out"
+      },
+      {
+       "team": "WPG",
+       "pos": "LW",
+       "name": "Alex Iafallo",
+       "status": "Day-To-Day"
+      }
+     ]
     },
     "ANA @ BUF": {
      "trend": {
@@ -9596,15 +9605,9 @@
       },
       {
        "team": "FLA",
-       "pos": "RW",
-       "name": "Garnet Hathaway",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "FLA",
        "pos": "C",
        "name": "Lars Eller",
-       "status": "Day-To-Day"
+       "status": "Out"
       }
      ]
     },
