@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-11T21:00:39-07:00",
+ "updated_az": "2026-12-11T21:30:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -7764,7 +7764,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "Fraser Minten (BOS, 20 pts in 30 gp): likely goalie Connor Hellebuyck 0.914 sv% (16 starts, lg 0.891), NJ allows 26.0 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "NJ": {
@@ -8004,7 +8011,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "CBJ",
+       "tone": "down",
+       "text": "Cole Sillinger (CBJ, 11 pts in 29 gp): likely goalie Jacob Fowler 0.907 sv% (21 starts, lg 0.891), MTL allows 26.7 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "MTL": {
@@ -8244,8 +8258,41 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "TB",
+       "tone": "up",
+       "text": "Brayden Point (TB, 20 pts in 27 gp): likely goalie Arturs Silovs 0.879 sv% (19 starts, lg 0.891), PIT allows 27.6 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PIT",
+       "tone": "down",
+       "text": "Trevor van Riemsdyk (PIT, 2 pts in 17 gp): likely goalie Andrei Vasilevskiy 0.897 sv% (23 starts, lg 0.891), TB allows 24.6 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
+     "changes": [
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Nikita Kucherov",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "C",
+       "name": "Anthony Cirelli",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
+       "pos": "D",
+       "name": "Trevor van Riemsdyk",
+       "status": "Day-To-Day"
+      }
+     ],
      "grid": {
       "PIT": {
        "n": 32,
@@ -8311,27 +8358,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Nikita Kucherov",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "C",
-       "name": "Anthony Cirelli",
-       "status": "Out"
-      },
-      {
-       "team": "PIT",
-       "pos": "D",
-       "name": "Trevor van Riemsdyk",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "WPG @ MIN": {
      "trend": {
@@ -8485,6 +8512,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 5-2 to WPG on October 13."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Quinn Hughes (MIN, 36 pts in 28 gp): likely goalie Stuart Skinner 0.886 sv% (22 starts, lg 0.891), WPG allows 28.7 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WPG",
+       "tone": "down",
+       "text": "Mario Ferraro (WPG, 5 pts in 34 gp): likely goalie Jesper Wallstedt 0.910 sv% (27 starts, lg 0.891), MIN allows 25.6 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -8494,6 +8533,32 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 5-2 to WPG on October 13."
+      }
+     ],
+     "changes": [
+      {
+       "team": "MIN",
+       "pos": "LW",
+       "name": "Nick Foligno",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "D",
+       "name": "Jonas Brodin",
+       "status": "Out"
+      },
+      {
+       "team": "WPG",
+       "pos": "D",
+       "name": "Mario Ferraro",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "WPG",
+       "pos": "LW",
+       "name": "Alex Iafallo",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -8561,33 +8626,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "MIN",
-       "pos": "LW",
-       "name": "Nick Foligno",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "D",
-       "name": "Jonas Brodin",
-       "status": "Out"
-      },
-      {
-       "team": "WPG",
-       "pos": "LW",
-       "name": "Alex Iafallo",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "WPG",
-       "pos": "D",
-       "name": "Mario Ferraro",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "ANA @ BUF": {
      "trend": {
@@ -8741,6 +8780,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: ANA lost 7-6 to BUF on October 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BUF",
+       "tone": "up",
+       "text": "Zach Benson (BUF, 29 pts in 29 gp): likely goalie Lukas Dostal 0.847 sv% (17 starts, lg 0.891), ANA allows 25.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -8985,6 +9030,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: TOR lost 4-3 to VGK on October 8."
+      },
+      {
+       "kind": "mismatch",
+       "team": "VGK",
+       "tone": "up",
+       "text": "Victor Olofsson (VGK, 18 pts in 20 gp): likely goalie Sergei Bobrovsky 0.880 sv% (17 starts, lg 0.891), TOR allows 28.8 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -9222,7 +9273,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "EDM",
+       "tone": "down",
+       "text": "Alex Formenton (EDM, 7 pts in 34 gp): likely goalie Linus Ullmark 0.930 sv% (20 starts, lg 0.891), OTT allows 26.3 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "EDM": {
@@ -9451,6 +9509,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "DET on the second night of a back-to-back, FLA rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "down",
+       "text": "Anton Johansson (DET, 6 pts in 30 gp): likely goalie Jacob Markstrom 0.904 sv% (19 starts, lg 0.891), FLA allows 25.5 shots/gm (lg 27.3)."
       },
       {
        "kind": "story",
@@ -9715,6 +9779,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CHI lost 6-0 to UTA on October 1."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTA",
+       "tone": "up",
+       "text": "Kailer Yamamoto (UTA, 13 pts in 22 gp): likely goalie Spencer Knight 0.889 sv% (25 starts, lg 0.891), CHI allows 30.3 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -9953,6 +10023,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DAL lost 5-3 to STL on November 27."
+      },
+      {
+       "kind": "mismatch",
+       "team": "STL",
+       "tone": "down",
+       "text": "Pavel Buchnevich (STL, 16 pts in 28 gp): likely goalie Jake Oettinger 0.913 sv% (23 starts, lg 0.891), DAL allows 23.9 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -10184,7 +10260,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Ilya Protas (WSH, 15 pts in 29 gp): likely goalie Mackenzie Blackwood 0.906 sv% (19 starts, lg 0.891), COL allows 26.7 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "WSH": {
@@ -10412,7 +10495,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "LA",
+       "tone": "up",
+       "text": "Erik Haula (LA, 12 pts in 28 gp): likely goalie Leevi Merilainen 0.875 sv% (22 starts, lg 0.891), VAN allows 30.1 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "VAN": {
@@ -10640,7 +10730,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NSH",
+       "tone": "up",
+       "text": "Brady Skjei (NSH, 13 pts in 32 gp): likely goalie Joey Daccord 0.874 sv% (15 starts, lg 0.891), SEA allows 30.2 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "NSH": {
