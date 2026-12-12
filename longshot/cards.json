@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-12T13:05:59-07:00",
+ "updated_az": "2026-12-12T13:20:57-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -7803,6 +7803,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "PIT",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PIT D Trevor van Riemsdyk listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "TB",
        "tone": "up",
@@ -7815,8 +7822,22 @@
        "text": "Trevor van Riemsdyk (PIT, 2 pts in 17 gp): likely goalie Andrei Vasilevskiy 0.897 sv% (23 starts, lg 0.891), TB allows 24.6 shots/gm (lg 27.4)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "PIT",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PIT D Trevor van Riemsdyk listed Out on the injury report."
+      }
+     ],
      "changes": [
+      {
+       "team": "PIT",
+       "pos": "D",
+       "name": "Trevor van Riemsdyk",
+       "status": "Out"
+      },
       {
        "team": "TB",
        "pos": "RW",
@@ -7828,12 +7849,6 @@
        "pos": "C",
        "name": "Anthony Cirelli",
        "status": "Out"
-      },
-      {
-       "team": "PIT",
-       "pos": "D",
-       "name": "Trevor van Riemsdyk",
-       "status": "Day-To-Day"
       }
      ],
      "grid": {
