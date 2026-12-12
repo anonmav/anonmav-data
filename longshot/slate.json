@@ -1,15 +1,15 @@
 {
- "pulled_utc": "2026-12-12T05:30:01+00:00",
+ "pulled_utc": "2026-12-12T09:31:39+00:00",
  "sports": {
   "nba": {
-   "label": "Sat Dec 12",
+   "label": "Tonight",
    "games": [
     {
      "event_id": "401910090",
      "game": "MIL @ MEM",
      "start_utc": "2026-12-12T22:00Z",
      "line": "MEM -9.5",
-     "total": 225.5,
+     "total": 226.5,
      "teams": [
       "MIL",
       "MEM"
@@ -24,13 +24,13 @@
      "event_id": "401910091",
      "game": "CHA @ WSH",
      "start_utc": "2026-12-13T00:00Z",
-     "line": "CHA -1.5",
+     "line": "WSH -1.5",
      "total": 217.5,
      "teams": [
       "CHA",
       "WSH"
      ],
-     "line_open": "CHA +1.5",
+     "line_open": "WSH -1.5",
      "total_open": 216.5,
      "indoor": true,
      "city": "Washington, DC"
@@ -85,7 +85,7 @@
      "game": "MIN @ PHX",
      "start_utc": "2026-12-13T02:00Z",
      "line": "MIN -2.5",
-     "total": 216.5,
+     "total": 215.5,
      "teams": [
       "MIN",
       "PHX"
@@ -100,7 +100,7 @@
      "game": "DEN @ UTAH",
      "start_utc": "2026-12-13T02:30Z",
      "line": "DEN -5.5",
-     "total": 235.5,
+     "total": 236.5,
      "teams": [
       "DEN",
       "UTAH"
@@ -115,7 +115,7 @@
      "game": "ATL @ POR",
      "start_utc": "2026-12-13T03:00Z",
      "line": "POR -1.5",
-     "total": 227.5,
+     "total": 228.5,
      "teams": [
       "ATL",
       "POR"
@@ -1628,12 +1628,12 @@
      "fg3": 0.6
     }
    ],
-   "roster_utc": "2026-12-12T05:30:05+00:00",
+   "roster_utc": "2026-12-12T09:31:43+00:00",
    "rosters_checked": 16,
    "teams": 16
   },
   "nhl": {
-   "label": "Sat Dec 12",
+   "label": "Tonight",
    "games": [
     {
      "event_id": "401892909",
@@ -1700,7 +1700,7 @@
      "event_id": "401892913",
      "game": "ANA @ BUF",
      "start_utc": "2026-12-13T00:00Z",
-     "line": "BUF -130",
+     "line": "BUF -135",
      "total": 6.5,
      "teams": [
       "ANA",
@@ -1820,7 +1820,7 @@
      "event_id": "401892921",
      "game": "NSH @ SEA",
      "start_utc": "2026-12-13T03:00Z",
-     "line": "NSH -148",
+     "line": "NSH -155",
      "total": 6.5,
      "teams": [
       "NSH",
@@ -1902,7 +1902,7 @@
      "start_utc": "2026-12-13T00:00Z",
      "injury": null,
      "gp": 31.0,
-     "toi": 25.75,
+     "toi": 25.816666666666666,
      "g": 0.03225806451612903,
      "a": 0.5806451612903226,
      "p": 0.6129032258064516,
@@ -2434,21 +2434,6 @@
      "sog": 1.606060606060606
     },
     {
-     "id": "3995",
-     "player": "Drew Doughty",
-     "team": "LA",
-     "pos": "D",
-     "game": "VAN @ LA",
-     "start_utc": "2026-12-13T03:00Z",
-     "injury": null,
-     "gp": 27.0,
-     "toi": 22.216666666666665,
-     "g": 0.037037037037037035,
-     "a": 0.4074074074074074,
-     "p": 0.4444444444444444,
-     "sog": 1.0
-    },
-    {
      "id": "3904189",
      "player": "Vince Dunn",
      "team": "SEA",
@@ -2492,6 +2477,21 @@
      "a": 0.24242424242424243,
      "p": 0.30303030303030304,
      "sog": 1.696969696969697
+    },
+    {
+     "id": "3995",
+     "player": "Drew Doughty",
+     "team": "LA",
+     "pos": "D",
+     "game": "VAN @ LA",
+     "start_utc": "2026-12-13T03:00Z",
+     "injury": null,
+     "gp": 28.0,
+     "toi": 22.166666666666668,
+     "g": 0.03571428571428571,
+     "a": 0.39285714285714285,
+     "p": 0.42857142857142855,
+     "sog": 1.0
     },
     {
      "id": "5206642",
@@ -2689,6 +2689,21 @@
      "sog": 0.8571428571428571
     },
     {
+     "id": "5746",
+     "player": "Justin Faulk",
+     "team": "DET",
+     "pos": "D",
+     "game": "FLA @ DET",
+     "start_utc": "2026-12-13T00:00Z",
+     "injury": null,
+     "gp": 31.0,
+     "toi": 21.066666666666666,
+     "g": 0.12903225806451613,
+     "a": 0.1935483870967742,
+     "p": 0.3225806451612903,
+     "sog": 1.5161290322580645
+    },
+    {
      "id": "4352732",
      "player": "Noah Dobson",
      "team": "MTL",
@@ -2704,21 +2719,6 @@
      "sog": 2.121212121212121
     },
     {
-     "id": "5746",
-     "player": "Justin Faulk",
-     "team": "DET",
-     "pos": "D",
-     "game": "FLA @ DET",
-     "start_utc": "2026-12-13T00:00Z",
-     "injury": null,
-     "gp": 31.0,
-     "toi": 21.033333333333335,
-     "g": 0.12903225806451613,
-     "a": 0.1935483870967742,
-     "p": 0.3225806451612903,
-     "sog": 1.5161290322580645
-    },
-    {
      "id": "4378677",
      "player": "Martin Fehervary",
      "team": "WSH",
@@ -2732,6 +2732,21 @@
      "a": 0.27586206896551724,
      "p": 0.27586206896551724,
      "sog": 0.4827586206896552
+    },
+    {
+     "id": "4874720",
+     "player": "Simon Edvinsson",
+     "team": "DET",
+     "pos": "D",
+     "game": "FLA @ DET",
+     "start_utc": "2026-12-13T00:00Z",
+     "injury": null,
+     "gp": 2.0,
+     "toi": 21.0,
+     "g": 0.0,
+     "a": 0.0,
+     "p": 0.0,
+     "sog": 2.0
     },
     {
      "id": "3648002",
@@ -2831,12 +2846,12 @@
      "game": "VAN @ LA",
      "start_utc": "2026-12-13T03:00Z",
      "injury": null,
-     "gp": 24.0,
-     "toi": 20.733333333333334,
-     "g": 0.5,
-     "a": 0.75,
-     "p": 1.25,
-     "sog": 2.9583333333333335
+     "gp": 25.0,
+     "toi": 20.683333333333334,
+     "g": 0.52,
+     "a": 0.76,
+     "p": 1.28,
+     "sog": 3.08
     },
     {
      "id": "4233566",
@@ -2929,36 +2944,6 @@
      "sog": 2.65625
     },
     {
-     "id": "5246",
-     "player": "Ben Chiarot",
-     "team": "DET",
-     "pos": "D",
-     "game": "FLA @ DET",
-     "start_utc": "2026-12-13T00:00Z",
-     "injury": null,
-     "gp": 31.0,
-     "toi": 20.566666666666666,
-     "g": 0.03225806451612903,
-     "a": 0.12903225806451613,
-     "p": 0.16129032258064516,
-     "sog": 1.096774193548387
-    },
-    {
-     "id": "4874720",
-     "player": "Simon Edvinsson",
-     "team": "DET",
-     "pos": "D",
-     "game": "FLA @ DET",
-     "start_utc": "2026-12-13T00:00Z",
-     "injury": null,
-     "gp": 2.0,
-     "toi": 20.566666666666666,
-     "g": 0.0,
-     "a": 0.0,
-     "p": 0.0,
-     "sog": 2.0
-    },
-    {
      "id": "4233594",
      "player": "Nick Suzuki",
      "team": "MTL",
@@ -3032,6 +3017,21 @@
      "a": 0.3,
      "p": 0.5,
      "sog": 1.0
+    },
+    {
+     "id": "5246",
+     "player": "Ben Chiarot",
+     "team": "DET",
+     "pos": "D",
+     "game": "FLA @ DET",
+     "start_utc": "2026-12-13T00:00Z",
+     "injury": null,
+     "gp": 31.0,
+     "toi": 20.416666666666668,
+     "g": 0.03225806451612903,
+     "a": 0.12903225806451613,
+     "p": 0.16129032258064516,
+     "sog": 1.096774193548387
     },
     {
      "id": "2968818",
@@ -3169,6 +3169,21 @@
      "sog": 0.6666666666666666
     },
     {
+     "id": "4874722",
+     "player": "Brandt Clarke",
+     "team": "LA",
+     "pos": "D",
+     "game": "VAN @ LA",
+     "start_utc": "2026-12-13T03:00Z",
+     "injury": null,
+     "gp": 29.0,
+     "toi": 20.233333333333334,
+     "g": 0.10344827586206896,
+     "a": 0.4827586206896552,
+     "p": 0.5862068965517241,
+     "sog": 1.6896551724137931
+    },
+    {
      "id": "5208",
      "player": "Ryan O'Reilly",
      "team": "NSH",
@@ -3274,21 +3289,6 @@
      "sog": 2.933333333333333
     },
     {
-     "id": "4874722",
-     "player": "Brandt Clarke",
-     "team": "LA",
-     "pos": "D",
-     "game": "VAN @ LA",
-     "start_utc": "2026-12-13T03:00Z",
-     "injury": null,
-     "gp": 28.0,
-     "toi": 20.133333333333333,
-     "g": 0.10714285714285714,
-     "a": 0.5,
-     "p": 0.6071428571428571,
-     "sog": 1.7142857142857142
-    },
-    {
      "id": "2968772",
      "player": "Filip Forsberg",
      "team": "NSH",
@@ -3342,14 +3342,14 @@
      "start_utc": "2026-12-13T00:00Z",
      "injury": null,
      "gp": 31.0,
-     "toi": 19.616666666666667,
+     "toi": 19.733333333333334,
      "g": 0.3870967741935484,
      "a": 0.5806451612903226,
      "p": 0.967741935483871,
      "sog": 2.4838709677419355
     }
    ],
-   "roster_utc": "2026-12-12T05:30:10+00:00",
+   "roster_utc": "2026-12-12T09:31:48+00:00",
    "rosters_checked": 26,
    "teams": 26
   },
@@ -3373,9 +3373,9 @@
      "city": "Cincinnati, OH",
      "wx": {
       "cond": "Rain",
-      "temp_f": 48,
-      "wind_mph": 5,
-      "gust_mph": 6,
+      "temp_f": 49,
+      "wind_mph": 6,
+      "gust_mph": 15,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3398,9 +3398,9 @@
      "city": "Cleveland, OH",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 49,
-      "wind_mph": 7,
-      "gust_mph": 10,
+      "temp_f": 50,
+      "wind_mph": 10,
+      "gust_mph": 24,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3442,11 +3442,11 @@
      "city": "Miami Gardens, FL",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 82,
-      "wind_mph": 15,
+      "temp_f": 80,
+      "wind_mph": 16,
       "gust_mph": 25,
       "src": "Open-Meteo",
-      "flag": "wind 15 mph, gusts 25 mph"
+      "flag": "wind 16 mph, gusts 25 mph"
      },
      "move": {
       "spread": -10.0,
@@ -3468,10 +3468,10 @@
      "indoor": false,
      "city": "East Rutherford, NJ",
      "wx": {
-      "cond": "Sunny",
+      "cond": "Mostly sunny",
       "temp_f": 55,
       "wind_mph": 10,
-      "gust_mph": 21,
+      "gust_mph": 20,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3494,8 +3494,8 @@
      "city": "Philadelphia, PA",
      "wx": {
       "cond": "Mostly sunny",
-      "temp_f": 55,
-      "wind_mph": 8,
+      "temp_f": 56,
+      "wind_mph": 9,
       "gust_mph": 22,
       "src": "Open-Meteo"
      },
@@ -3520,10 +3520,11 @@
      "city": "Landover, MD",
      "wx": {
       "cond": "Partly sunny",
-      "temp_f": 54,
-      "wind_mph": 9,
-      "gust_mph": 20,
-      "src": "Open-Meteo"
+      "temp_f": 55,
+      "wind_mph": 10,
+      "gust_mph": 26,
+      "src": "Open-Meteo",
+      "flag": "gusts 26 mph"
      }
     },
     {
@@ -3542,9 +3543,9 @@
      "city": "Charlotte, NC",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 55,
-      "wind_mph": 5,
-      "gust_mph": 14,
+      "temp_f": 56,
+      "wind_mph": 4,
+      "gust_mph": 8,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3567,9 +3568,9 @@
      "city": "Baltimore, MD",
      "wx": {
       "cond": "Mostly sunny",
-      "temp_f": 53,
-      "wind_mph": 9,
-      "gust_mph": 22,
+      "temp_f": 54,
+      "wind_mph": 10,
+      "gust_mph": 24,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3612,8 +3613,8 @@
      "wx": {
       "cond": "Mostly sunny",
       "temp_f": 57,
-      "wind_mph": 10,
-      "gust_mph": 16,
+      "wind_mph": 9,
+      "gust_mph": 14,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3638,8 +3639,8 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 47,
-      "wind_mph": 3,
-      "gust_mph": 8,
+      "wind_mph": 4,
+      "gust_mph": 7,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3663,9 +3664,9 @@
      "city": "Green Bay, WI",
      "wx": {
       "cond": "Partly cloudy",
-      "temp_f": 30,
-      "wind_mph": 9,
-      "gust_mph": 22,
+      "temp_f": 28,
+      "wind_mph": 5,
+      "gust_mph": 23,
       "src": "Open-Meteo"
      },
      "move": {
@@ -3687,10 +3688,10 @@
      "indoor": false,
      "city": "Jacksonville, FL",
      "wx": {
-      "cond": "Thunderstorms",
+      "cond": "Cloudy",
       "temp_f": 68,
       "wind_mph": 5,
-      "gust_mph": 6,
+      "gust_mph": 8,
       "src": "Open-Meteo"
      },
      "move": {
@@ -11482,7 +11483,7 @@
     }
    ],
    "week": 14,
-   "roster_utc": "2026-12-12T05:30:56+00:00",
+   "roster_utc": "2026-12-12T09:32:11+00:00",
    "rosters_checked": 28,
    "teams": 28
   }
