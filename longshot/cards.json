@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-13T12:30:30-07:00",
+ "updated_az": "2026-12-13T12:40:27-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -486,13 +486,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "OKC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "OKC C Isaiah Hartenstein listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "TOR",
        "tone": "down",
        "text": "Immanuel Quickley (TOR, 7.4 ast): OKC allows 6.2 assists to PG/SG (-7% vs avg), game pace -1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "OKC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "OKC C Isaiah Hartenstein listed Out on the injury report."
+      }
+     ],
      "grid": {
       "TOR": {
        "n": 30,
@@ -584,6 +599,12 @@
       }
      },
      "changes": [
+      {
+       "team": "OKC",
+       "pos": "C",
+       "name": "Isaiah Hartenstein",
+       "status": "Out"
+      },
       {
        "team": "OKC",
        "pos": "G",
