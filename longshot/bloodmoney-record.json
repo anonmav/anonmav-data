@@ -4,18 +4,6 @@
  "tz": "Arizona (MST)",
  "card": "Blood Money",
  "note": "Money share at least 10 points above ticket share, on a side with a consensus win chance of 55% or better. That chance is an estimate. Backtest covers completed games from September 9 through November 10, 2026. The sample is small and should be treated as low confidence. Losses are listed with their dates.",
- "sources": [
-  {
-   "name": "Action Network",
-   "use": "public betting splits, ticket share and money share",
-   "url": "https://www.actionnetwork.com"
-  },
-  {
-   "name": "ESPN",
-   "use": "schedules and final scores",
-   "url": "https://www.espn.com"
-  }
- ],
  "rule": {
   "min_money_lead": 10,
   "min_consensus_pct": 55,
