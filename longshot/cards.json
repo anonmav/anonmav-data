@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-13T10:30:58-07:00",
+ "updated_az": "2026-12-13T10:40:53-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2722,13 +2722,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "DET",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "DET RB Jahmyr Gibbs listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "DET",
        "tone": "up",
@@ -2741,15 +2734,7 @@
        "text": "Tony Pollard (TEN, RB): DET allows 3.79 yds/carry (-0.32 vs avg), RB share 92% L3."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "DET",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "DET RB Jahmyr Gibbs listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "TEN": {
        "n": 32,
@@ -3126,13 +3111,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIA RB Ollie Gordon II listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "CHI",
        "tone": "up",
@@ -3145,22 +3123,7 @@
        "text": "Kyle McCord (MIA, QB): CHI pressure 17% of dropbacks, his line allows 17% (lg 16%)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIA RB Ollie Gordon II listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "CHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CHI RB D'Andre Swift listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "CHI": {
        "n": 32,
@@ -4667,10 +4630,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "CAR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CAR TE Darren Waller listed Out on the injury report."
+       "team": "NO",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NO lost 20-17 to CAR on November 15."
       },
       {
        "kind": "mismatch",
@@ -4686,13 +4649,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "CAR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CAR TE Darren Waller listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "NO",
@@ -4848,6 +4804,12 @@
       },
       {
        "team": "CAR",
+       "pos": "TE",
+       "name": "Darren Waller",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
        "pos": "QB",
        "name": "Haynes King",
        "status": "Out"
@@ -4904,12 +4866,6 @@
        "team": "NO",
        "pos": "LB",
        "name": "Carl Granderson",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "TE",
-       "name": "Darren Waller",
        "status": "Questionable"
       }
      ],
@@ -5077,13 +5033,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB WR Chris Godwin Jr. listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "BAL",
        "tone": "up",
@@ -5096,15 +5045,7 @@
        "text": "Ja'Kobi Lane (BAL) draws Zyon McCollum on 52% of routes. ACE 36 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB WR Chris Godwin Jr. listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "TB": {
        "n": 32,
@@ -7316,7 +7257,7 @@
        "team": "BOS",
        "effect": "hurts",
        "tone": "down",
-       "text": "BOS D Hampus Lindholm listed Out on the injury report."
+       "text": "BOS on the second night of a back-to-back, CAR rested 1 day."
       },
       {
        "kind": "mismatch",
@@ -7327,19 +7268,12 @@
       {
        "kind": "story",
        "team": "BOS",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "BOS on the second night of a back-to-back, CAR rested 1 day."
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: BOS lost 2-1 to CAR on October 27."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "BOS",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "BOS D Hampus Lindholm listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "BOS",
@@ -7353,14 +7287,6 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BOS lost 2-1 to CAR on October 27."
-      }
-     ],
-     "changes": [
-      {
-       "team": "BOS",
-       "pos": "D",
-       "name": "Hampus Lindholm",
-       "status": "Out"
       }
      ],
      "grid": {
@@ -7428,7 +7354,15 @@
         }
        ]
       }
-     }
+     },
+     "changes": [
+      {
+       "team": "BOS",
+       "pos": "D",
+       "name": "Hampus Lindholm",
+       "status": "Out"
+      }
+     ]
     },
     "CBJ @ NYR": {
      "trend": {
