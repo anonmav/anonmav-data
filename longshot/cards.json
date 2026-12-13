@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-12T20:30:43-07:00",
+ "updated_az": "2026-12-12T21:01:00-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BKN lost 125-124 to BOS on October 27."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "up",
+       "text": "Derrick White (BOS, 5.0 ast): BKN allows 7.3 assists to PG/SG (+9% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "down",
+       "text": "Day'Ron Sharpe (BKN, 7.7 reb): BOS allows 12.2 rebounds to C (-17% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -436,7 +448,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Immanuel Quickley (TOR, 7.4 ast): OKC allows 6.2 assists to PG/SG (-7% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "TOR": {
@@ -718,7 +737,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "up",
+       "text": "John Collins (DET, 5.3 reb): IND allows 9.7 rebounds to SF/PF (+6% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "down",
+       "text": "Aaron Nesmith (IND, 11.1 pts): DET allows 20.9 points to PG/SG (-12% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "DET": {
@@ -1006,7 +1038,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "Amen Thompson (HOU, 6.7 reb): CHI allows 6.6 rebounds to PG/SG (+8% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "down",
+       "text": "Alperen Sengun (HOU, 7.4 ast): CHI allows 3.4 assists to C (-19% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "HOU": {
@@ -1287,6 +1332,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAC lost 124-112 to SA on November 19."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Devin Vassell (SA, 11.9 pts): LAC allows 24.8 points to PG/SG (+5% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "down",
+       "text": "Rui Hachimura (LAC, 6.2 reb): SA allows 8.5 rebounds to SF/PF (-7% vs avg)."
       }
      ],
      "stories": [
@@ -1433,7 +1490,7 @@
       },
       {
        "team": "SA",
-       "pos": "SF",
+       "pos": "PG",
        "name": "Dylan Harper",
        "status": "Day-To-Day"
       },
@@ -1597,6 +1654,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SAC lost 113-105 to NO on November 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "up",
+       "text": "Zach LaVine (SAC, 20.3 pts): NO allows 27.1 points to PG/SG (+14% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "down",
+       "text": "De'Andre Hunter (SAC, 15.0 pts): NO allows 20.6 points to SF/PF (-6% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -6972,6 +7041,12 @@
        "text": "BOS on the second night of a back-to-back, CAR rested 1 day."
       },
       {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "JJ Peterka (BOS, 24 pts in 30 gp): likely goalie Pyotr Kochetkov 0.913 sv% (18 starts, lg 0.891), CAR allows 22.8 shots/gm (lg 27.4)."
+      },
+      {
        "kind": "story",
        "team": "BOS",
        "effect": "helps",
@@ -6993,6 +7068,14 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BOS lost 2-1 to CAR on October 27."
+      }
+     ],
+     "changes": [
+      {
+       "team": "CAR",
+       "pos": "LW",
+       "name": "Nikolaj Ehlers",
+       "status": "Day-To-Day"
       }
      ],
      "grid": {
@@ -7060,15 +7143,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "CAR",
-       "pos": "LW",
-       "name": "Nikolaj Ehlers",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "CBJ @ NYR": {
      "trend": {
@@ -7459,7 +7534,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "ANA",
+       "tone": "up",
+       "text": "Frank Vatrano (ANA, 8 pts in 17 gp): likely goalie Sergei Bobrovsky 0.880 sv% (17 starts, lg 0.891), TOR allows 28.8 shots/gm (lg 27.4)."
+      }
+     ],
      "stories": [],
      "grid": {
       "ANA": {
@@ -7618,16 +7700,6 @@
       "STL": {
        "games": [
         {
-         "d": "2026-12-03",
-         "opp": "PIT",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-05",
          "opp": "CHI",
          "home": true,
@@ -7666,6 +7738,16 @@
          "line": 1.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-13",
+         "opp": "DAL",
+         "home": false,
+         "w": false,
+         "s": "4-8",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -7679,32 +7761,23 @@
        ],
        "fav": [
         2,
-        1
+        0
        ],
        "dog": [
         1,
-        1
+        2
        ]
       }
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
+       "kind": "mismatch",
+       "team": "STL",
        "tone": "down",
-       "text": "TB on the second night of a back-to-back, STL rested 2 days."
+       "text": "Pavel Buchnevich (STL, 16 pts in 28 gp): likely goalie Andrei Vasilevskiy 0.897 sv% (23 starts, lg 0.891), TB allows 24.6 shots/gm (lg 27.4)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB on the second night of a back-to-back, STL rested 2 days."
-      }
-     ],
+     "stories": [],
      "grid": {
       "TB": {
        "n": 32,
