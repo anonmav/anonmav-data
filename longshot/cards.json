@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T16:00:44-07:00",
+ "updated_az": "2026-12-14T16:10:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -156,7 +156,7 @@
        "team": "TOR",
        "effect": "hurts",
        "tone": "down",
-       "text": "TOR F Collin Murray-Boyles listed Out on the injury report."
+       "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
       },
       {
        "kind": "mismatch",
@@ -166,20 +166,13 @@
       },
       {
        "kind": "story",
-       "team": "TOR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
+       "team": "CHA",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: CHA lost 117-111 to TOR on December 7."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TOR F Collin Murray-Boyles listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "TOR",
@@ -293,15 +286,15 @@
        "status": "Out"
       },
       {
-       "team": "TOR",
-       "pos": "PF",
-       "name": "Collin Murray-Boyles",
-       "status": "Out"
-      },
-      {
        "team": "CHA",
        "pos": "G",
        "name": "Kon Knueppel",
+       "status": "Out"
+      },
+      {
+       "team": "TOR",
+       "pos": "F",
+       "name": "Collin Murray-Boyles",
        "status": "Out"
       },
       {
@@ -322,20 +315,6 @@
        "rank": 20,
        "n": 30,
        "v": 22.4,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "TOR",
-       "pos": "PF",
-       "out": "Collin Murray-Boyles",
-       "status": "Out",
-       "backup": "Scottie Barnes",
-       "def": "CHA",
-       "rank": 1,
-       "n": 30,
-       "v": 20.1,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1806,13 +1785,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "DAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DAL G Kyrie Irving listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "MIL",
        "tone": "up",
        "text": "Brayden Burries (MIL, 5.6 reb): DAL allows 6.8 rebounds to PG/SG (+10% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "DAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DAL G Kyrie Irving listed Out on the injury report."
+      }
+     ],
      "grid": {
       "MIL": {
        "n": 30,
@@ -1948,14 +1942,14 @@
       },
       {
        "team": "DAL",
-       "pos": "C",
-       "name": "Moussa Cisse",
+       "pos": "G",
+       "name": "Jett Howard",
        "status": "Day-To-Day"
       },
       {
        "team": "DAL",
-       "pos": "G",
-       "name": "Jett Howard",
+       "pos": "C",
+       "name": "Moussa Cisse",
        "status": "Day-To-Day"
       }
      ],
