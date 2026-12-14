@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T12:00:37-07:00",
+ "updated_az": "2026-12-14T12:30:44-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -280,15 +280,15 @@
      },
      "changes": [
       {
-       "team": "CHA",
-       "pos": "G",
-       "name": "Kon Knueppel",
+       "team": "TOR",
+       "pos": "SF",
+       "name": "RJ Barrett",
        "status": "Out"
       },
       {
-       "team": "TOR",
-       "pos": "F",
-       "name": "RJ Barrett",
+       "team": "CHA",
+       "pos": "G",
+       "name": "Kon Knueppel",
        "status": "Out"
       },
       {
@@ -302,6 +302,22 @@
        "pos": "F",
        "name": "Collin Murray-Boyles",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "TOR",
+       "pos": "SF",
+       "out": "RJ Barrett",
+       "status": "Out",
+       "backup": "Allen Graves",
+       "def": "CHA",
+       "rank": 20,
+       "n": 30,
+       "v": 22.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -572,9 +588,15 @@
      },
      "changes": [
       {
+       "team": "BKN",
+       "pos": "SG",
+       "name": "Trey Murphy III",
+       "status": "Out"
+      },
+      {
        "team": "DET",
-       "pos": "PG",
-       "name": "Cade Cunningham",
+       "pos": "C",
+       "name": "Jalen Duren",
        "status": "Out"
       },
       {
@@ -591,20 +613,14 @@
       },
       {
        "team": "DET",
-       "pos": "C",
-       "name": "Jalen Duren",
+       "pos": "G",
+       "name": "Cade Cunningham",
        "status": "Out"
       },
       {
        "team": "DET",
        "pos": "F",
        "name": "Taurean Prince",
-       "status": "Out"
-      },
-      {
-       "team": "BKN",
-       "pos": "F",
-       "name": "Trey Murphy III",
        "status": "Out"
       },
       {
@@ -618,6 +634,36 @@
        "pos": "G",
        "name": "Nolan Traore",
        "status": "Out"
+      }
+     ],
+     "next": [
+      {
+       "team": "BKN",
+       "pos": "SG",
+       "out": "Trey Murphy III",
+       "status": "Out",
+       "backup": "Keon Ellis",
+       "def": "DET",
+       "rank": 1,
+       "n": 30,
+       "v": 18.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "DET",
+       "pos": "C",
+       "out": "Jalen Duren",
+       "status": "Out",
+       "backup": "John Collins",
+       "def": "BKN",
+       "rank": 25,
+       "n": 30,
+       "v": 22.0,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -1254,6 +1300,12 @@
      "changes": [
       {
        "team": "BOS",
+       "pos": "SF",
+       "name": "Jayson Tatum",
+       "status": "Out"
+      },
+      {
+       "team": "BOS",
        "pos": "C",
        "name": "Mitchell Robinson",
        "status": "Out"
@@ -1262,12 +1314,6 @@
        "team": "BOS",
        "pos": "G",
        "name": "Payton Pritchard",
-       "status": "Out"
-      },
-      {
-       "team": "BOS",
-       "pos": "F",
-       "name": "Jayson Tatum",
        "status": "Out"
       },
       {
@@ -1299,18 +1345,22 @@
        "pos": "HC",
        "name": "WSH head coach Adam Caporn took over from Brian Keefe recently.",
        "status": "Coaching"
-      },
+      }
+     ],
+     "next": [
       {
        "team": "BOS",
-       "pos": "PF",
-       "name": "Paul George",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "BOS",
-       "pos": "C",
-       "name": "Neemias Queta",
-       "status": "Day-To-Day"
+       "pos": "SF",
+       "out": "Jayson Tatum",
+       "status": "Out",
+       "backup": "Baylor Scheierman",
+       "def": "WSH",
+       "rank": 29,
+       "n": 30,
+       "v": 24.3,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -1581,18 +1631,6 @@
        "status": "Out"
       },
       {
-       "team": "MIA",
-       "pos": "SF",
-       "name": "Pelle Larsson",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CHI",
-       "pos": "SG",
-       "name": "Norman Powell",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "CHI",
        "pos": "F",
        "name": "Leonard Miller",
@@ -1747,13 +1785,42 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL F Kyle Kuzma listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "MIL",
        "tone": "up",
        "text": "Brayden Burries (MIL, 5.6 reb): DAL allows 6.8 rebounds to PG/SG (+10% vs avg)."
+      },
+      {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL F Jaime Jaquez Jr. listed Out on the injury report."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL F Kyle Kuzma listed Out on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL F Jaime Jaquez Jr. listed Out on the injury report."
+      }
+     ],
      "grid": {
       "MIL": {
        "n": 30,
@@ -1846,6 +1913,18 @@
      },
      "changes": [
       {
+       "team": "MIL",
+       "pos": "SF",
+       "name": "Jaime Jaquez Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "PF",
+       "name": "Kyle Kuzma",
+       "status": "Out"
+      },
+      {
        "team": "DAL",
        "pos": "F",
        "name": "Sergio de Larrea",
@@ -1870,12 +1949,6 @@
        "status": "Out"
       },
       {
-       "team": "MIL",
-       "pos": "PF",
-       "name": "Kyle Kuzma",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "DAL",
        "pos": "PG",
        "name": "Kyrie Irving",
@@ -1892,12 +1965,36 @@
        "pos": "G",
        "name": "Jett Howard",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "MIL",
+       "pos": "SF",
+       "out": "Jaime Jaquez Jr.",
+       "status": "Out",
+       "backup": "Nate Ament",
+       "def": "DAL",
+       "rank": 15,
+       "n": 30,
+       "v": 21.6,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       },
       {
        "team": "MIL",
-       "pos": "G",
-       "name": "Gary Trent Jr.",
-       "status": "Day-To-Day"
+       "pos": "PF",
+       "out": "Kyle Kuzma",
+       "status": "Out",
+       "backup": "Ousmane Dieng",
+       "def": "DAL",
+       "rank": 30,
+       "n": 30,
+       "v": 25.6,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -2169,14 +2266,14 @@
      "changes": [
       {
        "team": "MEM",
-       "pos": "PG",
-       "name": "Ty Jerome",
+       "pos": "F",
+       "name": "Karim Lopez",
        "status": "Out"
       },
       {
        "team": "MEM",
-       "pos": "F",
-       "name": "Karim Lopez",
+       "pos": "G",
+       "name": "Ty Jerome",
        "status": "Out"
       },
       {
@@ -2226,22 +2323,6 @@
        "pos": "G",
        "name": "Gary Payton II",
        "status": "Day-To-Day"
-      }
-     ],
-     "next": [
-      {
-       "team": "MEM",
-       "pos": "PG",
-       "out": "Ty Jerome",
-       "status": "Out",
-       "backup": "Scotty Pippen Jr.",
-       "def": "GS",
-       "rank": 7,
-       "n": 30,
-       "v": 22.6,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -2396,16 +2477,30 @@
        "team": "HOU",
        "effect": "hurts",
        "tone": "down",
-       "text": "HOU on the second night of a back-to-back, NY rested 1 day."
+       "text": "HOU G Fred VanVleet listed Out on the injury report."
       },
       {
        "kind": "mismatch",
        "team": "NY",
        "tone": "down",
        "text": "Karl-Anthony Towns (NY, 13.2 reb): HOU allows 12.6 rebounds to C (-14% vs avg), game pace -2%."
+      },
+      {
+       "kind": "story",
+       "team": "HOU",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "HOU on the second night of a back-to-back, NY rested 1 day."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "HOU",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "HOU G Fred VanVleet listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "HOU",
@@ -2506,6 +2601,12 @@
      },
      "changes": [
       {
+       "team": "HOU",
+       "pos": "PG",
+       "name": "Fred VanVleet",
+       "status": "Out"
+      },
+      {
        "team": "NY",
        "pos": "G",
        "name": "Miles McBride",
@@ -2524,10 +2625,32 @@
        "status": "Day-To-Day"
       },
       {
+       "team": "HOU",
+       "pos": "PF",
+       "name": "Alperen Sengun",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "NY",
        "pos": "C",
        "name": "Andre Drummond",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "HOU",
+       "pos": "PG",
+       "out": "Fred VanVleet",
+       "status": "Out",
+       "backup": "Marcus Smart",
+       "def": "NY",
+       "rank": 2,
+       "n": 30,
+       "v": 21.1,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -3134,8 +3257,14 @@
        "status": "Out"
       },
       {
+       "team": "MIN",
+       "pos": "PG",
+       "name": "Terrence Shannon Jr.",
+       "status": "Out"
+      },
+      {
        "team": "UTAH",
-       "pos": "F",
+       "pos": "PF",
        "name": "Jaren Jackson Jr.",
        "status": "Out"
       },
@@ -3165,12 +3294,6 @@
       },
       {
        "team": "MIN",
-       "pos": "PG",
-       "name": "Terrence Shannon Jr.",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIN",
        "pos": "F",
        "name": "Joan Beringer",
        "status": "Day-To-Day"
@@ -3182,7 +3305,21 @@
        "pos": "PG",
        "out": "LaMelo Ball",
        "status": "Out",
-       "backup": "Terrence Shannon Jr.",
+       "backup": "Bones Hyland",
+       "def": "UTAH",
+       "rank": 28,
+       "n": 30,
+       "v": 29.6,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
+      {
+       "team": "MIN",
+       "pos": "PG",
+       "out": "Terrence Shannon Jr.",
+       "status": "Out",
+       "backup": "Bones Hyland",
        "def": "UTAH",
        "rank": 28,
        "n": 30,
@@ -3880,242 +4017,6 @@
   "nhl": {
    "day": "2026-12-14",
    "games": {
-    "BUF @ OTT": {
-     "trend": {
-      "BUF": {
-       "games": [
-        {
-         "d": "2026-12-04",
-         "opp": "CGY",
-         "home": false,
-         "w": true,
-         "s": "4-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-05",
-         "opp": "VAN",
-         "home": false,
-         "w": true,
-         "s": "6-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-07",
-         "opp": "SEA",
-         "home": false,
-         "w": false,
-         "s": "3-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "EDM",
-         "home": true,
-         "w": false,
-         "s": "1-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "ANA",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        3,
-        1
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      },
-      "OTT": {
-       "games": [
-        {
-         "d": "2026-12-06",
-         "opp": "TB",
-         "home": true,
-         "w": true,
-         "s": "4-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-07",
-         "opp": "MTL",
-         "home": false,
-         "w": true,
-         "s": "2-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "ANA",
-         "home": true,
-         "w": true,
-         "s": "6-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "VGK",
-         "home": true,
-         "w": true,
-         "s": "5-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "EDM",
-         "home": true,
-         "w": false,
-         "s": "0-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        3,
-        1
-       ],
-       "dog": [
-        1,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "BUF",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BUF lost 2-1 to OTT on November 4."
-      },
-      {
-       "kind": "mismatch",
-       "team": "BUF",
-       "tone": "down",
-       "text": "Zach Benson (BUF, 30 pts in 30 gp): likely goalie Linus Ullmark 0.932 sv% (21 starts, lg 0.891), OTT allows 26.2 shots/gm (lg 27.3)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "BUF",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BUF lost 2-1 to OTT on November 4."
-      }
-     ],
-     "grid": {
-      "BUF": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.28,
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.6,
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 72.0,
-         "rank": 26,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Ukko-Pekka Luukkonen 0.885 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "OTT": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.66,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.2,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 80.0,
-         "rank": 12,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Linus Ullmark 0.932 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "FLA @ PHI": {
      "trend": {
       "FLA": {
@@ -4338,16 +4239,16 @@
      },
      "changes": [
       {
+       "team": "PHI",
+       "pos": "RW",
+       "name": "Porter Martone",
+       "status": "Out"
+      },
+      {
        "team": "FLA",
        "pos": "LW",
        "name": "Matthew Tkachuk",
        "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "RW",
-       "name": "Porter Martone",
-       "status": "Day-To-Day"
       }
      ]
     },
@@ -5058,7 +4959,15 @@
         }
        ]
       }
-     }
+     },
+     "changes": [
+      {
+       "team": "SJ",
+       "pos": "C",
+       "name": "Tyler Toffoli",
+       "status": "Out"
+      }
+     ]
     }
    }
   }
