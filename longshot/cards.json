@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T12:30:44-07:00",
+ "updated_az": "2026-12-14T13:00:44-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1785,42 +1785,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL F Kyle Kuzma listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "MIL",
        "tone": "up",
        "text": "Brayden Burries (MIL, 5.6 reb): DAL allows 6.8 rebounds to PG/SG (+10% vs avg)."
-      },
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL F Jaime Jaquez Jr. listed Out on the injury report."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL F Kyle Kuzma listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL F Jaime Jaquez Jr. listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "MIL": {
        "n": 30,
@@ -2477,30 +2448,16 @@
        "team": "HOU",
        "effect": "hurts",
        "tone": "down",
-       "text": "HOU G Fred VanVleet listed Out on the injury report."
+       "text": "HOU on the second night of a back-to-back, NY rested 1 day."
       },
       {
        "kind": "mismatch",
        "team": "NY",
        "tone": "down",
        "text": "Karl-Anthony Towns (NY, 13.2 reb): HOU allows 12.6 rebounds to C (-14% vs avg), game pace -2%."
-      },
-      {
-       "kind": "story",
-       "team": "HOU",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "HOU on the second night of a back-to-back, NY rested 1 day."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "HOU",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "HOU G Fred VanVleet listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "HOU",
@@ -3125,10 +3082,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN G Terrence Shannon Jr. listed Out on the injury report."
+       "team": "UTAH",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: UTAH lost 115-100 to MIN on November 8."
       },
       {
        "kind": "mismatch",
@@ -3144,13 +3101,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN G Terrence Shannon Jr. listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "UTAH",
@@ -3257,12 +3207,6 @@
        "status": "Out"
       },
       {
-       "team": "MIN",
-       "pos": "PG",
-       "name": "Terrence Shannon Jr.",
-       "status": "Out"
-      },
-      {
        "team": "UTAH",
        "pos": "PF",
        "name": "Jaren Jackson Jr.",
@@ -3278,6 +3222,12 @@
        "team": "MIN",
        "pos": "G",
        "name": "Jaylen Clark",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "G",
+       "name": "Terrence Shannon Jr.",
        "status": "Out"
       },
       {
@@ -3315,18 +3265,18 @@
        "sleeper": true
       },
       {
-       "team": "MIN",
-       "pos": "PG",
-       "out": "Terrence Shannon Jr.",
+       "team": "UTAH",
+       "pos": "PF",
+       "out": "Jaren Jackson Jr.",
        "status": "Out",
-       "backup": "Bones Hyland",
-       "def": "UTAH",
-       "rank": 28,
+       "backup": "Kyle Filipowski",
+       "def": "MIN",
+       "rank": 17,
        "n": 30,
-       "v": 29.6,
+       "v": 22.0,
        "yds": null,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     },
