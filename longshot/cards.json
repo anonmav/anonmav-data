@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-13T19:30:24-07:00",
+ "updated_az": "2026-12-13T20:00:25-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2466,6 +2466,12 @@
        "pos": "G",
        "name": "Jordan Clarkson",
        "status": "Out"
+      },
+      {
+       "team": "NY",
+       "pos": "G",
+       "name": "Jalen Brunson",
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -3918,6 +3924,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BUF lost 2-1 to OTT on November 4."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BUF",
+       "tone": "down",
+       "text": "Zach Benson (BUF, 30 pts in 30 gp): likely goalie Linus Ullmark 0.932 sv% (21 starts, lg 0.891), OTT allows 26.2 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -4141,8 +4153,47 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "Denver Barkey (PHI, 19 pts in 30 gp): likely goalie Jacob Markstrom 0.904 sv% (20 starts, lg 0.891), FLA allows 25.9 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
+     "changes": [
+      {
+       "team": "FLA",
+       "pos": "C",
+       "name": "Lars Eller",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "D",
+       "name": "Cam York",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "PHI",
+       "pos": "RW",
+       "name": "Travis Konecny",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "PHI",
+       "pos": "RW",
+       "name": "Porter Martone",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "FLA",
+       "pos": "LW",
+       "name": "Matthew Tkachuk",
+       "status": "Day-To-Day"
+      }
+     ],
      "grid": {
       "FLA": {
        "n": 32,
@@ -4208,39 +4259,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "FLA",
-       "pos": "C",
-       "name": "Lars Eller",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "RW",
-       "name": "Travis Konecny",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "PHI",
-       "pos": "D",
-       "name": "Cam York",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "PHI",
-       "pos": "RW",
-       "name": "Porter Martone",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "FLA",
-       "pos": "LW",
-       "name": "Matthew Tkachuk",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "EDM @ MTL": {
      "trend": {
@@ -4387,7 +4406,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "EDM",
+       "tone": "down",
+       "text": "Alex Formenton (EDM, 7 pts in 35 gp): likely goalie Jacob Fowler 0.907 sv% (21 starts, lg 0.891), MTL allows 26.7 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "EDM": {
@@ -4616,6 +4642,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: COL lost 4-1 to UTA on November 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTA",
+       "tone": "down",
+       "text": "Lawson Crouse (UTA, 12 pts in 34 gp): likely goalie Mackenzie Blackwood 0.906 sv% (19 starts, lg 0.891), COL allows 26.8 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -4860,6 +4892,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: VAN lost 3-2 to SJ on October 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SJ",
+       "tone": "up",
+       "text": "Macklin Celebrini (SJ, 48 pts in 34 gp): likely goalie Leevi Merilainen 0.875 sv% (22 starts, lg 0.891), VAN allows 30.0 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
