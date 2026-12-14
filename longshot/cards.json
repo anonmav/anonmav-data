@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T11:00:41-07:00",
+ "updated_az": "2026-12-14T11:20:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -461,9 +461,9 @@
       {
        "kind": "story",
        "team": "BKN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BKN lost 110-94 to DET on October 30."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BKN F Trey Murphy III listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -479,6 +479,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "BKN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BKN F Trey Murphy III listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "BKN",
@@ -598,6 +605,12 @@
       },
       {
        "team": "BKN",
+       "pos": "F",
+       "name": "Trey Murphy III",
+       "status": "Out"
+      },
+      {
+       "team": "BKN",
        "pos": "C",
        "name": "Moritz Wagner",
        "status": "Out"
@@ -618,12 +631,6 @@
        "team": "DET",
        "pos": "G",
        "name": "Javonte Green",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "BKN",
-       "pos": "F",
-       "name": "Grant Nelson",
        "status": "Day-To-Day"
       }
      ]
