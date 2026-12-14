@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-13T20:30:22-07:00",
+ "updated_az": "2026-12-13T21:00:26-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Jakob Poeltl (TOR, 7.5 reb): CHA allows 11.9 rebounds to C (-19% vs avg), game pace -3%."
       },
       {
        "kind": "story",
@@ -749,6 +755,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: PHI lost 118-100 to ORL on December 12."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "LeBron James (PHI, 6.5 ast): ORL allows 4.7 assists to SF/PF (+11% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "Joel Embiid (PHI, 9.1 reb): ORL allows 13.3 rebounds to C (-10% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -1091,11 +1109,16 @@
        "text": "BOS on the second night of a back-to-back, WSH rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "WSH",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "BOS",
        "tone": "up",
-       "text": "Revenge spot: WSH lost 131-116 to BOS on November 24."
+       "text": "Derrick White (BOS, 5.0 ast): WSH allows 7.8 assists to PG/SG (+17% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Alex Sarr (WSH, 6.1 reb): BOS allows 12.2 rebounds to C (-17% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -1437,6 +1460,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CHI on the second night of a back-to-back, MIA rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "up",
+       "text": "Jalen Smith (CHI, 7.5 reb): MIA allows 10.0 rebounds to SF/PF (+9% vs avg), game pace +3%."
       }
      ],
      "stories": [
@@ -1726,7 +1755,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "up",
+       "text": "Brayden Burries (MIL, 5.6 reb): DAL allows 6.8 rebounds to PG/SG (+10% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "MIL": {
@@ -2027,6 +2063,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: GS lost 126-98 to MEM on November 19."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "up",
+       "text": "Cam Spencer (MEM, 5.8 ast): GS allows 7.2 assists to PG/SG (+7% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "De'Anthony Melton (GS, 3.2 ast): MEM allows 5.8 assists to PG/SG (-13% vs avg)."
       }
      ],
      "stories": [
@@ -2173,7 +2221,7 @@
       },
       {
        "team": "GS",
-       "pos": "C",
+       "pos": "PF",
        "name": "Draymond Green",
        "status": "Day-To-Day"
       },
@@ -2353,6 +2401,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "HOU on the second night of a back-to-back, NY rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "down",
+       "text": "Karl-Anthony Towns (NY, 13.2 reb): HOU allows 12.7 rebounds to C (-14% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -2620,7 +2674,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "up",
+       "text": "Nickeil Alexander-Walker (ATL, 20.5 pts): PHX allows 25.8 points to PG/SG (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "down",
+       "text": "Dyson Daniels (ATL, 5.5 ast): PHX allows 5.8 assists to PG/SG (-13% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "ATL": {
@@ -2937,6 +3004,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: UTAH lost 115-100 to MIN on November 8."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Ayo Dosunmu (MIN, 18.2 pts): UTAH allows 25.9 points to PG/SG (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Keyonte George (UTAH, 6.7 ast): MIN allows 6.3 assists to PG/SG (-6% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3077,7 +3156,7 @@
       },
       {
        "team": "MIN",
-       "pos": "G",
+       "pos": "PG",
        "name": "Terrence Shannon Jr.",
        "status": "Day-To-Day"
       },
@@ -3257,6 +3336,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NO lost 129-123 to LAL on December 2."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAL",
+       "tone": "up",
+       "text": "Austin Reaves (LAL, 24.5 pts): NO allows 27.1 points to PG/SG (+14% vs avg), game pace +2%."
       }
      ],
      "stories": [
