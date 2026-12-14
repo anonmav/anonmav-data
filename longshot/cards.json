@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T15:30:37-07:00",
+ "updated_az": "2026-12-14T15:40:50-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -156,7 +156,7 @@
        "team": "TOR",
        "effect": "hurts",
        "tone": "down",
-       "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
+       "text": "TOR F Collin Murray-Boyles listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -166,13 +166,20 @@
       },
       {
        "kind": "story",
-       "team": "CHA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: CHA lost 117-111 to TOR on December 7."
+       "team": "TOR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "TOR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TOR F Collin Murray-Boyles listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "TOR",
@@ -286,6 +293,12 @@
        "status": "Out"
       },
       {
+       "team": "TOR",
+       "pos": "PF",
+       "name": "Collin Murray-Boyles",
+       "status": "Out"
+      },
+      {
        "team": "CHA",
        "pos": "G",
        "name": "Kon Knueppel",
@@ -296,12 +309,6 @@
        "pos": "F",
        "name": "Trayce Jackson-Davis",
        "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "PF",
-       "name": "Collin Murray-Boyles",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -315,6 +322,20 @@
        "rank": 20,
        "n": 30,
        "v": 22.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "TOR",
+       "pos": "PF",
+       "out": "Collin Murray-Boyles",
+       "status": "Out",
+       "backup": "Scottie Barnes",
+       "def": "CHA",
+       "rank": 1,
+       "n": 30,
+       "v": 20.1,
        "yds": null,
        "unit": "pts",
        "sleeper": false
