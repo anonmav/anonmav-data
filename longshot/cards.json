@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T10:30:32-07:00",
+ "updated_az": "2026-12-14T11:00:41-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -156,7 +156,7 @@
        "team": "TOR",
        "effect": "hurts",
        "tone": "down",
-       "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
+       "text": "TOR F RJ Barrett listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -166,13 +166,20 @@
       },
       {
        "kind": "story",
-       "team": "CHA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: CHA lost 117-111 to TOR on December 7."
+       "team": "TOR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "TOR",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "TOR F RJ Barrett listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "TOR",
@@ -283,6 +290,12 @@
        "team": "CHA",
        "pos": "G",
        "name": "Kon Knueppel",
+       "status": "Out"
+      },
+      {
+       "team": "TOR",
+       "pos": "F",
+       "name": "RJ Barrett",
        "status": "Out"
       },
       {
@@ -1124,7 +1137,7 @@
        "team": "BOS",
        "effect": "hurts",
        "tone": "down",
-       "text": "BOS on the second night of a back-to-back, WSH rested 1 day."
+       "text": "BOS G Payton Pritchard listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -1140,6 +1153,20 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "BOS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BOS G Payton Pritchard listed Out on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "BOS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BOS F Jayson Tatum listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "BOS",
@@ -1246,6 +1273,18 @@
       }
      },
      "changes": [
+      {
+       "team": "BOS",
+       "pos": "C",
+       "name": "Mitchell Robinson",
+       "status": "Out"
+      },
+      {
+       "team": "BOS",
+       "pos": "F",
+       "name": "Jayson Tatum",
+       "status": "Out"
+      },
       {
        "team": "WSH",
        "pos": "F",
@@ -4322,12 +4361,6 @@
        "team": "PHI",
        "pos": "RW",
        "name": "Porter Martone",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "FLA",
-       "pos": "C",
-       "name": "Lars Eller",
        "status": "Day-To-Day"
       }
      ]
