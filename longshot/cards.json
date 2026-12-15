@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-14T17:00:55-07:00",
+ "updated_az": "2026-12-14T17:10:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -3893,6 +3893,12 @@
       },
       {
        "team": "JAX",
+       "pos": "RB",
+       "name": "Chris Rodriguez Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "JAX",
        "pos": "WR",
        "name": "CJ Williams",
        "status": "Out"
@@ -3901,12 +3907,6 @@
        "team": "JAX",
        "pos": "DT",
        "name": "Albert Regis",
-       "status": "Out"
-      },
-      {
-       "team": "JAX",
-       "pos": "RB",
-       "name": "Chris Rodriguez Jr.",
        "status": "Out"
       },
       {
@@ -3929,8 +3929,8 @@
       },
       {
        "team": "PIT",
-       "pos": "CB",
-       "name": "Donte Kent",
+       "pos": "DE",
+       "name": "Gabriel Rubio",
        "status": "Out"
       },
       {
@@ -3941,21 +3941,33 @@
       },
       {
        "team": "PIT",
+       "pos": "WR",
+       "name": "Kaden Wetjen",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
        "pos": "CB",
        "name": "Brandin Echols",
        "status": "Out"
       },
       {
-       "team": "JAX",
+       "team": "PIT",
        "pos": "RB",
-       "name": "Bhayshul Tuten",
-       "status": "Questionable"
+       "name": "Eli Heidenreich",
+       "status": "Out"
       },
       {
        "team": "PIT",
-       "pos": "RB",
-       "name": "Rico Dowdle",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Drew Allar",
+       "status": "Out"
+      },
+      {
+       "team": "PIT",
+       "pos": "CB",
+       "name": "Donte Kent",
+       "status": "Out"
       }
      ],
      "next": [
@@ -3994,241 +4006,6 @@
   "nhl": {
    "day": "2026-12-14",
    "games": {
-    "FLA @ PHI": {
-     "trend": {
-      "FLA": {
-       "games": [
-        {
-         "d": "2026-12-04",
-         "opp": "TOR",
-         "home": false,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-05",
-         "opp": "MTL",
-         "home": false,
-         "w": false,
-         "s": "2-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "BOS",
-         "home": true,
-         "w": true,
-         "s": "7-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "PIT",
-         "home": true,
-         "w": true,
-         "s": "2-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "DET",
-         "home": false,
-         "w": true,
-         "s": "5-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        4,
-        0
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      },
-      "PHI": {
-       "games": [
-        {
-         "d": "2026-12-01",
-         "opp": "TOR",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-04",
-         "opp": "NYI",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "1-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "WPG",
-         "home": false,
-         "w": false,
-         "s": "3-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "CGY",
-         "home": true,
-         "w": true,
-         "s": "4-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        5,
-        0,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        0,
-        4
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "PHI",
-       "tone": "down",
-       "text": "Denver Barkey (PHI, 19 pts in 30 gp): likely goalie Jacob Markstrom 0.904 sv% (20 starts, lg 0.891), FLA allows 25.9 shots/gm (lg 27.3)."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "FLA": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.82,
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 25.9,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 84.0,
-         "rank": 3,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Jacob Markstrom 0.904 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "PHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.24,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.2,
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 78.0,
-         "rank": 17,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Joseph Woll 0.892 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "PHI",
-       "pos": "RW",
-       "name": "Porter Martone",
-       "status": "Out"
-      },
-      {
-       "team": "FLA",
-       "pos": "LW",
-       "name": "Matthew Tkachuk",
-       "status": "Out"
-      }
-     ]
-    },
     "EDM @ MTL": {
      "trend": {
       "EDM": {
