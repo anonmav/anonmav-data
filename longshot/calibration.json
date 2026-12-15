@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-14T18:04:28-07:00",
+ "pulled_az": "2026-12-15T07:00:01-07:00",
  "model_status": {
   "beats_market": false,
   "calibrated_logloss": 0.6679,
@@ -8,9 +8,9 @@
   "text": "The market is still more accurate than our model on recent graded legs, so treat Edge as tracking only."
  },
  "weights_version": "default-2026-11-09",
- "graded": 9782,
- "hits": 4514,
- "hit_rate": 0.461,
+ "graded": 10095,
+ "hits": 4669,
+ "hit_rate": 0.463,
  "bands": [
   {
    "band": "90+",
@@ -32,29 +32,29 @@
   },
   {
    "band": "70-79",
-   "legs": 399,
-   "hits": 247,
+   "legs": 404,
+   "hits": 250,
    "hit_rate": 0.619,
-   "avg_model": 0.648,
+   "avg_model": 0.647,
    "avg_market": 0.613,
    "early": false
   },
   {
    "band": "60-69",
-   "legs": 1107,
-   "hits": 614,
+   "legs": 1143,
+   "hits": 634,
    "hit_rate": 0.555,
-   "avg_model": 0.582,
+   "avg_model": 0.581,
    "avg_market": 0.557,
    "early": false
   },
   {
    "band": "<60",
-   "legs": 8236,
-   "hits": 3622,
-   "hit_rate": 0.44,
+   "legs": 8508,
+   "hits": 3754,
+   "hit_rate": 0.441,
    "avg_model": 0.436,
-   "avg_market": 0.445,
+   "avg_market": 0.446,
    "early": false
   }
  ],
@@ -101,7 +101,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "note": "Nov 3 to 8 are a back-fill: the players we rated those days, re-scored with our starting weights against that day's real consensus line, then graded from the box score."
 }

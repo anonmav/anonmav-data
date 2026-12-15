@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-13T07:02:14-07:00",
- "slate": "2026-12-13",
+ "pulled_az": "2026-12-15T07:01:37-07:00",
+ "slate": "2026-12-15",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
  "methodology": "Legs are never swapped after posting.",
@@ -18,13 +18,13 @@
   "model": {
    "card": "Model",
    "summary": {
-    "wins": 102,
-    "losses": 40,
+    "wins": 104,
+    "losses": 41,
     "pending": 4,
     "void": 0,
-    "n_graded": 142,
-    "hit_rate": 71.8,
-    "record": "102-40 (4 pending)"
+    "n_graded": 145,
+    "hit_rate": 71.7,
+    "record": "104-41 (4 pending)"
    },
    "by_slate": [
     {
@@ -35,6 +35,17 @@
      "n_graded": 0,
      "hit_rate": null,
      "record": "0-0 (3 pending)",
+     "slate": "2026-12-15",
+     "n": 3
+    },
+    {
+     "wins": 2,
+     "losses": 1,
+     "pending": 0,
+     "void": 0,
+     "n_graded": 3,
+     "hit_rate": 66.7,
+     "record": "2-1",
      "slate": "2026-12-13",
      "n": 3
     },
@@ -417,11 +428,11 @@
     {
      "wins": 45,
      "losses": 22,
-     "pending": 0,
+     "pending": 3,
      "void": 0,
      "n_graded": 67,
      "hit_rate": 67.2,
-     "record": "45-22",
+     "record": "45-22 (3 pending)",
      "key": "nhl:1+ points"
     },
     {
@@ -445,13 +456,13 @@
      "key": "nba:threes"
     },
     {
-     "wins": 9,
-     "losses": 2,
-     "pending": 2,
+     "wins": 10,
+     "losses": 3,
+     "pending": 0,
      "void": 0,
-     "n_graded": 11,
-     "hit_rate": 81.8,
-     "record": "9-2 (2 pending)",
+     "n_graded": 13,
+     "hit_rate": 76.9,
+     "record": "10-3",
      "key": "nfl:anytimetd"
     },
     {
@@ -485,13 +496,13 @@
      "key": "nba:rebounds"
     },
     {
-     "wins": 3,
+     "wins": 4,
      "losses": 0,
-     "pending": 1,
+     "pending": 0,
      "void": 0,
-     "n_graded": 3,
+     "n_graded": 4,
      "hit_rate": 100.0,
-     "record": "3-0 (1 pending)",
+     "record": "4-0",
      "key": "nfl:passing"
     },
     {
@@ -528,11 +539,11 @@
    "parlay": {
     "label": "model ticket as posted",
     "wins": 9,
-    "losses": 24,
+    "losses": 25,
     "pending": 2,
-    "n_decided": 33,
-    "hit_rate": 27.3,
-    "record": "9-24 (2 pending)",
+    "n_decided": 34,
+    "hit_rate": 26.5,
+    "record": "9-25 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -543,12 +554,12 @@
       "slates_killed": 7
      },
      {
-      "key": "nhl:assists",
+      "key": "nfl:anytimetd",
       "slates_killed": 3
      },
      {
-      "key": "nfl:anytimetd",
-      "slates_killed": 2
+      "key": "nhl:assists",
+      "slates_killed": 3
      },
      {
       "key": "nba:rebounds",
@@ -1101,6 +1112,21 @@
      },
      {
       "slate": "2026-12-13",
+      "status": "loss",
+      "wins": 2,
+      "losses": 1,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Christian McCaffrey",
+        "label": "Anytime TD",
+        "leg_type": "nfl:anytimetd"
+       }
+      ]
+     },
+     {
+      "slate": "2026-12-15",
       "status": "pending",
       "wins": 0,
       "losses": 0,
@@ -1112,22 +1138,22 @@
    },
    "note": "Official model record. The November 14 morning ticket included Jamal Murray Over 2.5 threes, a loss. A later swap to rebounds is not counted.",
    "site_reshuffle_summary": {
-    "wins": 98,
-    "losses": 41,
+    "wins": 100,
+    "losses": 42,
     "pending": 0,
     "void": 4,
-    "n_graded": 139,
-    "hit_rate": 70.5,
-    "record": "98-41"
+    "n_graded": 142,
+    "hit_rate": 70.4,
+    "record": "100-42"
    },
    "site_reshuffle_parlay": {
     "label": "model site ticket, later reshuffles, not official",
     "wins": 9,
-    "losses": 24,
+    "losses": 25,
     "pending": 0,
-    "n_decided": 33,
-    "hit_rate": 27.3,
-    "record": "9-24",
+    "n_decided": 34,
+    "hit_rate": 26.5,
+    "record": "9-25",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1138,16 +1164,16 @@
       "slates_killed": 7
      },
      {
+      "key": "nfl:anytimetd",
+      "slates_killed": 3
+     },
+     {
       "key": "nhl:assists",
       "slates_killed": 3
      },
      {
       "key": "nba:assists",
       "slates_killed": 3
-     },
-     {
-      "key": "nfl:anytimetd",
-      "slates_killed": 2
      },
      {
       "key": "nba:rebounds",
@@ -1697,6 +1723,21 @@
         "leg_type": "nhl:1+ points"
        }
       ]
+     },
+     {
+      "slate": "2026-12-13",
+      "status": "loss",
+      "wins": 2,
+      "losses": 1,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Christian McCaffrey",
+        "label": "Anytime TD",
+        "leg_type": "nfl:anytimetd"
+       }
+      ]
      }
     ]
    },
@@ -1732,13 +1773,13 @@
      "key": "nba:threes"
     },
     {
-     "wins": 9,
-     "losses": 2,
+     "wins": 10,
+     "losses": 3,
      "pending": 0,
      "void": 0,
-     "n_graded": 11,
-     "hit_rate": 81.8,
-     "record": "9-2",
+     "n_graded": 13,
+     "hit_rate": 76.9,
+     "record": "10-3",
      "key": "nfl:anytimetd"
     },
     {
@@ -1772,13 +1813,13 @@
      "key": "nba:rebounds"
     },
     {
-     "wins": 3,
+     "wins": 4,
      "losses": 0,
      "pending": 0,
      "void": 0,
-     "n_graded": 3,
+     "n_graded": 4,
      "hit_rate": 100.0,
-     "record": "3-0",
+     "record": "4-0",
      "key": "nfl:passing"
     },
     {
@@ -1813,22 +1854,22 @@
     }
    ],
    "model_era_summary": {
-    "wins": 71,
-    "losses": 36,
+    "wins": 73,
+    "losses": 37,
     "pending": 4,
     "void": 0,
-    "n_graded": 107,
+    "n_graded": 110,
     "hit_rate": 66.4,
-    "record": "71-36 (4 pending)"
+    "record": "73-37 (4 pending)"
    },
    "model_era_parlay": {
     "label": "model ticket as posted",
     "wins": 5,
-    "losses": 21,
+    "losses": 22,
     "pending": 2,
-    "n_decided": 26,
-    "hit_rate": 19.2,
-    "record": "5-21 (2 pending)",
+    "n_decided": 27,
+    "hit_rate": 18.5,
+    "record": "5-22 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1839,12 +1880,12 @@
       "slates_killed": 7
      },
      {
-      "key": "nhl:assists",
+      "key": "nfl:anytimetd",
       "slates_killed": 3
      },
      {
-      "key": "nfl:anytimetd",
-      "slates_killed": 2
+      "key": "nhl:assists",
+      "slates_killed": 3
      },
      {
       "key": "nba:assists",
@@ -2299,6 +2340,21 @@
      },
      {
       "slate": "2026-12-13",
+      "status": "loss",
+      "wins": 2,
+      "losses": 1,
+      "n_graded": 3,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Christian McCaffrey",
+        "label": "Anytime TD",
+        "leg_type": "nfl:anytimetd"
+       }
+      ]
+     },
+     {
+      "slate": "2026-12-15",
       "status": "pending",
       "wins": 0,
       "losses": 0,
@@ -3813,47 +3869,25 @@
   "sleeper_flags": {
    "card": "Sleeper flags",
    "summary": {
-    "wins": 20,
-    "losses": 33,
-    "pending": 176,
-    "void": 23,
-    "n_graded": 53,
-    "hit_rate": 37.7,
-    "record": "20-33 (176 pending)"
+    "wins": 27,
+    "losses": 45,
+    "pending": 165,
+    "void": 33,
+    "n_graded": 72,
+    "hit_rate": 37.5,
+    "record": "27-45 (165 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 6,
+     "pending": 2,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (6 pending)",
-     "slate": "2026-12-13",
-     "n": 6
-    },
-    {
-     "wins": 0,
-     "losses": 0,
-     "pending": 10,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (10 pending)",
-     "slate": "2026-12-12",
-     "n": 10
-    },
-    {
-     "wins": 0,
-     "losses": 0,
-     "pending": 10,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (10 pending)",
-     "slate": "2026-12-11",
-     "n": 10
+     "record": "0-0 (2 pending)",
+     "slate": "2026-12-15",
+     "n": 2
     },
     {
      "wins": 0,
@@ -3863,39 +3897,83 @@
      "n_graded": 0,
      "hit_rate": null,
      "record": "0-0 (11 pending)",
-     "slate": "2026-12-10",
+     "slate": "2026-12-14",
      "n": 11
     },
     {
-     "wins": 0,
-     "losses": 0,
-     "pending": 10,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (10 pending)",
-     "slate": "2026-12-09",
+     "wins": 1,
+     "losses": 2,
+     "pending": 6,
+     "void": 2,
+     "n_graded": 3,
+     "hit_rate": 33.3,
+     "record": "1-2 (6 pending)",
+     "slate": "2026-12-13",
+     "n": 11
+    },
+    {
+     "wins": 1,
+     "losses": 2,
+     "pending": 5,
+     "void": 2,
+     "n_graded": 3,
+     "hit_rate": 33.3,
+     "record": "1-2 (5 pending)",
+     "slate": "2026-12-12",
      "n": 10
     },
     {
      "wins": 1,
-     "losses": 1,
-     "pending": 5,
+     "losses": 2,
+     "pending": 4,
+     "void": 3,
+     "n_graded": 3,
+     "hit_rate": 33.3,
+     "record": "1-2 (4 pending)",
+     "slate": "2026-12-11",
+     "n": 10
+    },
+    {
+     "wins": 1,
+     "losses": 2,
+     "pending": 6,
+     "void": 2,
+     "n_graded": 3,
+     "hit_rate": 33.3,
+     "record": "1-2 (6 pending)",
+     "slate": "2026-12-10",
+     "n": 11
+    },
+    {
+     "wins": 1,
+     "losses": 2,
+     "pending": 6,
+     "void": 1,
+     "n_graded": 3,
+     "hit_rate": 33.3,
+     "record": "1-2 (6 pending)",
+     "slate": "2026-12-09",
+     "n": 10
+    },
+    {
+     "wins": 2,
+     "losses": 2,
+     "pending": 3,
      "void": 0,
-     "n_graded": 2,
+     "n_graded": 4,
      "hit_rate": 50.0,
-     "record": "1-1 (5 pending)",
+     "record": "2-2 (3 pending)",
      "slate": "2026-12-08",
      "n": 7
     },
     {
-     "wins": 0,
-     "losses": 1,
-     "pending": 5,
+     "wins": 1,
+     "losses": 2,
+     "pending": 3,
      "void": 0,
-     "n_graded": 1,
-     "hit_rate": 0.0,
-     "record": "0-1 (5 pending)",
+     "n_graded": 3,
+     "hit_rate": 33.3,
+     "record": "1-2 (3 pending)",
      "slate": "2026-12-07",
      "n": 6
     },
@@ -4122,13 +4200,13 @@
    ],
    "by_leg_type": [
     {
-     "wins": 17,
-     "losses": 33,
+     "wins": 24,
+     "losses": 45,
      "pending": 0,
      "void": 0,
-     "n_graded": 50,
-     "hit_rate": 34.0,
-     "record": "17-33",
+     "n_graded": 69,
+     "hit_rate": 34.8,
+     "record": "24-45",
      "key": "nfl:receiving_yards"
     },
     {
@@ -4144,21 +4222,21 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 87,
+     "pending": 101,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (87 pending)",
+     "record": "0-0 (101 pending)",
      "key": "nba:other"
     },
     {
      "wins": 0,
      "losses": 0,
-     "pending": 89,
-     "void": 23,
+     "pending": 64,
+     "void": 33,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (89 pending)",
+     "record": "0-0 (64 pending)",
      "key": "nfl:other"
     }
    ],
@@ -7221,7 +7299,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:46-07:00"
     },
     {
      "kind": "sleeper",
@@ -7235,7 +7318,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:47-07:00"
     },
     {
      "kind": "sleeper",
@@ -7268,7 +7356,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:49-07:00"
     },
     {
      "kind": "sleeper",
@@ -7282,7 +7375,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:49-07:00"
     },
     {
      "kind": "sleeper",
@@ -7399,7 +7497,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:51-07:00"
     },
     {
      "kind": "sleeper",
@@ -7413,7 +7516,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:51-07:00"
     },
     {
      "kind": "sleeper",
@@ -7427,7 +7535,12 @@
      "status": "Questionable",
      "def": "BAL",
      "rank": 23,
-     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR.",
+     "grade": "loss",
+     "result": 14.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:54-07:00"
     },
     {
      "kind": "sleeper",
@@ -7483,7 +7596,9 @@
      "status": "Questionable",
      "def": "MIA",
      "rank": 28,
-     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:31:54-07:00"
     },
     {
      "kind": "sleeper",
@@ -7553,7 +7668,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "sleeper",
@@ -7567,7 +7687,9 @@
      "status": "Questionable",
      "def": "MIA",
      "rank": 28,
-     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "sleeper",
@@ -7581,7 +7703,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "sleeper",
@@ -7595,7 +7722,12 @@
      "status": "Questionable",
      "def": "BAL",
      "rank": 23,
-     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR.",
+     "grade": "loss",
+     "result": 14.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "sleeper",
@@ -7637,7 +7769,9 @@
      "status": "Questionable",
      "def": "NO",
      "rank": 25,
-     "text": "Darren Waller next up at TE if Tommy Tremble sits; NO ranks 25 vs TE."
+     "text": "Darren Waller next up at TE if Tommy Tremble sits; NO ranks 25 vs TE.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:31:57-07:00"
     },
     {
      "kind": "sleeper",
@@ -7651,7 +7785,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "sleeper",
@@ -7665,7 +7804,9 @@
      "status": "Questionable",
      "def": "MIA",
      "rank": 28,
-     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "sleeper",
@@ -7679,7 +7820,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "sleeper",
@@ -7693,7 +7839,9 @@
      "status": "Questionable",
      "def": "NO",
      "rank": 25,
-     "text": "Darren Waller next up at TE if Tommy Tremble sits; NO ranks 25 vs TE."
+     "text": "Darren Waller next up at TE if Tommy Tremble sits; NO ranks 25 vs TE.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "sleeper",
@@ -7707,7 +7855,12 @@
      "status": "Questionable",
      "def": "BAL",
      "rank": 23,
-     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR.",
+     "grade": "loss",
+     "result": 14.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "sleeper",
@@ -7749,7 +7902,9 @@
      "status": "Out",
      "def": "ATL",
      "rank": 31,
-     "text": "Dylan Sampson next up at RB if Quinshon Judkins sits; ATL ranks 31 vs RB."
+     "text": "Dylan Sampson next up at RB if Quinshon Judkins sits; ATL ranks 31 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:32:00-07:00"
     },
     {
      "kind": "sleeper",
@@ -7819,7 +7974,9 @@
      "status": "Out",
      "def": "ATL",
      "rank": 31,
-     "text": "Dylan Sampson next up at RB if Quinshon Judkins sits; ATL ranks 31 vs RB."
+     "text": "Dylan Sampson next up at RB if Quinshon Judkins sits; ATL ranks 31 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "sleeper",
@@ -7833,7 +7990,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "sleeper",
@@ -7847,7 +8009,9 @@
      "status": "Questionable",
      "def": "MIA",
      "rank": 28,
-     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "sleeper",
@@ -7861,7 +8025,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "sleeper",
@@ -7875,7 +8044,12 @@
      "status": "Questionable",
      "def": "BAL",
      "rank": 23,
-     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR.",
+     "grade": "loss",
+     "result": 14.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "sleeper",
@@ -7931,7 +8105,9 @@
      "status": "Out",
      "def": "ATL",
      "rank": 31,
-     "text": "Dylan Sampson next up at RB if Quinshon Judkins sits; ATL ranks 31 vs RB."
+     "text": "Dylan Sampson next up at RB if Quinshon Judkins sits; ATL ranks 31 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "sleeper",
@@ -7945,7 +8121,12 @@
      "status": "Out",
      "def": "MIA",
      "rank": 24,
-     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE."
+     "text": "Sam Roush next up at TE if Colston Loveland sits; MIA ranks 24 vs TE.",
+     "grade": "win",
+     "result": 28.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "sleeper",
@@ -7959,7 +8140,9 @@
      "status": "Questionable",
      "def": "MIA",
      "rank": 28,
-     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB."
+     "text": "Kyle Monangai next up at RB if D'Andre Swift sits; MIA ranks 28 vs RB.",
+     "grade": "void",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "sleeper",
@@ -7973,7 +8156,12 @@
      "status": "Out",
      "def": "HOU",
      "rank": 26,
-     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR."
+     "text": "Van Jefferson next up at WR if Antonio Williams sits; HOU ranks 26 vs WR.",
+     "grade": "loss",
+     "result": 4.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "sleeper",
@@ -7987,7 +8175,12 @@
      "status": "Questionable",
      "def": "BAL",
      "rank": 23,
-     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR."
+     "text": "Tez Johnson next up at WR if Chris Godwin Jr. sits; BAL ranks 23 vs WR.",
+     "grade": "loss",
+     "result": 14.0,
+     "line": 25,
+     "stat": "receivingYards",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "sleeper",
@@ -8002,73 +8195,347 @@
      "def": "LV",
      "rank": 24,
      "text": "Luke Grimm next up at WR if Tre' Harris sits; LV ranks 24 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "PHI @ ORL",
+     "team": "PHI",
+     "player": "Jabari Walker",
+     "pos": "SF",
+     "out": "Jaylen Brown",
+     "status": "Out",
+     "def": "ORL",
+     "rank": 24,
+     "text": "Jabari Walker next up at SF if Jaylen Brown sits; ORL ranks 24 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "PHI @ ORL",
+     "team": "ORL",
+     "player": "Tristan da Silva",
+     "pos": "SF",
+     "out": "Franz Wagner",
+     "status": "Out",
+     "def": "PHI",
+     "rank": 22,
+     "text": "Tristan da Silva next up at SF if Franz Wagner sits; PHI ranks 22 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "MIA @ CHI",
+     "team": "CHI",
+     "player": "Buddy Hield",
+     "pos": "SG",
+     "out": "Norman Powell",
+     "status": "Out",
+     "def": "MIA",
+     "rank": 30,
+     "text": "Buddy Hield next up at SG if Norman Powell sits; MIA ranks 30 vs SG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "MIN @ UTAH",
+     "team": "MIN",
+     "player": "Terrence Shannon Jr.",
+     "pos": "PG",
+     "out": "LaMelo Ball",
+     "status": "Out",
+     "def": "UTAH",
+     "rank": 28,
+     "text": "Terrence Shannon Jr. next up at PG if LaMelo Ball sits; UTAH ranks 28 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "NO @ LAL",
+     "team": "LAL",
+     "player": "Collin Sexton",
+     "pos": "PG",
+     "out": "Luka Doncic",
+     "status": "Out",
+     "def": "NO",
+     "rank": 30,
+     "text": "Collin Sexton next up at PG if Luka Doncic sits; NO ranks 30 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "PHI @ ORL",
+     "team": "PHI",
+     "player": "Jabari Walker",
+     "pos": "SF",
+     "out": "Jaylen Brown",
+     "status": "Out",
+     "def": "ORL",
+     "rank": 24,
+     "text": "Jabari Walker next up at SF if Jaylen Brown sits; ORL ranks 24 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "PHI @ ORL",
+     "team": "ORL",
+     "player": "Tristan da Silva",
+     "pos": "SF",
+     "out": "Franz Wagner",
+     "status": "Out",
+     "def": "PHI",
+     "rank": 22,
+     "text": "Tristan da Silva next up at SF if Franz Wagner sits; PHI ranks 22 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "MIA @ CHI",
+     "team": "CHI",
+     "player": "Buddy Hield",
+     "pos": "SG",
+     "out": "Norman Powell",
+     "status": "Out",
+     "def": "MIA",
+     "rank": 30,
+     "text": "Buddy Hield next up at SG if Norman Powell sits; MIA ranks 30 vs SG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "MIN @ UTAH",
+     "team": "MIN",
+     "player": "Terrence Shannon Jr.",
+     "pos": "PG",
+     "out": "LaMelo Ball",
+     "status": "Out",
+     "def": "UTAH",
+     "rank": 28,
+     "text": "Terrence Shannon Jr. next up at PG if LaMelo Ball sits; UTAH ranks 28 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "NO @ LAL",
+     "team": "LAL",
+     "player": "Collin Sexton",
+     "pos": "PG",
+     "out": "Luka Doncic",
+     "status": "Out",
+     "def": "NO",
+     "rank": 30,
+     "text": "Collin Sexton next up at PG if Luka Doncic sits; NO ranks 30 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "BKN @ DET",
+     "team": "DET",
+     "player": "John Collins",
+     "pos": "C",
+     "out": "Jalen Duren",
+     "status": "Out",
+     "def": "BKN",
+     "rank": 25,
+     "text": "John Collins next up at C if Jalen Duren sits; BKN ranks 25 vs C."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "WSH @ BOS",
+     "team": "BOS",
+     "player": "Baylor Scheierman",
+     "pos": "SF",
+     "out": "Jayson Tatum",
+     "status": "Out",
+     "def": "WSH",
+     "rank": 29,
+     "text": "Baylor Scheierman next up at SF if Jayson Tatum sits; WSH ranks 29 vs SF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "MIL @ DAL",
+     "team": "MIL",
+     "player": "Ousmane Dieng",
+     "pos": "PF",
+     "out": "Kyle Kuzma",
+     "status": "Out",
+     "def": "DAL",
+     "rank": 30,
+     "text": "Ousmane Dieng next up at PF if Kyle Kuzma sits; DAL ranks 30 vs PF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "MIN @ UTAH",
+     "team": "MIN",
+     "player": "Bones Hyland",
+     "pos": "PG",
+     "out": "LaMelo Ball",
+     "status": "Out",
+     "def": "UTAH",
+     "rank": 28,
+     "text": "Bones Hyland next up at PG if LaMelo Ball sits; UTAH ranks 28 vs PG."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "player": "Jalen Tolbert",
+     "pos": "WR",
+     "out": "Caleb Douglas",
+     "status": "Questionable",
+     "def": "GB",
+     "rank": 24,
+     "text": "Jalen Tolbert next up at WR if Caleb Douglas sits; GB ranks 24 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-14",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "player": "Jaylen Wright",
+     "pos": "RB",
+     "out": "Ollie Gordon II",
+     "status": "Out",
+     "def": "GB",
+     "rank": 28,
+     "text": "Jaylen Wright next up at RB if Ollie Gordon II sits; GB ranks 28 vs RB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-15",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "player": "Jalen Tolbert",
+     "pos": "WR",
+     "out": "Caleb Douglas",
+     "status": "Questionable",
+     "def": "GB",
+     "rank": 25,
+     "text": "Jalen Tolbert next up at WR if Caleb Douglas sits; GB ranks 25 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-15",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "player": "Jaylen Wright",
+     "pos": "RB",
+     "out": "Ollie Gordon II",
+     "status": "Doubtful",
+     "def": "GB",
+     "rank": 28,
+     "text": "Jaylen Wright next up at RB if Ollie Gordon II sits; GB ranks 28 vs RB."
     }
    ]
   },
   "contrarian_tags": {
    "card": "Contrarian tags",
    "summary": {
-    "wins": 65,
-    "losses": 40,
-    "pending": 306,
+    "wins": 79,
+    "losses": 52,
+    "pending": 303,
     "void": 0,
-    "n_graded": 105,
-    "hit_rate": 61.9,
-    "record": "65-40 (306 pending)"
+    "n_graded": 131,
+    "hit_rate": 60.3,
+    "record": "79-52 (303 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 12,
+     "pending": 2,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (12 pending)",
-     "slate": "2026-12-13",
-     "n": 12
-    },
-    {
-     "wins": 0,
-     "losses": 0,
-     "pending": 19,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (19 pending)",
-     "slate": "2026-12-12",
-     "n": 19
-    },
-    {
-     "wins": 0,
-     "losses": 0,
-     "pending": 23,
-     "void": 0,
-     "n_graded": 0,
-     "hit_rate": null,
-     "record": "0-0 (23 pending)",
-     "slate": "2026-12-11",
-     "n": 23
+     "record": "0-0 (2 pending)",
+     "slate": "2026-12-15",
+     "n": 2
     },
     {
      "wins": 1,
      "losses": 0,
-     "pending": 30,
+     "pending": 10,
      "void": 0,
      "n_graded": 1,
      "hit_rate": 100.0,
-     "record": "1-0 (30 pending)",
+     "record": "1-0 (10 pending)",
+     "slate": "2026-12-14",
+     "n": 11
+    },
+    {
+     "wins": 3,
+     "losses": 2,
+     "pending": 17,
+     "void": 0,
+     "n_graded": 5,
+     "hit_rate": 60.0,
+     "record": "3-2 (17 pending)",
+     "slate": "2026-12-13",
+     "n": 22
+    },
+    {
+     "wins": 1,
+     "losses": 3,
+     "pending": 15,
+     "void": 0,
+     "n_graded": 4,
+     "hit_rate": 25.0,
+     "record": "1-3 (15 pending)",
+     "slate": "2026-12-12",
+     "n": 19
+    },
+    {
+     "wins": 4,
+     "losses": 2,
+     "pending": 17,
+     "void": 0,
+     "n_graded": 6,
+     "hit_rate": 66.7,
+     "record": "4-2 (17 pending)",
+     "slate": "2026-12-11",
+     "n": 23
+    },
+    {
+     "wins": 4,
+     "losses": 3,
+     "pending": 24,
+     "void": 0,
+     "n_graded": 7,
+     "hit_rate": 57.1,
+     "record": "4-3 (24 pending)",
      "slate": "2026-12-10",
      "n": 31
     },
     {
-     "wins": 2,
-     "losses": 0,
-     "pending": 24,
+     "wins": 4,
+     "losses": 2,
+     "pending": 20,
      "void": 0,
-     "n_graded": 2,
-     "hit_rate": 100.0,
-     "record": "2-0 (24 pending)",
+     "n_graded": 6,
+     "hit_rate": 66.7,
+     "record": "4-2 (20 pending)",
      "slate": "2026-12-09",
      "n": 26
     },
@@ -8317,33 +8784,33 @@
    ],
    "by_leg_type": [
     {
-     "wins": 51,
-     "losses": 28,
-     "pending": 95,
+     "wins": 62,
+     "losses": 39,
+     "pending": 77,
      "void": 0,
-     "n_graded": 79,
-     "hit_rate": 64.6,
-     "record": "51-28 (95 pending)",
+     "n_graded": 101,
+     "hit_rate": 61.4,
+     "record": "62-39 (77 pending)",
      "key": "nfl:other"
     },
     {
-     "wins": 10,
-     "losses": 11,
-     "pending": 95,
+     "wins": 13,
+     "losses": 12,
+     "pending": 96,
      "void": 0,
-     "n_graded": 21,
-     "hit_rate": 47.6,
-     "record": "10-11 (95 pending)",
+     "n_graded": 25,
+     "hit_rate": 52.0,
+     "record": "13-12 (96 pending)",
      "key": "nhl:other"
     },
     {
      "wins": 4,
      "losses": 1,
-     "pending": 116,
+     "pending": 130,
      "void": 0,
      "n_graded": 5,
      "hit_rate": 80.0,
-     "record": "4-1 (116 pending)",
+     "record": "4-1 (130 pending)",
      "key": "nba:other"
     }
    ],
@@ -12069,7 +12536,10 @@
      "effect": "hurts",
      "busy_team": "MIA",
      "action_share_gap": 36,
-     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CHI",
+     "graded_az": "2026-12-13T15:31:51-07:00"
     },
     {
      "kind": "contrarian",
@@ -12135,7 +12605,10 @@
      "effect": "hurts",
      "busy_team": "PHI",
      "action_share_gap": 40,
-     "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+     "text": "PHI WR DeVonta Smith listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "IND",
+     "graded_az": "2026-12-13T15:31:53-07:00"
     },
     {
      "kind": "contrarian",
@@ -12146,7 +12619,10 @@
      "effect": "hurts",
      "busy_team": "WSH",
      "action_share_gap": 34,
-     "text": "WSH QB Jayden Daniels listed Questionable on the injury report."
+     "text": "WSH QB Jayden Daniels listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "WSH",
+     "graded_az": "2026-12-13T15:31:53-07:00"
     },
     {
      "kind": "contrarian",
@@ -12201,7 +12677,10 @@
      "effect": "hurts",
      "busy_team": "TB",
      "action_share_gap": 12,
-     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "TB",
+     "graded_az": "2026-12-13T15:31:54-07:00"
     },
     {
      "kind": "contrarian",
@@ -12325,7 +12804,10 @@
      "effect": "hurts",
      "busy_team": "MIA",
      "action_share_gap": 40,
-     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CHI",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "contrarian",
@@ -12336,7 +12818,10 @@
      "effect": "hurts",
      "busy_team": "PHI",
      "action_share_gap": 38,
-     "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+     "text": "PHI WR DeVonta Smith listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "IND",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "contrarian",
@@ -12347,7 +12832,10 @@
      "effect": "hurts",
      "busy_team": "PHI",
      "action_share_gap": 38,
-     "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+     "text": "PHI TE Dallas Goedert listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "IND",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "contrarian",
@@ -12358,7 +12846,10 @@
      "effect": "hurts",
      "busy_team": "WSH",
      "action_share_gap": 36,
-     "text": "WSH QB Jayden Daniels listed Questionable on the injury report."
+     "text": "WSH QB Jayden Daniels listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "WSH",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "contrarian",
@@ -12369,7 +12860,10 @@
      "effect": "hurts",
      "busy_team": "TB",
      "action_share_gap": 12,
-     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "TB",
+     "graded_az": "2026-12-13T15:31:55-07:00"
     },
     {
      "kind": "contrarian",
@@ -12523,7 +13017,10 @@
      "effect": "hurts",
      "busy_team": "DET",
      "action_share_gap": 16,
-     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "DET",
+     "graded_az": "2026-12-13T15:31:58-07:00"
     },
     {
      "kind": "contrarian",
@@ -12600,7 +13097,10 @@
      "effect": "hurts",
      "busy_team": "DET",
      "action_share_gap": 20,
-     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "DET",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "contrarian",
@@ -12611,7 +13111,10 @@
      "effect": "hurts",
      "busy_team": "MIA",
      "action_share_gap": 40,
-     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "CHI",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "contrarian",
@@ -12622,7 +13125,10 @@
      "effect": "hurts",
      "busy_team": "PHI",
      "action_share_gap": 34,
-     "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+     "text": "PHI WR DeVonta Smith listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "IND",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "contrarian",
@@ -12633,7 +13139,10 @@
      "effect": "hurts",
      "busy_team": "PHI",
      "action_share_gap": 34,
-     "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+     "text": "PHI TE Dallas Goedert listed Questionable on the injury report.",
+     "grade": "win",
+     "result": "IND",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "contrarian",
@@ -12644,7 +13153,10 @@
      "effect": "hurts",
      "busy_team": "TB",
      "action_share_gap": 20,
-     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "TB",
+     "graded_az": "2026-12-13T15:31:59-07:00"
     },
     {
      "kind": "contrarian",
@@ -12787,7 +13299,10 @@
      "effect": "hurts",
      "busy_team": "MIA",
      "action_share_gap": 40,
-     "text": "MIA RB Ollie Gordon II listed Doubtful on the injury report."
+     "text": "MIA RB Ollie Gordon II listed Doubtful on the injury report.",
+     "grade": "win",
+     "result": "CHI",
+     "graded_az": "2026-12-13T15:32:00-07:00"
     },
     {
      "kind": "contrarian",
@@ -12875,7 +13390,10 @@
      "effect": "hurts",
      "busy_team": "DET",
      "action_share_gap": 26,
-     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "DET",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "contrarian",
@@ -12886,7 +13404,10 @@
      "effect": "hurts",
      "busy_team": "MIA",
      "action_share_gap": 42,
-     "text": "MIA RB Ollie Gordon II listed Doubtful on the injury report."
+     "text": "MIA RB Ollie Gordon II listed Doubtful on the injury report.",
+     "grade": "win",
+     "result": "CHI",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "contrarian",
@@ -12897,7 +13418,10 @@
      "effect": "hurts",
      "busy_team": "TB",
      "action_share_gap": 10,
-     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "TB",
+     "graded_az": "2026-12-13T15:32:02-07:00"
     },
     {
      "kind": "contrarian",
@@ -13029,7 +13553,10 @@
      "effect": "helps",
      "busy_team": "CAR",
      "action_share_gap": 22,
-     "text": "Revenge spot: BOS lost 2-1 to CAR on October 27."
+     "text": "Revenge spot: BOS lost 2-1 to CAR on October 27.",
+     "grade": "loss",
+     "result": "CAR",
+     "graded_az": "2026-12-13T15:32:03-07:00"
     },
     {
      "kind": "contrarian",
@@ -13084,7 +13611,10 @@
      "effect": "hurts",
      "busy_team": "DET",
      "action_share_gap": 24,
-     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+     "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "DET",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "contrarian",
@@ -13095,7 +13625,10 @@
      "effect": "hurts",
      "busy_team": "MIA",
      "action_share_gap": 28,
-     "text": "MIA RB Ollie Gordon II listed Doubtful on the injury report."
+     "text": "MIA RB Ollie Gordon II listed Doubtful on the injury report.",
+     "grade": "win",
+     "result": "CHI",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "contrarian",
@@ -13106,7 +13639,10 @@
      "effect": "hurts",
      "busy_team": "TB",
      "action_share_gap": 34,
-     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report."
+     "text": "TB WR Chris Godwin Jr. listed Questionable on the injury report.",
+     "grade": "loss",
+     "result": "TB",
+     "graded_az": "2026-12-13T15:32:04-07:00"
     },
     {
      "kind": "contrarian",
@@ -13184,6 +13720,268 @@
      "busy_team": "CBJ",
      "action_share_gap": 76,
      "text": "Revenge spot: NYR lost 1-0 to CBJ on October 17."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nhl",
+     "game": "BOS @ CAR",
+     "team": "BOS",
+     "effect": "hurts",
+     "busy_team": "BOS",
+     "action_share_gap": 10,
+     "text": "BOS on the second night of a back-to-back, CAR rested 1 day.",
+     "grade": "win",
+     "result": "CAR",
+     "graded_az": "2026-12-13T15:32:04-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "TOR @ CHA",
+     "team": "TOR",
+     "effect": "hurts",
+     "busy_team": "TOR",
+     "action_share_gap": 44,
+     "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "TOR @ CHA",
+     "team": "CHA",
+     "effect": "helps",
+     "busy_team": "TOR",
+     "action_share_gap": 44,
+     "text": "Revenge spot: CHA lost 117-111 to TOR on December 7."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "BKN @ DET",
+     "team": "BKN",
+     "effect": "helps",
+     "busy_team": "DET",
+     "action_share_gap": 12,
+     "text": "Revenge spot: BKN lost 110-94 to DET on October 30."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "MIA @ CHI",
+     "team": "CHI",
+     "effect": "hurts",
+     "busy_team": "CHI",
+     "action_share_gap": 10,
+     "text": "CHI on the second night of a back-to-back, MIA rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "NY @ HOU",
+     "team": "HOU",
+     "effect": "hurts",
+     "busy_team": "HOU",
+     "action_share_gap": 30,
+     "text": "HOU on the second night of a back-to-back, NY rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "MIN @ UTAH",
+     "team": "UTAH",
+     "effect": "helps",
+     "busy_team": "MIN",
+     "action_share_gap": 54,
+     "text": "Revenge spot: UTAH lost 115-100 to MIN on November 8."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nba",
+     "game": "NO @ LAL",
+     "team": "NO",
+     "effect": "hurts",
+     "busy_team": "NO",
+     "action_share_gap": 14,
+     "text": "NO on the second night of a back-to-back, LAL rested 3 days."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nhl",
+     "game": "BUF @ OTT",
+     "team": "BUF",
+     "effect": "helps",
+     "busy_team": "OTT",
+     "action_share_gap": 56,
+     "text": "Revenge spot: BUF lost 2-1 to OTT on November 4.",
+     "grade": "win",
+     "result": "BUF",
+     "graded_az": "2026-12-14T15:33:13-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-13",
+     "sport": "nhl",
+     "game": "VAN @ SJ",
+     "team": "VAN",
+     "effect": "helps",
+     "busy_team": "SJ",
+     "action_share_gap": 66,
+     "text": "Revenge spot: VAN lost 3-2 to SJ on October 29."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "TOR @ CHA",
+     "team": "TOR",
+     "effect": "hurts",
+     "busy_team": "TOR",
+     "action_share_gap": 42,
+     "text": "TOR on the second night of a back-to-back, CHA rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "TOR @ CHA",
+     "team": "CHA",
+     "effect": "helps",
+     "busy_team": "TOR",
+     "action_share_gap": 42,
+     "text": "Revenge spot: CHA lost 117-111 to TOR on December 7."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "BKN @ DET",
+     "team": "BKN",
+     "effect": "helps",
+     "busy_team": "DET",
+     "action_share_gap": 32,
+     "text": "Revenge spot: BKN lost 110-94 to DET on October 30."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "MIA @ CHI",
+     "team": "CHI",
+     "effect": "hurts",
+     "busy_team": "CHI",
+     "action_share_gap": 14,
+     "text": "CHI on the second night of a back-to-back, MIA rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "NY @ HOU",
+     "team": "HOU",
+     "effect": "hurts",
+     "busy_team": "HOU",
+     "action_share_gap": 30,
+     "text": "HOU on the second night of a back-to-back, NY rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "MIN @ UTAH",
+     "team": "UTAH",
+     "effect": "helps",
+     "busy_team": "MIN",
+     "action_share_gap": 70,
+     "text": "Revenge spot: UTAH lost 115-100 to MIN on November 8."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nba",
+     "game": "NO @ LAL",
+     "team": "NO",
+     "effect": "hurts",
+     "busy_team": "NO",
+     "action_share_gap": 20,
+     "text": "NO on the second night of a back-to-back, LAL rested 3 days."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nhl",
+     "game": "BUF @ OTT",
+     "team": "BUF",
+     "effect": "helps",
+     "busy_team": "OTT",
+     "action_share_gap": 56,
+     "text": "Revenge spot: BUF lost 2-1 to OTT on November 4.",
+     "grade": "win",
+     "result": "BUF",
+     "graded_az": "2026-12-14T15:33:14-07:00"
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nhl",
+     "game": "VAN @ SJ",
+     "team": "VAN",
+     "effect": "helps",
+     "busy_team": "SJ",
+     "action_share_gap": 60,
+     "text": "Revenge spot: VAN lost 3-2 to SJ on October 29."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nfl",
+     "game": "JAX @ HOU",
+     "team": "JAX",
+     "effect": "helps",
+     "busy_team": "HOU",
+     "action_share_gap": 26,
+     "text": "Revenge spot: JAX lost 34-31 to HOU on October 18."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-14",
+     "sport": "nfl",
+     "game": "DEN @ LV",
+     "team": "LV",
+     "effect": "helps",
+     "busy_team": "DEN",
+     "action_share_gap": 36,
+     "text": "Revenge spot: LV lost 38-24 to DEN on November 22."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-15",
+     "sport": "nfl",
+     "game": "JAX @ HOU",
+     "team": "JAX",
+     "effect": "helps",
+     "busy_team": "HOU",
+     "action_share_gap": 24,
+     "text": "Revenge spot: JAX lost 34-31 to HOU on October 18."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-15",
+     "sport": "nfl",
+     "game": "DEN @ LV",
+     "team": "LV",
+     "effect": "helps",
+     "busy_team": "DEN",
+     "action_share_gap": 36,
+     "text": "Revenge spot: LV lost 38-24 to DEN on November 22."
     }
    ]
   }
@@ -14222,11 +15020,11 @@
   "model_first_posted": {
    "label": "model ticket as posted",
    "wins": 5,
-   "losses": 21,
+   "losses": 22,
    "pending": 2,
-   "n_decided": 26,
-   "hit_rate": 19.2,
-   "record": "5-21 (2 pending)",
+   "n_decided": 27,
+   "hit_rate": 18.5,
+   "record": "5-22 (2 pending)",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -14237,12 +15035,12 @@
      "slates_killed": 7
     },
     {
-     "key": "nhl:assists",
+     "key": "nfl:anytimetd",
      "slates_killed": 3
     },
     {
-     "key": "nfl:anytimetd",
-     "slates_killed": 2
+     "key": "nhl:assists",
+     "slates_killed": 3
     },
     {
      "key": "nba:assists",
@@ -14697,6 +15495,21 @@
     },
     {
      "slate": "2026-12-13",
+     "status": "loss",
+     "wins": 2,
+     "losses": 1,
+     "n_graded": 3,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Christian McCaffrey",
+       "label": "Anytime TD",
+       "leg_type": "nfl:anytimetd"
+      }
+     ]
+    },
+    {
+     "slate": "2026-12-15",
      "status": "pending",
      "wins": 0,
      "losses": 0,
@@ -14709,11 +15522,11 @@
   "model_site": {
    "label": "model site ticket, later reshuffles, not official",
    "wins": 9,
-   "losses": 24,
+   "losses": 25,
    "pending": 0,
-   "n_decided": 33,
-   "hit_rate": 27.3,
-   "record": "9-24",
+   "n_decided": 34,
+   "hit_rate": 26.5,
+   "record": "9-25",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -14724,16 +15537,16 @@
      "slates_killed": 7
     },
     {
+     "key": "nfl:anytimetd",
+     "slates_killed": 3
+    },
+    {
      "key": "nhl:assists",
      "slates_killed": 3
     },
     {
      "key": "nba:assists",
      "slates_killed": 3
-    },
-    {
-     "key": "nfl:anytimetd",
-     "slates_killed": 2
     },
     {
      "key": "nba:rebounds",
@@ -15283,6 +16096,21 @@
        "leg_type": "nhl:1+ points"
       }
      ]
+    },
+    {
+     "slate": "2026-12-13",
+     "status": "loss",
+     "wins": 2,
+     "losses": 1,
+     "n_graded": 3,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Christian McCaffrey",
+       "label": "Anytime TD",
+       "leg_type": "nfl:anytimetd"
+      }
+     ]
     }
    ]
   }
@@ -15292,11 +16120,11 @@
    {
     "wins": 45,
     "losses": 22,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 67,
     "hit_rate": 67.2,
-    "record": "45-22",
+    "record": "45-22 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -15320,13 +16148,13 @@
     "key": "nba:threes"
    },
    {
-    "wins": 9,
-    "losses": 2,
-    "pending": 2,
+    "wins": 10,
+    "losses": 3,
+    "pending": 0,
     "void": 0,
-    "n_graded": 11,
-    "hit_rate": 81.8,
-    "record": "9-2 (2 pending)",
+    "n_graded": 13,
+    "hit_rate": 76.9,
+    "record": "10-3",
     "key": "nfl:anytimetd"
    },
    {
@@ -15360,13 +16188,13 @@
     "key": "nba:rebounds"
    },
    {
-    "wins": 3,
+    "wins": 4,
     "losses": 0,
-    "pending": 1,
+    "pending": 0,
     "void": 0,
-    "n_graded": 3,
+    "n_graded": 4,
     "hit_rate": 100.0,
-    "record": "3-0 (1 pending)",
+    "record": "4-0",
     "key": "nfl:passing"
    },
    {
@@ -15404,11 +16232,11 @@
    {
     "wins": 35,
     "losses": 21,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 56,
     "hit_rate": 62.5,
-    "record": "35-21",
+    "record": "35-21 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -15422,6 +16250,16 @@
     "key": "nba:threes"
    },
    {
+    "wins": 10,
+    "losses": 3,
+    "pending": 0,
+    "void": 0,
+    "n_graded": 13,
+    "hit_rate": 76.9,
+    "record": "10-3",
+    "key": "nfl:anytimetd"
+   },
+   {
     "wins": 11,
     "losses": 1,
     "pending": 1,
@@ -15430,16 +16268,6 @@
     "hit_rate": 91.7,
     "record": "11-1 (1 pending)",
     "key": "nba:assists"
-   },
-   {
-    "wins": 9,
-    "losses": 2,
-    "pending": 2,
-    "void": 0,
-    "n_graded": 11,
-    "hit_rate": 81.8,
-    "record": "9-2 (2 pending)",
-    "key": "nfl:anytimetd"
    },
    {
     "wins": 4,
@@ -15452,13 +16280,13 @@
     "key": "nhl:assists"
    },
    {
-    "wins": 3,
+    "wins": 4,
     "losses": 0,
-    "pending": 1,
+    "pending": 0,
     "void": 0,
-    "n_graded": 3,
+    "n_graded": 4,
     "hit_rate": 100.0,
-    "record": "3-0 (1 pending)",
+    "record": "4-0",
     "key": "nfl:passing"
    },
    {
@@ -15504,13 +16332,13 @@
     "key": "nba:threes"
    },
    {
-    "wins": 9,
-    "losses": 2,
+    "wins": 10,
+    "losses": 3,
     "pending": 0,
     "void": 0,
-    "n_graded": 11,
-    "hit_rate": 81.8,
-    "record": "9-2",
+    "n_graded": 13,
+    "hit_rate": 76.9,
+    "record": "10-3",
     "key": "nfl:anytimetd"
    },
    {
@@ -15544,13 +16372,13 @@
     "key": "nba:rebounds"
    },
    {
-    "wins": 3,
+    "wins": 4,
     "losses": 0,
     "pending": 0,
     "void": 0,
-    "n_graded": 3,
+    "n_graded": 4,
     "hit_rate": 100.0,
-    "record": "3-0",
+    "record": "4-0",
     "key": "nfl:passing"
    },
    {

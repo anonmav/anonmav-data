@@ -1,15 +1,15 @@
 {
- "pulled_utc": "2026-12-15T03:30:01+00:00",
+ "pulled_utc": "2026-12-15T14:30:02+00:00",
  "sports": {
   "nba": {
-   "label": "Tue Dec 15",
+   "label": "Tonight",
    "games": [
     {
      "event_id": "401910115",
      "game": "SA @ CLE",
      "start_utc": "2026-12-16T01:00Z",
      "line": "SA -4.5",
-     "total": 227.5,
+     "total": 224.5,
      "teams": [
       "SA",
       "CLE"
@@ -24,7 +24,7 @@
      "game": "DEN @ POR",
      "start_utc": "2026-12-16T04:00Z",
      "line": "DEN -1.5",
-     "total": 230.5,
+     "total": 233.5,
      "teams": [
       "DEN",
       "POR"
@@ -1012,24 +1012,24 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-15T03:30:04+00:00",
+   "roster_utc": "2026-12-15T14:30:04+00:00",
    "rosters_checked": 4,
    "teams": 4
   },
   "nhl": {
-   "label": "Tue Dec 15",
+   "label": "Tonight",
    "games": [
     {
      "event_id": "401892931",
      "game": "FLA @ BOS",
      "start_utc": "2026-12-16T00:00Z",
-     "line": "BOS -122",
+     "line": "FLA -110",
      "total": 6.5,
      "teams": [
       "FLA",
       "BOS"
      ],
-     "line_open": "BOS -1.5",
+     "line_open": "FLA +1.5",
      "total_open": 6.5,
      "indoor": true,
      "city": "Boston, MA"
@@ -1053,7 +1053,7 @@
      "event_id": "401892934",
      "game": "NYR @ NJ",
      "start_utc": "2026-12-16T00:00Z",
-     "line": "NJ -218",
+     "line": "NJ -238",
      "total": 6.5,
      "teams": [
       "NYR",
@@ -1083,7 +1083,7 @@
      "event_id": "401892936",
      "game": "CAR @ CBJ",
      "start_utc": "2026-12-16T00:00Z",
-     "line": "CAR -250",
+     "line": "CAR -265",
      "total": 6.5,
      "teams": [
       "CAR",
@@ -1128,7 +1128,7 @@
      "event_id": "401892938",
      "game": "SEA @ NSH",
      "start_utc": "2026-12-16T01:00Z",
-     "line": "NSH -205",
+     "line": "NSH -218",
      "total": 6.5,
      "teams": [
       "SEA",
@@ -1144,7 +1144,7 @@
      "game": "TOR @ MIN",
      "start_utc": "2026-12-16T01:00Z",
      "line": "MIN -192",
-     "total": 6.5,
+     "total": 5.5,
      "teams": [
       "TOR",
       "MIN"
@@ -1158,7 +1158,7 @@
      "event_id": "401892940",
      "game": "NYI @ UTA",
      "start_utc": "2026-12-16T02:00Z",
-     "line": "UTAH -130",
+     "line": "UTAH -125",
      "total": 6.5,
      "teams": [
       "NYI",
@@ -1173,7 +1173,7 @@
      "event_id": "401892941",
      "game": "WSH @ DAL",
      "start_utc": "2026-12-16T02:30Z",
-     "line": "DAL -125",
+     "line": "DAL -120",
      "total": 6.5,
      "teams": [
       "WSH",
@@ -1292,6 +1292,21 @@
      "sog": 2.8484848484848486
     },
     {
+     "id": "4294163",
+     "player": "Rasmus Dahlin",
+     "team": "BUF",
+     "pos": "D",
+     "game": "CGY @ BUF",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 30.0,
+     "toi": 25.083333333333332,
+     "g": 0.26666666666666666,
+     "a": 0.5333333333333333,
+     "p": 0.8,
+     "sog": 2.533333333333333
+    },
+    {
      "id": "4565229",
      "player": "Philip Broberg",
      "team": "STL",
@@ -1305,21 +1320,6 @@
      "a": 0.47058823529411764,
      "p": 0.7058823529411765,
      "sog": 1.8823529411764706
-    },
-    {
-     "id": "4294163",
-     "player": "Rasmus Dahlin",
-     "team": "BUF",
-     "pos": "D",
-     "game": "CGY @ BUF",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 30.0,
-     "toi": 24.983333333333334,
-     "g": 0.26666666666666666,
-     "a": 0.5333333333333333,
-     "p": 0.8,
-     "sog": 2.533333333333333
     },
     {
      "id": "4565239",
@@ -1345,7 +1345,7 @@
      "start_utc": "2026-12-16T00:00Z",
      "injury": null,
      "gp": 33.0,
-     "toi": 24.816666666666666,
+     "toi": 24.75,
      "g": 0.15151515151515152,
      "a": 0.5454545454545454,
      "p": 0.696969696969697,
@@ -1382,6 +1382,21 @@
      "sog": 1.8666666666666667
     },
     {
+     "id": "3041992",
+     "player": "Seth Jones",
+     "team": "FLA",
+     "pos": "D",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 34.0,
+     "toi": 24.416666666666668,
+     "g": 0.17647058823529413,
+     "a": 0.7941176470588235,
+     "p": 0.9705882352941176,
+     "sog": 2.2058823529411766
+    },
+    {
      "id": "3988803",
      "player": "Charlie McAvoy",
      "team": "BOS",
@@ -1395,21 +1410,6 @@
      "a": 0.6153846153846154,
      "p": 0.6923076923076923,
      "sog": 1.5
-    },
-    {
-     "id": "3041992",
-     "player": "Seth Jones",
-     "team": "FLA",
-     "pos": "D",
-     "game": "FLA @ BOS",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 33.0,
-     "toi": 24.333333333333332,
-     "g": 0.15151515151515152,
-     "a": 0.8181818181818182,
-     "p": 0.9696969696969697,
-     "sog": 2.1818181818181817
     },
     {
      "id": "4024868",
@@ -1622,21 +1622,6 @@
      "sog": 2.0
     },
     {
-     "id": "3042269",
-     "player": "MacKenzie Weegar",
-     "team": "UTA",
-     "pos": "D",
-     "game": "NYI @ UTA",
-     "start_utc": "2026-12-16T02:00Z",
-     "injury": null,
-     "gp": 34.0,
-     "toi": 22.15,
-     "g": 0.058823529411764705,
-     "a": 0.2647058823529412,
-     "p": 0.3235294117647059,
-     "sog": 1.7058823529411764
-    },
-    {
      "id": "4233878",
      "player": "Dylan Samberg",
      "team": "WPG",
@@ -1650,6 +1635,21 @@
      "a": 0.34285714285714286,
      "p": 0.45714285714285713,
      "sog": 1.1142857142857143
+    },
+    {
+     "id": "3042269",
+     "player": "MacKenzie Weegar",
+     "team": "UTA",
+     "pos": "D",
+     "game": "NYI @ UTA",
+     "start_utc": "2026-12-16T02:00Z",
+     "injury": null,
+     "gp": 35.0,
+     "toi": 22.116666666666667,
+     "g": 0.05714285714285714,
+     "a": 0.2857142857142857,
+     "p": 0.34285714285714286,
+     "sog": 1.6857142857142857
     },
     {
      "id": "3995",
@@ -1697,6 +1697,21 @@
      "sog": 4.057142857142857
     },
     {
+     "id": "3151784",
+     "player": "Gustav Forsling",
+     "team": "FLA",
+     "pos": "D",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 33.0,
+     "toi": 21.616666666666667,
+     "g": 0.09090909090909091,
+     "a": 0.12121212121212122,
+     "p": 0.21212121212121213,
+     "sog": 1.5757575757575757
+    },
+    {
      "id": "2562632",
      "player": "Mark Scheifele",
      "team": "WPG",
@@ -1727,6 +1742,21 @@
      "sog": 2.6470588235294117
     },
     {
+     "id": "3114717",
+     "player": "Aaron Ekblad",
+     "team": "FLA",
+     "pos": "D",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 32.0,
+     "toi": 21.516666666666666,
+     "g": 0.09375,
+     "a": 0.3125,
+     "p": 0.40625,
+     "sog": 1.34375
+    },
+    {
      "id": "3942924",
      "player": "Matt Roy",
      "team": "WSH",
@@ -1740,36 +1770,6 @@
      "a": 0.2916666666666667,
      "p": 0.4166666666666667,
      "sog": 1.4166666666666667
-    },
-    {
-     "id": "3151784",
-     "player": "Gustav Forsling",
-     "team": "FLA",
-     "pos": "D",
-     "game": "FLA @ BOS",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 32.0,
-     "toi": 21.516666666666666,
-     "g": 0.09375,
-     "a": 0.125,
-     "p": 0.21875,
-     "sog": 1.5625
-    },
-    {
-     "id": "3114717",
-     "player": "Aaron Ekblad",
-     "team": "FLA",
-     "pos": "D",
-     "game": "FLA @ BOS",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 31.0,
-     "toi": 21.45,
-     "g": 0.0967741935483871,
-     "a": 0.3225806451612903,
-     "p": 0.41935483870967744,
-     "sog": 1.3548387096774193
     },
     {
      "id": "3114995",
@@ -2102,21 +2102,6 @@
      "sog": 2.923076923076923
     },
     {
-     "id": "3941974",
-     "player": "John Marino",
-     "team": "UTA",
-     "pos": "D",
-     "game": "NYI @ UTA",
-     "start_utc": "2026-12-16T02:00Z",
-     "injury": null,
-     "gp": 11.0,
-     "toi": 20.516666666666666,
-     "g": 0.18181818181818182,
-     "a": 0.2727272727272727,
-     "p": 0.45454545454545453,
-     "sog": 0.9090909090909091
-    },
-    {
      "id": "3020803",
      "player": "Jake McCabe",
      "team": "TOR",
@@ -2129,7 +2114,7 @@
      "g": 0.029411764705882353,
      "a": 0.17647058823529413,
      "p": 0.20588235294117646,
-     "sog": 1.0588235294117647
+     "sog": 1.088235294117647
     },
     {
      "id": "4063449",
@@ -2145,6 +2130,21 @@
      "a": 0.15625,
      "p": 0.25,
      "sog": 1.34375
+    },
+    {
+     "id": "3941974",
+     "player": "John Marino",
+     "team": "UTA",
+     "pos": "D",
+     "game": "NYI @ UTA",
+     "start_utc": "2026-12-16T02:00Z",
+     "injury": null,
+     "gp": 12.0,
+     "toi": 20.483333333333334,
+     "g": 0.16666666666666666,
+     "a": 0.25,
+     "p": 0.4166666666666667,
+     "sog": 0.8333333333333334
     },
     {
      "id": "4065019",
@@ -2175,6 +2175,21 @@
      "a": 0.2647058823529412,
      "p": 0.2647058823529412,
      "sog": 0.9705882352941176
+    },
+    {
+     "id": "5149186",
+     "player": "Zach Benson",
+     "team": "BUF",
+     "pos": "LW",
+     "game": "CGY @ BUF",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 31.0,
+     "toi": 20.366666666666667,
+     "g": 0.2903225806451613,
+     "a": 0.7419354838709677,
+     "p": 1.032258064516129,
+     "sog": 2.5161290322580645
     },
     {
      "id": "2968818",
@@ -2252,21 +2267,6 @@
      "sog": 1.7333333333333334
     },
     {
-     "id": "5149186",
-     "player": "Zach Benson",
-     "team": "BUF",
-     "pos": "LW",
-     "game": "CGY @ BUF",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 31.0,
-     "toi": 20.25,
-     "g": 0.2903225806451613,
-     "a": 0.7419354838709677,
-     "p": 1.032258064516129,
-     "sog": 2.5161290322580645
-    },
-    {
      "id": "4697765",
      "player": "Adam Wilsby",
      "team": "NSH",
@@ -2282,6 +2282,21 @@
      "sog": 1.2121212121212122
     },
     {
+     "id": "3114722",
+     "player": "Sam Reinhart",
+     "team": "FLA",
+     "pos": "C",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 34.0,
+     "toi": 20.216666666666665,
+     "g": 0.4117647058823529,
+     "a": 0.5,
+     "p": 0.9117647058823529,
+     "sog": 2.823529411764706
+    },
+    {
      "id": "4378683",
      "player": "Sean Durzi",
      "team": "NYR",
@@ -2295,21 +2310,6 @@
      "a": 0.2,
      "p": 0.28,
      "sog": 0.88
-    },
-    {
-     "id": "3114722",
-     "player": "Sam Reinhart",
-     "team": "FLA",
-     "pos": "C",
-     "game": "FLA @ BOS",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 33.0,
-     "toi": 20.2,
-     "g": 0.42424242424242425,
-     "a": 0.5151515151515151,
-     "p": 0.9393939393939394,
-     "sog": 2.878787878787879
     },
     {
      "id": "5208",
@@ -2365,7 +2365,7 @@
      "start_utc": "2026-12-16T00:00Z",
      "injury": null,
      "gp": 33.0,
-     "toi": 20.0,
+     "toi": 20.016666666666666,
      "g": 0.5757575757575758,
      "a": 0.48484848484848486,
      "p": 1.0606060606060606,
@@ -2417,6 +2417,21 @@
      "sog": 0.7272727272727273
     },
     {
+     "id": "3942354",
+     "player": "Niko Mikkola",
+     "team": "FLA",
+     "pos": "D",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 34.0,
+     "toi": 19.95,
+     "g": 0.08823529411764706,
+     "a": 0.17647058823529413,
+     "p": 0.2647058823529412,
+     "sog": 1.1176470588235294
+    },
+    {
      "id": "5080156",
      "player": "Denton Mateychuk",
      "team": "CBJ",
@@ -2429,7 +2444,7 @@
      "g": 0.14814814814814814,
      "a": 0.1111111111111111,
      "p": 0.25925925925925924,
-     "sog": 1.4444444444444444
+     "sog": 1.4814814814814814
     },
     {
      "id": "3539",
@@ -2460,21 +2475,6 @@
      "a": 0.38461538461538464,
      "p": 0.46153846153846156,
      "sog": 1.0384615384615385
-    },
-    {
-     "id": "3942354",
-     "player": "Niko Mikkola",
-     "team": "FLA",
-     "pos": "D",
-     "game": "FLA @ BOS",
-     "start_utc": "2026-12-16T00:00Z",
-     "injury": null,
-     "gp": 33.0,
-     "toi": 19.916666666666668,
-     "g": 0.09090909090909091,
-     "a": 0.18181818181818182,
-     "p": 0.2727272727272727,
-     "sog": 1.0909090909090908
     },
     {
      "id": "4697385",
@@ -2687,6 +2687,21 @@
      "sog": 2.4375
     },
     {
+     "id": "3114766",
+     "player": "Alex Tuch",
+     "team": "WSH",
+     "pos": "RW",
+     "game": "WSH @ DAL",
+     "start_utc": "2026-12-16T02:30Z",
+     "injury": null,
+     "gp": 30.0,
+     "toi": 19.283333333333335,
+     "g": 0.5333333333333333,
+     "a": 0.3,
+     "p": 0.8333333333333334,
+     "sog": 2.5
+    },
+    {
      "id": "4024857",
      "player": "Clayton Keller",
      "team": "UTA",
@@ -2694,12 +2709,27 @@
      "game": "NYI @ UTA",
      "start_utc": "2026-12-16T02:00Z",
      "injury": null,
-     "gp": 33.0,
-     "toi": 19.166666666666668,
-     "g": 0.24242424242424243,
-     "a": 0.8484848484848485,
-     "p": 1.0909090909090908,
-     "sog": 2.4242424242424243
+     "gp": 34.0,
+     "toi": 19.083333333333332,
+     "g": 0.23529411764705882,
+     "a": 0.8529411764705882,
+     "p": 1.088235294117647,
+     "sog": 2.411764705882353
+    },
+    {
+     "id": "4352750",
+     "player": "Joel Farabee",
+     "team": "CGY",
+     "pos": "LW",
+     "game": "CGY @ BUF",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 34.0,
+     "toi": 18.85,
+     "g": 0.3235294117647059,
+     "a": 0.47058823529411764,
+     "p": 0.7941176470588235,
+     "sog": 2.7058823529411766
     },
     {
      "id": "5080143",
@@ -2709,12 +2739,117 @@
      "game": "NYI @ UTA",
      "start_utc": "2026-12-16T02:00Z",
      "injury": null,
-     "gp": 30.0,
-     "toi": 18.783333333333335,
-     "g": 0.5666666666666667,
-     "a": 0.6333333333333333,
-     "p": 1.2,
-     "sog": 1.8333333333333333
+     "gp": 31.0,
+     "toi": 18.75,
+     "g": 0.5483870967741935,
+     "a": 0.6451612903225806,
+     "p": 1.1935483870967742,
+     "sog": 1.8064516129032258
+    },
+    {
+     "id": "4781553",
+     "player": "Kent Johnson",
+     "team": "CBJ",
+     "pos": "C",
+     "game": "CAR @ CBJ",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 31.0,
+     "toi": 18.65,
+     "g": 0.3225806451612903,
+     "a": 0.5483870967741935,
+     "p": 0.8709677419354839,
+     "sog": 2.161290322580645
+    },
+    {
+     "id": "4233555",
+     "player": "Nico Hischier",
+     "team": "NJ",
+     "pos": "C",
+     "game": "NYR @ NJ",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 33.0,
+     "toi": 18.35,
+     "g": 0.5151515151515151,
+     "a": 0.48484848484848486,
+     "p": 1.0,
+     "sog": 2.1818181818181817
+    },
+    {
+     "id": "5037",
+     "player": "Steven Stamkos",
+     "team": "NSH",
+     "pos": "C",
+     "game": "SEA @ NSH",
+     "start_utc": "2026-12-16T01:00Z",
+     "injury": null,
+     "gp": 33.0,
+     "toi": 18.133333333333333,
+     "g": 0.5454545454545454,
+     "a": 0.6060606060606061,
+     "p": 1.1515151515151516,
+     "sog": 2.393939393939394
+    },
+    {
+     "id": "5080171",
+     "player": "Jimmy Snuggerud",
+     "team": "STL",
+     "pos": "RW",
+     "game": "WPG @ STL",
+     "start_utc": "2026-12-16T01:00Z",
+     "injury": null,
+     "gp": 31.0,
+     "toi": 17.933333333333334,
+     "g": 0.6451612903225806,
+     "a": 0.3225806451612903,
+     "p": 0.967741935483871,
+     "sog": 2.2580645161290325
+    },
+    {
+     "id": "3124",
+     "player": "Evgeni Malkin",
+     "team": "PIT",
+     "pos": "C",
+     "game": "TB @ PIT",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 29.0,
+     "toi": 17.916666666666668,
+     "g": 0.3793103448275862,
+     "a": 0.6206896551724138,
+     "p": 1.0,
+     "sog": 2.206896551724138
+    },
+    {
+     "id": "4697468",
+     "player": "Will Cuylle",
+     "team": "NYR",
+     "pos": "LW",
+     "game": "NYR @ NJ",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 33.0,
+     "toi": 17.066666666666666,
+     "g": 0.3939393939393939,
+     "a": 0.21212121212121213,
+     "p": 0.6060606060606061,
+     "sog": 2.272727272727273
+    },
+    {
+     "id": "4268466",
+     "player": "Morgan Geekie",
+     "team": "BOS",
+     "pos": "C",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 32.0,
+     "toi": 16.85,
+     "g": 0.34375,
+     "a": 0.625,
+     "p": 0.96875,
+     "sog": 1.90625
     },
     {
      "id": "4319858",
@@ -2724,15 +2859,45 @@
      "game": "FLA @ BOS",
      "start_utc": "2026-12-16T00:00Z",
      "injury": null,
-     "gp": 33.0,
-     "toi": 16.666666666666668,
-     "g": 0.48484848484848486,
-     "a": 0.45454545454545453,
-     "p": 0.9393939393939394,
-     "sog": 3.272727272727273
+     "gp": 34.0,
+     "toi": 16.683333333333334,
+     "g": 0.47058823529411764,
+     "a": 0.47058823529411764,
+     "p": 0.9411764705882353,
+     "sog": 3.264705882352941
+    },
+    {
+     "id": "5032",
+     "player": "Jordan Eberle",
+     "team": "SEA",
+     "pos": "RW",
+     "game": "SEA @ NSH",
+     "start_utc": "2026-12-16T01:00Z",
+     "injury": null,
+     "gp": 31.0,
+     "toi": 16.65,
+     "g": 0.3225806451612903,
+     "a": 0.3548387096774194,
+     "p": 0.6774193548387096,
+     "sog": 1.8709677419354838
+    },
+    {
+     "id": "4233575",
+     "player": "Casey Mittelstadt",
+     "team": "BOS",
+     "pos": "C",
+     "game": "FLA @ BOS",
+     "start_utc": "2026-12-16T00:00Z",
+     "injury": null,
+     "gp": 32.0,
+     "toi": 14.933333333333334,
+     "g": 0.375,
+     "a": 0.21875,
+     "p": 0.59375,
+     "sog": 1.3125
     }
    ],
-   "roster_utc": "2026-12-15T03:30:13+00:00",
+   "roster_utc": "2026-12-15T14:30:10+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -2755,7 +2920,7 @@
      "city": "Inglewood, CA",
      "wx": {
       "cond": "Mostly clear",
-      "temp_f": 67,
+      "temp_f": 69,
       "wind_mph": 7,
       "gust_mph": 8
      },
@@ -2778,10 +2943,10 @@
      "indoor": false,
      "city": "Philadelphia, PA",
      "wx": {
-      "cond": "Cloudy",
-      "temp_f": 43,
-      "wind_mph": 4,
-      "gust_mph": 4
+      "cond": "Mostly cloudy",
+      "temp_f": 39,
+      "wind_mph": 2,
+      "gust_mph": 2
      },
      "move": {
       "spread": -13.0,
@@ -2793,7 +2958,7 @@
      "game": "CHI @ BUF",
      "start_utc": "2026-12-20T01:20Z",
      "line": "BUF -2.5",
-     "total": 55.5,
+     "total": 56.5,
      "teams": [
       "CHI",
       "BUF"
@@ -2804,12 +2969,12 @@
      "city": "Orchard Park, NY",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 31,
-      "wind_mph": 5,
-      "gust_mph": 8
+      "temp_f": 33,
+      "wind_mph": 4,
+      "gust_mph": 4
      },
      "move": {
-      "total": 4.0
+      "total": 5.0
      }
     },
     {
@@ -2829,8 +2994,9 @@
      "wx": {
       "cond": "Mostly cloudy",
       "temp_f": 40,
-      "wind_mph": 12,
-      "gust_mph": 23
+      "wind_mph": 18,
+      "gust_mph": 33,
+      "flag": "wind 18 mph, gusts 33 mph"
      },
      "move": {
       "spread": -3.0
@@ -2840,31 +3006,28 @@
      "event_id": "401873131",
      "game": "IND @ TEN",
      "start_utc": "2026-12-20T18:00Z",
-     "line": "TEN -1.5",
-     "total": 48.5,
+     "line": "IND -1.5",
+     "total": 47.5,
      "teams": [
       "IND",
       "TEN"
      ],
-     "line_open": "TEN +1.5",
+     "line_open": "IND -1.5",
      "total_open": 47.5,
      "indoor": false,
      "city": "Nashville, TN",
      "wx": {
       "cond": "Mostly sunny",
       "temp_f": 51,
-      "wind_mph": 4,
+      "wind_mph": 5,
       "gust_mph": 8
-     },
-     "move": {
-      "spread": -3.0
      }
     },
     {
      "event_id": "401873130",
      "game": "CLE @ NYG",
      "start_utc": "2026-12-20T18:00Z",
-     "line": "NYG -2.5",
+     "line": "NYG -3",
      "total": 39.5,
      "teams": [
       "CLE",
@@ -2875,13 +3038,10 @@
      "indoor": false,
      "city": "East Rutherford, NJ",
      "wx": {
-      "cond": "Mostly sunny",
-      "temp_f": 44,
-      "wind_mph": 2,
-      "gust_mph": 4
-     },
-     "move": {
-      "spread": 2.0
+      "cond": "Intermittent clouds",
+      "temp_f": 45,
+      "wind_mph": 7,
+      "gust_mph": 9
      }
     },
     {
@@ -2901,8 +3061,8 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 42,
-      "wind_mph": 10,
-      "gust_mph": 16
+      "wind_mph": 8,
+      "gust_mph": 14
      },
      "move": {
       "spread": -5.0,
@@ -2924,11 +3084,10 @@
      "indoor": false,
      "city": "Tampa, FL",
      "wx": {
-      "cond": "Intermittent clouds",
-      "temp_f": 62,
-      "wind_mph": 19,
-      "gust_mph": 26,
-      "flag": "wind 19 mph, gusts 26 mph"
+      "cond": "Partly sunny",
+      "temp_f": 58,
+      "wind_mph": 9,
+      "gust_mph": 14
      },
      "move": {
       "spread": -3.0,
@@ -2951,9 +3110,9 @@
      "city": "Landover, MD",
      "wx": {
       "cond": "Mostly sunny",
-      "temp_f": 49,
-      "wind_mph": 3,
-      "gust_mph": 5
+      "temp_f": 48,
+      "wind_mph": 9,
+      "gust_mph": 13
      },
      "move": {
       "spread": -2.0,
@@ -2975,10 +3134,10 @@
      "indoor": false,
      "city": "Charlotte, NC",
      "wx": {
-      "cond": "Intermittent clouds",
-      "temp_f": 49,
-      "wind_mph": 12,
-      "gust_mph": 24
+      "cond": "Mostly sunny",
+      "temp_f": 51,
+      "wind_mph": 8,
+      "gust_mph": 17
      },
      "move": {
       "total": 8.0
@@ -2988,20 +3147,16 @@
      "event_id": "401873132",
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
-     "line": "JAX -2.5",
-     "total": 46.5,
+     "line": "HOU -3",
+     "total": 43.5,
      "teams": [
       "JAX",
       "HOU"
      ],
-     "line_open": "JAX +3",
+     "line_open": "HOU -3",
      "total_open": 43.5,
      "indoor": true,
-     "city": "Houston, TX",
-     "move": {
-      "spread": -5.5,
-      "total": 3.0
-     }
+     "city": "Houston, TX"
     },
     {
      "event_id": "401873135",
@@ -3056,7 +3211,7 @@
      "city": "Inglewood, CA",
      "wx": {
       "cond": "Mostly sunny",
-      "temp_f": 73,
+      "temp_f": 72,
       "wind_mph": 4,
       "gust_mph": 4
      },
@@ -3099,9 +3254,9 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 51,
-      "wind_mph": 17,
+      "wind_mph": 19,
       "gust_mph": 46,
-      "flag": "wind 17 mph, gusts 46 mph"
+      "flag": "wind 19 mph, gusts 46 mph"
      },
      "move": {
       "spread": -8.0,
@@ -3569,7 +3724,7 @@
      "pos": "WR",
      "game": "SF @ LAC",
      "start_utc": "2026-12-18T01:15Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -3603,49 +3758,6 @@
      "u_snap": 62.5,
      "u_tgt": 18.9,
      "u_ay": 12.1
-    },
-    {
-     "id": "4362477",
-     "player": "Derius Davis",
-     "team": "LAC",
-     "pos": "WR",
-     "game": "SF @ LAC",
-     "start_utc": "2026-12-18T01:15Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 0.25,
-     "rec_ypg": 2.9,
-     "td": 1.0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 12,
-       "snap": 5.0,
-       "tgt": 0.0,
-       "ay": 0.0,
-       "t": 0
-      },
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 60.0,
-       "tgt": 4.0,
-       "ay": 4.6,
-       "t": 1
-      }
-     ],
-     "u_snap": 32.5,
-     "u_tgt": 2.0,
-     "u_ay": 2.3
     },
     {
      "id": "3123076",
@@ -4148,7 +4260,7 @@
      "pos": "WR",
      "game": "SEA @ PHI",
      "start_utc": "2026-12-19T22:00Z",
-     "injury": null,
+     "injury": "Active",
      "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -4190,7 +4302,7 @@
      "pos": "TE",
      "game": "SEA @ PHI",
      "start_utc": "2026-12-19T22:00Z",
-     "injury": "Out",
+     "injury": "Doubtful",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.2,
@@ -4291,7 +4403,7 @@
      "pos": "RB",
      "game": "CHI @ BUF",
      "start_utc": "2026-12-20T01:20Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 60.6,
@@ -4366,49 +4478,6 @@
      ],
      "u_snap": 52.0,
      "u_tgt": 5.5,
-     "u_ay": null
-    },
-    {
-     "id": "4243315",
-     "player": "Salvon Ahmed",
-     "team": "CHI",
-     "pos": "RB",
-     "game": "CHI @ BUF",
-     "start_utc": "2026-12-20T01:20Z",
-     "injury": "Active",
-     "gp": 5.0,
-     "pass_ypg": null,
-     "rush_ypg": 24.6,
-     "rec_pg": 0.6,
-     "rec_ypg": 4.4,
-     "td": 0,
-     "depth": "RB3",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 12,
-       "snap": 13.0,
-       "tgt": 4.5,
-       "ay": null,
-       "t": 2
-      },
-      {
-       "w": 13,
-       "snap": 12.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 15.0,
-       "tgt": 4.3,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 13.3,
-     "u_tgt": 4.4,
      "u_ay": null
     },
     {
@@ -4913,7 +4982,7 @@
      "pos": "RB",
      "game": "MIA @ GB",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Doubtful",
      "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 58.8,
@@ -5534,7 +5603,7 @@
      "pos": "RB",
      "game": "IND @ TEN",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 26.5,
@@ -5567,49 +5636,6 @@
      ],
      "u_snap": 18.0,
      "u_tgt": 3.8,
-     "u_ay": null
-    },
-    {
-     "id": "4874509",
-     "player": "DJ Giddens",
-     "team": "IND",
-     "pos": "RB",
-     "game": "IND @ TEN",
-     "start_utc": "2026-12-20T18:00Z",
-     "injury": "Active",
-     "gp": 5.0,
-     "pass_ypg": null,
-     "rush_ypg": 10.6,
-     "rec_pg": 0.4,
-     "rec_ypg": 3.2,
-     "td": 0,
-     "depth": "RB3",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 11,
-       "snap": 14.0,
-       "tgt": 3.8,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 12,
-       "snap": 9.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 14,
-       "snap": 12.0,
-       "tgt": 3.4,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 11.7,
-     "u_tgt": 2.4,
      "u_ay": null
     },
     {
@@ -6071,7 +6097,7 @@
      "pos": "RB",
      "game": "CLE @ NYG",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 47.5,
@@ -6146,49 +6172,6 @@
      ],
      "u_snap": 46.3,
      "u_tgt": 14.1,
-     "u_ay": null
-    },
-    {
-     "id": "4601080",
-     "player": "Raheim Sanders",
-     "team": "CLE",
-     "pos": "RB",
-     "game": "CLE @ NYG",
-     "start_utc": "2026-12-20T18:00Z",
-     "injury": "Active",
-     "gp": 8.0,
-     "pass_ypg": null,
-     "rush_ypg": 20.4,
-     "rec_pg": 1.375,
-     "rec_ypg": 9.3,
-     "td": 2.0,
-     "depth": "RB3",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 12,
-       "snap": 0.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 13,
-       "snap": 7.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 14,
-       "snap": 51.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      }
-     ],
-     "u_snap": 19.3,
-     "u_tgt": 0.0,
      "u_ay": null
     },
     {
@@ -6776,7 +6759,7 @@
      "pos": "WR",
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -6854,49 +6837,6 @@
      "u_ay": 24.9
     },
     {
-     "id": "4696882",
-     "player": "Devontez Walker",
-     "team": "BAL",
-     "pos": "WR",
-     "game": "BAL @ PIT",
-     "start_utc": "2026-12-20T18:00Z",
-     "injury": "Questionable",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 0.5833333333333334,
-     "rec_ypg": 14.9,
-     "td": 1.0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 11,
-       "snap": 14.0,
-       "tgt": 2.8,
-       "ay": 6.2,
-       "t": 1
-      },
-      {
-       "w": 12,
-       "snap": 31.0,
-       "tgt": 4.8,
-       "ay": 43.6,
-       "t": 1
-      },
-      {
-       "w": 14,
-       "snap": 60.0,
-       "tgt": 10.3,
-       "ay": 28.2,
-       "t": 3
-      }
-     ],
-     "u_snap": 35.0,
-     "u_tgt": 6.0,
-     "u_ay": 26.0
-    },
-    {
      "id": "3116365",
      "player": "Mark Andrews",
      "team": "BAL",
@@ -6946,9 +6886,9 @@
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 6.0,
-     "pass_ypg": 71.7,
-     "rush_ypg": 2.0,
+     "gp": 7.0,
+     "pass_ypg": 94.4,
+     "rush_ypg": 2.6,
      "rec_pg": 0.0,
      "rec_ypg": 0.0,
      "td": 2.0,
@@ -6962,11 +6902,11 @@
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 12.0,
+     "gp": 13.0,
      "pass_ypg": null,
-     "rush_ypg": 71.3,
+     "rush_ypg": 69.1,
      "rec_pg": 3.0,
-     "rec_ypg": 28.8,
+     "rec_ypg": 28.2,
      "td": 3.0,
      "depth": "RB1",
      "l3": [
@@ -7004,11 +6944,11 @@
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 9.0,
+     "gp": 10.0,
      "pass_ypg": null,
-     "rush_ypg": 31.8,
-     "rec_pg": 2.3333333333333335,
-     "rec_ypg": 11.7,
+     "rush_ypg": 29.4,
+     "rec_pg": 2.4,
+     "rec_ypg": 11.2,
      "td": 1.0,
      "depth": "RB2",
      "l3": [
@@ -7046,11 +6986,11 @@
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 12.0,
+     "gp": 13.0,
      "pass_ypg": null,
-     "rush_ypg": 0.9,
-     "rec_pg": 3.5833333333333335,
-     "rec_ypg": 44.1,
+     "rush_ypg": 0.8,
+     "rec_pg": 3.5384615384615383,
+     "rec_ypg": 47.7,
      "td": 3.0,
      "depth": "WR1",
      "l3": [
@@ -7088,11 +7028,11 @@
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 12.0,
+     "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 0.8,
-     "rec_pg": 3.3333333333333335,
-     "rec_ypg": 32.4,
+     "rec_pg": 3.3076923076923075,
+     "rec_ypg": 31.9,
      "td": 1.0,
      "depth": "WR2",
      "l3": [
@@ -7129,12 +7069,12 @@
      "pos": "WR",
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Active",
-     "gp": 5.0,
+     "injury": null,
+     "gp": 6.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
-     "rec_pg": 2.0,
-     "rec_ypg": 25.0,
+     "rec_pg": 1.8333333333333333,
+     "rec_ypg": 22.0,
      "td": 0,
      "depth": "WR3",
      "l3": [
@@ -7172,11 +7112,11 @@
      "game": "BAL @ PIT",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 12.0,
+     "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 0.5,
-     "rec_pg": 3.0833333333333335,
-     "rec_ypg": 28.2,
+     "rec_pg": 3.1538461538461537,
+     "rec_ypg": 30.0,
      "td": 7.0,
      "depth": "TE1",
      "l3": [
@@ -7640,7 +7580,7 @@
      "pos": "WR",
      "game": "NO @ TB",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 2.5,
@@ -7716,49 +7656,6 @@
      "u_snap": 71.7,
      "u_tgt": 15.4,
      "u_ay": 31.3
-    },
-    {
-     "id": "4430834",
-     "player": "Jalen McMillan",
-     "team": "TB",
-     "pos": "WR",
-     "game": "NO @ TB",
-     "start_utc": "2026-12-20T18:00Z",
-     "injury": "Active",
-     "gp": 4.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 0.75,
-     "rec_ypg": 5.5,
-     "td": 1.0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 12,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": 32.0,
-       "tgt": 8.0,
-       "ay": 7.7,
-       "t": 2
-      },
-      {
-       "w": 14,
-       "snap": 38.0,
-       "tgt": 9.3,
-       "ay": 14.0,
-       "t": 4
-      }
-     ],
-     "u_snap": 35.0,
-     "u_tgt": 8.7,
-     "u_ay": 10.8
     },
     {
      "id": "4243331",
@@ -8219,7 +8116,7 @@
      "pos": "WR",
      "game": "ATL @ WSH",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -8295,49 +8192,6 @@
      "u_snap": 74.0,
      "u_tgt": 7.9,
      "u_ay": 24.0
-    },
-    {
-     "id": "3930066",
-     "player": "Van Jefferson",
-     "team": "WSH",
-     "pos": "WR",
-     "game": "ATL @ WSH",
-     "start_utc": "2026-12-20T18:00Z",
-     "injury": null,
-     "gp": 8.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 0.875,
-     "rec_ypg": 11.1,
-     "td": 1.0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 12,
-       "snap": 38.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": 25.0,
-       "tgt": 14.8,
-       "ay": 19.0,
-       "t": 4
-      },
-      {
-       "w": 14,
-       "snap": 35.0,
-       "tgt": 5.9,
-       "ay": 4.2,
-       "t": 1
-      }
-     ],
-     "u_snap": 32.7,
-     "u_tgt": 10.4,
-     "u_ay": 11.6
     },
     {
      "id": "4360635",
@@ -8924,13 +8778,13 @@
      "pos": "QB",
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": null,
-     "gp": 12.0,
-     "pass_ypg": 249.3,
-     "rush_ypg": 13.3,
+     "injury": "Questionable",
+     "gp": 13.0,
+     "pass_ypg": 243.6,
+     "rush_ypg": 12.5,
      "rec_pg": 0.0,
      "rec_ypg": 0.0,
-     "td": 24.0,
+     "td": 25.0,
      "depth": "QB1"
     },
     {
@@ -8941,12 +8795,12 @@
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 10.0,
+     "gp": 11.0,
      "pass_ypg": null,
-     "rush_ypg": 64.2,
-     "rec_pg": 2.1,
-     "rec_ypg": 22.6,
-     "td": 8.0,
+     "rush_ypg": 65.5,
+     "rec_pg": 1.9090909090909092,
+     "rec_ypg": 20.5,
+     "td": 9.0,
      "depth": "RB1",
      "l3": [
       {
@@ -8983,12 +8837,12 @@
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 10.0,
+     "gp": 11.0,
      "pass_ypg": null,
-     "rush_ypg": 32.4,
-     "rec_pg": 0.9,
-     "rec_ypg": 3.1,
-     "td": 3.0,
+     "rush_ypg": 33.7,
+     "rec_pg": 0.8181818181818182,
+     "rec_ypg": 2.8,
+     "td": 4.0,
      "depth": "RB2",
      "l3": [
       {
@@ -9025,7 +8879,7 @@
      "pos": "WR",
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 10.0,
      "pass_ypg": null,
      "rush_ypg": 1.3,
@@ -9068,12 +8922,12 @@
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 12.0,
+     "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 0.2,
-     "rec_pg": 4.0,
-     "rec_ypg": 53.0,
-     "td": 2.0,
+     "rec_pg": 4.384615384615385,
+     "rec_ypg": 55.7,
+     "td": 3.0,
      "depth": "WR2",
      "l3": [
       {
@@ -9109,12 +8963,12 @@
      "pos": "WR",
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": null,
-     "gp": 12.0,
+     "injury": "Active",
+     "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
-     "rec_pg": 1.8333333333333333,
-     "rec_ypg": 25.6,
+     "rec_pg": 2.076923076923077,
+     "rec_ypg": 27.4,
      "td": 3.0,
      "depth": "WR3",
      "l3": [
@@ -9145,49 +8999,6 @@
      "u_ay": 14.0
     },
     {
-     "id": "4432773",
-     "player": "Brian Thomas Jr.",
-     "team": "JAX",
-     "pos": "WR",
-     "game": "JAX @ HOU",
-     "start_utc": "2026-12-20T18:00Z",
-     "injury": null,
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 1.25,
-     "rec_ypg": 14.3,
-     "td": 3.0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 11,
-       "snap": 51.0,
-       "tgt": 6.5,
-       "ay": 10.7,
-       "t": 3
-      },
-      {
-       "w": 12,
-       "snap": 69.0,
-       "tgt": 6.7,
-       "ay": 27.5,
-       "t": 2
-      },
-      {
-       "w": 13,
-       "snap": 56.0,
-       "tgt": 8.1,
-       "ay": 19.3,
-       "t": 3
-      }
-     ],
-     "u_snap": 58.7,
-     "u_tgt": 7.1,
-     "u_ay": 19.2
-    },
-    {
      "id": "4430539",
      "player": "Brenton Strange",
      "team": "JAX",
@@ -9195,11 +9006,11 @@
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
      "injury": "Active",
-     "gp": 11.0,
+     "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
-     "rec_pg": 3.6363636363636362,
-     "rec_ypg": 39.9,
+     "rec_pg": 3.3333333333333335,
+     "rec_ypg": 36.6,
      "td": 2.0,
      "depth": "TE1",
      "l3": [
@@ -9772,7 +9583,7 @@
      "pos": "QB",
      "game": "NYJ @ ARI",
      "start_utc": "2026-12-20T21:05Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 1.0,
      "pass_ypg": 108.0,
      "rush_ypg": 1.0,
@@ -9780,23 +9591,6 @@
      "rec_ypg": 0.0,
      "td": 0,
      "depth": "QB1"
-    },
-    {
-     "id": "4428512",
-     "player": "Kedon Slovis",
-     "team": "ARI",
-     "pos": "QB",
-     "game": "NYJ @ ARI",
-     "start_utc": "2026-12-20T21:05Z",
-     "injury": "Active",
-     "gp": 2.0,
-     "pass_ypg": 203.5,
-     "rush_ypg": 9.5,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 4.0,
-     "depth": "QB2",
-     "next_up": true
     },
     {
      "id": "4373626",
@@ -9847,7 +9641,7 @@
      "pos": "RB",
      "game": "NYJ @ ARI",
      "start_utc": "2026-12-20T21:05Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 25.1,
@@ -9880,49 +9674,6 @@
      ],
      "u_snap": 32.5,
      "u_tgt": 1.6,
-     "u_ay": null
-    },
-    {
-     "id": "4569609",
-     "player": "Evan Hull",
-     "team": "ARI",
-     "pos": "RB",
-     "game": "NYJ @ ARI",
-     "start_utc": "2026-12-20T21:05Z",
-     "injury": "Active",
-     "gp": 7.0,
-     "pass_ypg": null,
-     "rush_ypg": 2.4,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 0,
-     "depth": "RB3",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 11,
-       "snap": 0.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 12,
-       "snap": 5.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 13,
-       "snap": 16.0,
-       "tgt": 4.2,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 7.0,
-     "u_tgt": 2.1,
      "u_ay": null
     },
     {
@@ -10904,7 +10655,7 @@
      "pos": "TE",
      "game": "DAL @ LAR",
      "start_utc": "2026-12-20T21:25Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -10938,49 +10689,6 @@
      "u_snap": null,
      "u_tgt": null,
      "u_ay": null
-    },
-    {
-     "id": "4360967",
-     "player": "Brevyn Spann-Ford",
-     "team": "DAL",
-     "pos": "TE",
-     "game": "DAL @ LAR",
-     "start_utc": "2026-12-20T21:25Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 1.6153846153846154,
-     "rec_ypg": 15.5,
-     "td": 1.0,
-     "depth": "TE2",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 11,
-       "snap": 68.0,
-       "tgt": 6.1,
-       "ay": 0.4,
-       "t": 2
-      },
-      {
-       "w": 12,
-       "snap": 74.0,
-       "tgt": 3.6,
-       "ay": 4.0,
-       "t": 1
-      },
-      {
-       "w": 13,
-       "snap": 77.0,
-       "tgt": 11.1,
-       "ay": 0.7,
-       "t": 3
-      }
-     ],
-     "u_snap": 73.0,
-     "u_tgt": 6.9,
-     "u_ay": 1.7
     },
     {
      "id": "12483",
@@ -11273,7 +10981,7 @@
      "pos": "RB",
      "game": "DET @ MIN",
      "start_utc": "2026-12-21T01:20Z",
-     "injury": "Out",
+     "injury": "Questionable",
      "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 111.4,
@@ -11348,49 +11056,6 @@
      ],
      "u_snap": 35.0,
      "u_tgt": 6.0,
-     "u_ay": null
-    },
-    {
-     "id": "4361529",
-     "player": "Isiah Pacheco",
-     "team": "DET",
-     "pos": "RB",
-     "game": "DET @ MIN",
-     "start_utc": "2026-12-21T01:20Z",
-     "injury": "Active",
-     "gp": 1.0,
-     "pass_ypg": null,
-     "rush_ypg": 57.0,
-     "rec_pg": 1.0,
-     "rec_ypg": 20.0,
-     "td": 0,
-     "depth": "RB3",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 12,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 42.0,
-       "tgt": 3.0,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 42.0,
-     "u_tgt": 3.0,
      "u_ay": null
     },
     {
@@ -12367,7 +12032,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-15T03:31:01+00:00",
+   "roster_utc": "2026-12-15T14:30:40+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
