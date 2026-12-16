@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-16T14:35:46-07:00",
+ "updated_az": "2026-12-16T14:51:00-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1087,13 +1087,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS G Stephen Curry listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "IND",
        "tone": "up",
        "text": "Andrew Nembhard (IND, 7.4 ast): GS allows 7.3 assists to PG/SG (+9% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS G Stephen Curry listed Out on the injury report."
+      }
+     ],
      "grid": {
       "GS": {
        "n": 30,
@@ -4349,6 +4364,12 @@
      },
      "changes": [
       {
+       "team": "LAC",
+       "pos": "RB",
+       "name": "Kimani Vidal",
+       "status": "Out"
+      },
+      {
        "team": "SF",
        "pos": "WR",
        "name": "Mike Evans",
@@ -4401,12 +4422,6 @@
        "pos": "LB",
        "name": "Daiyan Henley",
        "status": "Questionable"
-      },
-      {
-       "team": "LAC",
-       "pos": "RB",
-       "name": "Kimani Vidal",
-       "status": "Doubtful"
       },
       {
        "team": "LAC",
@@ -6188,14 +6203,14 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -9140,7 +9155,7 @@
        "team": "DAL",
        "effect": "hurts",
        "tone": "down",
-       "text": "DAL RB Javonte Williams listed Questionable on the injury report."
+       "text": "DAL WR CeeDee Lamb listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -9156,13 +9171,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "DAL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "DAL RB Javonte Williams listed Questionable on the injury report."
-      },
       {
        "kind": "story",
        "team": "DAL",
