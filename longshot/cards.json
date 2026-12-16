@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-16T16:35:42-07:00",
+ "updated_az": "2026-12-16T16:50:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -153,10 +153,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "WSH",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: WSH lost 134-103 to BOS on December 14."
+       "team": "BOS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BOS F Paul George listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -172,6 +172,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "BOS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BOS F Paul George listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "WSH",
@@ -275,6 +282,12 @@
        "team": "BOS",
        "pos": "PG",
        "name": "Derrick White",
+       "status": "Out"
+      },
+      {
+       "team": "BOS",
+       "pos": "F",
+       "name": "Paul George",
        "status": "Out"
       },
       {
@@ -1087,13 +1100,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS G De'Anthony Melton listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "IND",
        "tone": "up",
        "text": "Andrew Nembhard (IND, 7.4 ast): GS allows 7.3 assists to PG/SG (+9% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS G De'Anthony Melton listed Out on the injury report."
+      }
+     ],
      "grid": {
       "GS": {
        "n": 30,
@@ -1212,6 +1240,12 @@
       {
        "team": "GS",
        "pos": "G",
+       "name": "De'Anthony Melton",
+       "status": "Out"
+      },
+      {
+       "team": "GS",
+       "pos": "G",
        "name": "Moses Moody",
        "status": "Out"
       },
@@ -1237,12 +1271,6 @@
        "team": "IND",
        "pos": "PG",
        "name": "Tyrese Haliburton",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "De'Anthony Melton",
        "status": "Day-To-Day"
       }
      ],
@@ -4647,13 +4675,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "PHI WR Darius Cooper listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "SEA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SEA WR Rashid Shaheed listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -5631,6 +5652,18 @@
       },
       {
        "team": "GB",
+       "pos": "DE",
+       "name": "Lukas Van Ness",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
+       "pos": "DE",
+       "name": "Micah Parsons",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
        "pos": "WR",
        "name": "Skyy Moore",
        "status": "Questionable"
@@ -5639,18 +5672,6 @@
        "team": "GB",
        "pos": "G",
        "name": "Aaron Banks",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "S",
-       "name": "Zayne Anderson",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "TE",
-       "name": "Will Kacmarek",
        "status": "Questionable"
       }
      ],
@@ -8444,14 +8465,14 @@
       },
       {
        "team": "JAX",
-       "pos": "S",
-       "name": "Antonio Johnson",
+       "pos": "RB",
+       "name": "Bhayshul Tuten",
        "status": "Questionable"
       },
       {
        "team": "JAX",
-       "pos": "LB",
-       "name": "Dennis Gardeck",
+       "pos": "S",
+       "name": "Antonio Johnson",
        "status": "Questionable"
       }
      ],
@@ -8633,6 +8654,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "NYJ",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYJ WR Adonai Mitchell listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "ARI",
        "tone": "up",
@@ -8645,7 +8673,15 @@
        "text": "Kedon Slovis (ARI, QB): NYJ pressure 16% of dropbacks, his line allows 18% (lg 16%)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "NYJ",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYJ WR Adonai Mitchell listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "NYJ": {
        "n": 32,
@@ -8807,6 +8843,18 @@
        "team": "ARI",
        "pos": "G",
        "name": "Jon Gaines II",
+       "status": "Questionable"
+      },
+      {
+       "team": "NYJ",
+       "pos": "WR",
+       "name": "Adonai Mitchell",
+       "status": "Questionable"
+      },
+      {
+       "team": "NYJ",
+       "pos": "DT",
+       "name": "Harrison Phillips",
        "status": "Questionable"
       }
      ]
