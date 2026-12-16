@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-16T12:00:56-07:00",
+ "updated_az": "2026-12-16T12:05:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -272,6 +272,12 @@
      },
      "changes": [
       {
+       "team": "BOS",
+       "pos": "PG",
+       "name": "Derrick White",
+       "status": "Out"
+      },
+      {
        "team": "WSH",
        "pos": "F",
        "name": "Tristan Vukcevic",
@@ -291,27 +297,25 @@
       },
       {
        "team": "WSH",
-       "pos": "C",
-       "name": "Alex Sarr",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "WSH",
        "pos": "HC",
        "name": "WSH head coach Adam Caporn took over from Brian Keefe recently.",
        "status": "Coaching"
-      },
+      }
+     ],
+     "next": [
       {
        "team": "BOS",
        "pos": "PG",
-       "name": "Derrick White",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "BOS",
-       "pos": "PG",
-       "name": "Payton Pritchard",
-       "status": "Day-To-Day"
+       "out": "Derrick White",
+       "status": "Out",
+       "backup": "Payton Pritchard",
+       "def": "WSH",
+       "rank": 11,
+       "n": 30,
+       "v": 24.0,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -914,7 +918,7 @@
       },
       {
        "team": "DET",
-       "pos": "G",
+       "pos": "SG",
        "name": "Isaiah Joe",
        "status": "Day-To-Day"
       }
@@ -1831,6 +1835,12 @@
      },
      "changes": [
       {
+       "team": "DAL",
+       "pos": "PF",
+       "name": "P.J. Washington",
+       "status": "Out"
+      },
+      {
        "team": "BKN",
        "pos": "C",
        "name": "Moritz Wagner",
@@ -1865,24 +1875,22 @@
        "pos": "F",
        "name": "Tarik Biberovic",
        "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "PG",
-       "name": "Kyrie Irving",
-       "status": "Day-To-Day"
-      },
+      }
+     ],
+     "next": [
       {
        "team": "DAL",
        "pos": "PF",
-       "name": "P.J. Washington",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "BKN",
-       "pos": "C",
-       "name": "Day'Ron Sharpe",
-       "status": "Day-To-Day"
+       "out": "P.J. Washington",
+       "status": "Out",
+       "backup": "Santi Aldama",
+       "def": "BKN",
+       "rank": 15,
+       "n": 30,
+       "v": 21.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -2174,6 +2182,18 @@
       },
       {
        "team": "SA",
+       "pos": "C",
+       "name": "Luke Kornet",
+       "status": "Out"
+      },
+      {
+       "team": "SA",
+       "pos": "F",
+       "name": "Tobias Harris",
+       "status": "Out"
+      },
+      {
+       "team": "SA",
        "pos": "F",
        "name": "Jayden Quaintance",
        "status": "Out"
@@ -2197,6 +2217,12 @@
        "status": "Day-To-Day"
       },
       {
+       "team": "SA",
+       "pos": "C",
+       "name": "Victor Wembanyama",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "TOR",
        "pos": "F",
        "name": "Jamison Battle",
@@ -2206,18 +2232,6 @@
        "team": "TOR",
        "pos": "F",
        "name": "Collin Murray-Boyles",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SA",
-       "pos": "F",
-       "name": "Victor Wembanyama",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SA",
-       "pos": "C",
-       "name": "Luke Kornet",
        "status": "Day-To-Day"
       }
      ]
@@ -3384,12 +3398,6 @@
        "status": "Out"
       },
       {
-       "team": "SAC",
-       "pos": "SF",
-       "name": "Keegan Murray",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "OKC",
        "pos": "C",
        "name": "Isaiah Hartenstein",
@@ -3706,7 +3714,7 @@
        "pos": "SF",
        "out": "Jaime Jaquez Jr.",
        "status": "Out",
-       "backup": "Nate Ament",
+       "backup": "Ousmane Dieng",
        "def": "HOU",
        "rank": 17,
        "n": 30,
@@ -5553,7 +5561,7 @@
        "team": "MIA",
        "pos": "RB",
        "name": "Ollie Gordon II",
-       "status": "Doubtful"
+       "status": "Questionable"
       },
       {
        "team": "MIA",
@@ -5611,7 +5619,7 @@
        "team": "MIA",
        "pos": "RB",
        "out": "Ollie Gordon II",
-       "status": "Doubtful",
+       "status": "Questionable",
        "backup": "Jaylen Wright",
        "def": "GB",
        "rank": 28,
@@ -6297,6 +6305,30 @@
        "status": "Questionable"
       },
       {
+       "team": "CLE",
+       "pos": "C",
+       "name": "Elgton Jenkins",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "RT",
+       "name": "Tytus Howard",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DT",
+       "name": "Maliek Collins",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DE",
+       "name": "Jared Verse",
+       "status": "Questionable"
+      },
+      {
        "team": "NYG",
        "pos": "WR",
        "name": "Darnell Mooney",
@@ -6312,30 +6344,6 @@
        "team": "NYG",
        "pos": "S",
        "name": "Jevon Holland",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "OT",
-       "name": "Tytus Howard",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "C",
-       "name": "Elgton Jenkins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "DT",
-       "name": "Maliek Collins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "DE",
-       "name": "Jared Verse",
        "status": "Questionable"
       }
      ],
@@ -7084,12 +7092,6 @@
       },
       {
        "team": "TB",
-       "pos": "WR",
-       "name": "Chris Godwin Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "TB",
        "pos": "RB",
        "name": "Bucky Irving",
        "status": "Questionable"
@@ -7136,17 +7138,17 @@
       },
       {
        "team": "TB",
-       "pos": "WR",
-       "out": "Chris Godwin Jr.",
+       "pos": "RB",
+       "out": "Bucky Irving",
        "status": "Questionable",
-       "backup": "Tez Johnson",
+       "backup": "Sean Tucker",
        "def": "NO",
-       "rank": 13,
+       "rank": 30,
        "n": 32,
-       "v": 30.8,
-       "yds": 152.0,
+       "v": 28.2,
+       "yds": 151.9,
        "unit": "pts",
-       "sleeper": false
+       "sleeper": true
       }
      ]
     },
@@ -9443,10 +9445,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "DET",
+       "team": "MIN",
        "effect": "hurts",
        "tone": "down",
-       "text": "DET RB Jahmyr Gibbs listed Questionable on the injury report."
+       "text": "MIN TE T.J. Hockenson listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -9462,6 +9464,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "MIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIN TE T.J. Hockenson listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "DET",
@@ -9624,6 +9633,12 @@
       },
       {
        "team": "MIN",
+       "pos": "TE",
+       "name": "T.J. Hockenson",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIN",
        "pos": "CB",
        "name": "Isaiah Rodgers",
        "status": "Questionable"
@@ -9679,6 +9694,20 @@
        "yds": 117.7,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "MIN",
+       "pos": "TE",
+       "out": "T.J. Hockenson",
+       "status": "Questionable",
+       "backup": "Ben Yurosek",
+       "def": "DET",
+       "rank": 32,
+       "n": 32,
+       "v": 19.0,
+       "yds": 70.9,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
