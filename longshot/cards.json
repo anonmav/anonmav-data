@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-16T16:05:41-07:00",
+ "updated_az": "2026-12-16T16:20:57-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -758,6 +758,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "DET",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DET G Isaiah Joe listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "PHX",
        "tone": "up",
@@ -770,7 +777,15 @@
        "text": "Devin Booker (PHX, 24.8 pts): DET allows 20.8 points to PG/SG (-13% vs avg), game pace -1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "DET",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DET G Isaiah Joe listed Out on the injury report."
+      }
+     ],
      "grid": {
       "PHX": {
        "n": 30,
@@ -1237,6 +1252,12 @@
        "team": "IND",
        "pos": "PG",
        "name": "Tyrese Haliburton",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "GS",
+       "pos": "G",
+       "name": "De'Anthony Melton",
        "status": "Day-To-Day"
       }
      ],
@@ -4435,24 +4456,6 @@
        "pos": "OT",
        "name": "Travis Burke",
        "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "LB",
-       "name": "Garret Wallow",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "S",
-       "name": "Siran Neal",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "LB",
-       "name": "Luke Gifford",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -7280,8 +7283,26 @@
       },
       {
        "team": "NO",
-       "pos": "PK",
-       "name": "Charlie Smyth",
+       "pos": "CB",
+       "name": "Quincy Riley",
+       "status": "Questionable"
+      },
+      {
+       "team": "NO",
+       "pos": "LB",
+       "name": "Kaden Elliss",
+       "status": "Questionable"
+      },
+      {
+       "team": "NO",
+       "pos": "OT",
+       "name": "Kelvin Banks Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "NO",
+       "pos": "LB",
+       "name": "Isaiah Stalbird",
        "status": "Questionable"
       }
      ],
@@ -8190,10 +8211,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "JAX",
+       "team": "HOU",
        "effect": "hurts",
        "tone": "down",
-       "text": "JAX QB Trevor Lawrence listed Questionable on the injury report."
+       "text": "HOU WR Xavier Hutchinson listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -8209,6 +8230,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "HOU",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "HOU WR Xavier Hutchinson listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "JAX",
@@ -8390,7 +8418,31 @@
       {
        "team": "HOU",
        "pos": "WR",
-       "name": "Kayshon Boutte",
+       "name": "Tank Dell",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "WR",
+       "name": "Xavier Hutchinson",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "DT",
+       "name": "Naquan Jones",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "S",
+       "name": "Reed Blankenship",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "DE",
+       "name": "Logan Hall",
        "status": "Questionable"
       },
       {
@@ -8941,14 +8993,14 @@
        "team": "LV",
        "effect": "hurts",
        "tone": "down",
-       "text": "LV TE Brock Bowers listed Questionable on the injury report."
+       "text": "LV WR Jack Bech listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "LV",
        "effect": "hurts",
        "tone": "down",
-       "text": "LV WR Jack Bech listed Questionable on the injury report."
+       "text": "LV TE Brock Bowers listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -9113,12 +9165,6 @@
        "team": "LV",
        "pos": "TE",
        "name": "Brock Bowers",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "DT",
-       "name": "JJ Pegues",
        "status": "Questionable"
       },
       {
