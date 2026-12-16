@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-16T07:00:01-07:00",
+ "pulled_az": "2026-12-16T15:30:02-07:00",
  "slate": "2026-12-16",
  "tz": "Arizona (MST)",
  "methodology": "Legs are never swapped after posting.",
@@ -21,10 +21,48 @@
  "summary": {
   "wins": 101,
   "losses": 44,
-  "pending": 0,
+  "pending": 2,
   "void": 4
  },
  "picks": [
+  {
+   "id": "2026-12-16:nba:4433249:assists",
+   "slate": "2026-12-16",
+   "sport": "nba",
+   "event_id": "401910118",
+   "game": "LAC @ CHA",
+   "start_utc": "2026-12-17T00:00:00+00:00",
+   "start_az": "5:00 PM",
+   "athlete_id": "4433249",
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "stat": "assists",
+   "label": "Over 1.5 assists",
+   "line": 1.5,
+   "score": 74.6,
+   "tier": "green",
+   "model": "default-2026-11-09",
+   "posted_az": "2026-12-16T07:00:01-07:00"
+  },
+  {
+   "id": "2026-12-16:nba:3934672:totalRebounds",
+   "slate": "2026-12-16",
+   "sport": "nba",
+   "event_id": "401910126",
+   "game": "NY @ NO",
+   "start_utc": "2026-12-17T01:00:00+00:00",
+   "start_az": "6:00 PM",
+   "athlete_id": "3934672",
+   "player": "Jalen Brunson",
+   "team": "NY",
+   "stat": "totalRebounds",
+   "label": "Over 2.5 rebounds",
+   "line": 2.5,
+   "score": 72.8,
+   "tier": "green",
+   "model": "default-2026-11-09",
+   "posted_az": "2026-12-16T07:00:01-07:00"
+  },
   {
    "id": "2026-12-15:nhl:5037:points",
    "slate": "2026-12-15",
