@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-16T07:02:17-07:00",
- "slate": "2026-12-16",
+ "pulled_az": "2026-12-17T07:01:38-07:00",
+ "slate": "2026-12-17",
  "tz": "Arizona (MST)",
  "note": "Public graded record by card and by leg type. Starting November 15, the featured parlay is Deep Floor, capped at 3 legs by Floor Score, with NBA threes left out. Its record before November 15 is a backtest: the rule applied to earlier posted cards. The November 14 model ticket is graded from the morning card; Jamal Murray Over 2.5 threes was a loss, and a later swap to rebounds is not counted. Sleeper flags: next-man-up backups tagged Sleeper, graded on a modest box-score floor once the game is final (NFL skill 25 rec / 30 rush yards, NBA 8+ points, NHL 1+ point). Contrarian tags: injury or rest news that cuts against the side with at least 10 points more of the traded action; a hit means that busy side lost. Floor Score, calibrated chance and these flags are estimates. Not betting advice. Sample sizes are still small.",
  "methodology": "Legs are never swapped after posting.",
@@ -19,22 +19,33 @@
    "card": "Model",
    "summary": {
     "wins": 105,
-    "losses": 43,
-    "pending": 3,
+    "losses": 45,
+    "pending": 4,
     "void": 0,
-    "n_graded": 148,
-    "hit_rate": 70.9,
-    "record": "105-43 (3 pending)"
+    "n_graded": 150,
+    "hit_rate": 70.0,
+    "record": "105-45 (4 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 2,
+     "pending": 3,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (2 pending)",
+     "record": "0-0 (3 pending)",
+     "slate": "2026-12-17",
+     "n": 3
+    },
+    {
+     "wins": 0,
+     "losses": 2,
+     "pending": 0,
+     "void": 0,
+     "n_graded": 2,
+     "hit_rate": 0.0,
+     "record": "0-2",
      "slate": "2026-12-16",
      "n": 2
     },
@@ -439,21 +450,21 @@
     {
      "wins": 46,
      "losses": 24,
-     "pending": 0,
+     "pending": 3,
      "void": 0,
      "n_graded": 70,
      "hit_rate": 65.7,
-     "record": "46-24",
+     "record": "46-24 (3 pending)",
      "key": "nhl:1+ points"
     },
     {
      "wins": 18,
-     "losses": 1,
-     "pending": 2,
+     "losses": 2,
+     "pending": 1,
      "void": 0,
-     "n_graded": 19,
-     "hit_rate": 94.7,
-     "record": "18-1 (2 pending)",
+     "n_graded": 20,
+     "hit_rate": 90.0,
+     "record": "18-2 (1 pending)",
      "key": "nba:assists"
     },
     {
@@ -488,6 +499,16 @@
     },
     {
      "wins": 4,
+     "losses": 2,
+     "pending": 0,
+     "void": 0,
+     "n_graded": 6,
+     "hit_rate": 66.7,
+     "record": "4-2",
+     "key": "nba:rebounds"
+    },
+    {
+     "wins": 4,
      "losses": 1,
      "pending": 0,
      "void": 0,
@@ -495,16 +516,6 @@
      "hit_rate": 80.0,
      "record": "4-1",
      "key": "nba:points"
-    },
-    {
-     "wins": 4,
-     "losses": 1,
-     "pending": 1,
-     "void": 0,
-     "n_graded": 5,
-     "hit_rate": 80.0,
-     "record": "4-1 (1 pending)",
-     "key": "nba:rebounds"
     },
     {
      "wins": 4,
@@ -550,11 +561,11 @@
    "parlay": {
     "label": "model ticket as posted",
     "wins": 9,
-    "losses": 26,
+    "losses": 27,
     "pending": 2,
-    "n_decided": 35,
-    "hit_rate": 25.7,
-    "record": "9-26 (2 pending)",
+    "n_decided": 36,
+    "hit_rate": 25.0,
+    "record": "9-27 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -574,7 +585,11 @@
      },
      {
       "key": "nba:rebounds",
-      "slates_killed": 1
+      "slates_killed": 2
+     },
+     {
+      "key": "nba:assists",
+      "slates_killed": 2
      },
      {
       "key": "nba:points",
@@ -582,10 +597,6 @@
      },
      {
       "key": "nfl:rushing_yards",
-      "slates_killed": 1
-     },
-     {
-      "key": "nba:assists",
       "slates_killed": 1
      }
     ],
@@ -1158,11 +1169,31 @@
      },
      {
       "slate": "2026-12-16",
+      "status": "loss",
+      "wins": 0,
+      "losses": 2,
+      "n_graded": 2,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Moussa Diabate",
+        "label": "Over 1.5 assists",
+        "leg_type": "nba:assists"
+       },
+       {
+        "player": "Jalen Brunson",
+        "label": "Over 2.5 rebounds",
+        "leg_type": "nba:rebounds"
+       }
+      ]
+     },
+     {
+      "slate": "2026-12-17",
       "status": "pending",
       "wins": 0,
       "losses": 0,
       "n_graded": 0,
-      "n_pending": 2,
+      "n_pending": 3,
       "killers": []
      }
     ]
@@ -1170,21 +1201,21 @@
    "note": "Official model record. The November 14 morning ticket included Jamal Murray Over 2.5 threes, a loss. A later swap to rebounds is not counted.",
    "site_reshuffle_summary": {
     "wins": 101,
-    "losses": 44,
+    "losses": 46,
     "pending": 0,
     "void": 4,
-    "n_graded": 145,
-    "hit_rate": 69.7,
-    "record": "101-44"
+    "n_graded": 147,
+    "hit_rate": 68.7,
+    "record": "101-46"
    },
    "site_reshuffle_parlay": {
     "label": "model site ticket, later reshuffles, not official",
     "wins": 9,
-    "losses": 26,
+    "losses": 27,
     "pending": 0,
-    "n_decided": 35,
-    "hit_rate": 25.7,
-    "record": "9-26",
+    "n_decided": 36,
+    "hit_rate": 25.0,
+    "record": "9-27",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1195,6 +1226,10 @@
       "slates_killed": 7
      },
      {
+      "key": "nba:assists",
+      "slates_killed": 4
+     },
+     {
       "key": "nfl:anytimetd",
       "slates_killed": 3
      },
@@ -1203,12 +1238,8 @@
       "slates_killed": 3
      },
      {
-      "key": "nba:assists",
-      "slates_killed": 3
-     },
-     {
       "key": "nba:rebounds",
-      "slates_killed": 1
+      "slates_killed": 2
      },
      {
       "key": "nba:points",
@@ -1789,6 +1820,26 @@
         "leg_type": "nhl:1+ points"
        }
       ]
+     },
+     {
+      "slate": "2026-12-16",
+      "status": "loss",
+      "wins": 0,
+      "losses": 2,
+      "n_graded": 2,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Moussa Diabate",
+        "label": "Over 1.5 assists",
+        "leg_type": "nba:assists"
+       },
+       {
+        "player": "Jalen Brunson",
+        "label": "Over 2.5 rebounds",
+        "leg_type": "nba:rebounds"
+       }
+      ]
      }
     ]
    },
@@ -1805,12 +1856,12 @@
     },
     {
      "wins": 15,
-     "losses": 3,
+     "losses": 4,
      "pending": 0,
      "void": 2,
-     "n_graded": 18,
-     "hit_rate": 83.3,
-     "record": "15-3",
+     "n_graded": 19,
+     "hit_rate": 78.9,
+     "record": "15-4",
      "key": "nba:assists"
     },
     {
@@ -1845,13 +1896,13 @@
     },
     {
      "wins": 4,
-     "losses": 1,
+     "losses": 2,
      "pending": 0,
      "void": 0,
-     "n_graded": 5,
-     "hit_rate": 80.0,
-     "record": "4-1",
-     "key": "nba:points"
+     "n_graded": 6,
+     "hit_rate": 66.7,
+     "record": "4-2",
+     "key": "nba:rebounds"
     },
     {
      "wins": 4,
@@ -1861,7 +1912,7 @@
      "n_graded": 5,
      "hit_rate": 80.0,
      "record": "4-1",
-     "key": "nba:rebounds"
+     "key": "nba:points"
     },
     {
      "wins": 4,
@@ -1906,21 +1957,21 @@
    ],
    "model_era_summary": {
     "wins": 74,
-    "losses": 39,
-    "pending": 3,
+    "losses": 41,
+    "pending": 4,
     "void": 0,
-    "n_graded": 113,
-    "hit_rate": 65.5,
-    "record": "74-39 (3 pending)"
+    "n_graded": 115,
+    "hit_rate": 64.3,
+    "record": "74-41 (4 pending)"
    },
    "model_era_parlay": {
     "label": "model ticket as posted",
     "wins": 5,
-    "losses": 23,
+    "losses": 24,
     "pending": 2,
-    "n_decided": 28,
-    "hit_rate": 17.9,
-    "record": "5-23 (2 pending)",
+    "n_decided": 29,
+    "hit_rate": 17.2,
+    "record": "5-24 (2 pending)",
     "killers_by_type": [
      {
       "key": "nhl:1+ points",
@@ -1940,6 +1991,10 @@
      },
      {
       "key": "nba:assists",
+      "slates_killed": 2
+     },
+     {
+      "key": "nba:rebounds",
       "slates_killed": 1
      }
     ],
@@ -2426,11 +2481,31 @@
      },
      {
       "slate": "2026-12-16",
+      "status": "loss",
+      "wins": 0,
+      "losses": 2,
+      "n_graded": 2,
+      "n_pending": 0,
+      "killers": [
+       {
+        "player": "Moussa Diabate",
+        "label": "Over 1.5 assists",
+        "leg_type": "nba:assists"
+       },
+       {
+        "player": "Jalen Brunson",
+        "label": "Over 2.5 rebounds",
+        "leg_type": "nba:rebounds"
+       }
+      ]
+     },
+     {
+      "slate": "2026-12-17",
       "status": "pending",
       "wins": 0,
       "losses": 0,
       "n_graded": 0,
-      "n_pending": 2,
+      "n_pending": 3,
       "killers": []
      }
     ]
@@ -3942,23 +4017,34 @@
    "summary": {
     "wins": 27,
     "losses": 45,
-    "pending": 173,
+    "pending": 184,
     "void": 33,
     "n_graded": 72,
     "hit_rate": 37.5,
-    "record": "27-45 (173 pending)"
+    "record": "27-45 (184 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 5,
+     "pending": 6,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (5 pending)",
+     "record": "0-0 (6 pending)",
+     "slate": "2026-12-17",
+     "n": 6
+    },
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 10,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (10 pending)",
      "slate": "2026-12-16",
-     "n": 5
+     "n": 10
     },
     {
      "wins": 0,
@@ -4304,21 +4390,21 @@
     {
      "wins": 0,
      "losses": 0,
-     "pending": 105,
+     "pending": 107,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (105 pending)",
+     "record": "0-0 (107 pending)",
      "key": "nba:other"
     },
     {
      "wins": 0,
      "losses": 0,
-     "pending": 68,
+     "pending": 77,
      "void": 33,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (68 pending)",
+     "record": "0-0 (77 pending)",
      "key": "nfl:other"
     }
    ],
@@ -8641,6 +8727,160 @@
      "def": "GB",
      "rank": 28,
      "text": "Jaylen Wright next up at RB if Ollie Gordon II sits; GB ranks 28 vs RB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "NO @ TB",
+     "team": "TB",
+     "player": "Sean Tucker",
+     "pos": "RB",
+     "out": "Bucky Irving",
+     "status": "Questionable",
+     "def": "NO",
+     "rank": 30,
+     "text": "Sean Tucker next up at RB if Bucky Irving sits; NO ranks 30 vs RB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "ATL @ WSH",
+     "team": "ATL",
+     "player": "Charlie Woerner",
+     "pos": "TE",
+     "out": "Kyle Pitts Sr.",
+     "status": "Questionable",
+     "def": "WSH",
+     "rank": 31,
+     "text": "Charlie Woerner next up at TE if Kyle Pitts Sr. sits; WSH ranks 31 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "DET @ MIN",
+     "team": "MIN",
+     "player": "Ben Yurosek",
+     "pos": "TE",
+     "out": "T.J. Hockenson",
+     "status": "Questionable",
+     "def": "DET",
+     "rank": 32,
+     "text": "Ben Yurosek next up at TE if T.J. Hockenson sits; DET ranks 32 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-16",
+     "sport": "nba",
+     "game": "ATL @ DEN",
+     "team": "ATL",
+     "player": "Zuby Ejiofor",
+     "pos": "PF",
+     "out": "Jalen Johnson",
+     "status": "Out",
+     "def": "DEN",
+     "rank": 28,
+     "text": "Zuby Ejiofor next up at PF if Jalen Johnson sits; DEN ranks 28 vs PF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "DAL @ LAR",
+     "team": "LAR",
+     "player": "CJ Daniels",
+     "pos": "WR",
+     "out": "Konata Mumpfield",
+     "status": "Questionable",
+     "def": "DAL",
+     "rank": 30,
+     "text": "CJ Daniels next up at WR if Konata Mumpfield sits; DAL ranks 30 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-17",
+     "sport": "nba",
+     "game": "ATL @ DEN",
+     "team": "ATL",
+     "player": "Zuby Ejiofor",
+     "pos": "PF",
+     "out": "Jalen Johnson",
+     "status": "Out",
+     "def": "DEN",
+     "rank": 28,
+     "text": "Zuby Ejiofor next up at PF if Jalen Johnson sits; DEN ranks 28 vs PF."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "player": "Jalen Tolbert",
+     "pos": "WR",
+     "out": "Caleb Douglas",
+     "status": "Questionable",
+     "def": "GB",
+     "rank": 25,
+     "text": "Jalen Tolbert next up at WR if Caleb Douglas sits; GB ranks 25 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "NO @ TB",
+     "team": "TB",
+     "player": "Sean Tucker",
+     "pos": "RB",
+     "out": "Bucky Irving",
+     "status": "Questionable",
+     "def": "NO",
+     "rank": 30,
+     "text": "Sean Tucker next up at RB if Bucky Irving sits; NO ranks 30 vs RB."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "ATL @ WSH",
+     "team": "ATL",
+     "player": "Charlie Woerner",
+     "pos": "TE",
+     "out": "Kyle Pitts Sr.",
+     "status": "Questionable",
+     "def": "WSH",
+     "rank": 31,
+     "text": "Charlie Woerner next up at TE if Kyle Pitts Sr. sits; WSH ranks 31 vs TE."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "DAL @ LAR",
+     "team": "LAR",
+     "player": "CJ Daniels",
+     "pos": "WR",
+     "out": "Konata Mumpfield",
+     "status": "Questionable",
+     "def": "DAL",
+     "rank": 30,
+     "text": "CJ Daniels next up at WR if Konata Mumpfield sits; DAL ranks 30 vs WR."
+    },
+    {
+     "kind": "sleeper",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "DET @ MIN",
+     "team": "MIN",
+     "player": "Ben Yurosek",
+     "pos": "TE",
+     "out": "T.J. Hockenson",
+     "status": "Questionable",
+     "def": "DET",
+     "rank": 32,
+     "text": "Ben Yurosek next up at TE if T.J. Hockenson sits; DET ranks 32 vs TE."
     }
    ]
   },
@@ -8649,23 +8889,34 @@
    "summary": {
     "wins": 79,
     "losses": 52,
-    "pending": 334,
+    "pending": 352,
     "void": 0,
     "n_graded": 131,
     "hit_rate": 60.3,
-    "record": "79-52 (334 pending)"
+    "record": "79-52 (352 pending)"
    },
    "by_slate": [
     {
      "wins": 0,
      "losses": 0,
-     "pending": 16,
+     "pending": 10,
      "void": 0,
      "n_graded": 0,
      "hit_rate": null,
-     "record": "0-0 (16 pending)",
+     "record": "0-0 (10 pending)",
+     "slate": "2026-12-17",
+     "n": 10
+    },
+    {
+     "wins": 0,
+     "losses": 0,
+     "pending": 24,
+     "void": 0,
+     "n_graded": 0,
+     "hit_rate": null,
+     "record": "0-0 (24 pending)",
      "slate": "2026-12-16",
-     "n": 16
+     "n": 24
     },
     {
      "wins": 0,
@@ -8991,31 +9242,31 @@
     {
      "wins": 62,
      "losses": 39,
-     "pending": 83,
+     "pending": 96,
      "void": 0,
      "n_graded": 101,
      "hit_rate": 61.4,
-     "record": "62-39 (83 pending)",
+     "record": "62-39 (96 pending)",
      "key": "nfl:other"
     },
     {
      "wins": 13,
      "losses": 12,
-     "pending": 108,
+     "pending": 110,
      "void": 0,
      "n_graded": 25,
      "hit_rate": 52.0,
-     "record": "13-12 (108 pending)",
+     "record": "13-12 (110 pending)",
      "key": "nhl:other"
     },
     {
      "wins": 4,
      "losses": 1,
-     "pending": 143,
+     "pending": 146,
      "void": 0,
      "n_graded": 5,
      "hit_rate": 80.0,
-     "record": "4-1 (143 pending)",
+     "record": "4-1 (146 pending)",
      "key": "nba:other"
     }
    ],
@@ -14528,6 +14779,204 @@
      "busy_team": "ANA",
      "action_share_gap": 16,
      "text": "Revenge spot: VAN lost 5-4 to ANA on November 3."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 42,
+     "text": "MIA TE Greg Dulcich listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 42,
+     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "CLE @ NYG",
+     "team": "CLE",
+     "effect": "hurts",
+     "busy_team": "CLE",
+     "action_share_gap": 62,
+     "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "JAX @ HOU",
+     "team": "JAX",
+     "effect": "helps",
+     "busy_team": "HOU",
+     "action_share_gap": 10,
+     "text": "Revenge spot: JAX lost 34-31 to HOU on October 18."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nfl",
+     "game": "DET @ MIN",
+     "team": "MIN",
+     "effect": "hurts",
+     "busy_team": "MIN",
+     "action_share_gap": 38,
+     "text": "MIN TE T.J. Hockenson listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nba",
+     "game": "POR @ IND",
+     "team": "IND",
+     "effect": "hurts",
+     "busy_team": "IND",
+     "action_share_gap": 20,
+     "text": "IND on the second night of a back-to-back, POR rested 1 day."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nba",
+     "game": "DAL @ PHI",
+     "team": "DAL",
+     "effect": "hurts",
+     "busy_team": "DAL",
+     "action_share_gap": 10,
+     "text": "DAL on the second night of a back-to-back, PHI rested 2 days."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-16",
+     "sport": "nhl",
+     "game": "TOR @ NJ",
+     "team": "TOR",
+     "effect": "helps",
+     "busy_team": "NJ",
+     "action_share_gap": 90,
+     "text": "Revenge spot: TOR lost 4-0 to NJ on November 8."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nba",
+     "game": "DAL @ PHI",
+     "team": "DAL",
+     "effect": "hurts",
+     "busy_team": "DAL",
+     "action_share_gap": 34,
+     "text": "DAL on the second night of a back-to-back, PHI rested 2 days."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 42,
+     "text": "MIA TE Greg Dulcich listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 42,
+     "text": "MIA WR Caleb Douglas listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "MIA @ GB",
+     "team": "MIA",
+     "effect": "hurts",
+     "busy_team": "MIA",
+     "action_share_gap": 42,
+     "text": "MIA RB Ollie Gordon II listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "CLE @ NYG",
+     "team": "CLE",
+     "effect": "hurts",
+     "busy_team": "CLE",
+     "action_share_gap": 62,
+     "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "CLE @ NYG",
+     "team": "CLE",
+     "effect": "hurts",
+     "busy_team": "CLE",
+     "action_share_gap": 62,
+     "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "DEN @ LV",
+     "team": "LV",
+     "effect": "helps",
+     "busy_team": "DEN",
+     "action_share_gap": 28,
+     "text": "Revenge spot: LV lost 38-24 to DEN on November 22."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "DET @ MIN",
+     "team": "MIN",
+     "effect": "hurts",
+     "busy_team": "MIN",
+     "action_share_gap": 30,
+     "text": "MIN TE T.J. Hockenson listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nfl",
+     "game": "NE @ KC",
+     "team": "NE",
+     "effect": "hurts",
+     "busy_team": "NE",
+     "action_share_gap": 52,
+     "text": "NE QB Tommy DeVito listed Questionable on the injury report."
+    },
+    {
+     "kind": "contrarian",
+     "slate": "2026-12-17",
+     "sport": "nhl",
+     "game": "TOR @ NJ",
+     "team": "TOR",
+     "effect": "helps",
+     "busy_team": "NJ",
+     "action_share_gap": 92,
+     "text": "Revenge spot: TOR lost 4-0 to NJ on November 8."
     }
    ]
   }
@@ -15566,11 +16015,11 @@
   "model_first_posted": {
    "label": "model ticket as posted",
    "wins": 5,
-   "losses": 23,
+   "losses": 24,
    "pending": 2,
-   "n_decided": 28,
-   "hit_rate": 17.9,
-   "record": "5-23 (2 pending)",
+   "n_decided": 29,
+   "hit_rate": 17.2,
+   "record": "5-24 (2 pending)",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -15590,6 +16039,10 @@
     },
     {
      "key": "nba:assists",
+     "slates_killed": 2
+    },
+    {
+     "key": "nba:rebounds",
      "slates_killed": 1
     }
    ],
@@ -16076,11 +16529,31 @@
     },
     {
      "slate": "2026-12-16",
+     "status": "loss",
+     "wins": 0,
+     "losses": 2,
+     "n_graded": 2,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Moussa Diabate",
+       "label": "Over 1.5 assists",
+       "leg_type": "nba:assists"
+      },
+      {
+       "player": "Jalen Brunson",
+       "label": "Over 2.5 rebounds",
+       "leg_type": "nba:rebounds"
+      }
+     ]
+    },
+    {
+     "slate": "2026-12-17",
      "status": "pending",
      "wins": 0,
      "losses": 0,
      "n_graded": 0,
-     "n_pending": 2,
+     "n_pending": 3,
      "killers": []
     }
    ]
@@ -16088,11 +16561,11 @@
   "model_site": {
    "label": "model site ticket, later reshuffles, not official",
    "wins": 9,
-   "losses": 26,
+   "losses": 27,
    "pending": 0,
-   "n_decided": 35,
-   "hit_rate": 25.7,
-   "record": "9-26",
+   "n_decided": 36,
+   "hit_rate": 25.0,
+   "record": "9-27",
    "killers_by_type": [
     {
      "key": "nhl:1+ points",
@@ -16103,6 +16576,10 @@
      "slates_killed": 7
     },
     {
+     "key": "nba:assists",
+     "slates_killed": 4
+    },
+    {
      "key": "nfl:anytimetd",
      "slates_killed": 3
     },
@@ -16111,12 +16588,8 @@
      "slates_killed": 3
     },
     {
-     "key": "nba:assists",
-     "slates_killed": 3
-    },
-    {
      "key": "nba:rebounds",
-     "slates_killed": 1
+     "slates_killed": 2
     },
     {
      "key": "nba:points",
@@ -16697,6 +17170,26 @@
        "leg_type": "nhl:1+ points"
       }
      ]
+    },
+    {
+     "slate": "2026-12-16",
+     "status": "loss",
+     "wins": 0,
+     "losses": 2,
+     "n_graded": 2,
+     "n_pending": 0,
+     "killers": [
+      {
+       "player": "Moussa Diabate",
+       "label": "Over 1.5 assists",
+       "leg_type": "nba:assists"
+      },
+      {
+       "player": "Jalen Brunson",
+       "label": "Over 2.5 rebounds",
+       "leg_type": "nba:rebounds"
+      }
+     ]
     }
    ]
   }
@@ -16706,21 +17199,21 @@
    {
     "wins": 46,
     "losses": 24,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 70,
     "hit_rate": 65.7,
-    "record": "46-24",
+    "record": "46-24 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
     "wins": 18,
-    "losses": 1,
-    "pending": 2,
+    "losses": 2,
+    "pending": 1,
     "void": 0,
-    "n_graded": 19,
-    "hit_rate": 94.7,
-    "record": "18-1 (2 pending)",
+    "n_graded": 20,
+    "hit_rate": 90.0,
+    "record": "18-2 (1 pending)",
     "key": "nba:assists"
    },
    {
@@ -16755,6 +17248,16 @@
    },
    {
     "wins": 4,
+    "losses": 2,
+    "pending": 0,
+    "void": 0,
+    "n_graded": 6,
+    "hit_rate": 66.7,
+    "record": "4-2",
+    "key": "nba:rebounds"
+   },
+   {
+    "wins": 4,
     "losses": 1,
     "pending": 0,
     "void": 0,
@@ -16762,16 +17265,6 @@
     "hit_rate": 80.0,
     "record": "4-1",
     "key": "nba:points"
-   },
-   {
-    "wins": 4,
-    "losses": 1,
-    "pending": 1,
-    "void": 0,
-    "n_graded": 5,
-    "hit_rate": 80.0,
-    "record": "4-1 (1 pending)",
-    "key": "nba:rebounds"
    },
    {
     "wins": 4,
@@ -16818,11 +17311,11 @@
    {
     "wins": 36,
     "losses": 23,
-    "pending": 0,
+    "pending": 3,
     "void": 0,
     "n_graded": 59,
     "hit_rate": 61.0,
-    "record": "36-23",
+    "record": "36-23 (3 pending)",
     "key": "nhl:1+ points"
    },
    {
@@ -16836,6 +17329,16 @@
     "key": "nba:threes"
    },
    {
+    "wins": 11,
+    "losses": 2,
+    "pending": 1,
+    "void": 0,
+    "n_graded": 13,
+    "hit_rate": 84.6,
+    "record": "11-2 (1 pending)",
+    "key": "nba:assists"
+   },
+   {
     "wins": 10,
     "losses": 3,
     "pending": 0,
@@ -16844,16 +17347,6 @@
     "hit_rate": 76.9,
     "record": "10-3",
     "key": "nfl:anytimetd"
-   },
-   {
-    "wins": 11,
-    "losses": 1,
-    "pending": 2,
-    "void": 0,
-    "n_graded": 12,
-    "hit_rate": 91.7,
-    "record": "11-1 (2 pending)",
-    "key": "nba:assists"
    },
    {
     "wins": 4,
@@ -16876,6 +17369,16 @@
     "key": "nfl:passing"
    },
    {
+    "wins": 0,
+    "losses": 1,
+    "pending": 0,
+    "void": 0,
+    "n_graded": 1,
+    "hit_rate": 0.0,
+    "record": "0-1",
+    "key": "nba:rebounds"
+   },
+   {
     "wins": 1,
     "losses": 0,
     "pending": 0,
@@ -16884,16 +17387,6 @@
     "hit_rate": 100.0,
     "record": "1-0",
     "key": "nhl:shots"
-   },
-   {
-    "wins": 0,
-    "losses": 0,
-    "pending": 1,
-    "void": 0,
-    "n_graded": 0,
-    "hit_rate": null,
-    "record": "0-0 (1 pending)",
-    "key": "nba:rebounds"
    }
   ],
   "model_site": [
@@ -16909,12 +17402,12 @@
    },
    {
     "wins": 15,
-    "losses": 3,
+    "losses": 4,
     "pending": 0,
     "void": 2,
-    "n_graded": 18,
-    "hit_rate": 83.3,
-    "record": "15-3",
+    "n_graded": 19,
+    "hit_rate": 78.9,
+    "record": "15-4",
     "key": "nba:assists"
    },
    {
@@ -16949,13 +17442,13 @@
    },
    {
     "wins": 4,
-    "losses": 1,
+    "losses": 2,
     "pending": 0,
     "void": 0,
-    "n_graded": 5,
-    "hit_rate": 80.0,
-    "record": "4-1",
-    "key": "nba:points"
+    "n_graded": 6,
+    "hit_rate": 66.7,
+    "record": "4-2",
+    "key": "nba:rebounds"
    },
    {
     "wins": 4,
@@ -16965,7 +17458,7 @@
     "n_graded": 5,
     "hit_rate": 80.0,
     "record": "4-1",
-    "key": "nba:rebounds"
+    "key": "nba:points"
    },
    {
     "wins": 4,
