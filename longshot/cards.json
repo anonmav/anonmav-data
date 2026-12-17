@@ -1,684 +1,10 @@
 {
- "updated_az": "2026-12-16T17:30:52-07:00",
+ "updated_az": "2026-12-16T18:00:54-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-12-16",
    "games": {
-    "DAL @ BKN": {
-     "trend": {
-      "DAL": {
-       "games": [
-        {
-         "d": "2026-12-01",
-         "opp": "BOS",
-         "home": true,
-         "w": false,
-         "s": "101-125",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-03",
-         "opp": "ORL",
-         "home": true,
-         "w": false,
-         "s": "96-104",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-05",
-         "opp": "SA",
-         "home": true,
-         "w": false,
-         "s": "122-129",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "POR",
-         "home": true,
-         "w": true,
-         "s": "129-95",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "MIL",
-         "home": true,
-         "w": true,
-         "s": "119-104",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        0,
-        2
-       ]
-      },
-      "BKN": {
-       "games": [
-        {
-         "d": "2026-12-03",
-         "opp": "OKC",
-         "home": false,
-         "w": true,
-         "s": "119-111",
-         "line": 12.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-08",
-         "opp": "CHI",
-         "home": false,
-         "w": true,
-         "s": "118-91",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "NO",
-         "home": true,
-         "w": true,
-         "s": "121-116",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "BOS",
-         "home": true,
-         "w": false,
-         "s": "105-115",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "DET",
-         "home": false,
-         "w": true,
-         "s": "108-106",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        4,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "BKN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BKN lost 130-93 to DAL on November 8."
-      },
-      {
-       "kind": "mismatch",
-       "team": "DAL",
-       "tone": "up",
-       "text": "Cooper Flagg (DAL, 7.2 ast): BKN allows 4.6 assists to SF/PF (+8% vs avg)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "DAL",
-       "tone": "down",
-       "text": "Zaccharie Risacher (DAL, 4.5 reb): BKN allows 8.4 rebounds to SF/PF (-8% vs avg)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "BKN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BKN lost 130-93 to DAL on November 8."
-      }
-     ],
-     "grid": {
-      "DAL": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 23.7,
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 22.2,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 21.3,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 25.2,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 17.5,
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.3 possessions (15th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "BKN": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 24.7,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 23.2,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 23.8,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 21.9,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 21.6,
-         "rank": 23,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "101.7 possessions (19th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "DAL",
-       "pos": "PF",
-       "name": "P.J. Washington",
-       "status": "Out"
-      },
-      {
-       "team": "BKN",
-       "pos": "C",
-       "name": "Moritz Wagner",
-       "status": "Out"
-      },
-      {
-       "team": "BKN",
-       "pos": "G",
-       "name": "Nolan Traore",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "F",
-       "name": "Tobi Lawal",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "G",
-       "name": "Jett Howard",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "F",
-       "name": "Sergio de Larrea",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "C",
-       "name": "Dereck Lively II",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "F",
-       "name": "Tarik Biberovic",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "DAL",
-       "pos": "PF",
-       "out": "P.J. Washington",
-       "status": "Out",
-       "backup": "Santi Aldama",
-       "def": "BKN",
-       "rank": 15,
-       "n": 30,
-       "v": 21.9,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "SA @ TOR": {
-     "trend": {
-      "SA": {
-       "games": [
-        {
-         "d": "2026-12-05",
-         "opp": "DAL",
-         "home": false,
-         "w": true,
-         "s": "129-122",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "MEM",
-         "home": false,
-         "w": true,
-         "s": "109-91",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "BOS",
-         "home": false,
-         "w": false,
-         "s": "84-94",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "LAC",
-         "home": true,
-         "w": true,
-         "s": "111-106",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "CLE",
-         "home": false,
-         "w": true,
-         "s": "117-113",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "TOR": {
-       "games": [
-        {
-         "d": "2026-12-03",
-         "opp": "SA",
-         "home": false,
-         "w": false,
-         "s": "109-120",
-         "line": 16.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-08",
-         "opp": "CHA",
-         "home": true,
-         "w": true,
-         "s": "117-111",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "MIL",
-         "home": false,
-         "w": true,
-         "s": "130-119",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "OKC",
-         "home": false,
-         "w": false,
-         "s": "110-116",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "CHA",
-         "home": false,
-         "w": false,
-         "s": "99-110",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        0,
-        3
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "SA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SA on the second night of a back-to-back, TOR rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "TOR",
-       "tone": "down",
-       "text": "Scottie Barnes (TOR, 28.7 pts): SA allows 19.0 points to SF/PF (-13% vs avg), game pace -1%."
-      },
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TOR lost 120-109 to SA on December 2."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "SA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SA on the second night of a back-to-back, TOR rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TOR lost 120-109 to SA on December 2."
-      }
-     ],
-     "grid": {
-      "SA": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 27.1,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 20.5,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 17.7,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 20.3,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 21.4,
-         "rank": 22,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.0 possessions (17th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "TOR": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.7,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 22.2,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 20.4,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 21.8,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 20.2,
-         "rank": 14,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.8 possessions (24th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Jamison Battle",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Collin Murray-Boyles",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Kawhi Leonard",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Trayce Jackson-Davis",
-       "status": "Out"
-      },
-      {
-       "team": "SA",
-       "pos": "C",
-       "name": "Luke Kornet",
-       "status": "Out"
-      },
-      {
-       "team": "SA",
-       "pos": "F",
-       "name": "Tobias Harris",
-       "status": "Out"
-      },
-      {
-       "team": "SA",
-       "pos": "F",
-       "name": "Jayden Quaintance",
-       "status": "Out"
-      },
-      {
-       "team": "SA",
-       "pos": "G",
-       "name": "De'Aaron Fox",
-       "status": "Out"
-      },
-      {
-       "team": "SA",
-       "pos": "F",
-       "name": "Keldon Johnson",
-       "status": "Out"
-      },
-      {
-       "team": "SA",
-       "pos": "PG",
-       "name": "Dylan Harper",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SA",
-       "pos": "C",
-       "name": "Victor Wembanyama",
-       "status": "Day-To-Day"
-      }
-     ]
-    },
     "UTAH @ CHI": {
      "trend": {
       "UTAH": {
@@ -1698,16 +1024,16 @@
      "watch": [
       {
        "kind": "story",
-       "team": "OKC",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "OKC C Isaiah Hartenstein listed Out on the injury report."
+       "team": "SAC",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: SAC lost 125-103 to OKC on November 15."
       },
       {
        "kind": "mismatch",
        "team": "OKC",
        "tone": "up",
-       "text": "Isaiah Hartenstein (OKC, 11.1 reb): SAC allows 15.8 rebounds to C (+8% vs avg)."
+       "text": "Aday Mara (OKC, 8.0 reb): SAC allows 15.8 rebounds to C (+8% vs avg)."
       },
       {
        "kind": "mismatch",
@@ -1717,13 +1043,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "OKC",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "OKC C Isaiah Hartenstein listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "SAC",
@@ -2448,12 +1767,6 @@
       {
        "team": "MIN",
        "pos": "G",
-       "name": "Jaylen Clark",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
        "name": "Donte DiVincenzo",
        "status": "Out"
       },
@@ -2461,6 +1774,12 @@
        "team": "MIN",
        "pos": "G",
        "name": "Anthony Edwards",
+       "status": "Out"
+      },
+      {
+       "team": "LAL",
+       "pos": "G",
+       "name": "Cameron Carr",
        "status": "Out"
       },
       {
@@ -2479,12 +1798,6 @@
        "team": "MIN",
        "pos": "G",
        "name": "Bones Hyland",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "LAL",
-       "pos": "G",
-       "name": "Cameron Carr",
        "status": "Day-To-Day"
       }
      ]
@@ -4885,14 +4198,14 @@
       },
       {
        "team": "NYG",
-       "pos": "OT",
-       "name": "Francis Mauigoa",
+       "pos": "WR",
+       "name": "Xavier Gipson",
        "status": "Questionable"
       },
       {
        "team": "NYG",
-       "pos": "WR",
-       "name": "Xavier Gipson",
+       "pos": "OT",
+       "name": "Francis Mauigoa",
        "status": "Questionable"
       },
       {
@@ -5702,6 +5015,12 @@
       },
       {
        "team": "NO",
+       "pos": "PK",
+       "name": "Charlie Smyth",
+       "status": "Questionable"
+      },
+      {
+       "team": "NO",
        "pos": "CB",
        "name": "Quincy Riley",
        "status": "Questionable"
@@ -5716,12 +5035,6 @@
        "team": "NO",
        "pos": "OT",
        "name": "Kelvin Banks Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "LB",
-       "name": "Isaiah Stalbird",
        "status": "Questionable"
       }
      ],
@@ -6093,6 +5406,12 @@
       },
       {
        "team": "WSH",
+       "pos": "CB",
+       "name": "Amik Robertson",
+       "status": "Questionable"
+      },
+      {
+       "team": "WSH",
        "pos": "TE",
        "name": "Colson Yankoff",
        "status": "Questionable"
@@ -6101,12 +5420,6 @@
        "team": "WSH",
        "pos": "G",
        "name": "Lucas Patrick",
-       "status": "Questionable"
-      },
-      {
-       "team": "WSH",
-       "pos": "CB",
-       "name": "Amik Robertson",
        "status": "Questionable"
       },
       {
@@ -8851,250 +8164,6 @@
   "nhl": {
    "day": "2026-12-16",
    "games": {
-    "NYR @ PHI": {
-     "trend": {
-      "NYR": {
-       "games": [
-        {
-         "d": "2026-12-08",
-         "opp": "NJ",
-         "home": true,
-         "w": false,
-         "s": "2-9",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "CAR",
-         "home": false,
-         "w": false,
-         "s": "0-6",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "DET",
-         "home": false,
-         "w": true,
-         "s": "5-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "CBJ",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NJ",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      },
-      "PHI": {
-       "games": [
-        {
-         "d": "2026-12-04",
-         "opp": "NYI",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "1-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "WPG",
-         "home": false,
-         "w": false,
-         "s": "3-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "CGY",
-         "home": true,
-         "w": true,
-         "s": "4-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "FLA",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        5,
-        0,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        1,
-        3
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "NYR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYR on the second night of a back-to-back, PHI rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: PHI lost 3-2 to NYR on November 5."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NYR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NYR on the second night of a back-to-back, PHI rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: PHI lost 3-2 to NYR on November 5."
-      }
-     ],
-     "grid": {
-      "NYR": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.06,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.9,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 83.0,
-         "rank": 6,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Dylan Garand 0.903 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "PHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.23,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.3,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 78.0,
-         "rank": 19,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Joseph Woll 0.893 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "NYI @ COL": {
      "trend": {
       "NYI": {
