@@ -1,338 +1,10 @@
 {
- "updated_az": "2026-12-16T18:31:18-07:00",
+ "updated_az": "2026-12-16T19:00:57-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-12-16",
    "games": {
-    "MIL @ HOU": {
-     "trend": {
-      "MIL": {
-       "games": [
-        {
-         "d": "2026-12-03",
-         "opp": "NY",
-         "home": true,
-         "w": true,
-         "s": "114-103",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "UTAH",
-         "home": false,
-         "w": false,
-         "s": "109-136",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "TOR",
-         "home": true,
-         "w": false,
-         "s": "119-130",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "MEM",
-         "home": false,
-         "w": false,
-         "s": "103-136",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "DAL",
-         "home": false,
-         "w": false,
-         "s": "104-119",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      },
-      "HOU": {
-       "games": [
-        {
-         "d": "2026-12-02",
-         "opp": "TOR",
-         "home": true,
-         "w": true,
-         "s": "119-114",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "PHX",
-         "home": true,
-         "w": true,
-         "s": "121-110",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "127-113",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "CHI",
-         "home": false,
-         "w": false,
-         "s": "107-115",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "NY",
-         "home": true,
-         "w": false,
-         "s": "107-113",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIL lost 132-100 to HOU on October 28."
-      },
-      {
-       "kind": "mismatch",
-       "team": "HOU",
-       "tone": "up",
-       "text": "Kevin Durant (HOU, 21.7 pts): MIL allows 23.9 points to SF/PF (+9% vs avg)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIL",
-       "tone": "down",
-       "text": "Brayden Burries (MIL, 5.6 reb): HOU allows 5.0 rebounds to PG/SG (-18% vs avg)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIL lost 132-100 to HOU on October 28."
-      }
-     ],
-     "grid": {
-      "MIL": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 25.9,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 23.5,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 23.7,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 24.0,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 23.3,
-         "rank": 27,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.7 possessions (12th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "HOU": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 23.9,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 22.7,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 21.9,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 21.6,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 18.5,
-         "rank": 4,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.6 possessions (25th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MIL",
-       "pos": "SF",
-       "name": "Jaime Jaquez Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "PF",
-       "name": "Kyle Kuzma",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "F",
-       "name": "Nate Ament",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "G",
-       "name": "Kasparas Jakucionis",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "C",
-       "name": "Myles Turner",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "MIL",
-       "pos": "SF",
-       "out": "Jaime Jaquez Jr.",
-       "status": "Out",
-       "backup": "Ousmane Dieng",
-       "def": "HOU",
-       "rank": 17,
-       "n": 30,
-       "v": 21.9,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "MIL",
-       "pos": "PF",
-       "out": "Kyle Kuzma",
-       "status": "Out",
-       "backup": "Ousmane Dieng",
-       "def": "HOU",
-       "rank": 12,
-       "n": 30,
-       "v": 21.6,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "LAL @ MIN": {
      "trend": {
       "LAL": {
@@ -581,6 +253,12 @@
       {
        "team": "MIN",
        "pos": "G",
+       "name": "Bones Hyland",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "G",
        "name": "Terrence Shannon Jr.",
        "status": "Out"
       },
@@ -613,12 +291,6 @@
        "pos": "G",
        "name": "Bronny James",
        "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Bones Hyland",
-       "status": "Day-To-Day"
       }
      ]
     }
@@ -5323,6 +4995,12 @@
       }
      },
      "changes": [
+      {
+       "team": "NYJ",
+       "pos": "DE",
+       "name": "Tyler Baron",
+       "status": "Out"
+      },
       {
        "team": "NYJ",
        "pos": "WR",
