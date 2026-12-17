@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-17T14:00:46-07:00",
+ "updated_az": "2026-12-17T14:30:49-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1442,6 +1442,12 @@
       },
       {
        "team": "LAC",
+       "pos": "S",
+       "name": "Derwin James Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "LAC",
        "pos": "OT",
        "name": "Travis Burke",
        "status": "Questionable"
@@ -1629,7 +1635,7 @@
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI WR Darius Cooper listed Questionable on the injury report."
+       "text": "PHI WR Darius Cooper listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -1650,14 +1656,14 @@
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI WR Darius Cooper listed Questionable on the injury report."
+       "text": "PHI WR Darius Cooper listed Out on the injury report."
       },
       {
        "kind": "story",
        "team": "PHI",
        "effect": "hurts",
        "tone": "down",
-       "text": "PHI TE Dallas Goedert listed Questionable on the injury report."
+       "text": "PHI TE Dallas Goedert listed Out on the injury report."
       }
      ],
      "grid": {
@@ -1794,6 +1800,18 @@
        "status": "Out"
       },
       {
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Riq Woolen",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Kelee Ringo",
+       "status": "Out"
+      },
+      {
        "team": "SEA",
        "pos": "LG",
        "name": "Quenton Nelson",
@@ -1850,25 +1868,13 @@
       {
        "team": "PHI",
        "pos": "CB",
-       "name": "Riq Woolen",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "CB",
-       "name": "Kelee Ringo",
+       "name": "Mac McWilliams",
        "status": "Questionable"
       },
       {
        "team": "SEA",
        "pos": "WR",
        "name": "Irv Charles",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "CB",
-       "name": "Nehemiah Pritchett",
        "status": "Questionable"
       }
      ],
@@ -2817,33 +2823,19 @@
      "watch": [
       {
        "kind": "story",
-       "team": "TEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TEN RB Tony Pollard listed Questionable on the injury report."
+       "team": "IND",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: IND lost 26-20 to TEN on October 18."
       },
       {
        "kind": "mismatch",
        "team": "TEN",
        "tone": "up",
        "text": "Cam Ward (TEN, QB): IND pressure 15% of dropbacks, his line allows 14% (lg 16%)."
-      },
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: IND lost 26-20 to TEN on October 18."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "TEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TEN RB Tony Pollard listed Questionable on the injury report."
-      },
       {
        "kind": "story",
        "team": "IND",
@@ -3023,12 +3015,6 @@
       },
       {
        "team": "IND",
-       "pos": "RB",
-       "name": "Seth McGowan",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
        "pos": "TE",
        "name": "Drew Ogletree",
        "status": "Questionable"
@@ -3037,12 +3023,6 @@
        "team": "IND",
        "pos": "TE",
        "name": "Will Mallory",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "WR",
-       "name": "Ashton Dulin",
        "status": "Questionable"
       }
      ],
@@ -3242,14 +3222,14 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -3455,6 +3435,12 @@
        "team": "NYG",
        "pos": "WR",
        "name": "Xavier Gipson",
+       "status": "Questionable"
+      },
+      {
+       "team": "NYG",
+       "pos": "OT",
+       "name": "Jermaine Eluemunor",
        "status": "Questionable"
       }
      ],
@@ -3830,25 +3816,25 @@
       {
        "team": "PIT",
        "pos": "LB",
-       "name": "Cole Holcomb",
-       "status": "Questionable"
-      },
-      {
-       "team": "PIT",
-       "pos": "LB",
        "name": "Jack Sawyer",
        "status": "Questionable"
       },
       {
        "team": "PIT",
        "pos": "CB",
-       "name": "Brandin Echols",
+       "name": "Sean Murphy-Bunting",
        "status": "Questionable"
       },
       {
-       "team": "PIT",
-       "pos": "CB",
-       "name": "Sean Murphy-Bunting",
+       "team": "BAL",
+       "pos": "DT",
+       "name": "Nnamdi Madubuike",
+       "status": "Questionable"
+      },
+      {
+       "team": "BAL",
+       "pos": "LB",
+       "name": "Mike Green",
        "status": "Questionable"
       },
       {
@@ -4687,9 +4673,9 @@
        "status": "Questionable"
       },
       {
-       "team": "WSH",
-       "pos": "RB",
-       "name": "Rachaad White",
+       "team": "ATL",
+       "pos": "LB",
+       "name": "Kendal Daniels",
        "status": "Questionable"
       }
      ],
@@ -4871,6 +4857,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "CIN",
        "tone": "up",
@@ -4883,7 +4876,15 @@
        "text": "Andrei Iosivas (CIN) draws Michael Jackson on 49% of routes. ACE 39 est., tough draw."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "CIN": {
        "n": 32,
@@ -5045,12 +5046,24 @@
        "team": "CAR",
        "pos": "TE",
        "name": "Darren Waller",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "CAR",
        "pos": "TE",
        "name": "Feleipe Franks",
+       "status": "Questionable"
+      },
+      {
+       "team": "CIN",
+       "pos": "RB",
+       "name": "Samaje Perine",
+       "status": "Questionable"
+      },
+      {
+       "team": "CIN",
+       "pos": "QB",
+       "name": "Joe Burrow",
        "status": "Questionable"
       },
       {
@@ -7015,6 +7028,12 @@
        "team": "MIN",
        "pos": "WR",
        "name": "Myles Price",
+       "status": "Questionable"
+      },
+      {
+       "team": "DET",
+       "pos": "RB",
+       "name": "Isiah Pacheco",
        "status": "Questionable"
       },
       {
