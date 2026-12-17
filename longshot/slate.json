@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-17T04:00:01+00:00",
+ "pulled_utc": "2026-12-17T04:30:01+00:00",
  "sports": {
   "nba": {
    "label": "Thu Dec 17",
@@ -8,12 +8,14 @@
      "event_id": "401910130",
      "game": "POR @ IND",
      "start_utc": "2026-12-18T00:00Z",
-     "line": null,
-     "total": null,
+     "line": "POR -1.5",
+     "total": 225.5,
      "teams": [
       "POR",
       "IND"
      ],
+     "line_open": "POR -1.5",
+     "total_open": 225.5,
      "indoor": true,
      "city": "Indianapolis, IN"
     },
@@ -37,7 +39,7 @@
      "game": "ATL @ DEN",
      "start_utc": "2026-12-18T02:00Z",
      "line": "DEN -5.5",
-     "total": 232.5,
+     "total": 233.5,
      "teams": [
       "ATL",
       "DEN"
@@ -335,6 +337,21 @@
      "fg3": 2.3
     },
     {
+     "id": "4066648",
+     "player": "Rui Hachimura",
+     "team": "DEN",
+     "pos": "F",
+     "game": "ATL @ DEN",
+     "start_utc": "2026-12-18T02:00Z",
+     "injury": null,
+     "gp": 21.0,
+     "min": 30.2,
+     "pts": 14.4,
+     "reb": 6.3,
+     "ast": 1.7,
+     "fg3": 2.3
+    },
+    {
      "id": "6606",
      "player": "Damian Lillard",
      "team": "POR",
@@ -380,21 +397,6 @@
      "fg3": 1.6
     },
     {
-     "id": "3064290",
-     "player": "Aaron Gordon",
-     "team": "DEN",
-     "pos": "F",
-     "game": "ATL @ DEN",
-     "start_utc": "2026-12-18T02:00Z",
-     "injury": null,
-     "gp": 23.0,
-     "min": 28.2,
-     "pts": 10.0,
-     "reb": 4.9,
-     "ast": 2.4,
-     "fg3": 0.9
-    },
-    {
      "id": "3138196",
      "player": "Cameron Johnson",
      "team": "DEN",
@@ -408,6 +410,21 @@
      "reb": 3.3,
      "ast": 2.5,
      "fg3": 2.0
+    },
+    {
+     "id": "3936099",
+     "player": "Derrick Jones Jr.",
+     "team": "DEN",
+     "pos": "F",
+     "game": "ATL @ DEN",
+     "start_utc": "2026-12-18T02:00Z",
+     "injury": null,
+     "gp": 23.0,
+     "min": 28.1,
+     "pts": 11.0,
+     "reb": 4.5,
+     "ast": 1.2,
+     "fg3": 1.6
     },
     {
      "id": "3995",
@@ -603,6 +620,21 @@
      "reb": 2.5,
      "ast": 1.5,
      "fg3": 1.4
+    },
+    {
+     "id": "2991139",
+     "player": "Kris Dunn",
+     "team": "DEN",
+     "pos": "G",
+     "game": "ATL @ DEN",
+     "start_utc": "2026-12-18T02:00Z",
+     "injury": null,
+     "gp": 24.0,
+     "min": 24.0,
+     "pts": 6.4,
+     "reb": 3.9,
+     "ast": 3.7,
+     "fg3": 0.6
     },
     {
      "id": "5211175",
@@ -1415,21 +1447,6 @@
      "fg3": 0.4
     },
     {
-     "id": "4431690",
-     "player": "Zeke Nnaji",
-     "team": "DEN",
-     "pos": "F",
-     "game": "ATL @ DEN",
-     "start_utc": "2026-12-18T02:00Z",
-     "injury": null,
-     "gp": 7.0,
-     "min": 3.6,
-     "pts": 2.1,
-     "reb": 0.4,
-     "ast": 0.1,
-     "fg3": 0.1
-    },
-    {
      "id": "5105806",
      "player": "Jett Howard",
      "team": "DAL",
@@ -1490,7 +1507,7 @@
      "fg3": 0.2
     }
    ],
-   "roster_utc": "2026-12-17T04:00:05+00:00",
+   "roster_utc": "2026-12-17T04:30:05+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -3120,7 +3137,7 @@
      "sog": 0.7058823529411765
     }
    ],
-   "roster_utc": "2026-12-17T04:00:10+00:00",
+   "roster_utc": "2026-12-17T04:30:11+00:00",
    "rosters_checked": 16,
    "teams": 16
   },
@@ -12169,7 +12186,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-17T04:00:45+00:00",
+   "roster_utc": "2026-12-17T04:30:39+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
