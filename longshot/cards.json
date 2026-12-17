@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-16T20:30:56-07:00",
+ "updated_az": "2026-12-16T21:00:48-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -483,6 +483,18 @@
        "effect": "hurts",
        "tone": "down",
        "text": "DAL on the second night of a back-to-back, PHI rested 2 days."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "VJ Edgecombe (PHI, 4.6 ast): DAL allows 7.2 assists to PG/SG (+7% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DAL",
+       "tone": "down",
+       "text": "Cooper Flagg (DAL, 7.2 ast): PHI allows 4.0 assists to SF/PF (-5% vs avg)."
       }
      ],
      "stories": [
@@ -822,7 +834,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "up",
+       "text": "Nikola Jokic (DEN, 8.8 ast): ATL allows 5.5 assists to C (+30% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "down",
+       "text": "Onyeka Okongwu (ATL, 7.9 reb): DEN allows 8.3 rebounds to SF/PF (-9% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "ATL": {
