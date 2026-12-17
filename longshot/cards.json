@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-16T21:00:48-07:00",
+ "updated_az": "2026-12-16T21:30:42-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -7506,6 +7506,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BOS lost 4-1 to STL on October 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "STL",
+       "tone": "up",
+       "text": "Pavel Buchnevich (STL, 17 pts in 31 gp): likely goalie Jeremy Swayman 0.891 sv% (24 starts, lg 0.891), BOS allows 28.5 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -7743,8 +7749,41 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "TB",
+       "tone": "up",
+       "text": "Nikita Kucherov (TB, 33 pts in 26 gp): likely goalie Dustin Wolf 0.878 sv% (18 starts, lg 0.891), CGY allows 30.0 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CGY",
+       "tone": "down",
+       "text": "Zayne Parekh (CGY, 13 pts in 35 gp): likely goalie Andrei Vasilevskiy 0.897 sv% (25 starts, lg 0.891), TB allows 24.2 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
+     "changes": [
+      {
+       "team": "TB",
+       "pos": "RW",
+       "name": "Nikita Kucherov",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "TB",
+       "pos": "G",
+       "name": "Andrei Vasilevskiy",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "CGY",
+       "pos": "LW",
+       "name": "Jonathan Huberdeau",
+       "status": "Day-To-Day"
+      }
+     ],
      "grid": {
       "CGY": {
        "n": 32,
@@ -7810,27 +7849,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "RW",
-       "name": "Nikita Kucherov",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "TB",
-       "pos": "G",
-       "name": "Andrei Vasilevskiy",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CGY",
-       "pos": "LW",
-       "name": "Jonathan Huberdeau",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "LA @ PIT": {
      "trend": {
@@ -8215,7 +8234,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "down",
+       "text": "Albert Johansson (DET, 5 pts in 22 gp): likely goalie Logan Thompson 0.891 sv% (24 starts, lg 0.891), WSH allows 25.7 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "DET": {
@@ -8443,7 +8469,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "CBJ",
+       "tone": "up",
+       "text": "Cole Sillinger (CBJ, 11 pts in 32 gp): likely goalie Joey Daccord 0.874 sv% (15 starts, lg 0.891), SEA allows 30.3 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "SEA": {
@@ -8664,6 +8697,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: TOR lost 4-0 to NJ on November 8."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NJ",
+       "tone": "up",
+       "text": "Nico Hischier (NJ, 17 goals): likely goalie Sergei Bobrovsky 0.881 sv% (18 starts, lg 0.891), TOR allows 29.6 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Morgan Rielly (TOR, 17 pts in 31 gp): likely goalie Connor Hellebuyck 0.911 sv% (18 starts, lg 0.891), NJ allows 26.0 shots/gm (lg 27.3)."
       }
      ],
      "stories": [
@@ -8887,7 +8932,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "EDM",
+       "tone": "down",
+       "text": "Alex Formenton (EDM, 7 pts in 36 gp): likely goalie Jake Oettinger 0.908 sv% (25 starts, lg 0.891), DAL allows 23.8 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "DAL": {
@@ -9115,7 +9167,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "UTA",
+       "tone": "down",
+       "text": "Kailer Yamamoto (UTA, 14 pts in 25 gp): likely goalie Pyotr Kochetkov 0.913 sv% (20 starts, lg 0.891), CAR allows 22.4 shots/gm (lg 27.3)."
+      }
+     ],
      "stories": [],
      "grid": {
       "CAR": {
