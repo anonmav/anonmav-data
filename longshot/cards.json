@@ -1,61 +1,788 @@
 {
- "updated_az": "2026-12-16T19:30:41-07:00",
+ "updated_az": "2026-12-16T20:00:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
-   "day": "2026-12-16",
+   "day": "2026-12-17",
    "games": {
-    "LAL @ MIN": {
+    "POR @ IND": {
      "trend": {
-      "LAL": {
+      "POR": {
        "games": [
         {
-         "d": "2026-12-01",
-         "opp": "HOU",
+         "d": "2026-12-04",
+         "opp": "UTAH",
+         "home": true,
+         "w": true,
+         "s": "118-109",
+         "line": -10.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-06",
+         "opp": "MEM",
+         "home": true,
+         "w": false,
+         "s": "88-102",
+         "line": -3.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-11",
+         "opp": "DAL",
          "home": false,
          "w": false,
-         "s": "105-110",
+         "s": "95-129",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-13",
+         "opp": "ATL",
+         "home": true,
+         "w": false,
+         "s": "114-121",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-16",
+         "opp": "DEN",
+         "home": true,
+         "w": false,
+         "s": "111-120",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        1,
+        4
+       ],
+       "ats": [
+        0,
+        5,
+        0
+       ],
+       "fav": [
+        1,
+        2
+       ],
+       "dog": [
+        0,
+        2
+       ]
+      },
+      "IND": {
+       "games": [
+        {
+         "d": "2026-12-03",
+         "opp": "ATL",
+         "home": false,
+         "w": true,
+         "s": "127-119",
          "line": 5.5,
          "role": "dog",
          "cov": "c"
         },
         {
+         "d": "2026-12-08",
+         "opp": "MIA",
+         "home": true,
+         "w": true,
+         "s": "138-110",
+         "line": -3.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-11",
+         "opp": "WSH",
+         "home": false,
+         "w": false,
+         "s": "105-106",
+         "line": -5.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-13",
+         "opp": "DET",
+         "home": true,
+         "w": true,
+         "s": "122-108",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-17",
+         "opp": "GS",
+         "home": true,
+         "w": true,
+         "s": "129-106",
+         "line": -7.5,
+         "role": "fav",
+         "cov": "c"
+        }
+       ],
+       "wl": [
+        4,
+        1
+       ],
+       "ats": [
+        4,
+        1,
+        0
+       ],
+       "fav": [
+        2,
+        1
+       ],
+       "dog": [
+        2,
+        0
+       ]
+      }
+     },
+     "watch": [
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND on the second night of a back-to-back, POR rested 1 day."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND on the second night of a back-to-back, POR rested 1 day."
+      }
+     ],
+     "grid": {
+      "POR": {
+       "n": 30,
+       "unit": "pts",
+       "cells": [
+        {
+         "k": "PG",
+         "v": 26.4,
+         "rank": 21,
+         "tier": "green"
+        },
+        {
+         "k": "SG",
+         "v": 22.5,
+         "rank": 16,
+         "tier": "yellow"
+        },
+        {
+         "k": "SF",
+         "v": 17.1,
+         "rank": 2,
+         "tier": "red"
+        },
+        {
+         "k": "PF",
+         "v": 21.3,
+         "rank": 8,
+         "tier": "red"
+        },
+        {
+         "k": "C",
+         "v": 23.6,
+         "rank": 28,
+         "tier": "green"
+        }
+       ],
+       "units": [
+        {
+         "k": "Pace",
+         "v": "103.3 possessions (7th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      },
+      "IND": {
+       "n": 30,
+       "unit": "pts",
+       "cells": [
+        {
+         "k": "PG",
+         "v": 24.9,
+         "rank": 15,
+         "tier": "yellow"
+        },
+        {
+         "k": "SG",
+         "v": 23.1,
+         "rank": 23,
+         "tier": "green"
+        },
+        {
+         "k": "SF",
+         "v": 20.4,
+         "rank": 11,
+         "tier": "yellow"
+        },
+        {
+         "k": "PF",
+         "v": 23.8,
+         "rank": 24,
+         "tier": "green"
+        },
+        {
+         "k": "C",
+         "v": 21.8,
+         "rank": 24,
+         "tier": "green"
+        }
+       ],
+       "units": [
+        {
+         "k": "Pace",
+         "v": "103.1 possessions (9th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      }
+     },
+     "changes": [
+      {
+       "team": "POR",
+       "pos": "PG",
+       "name": "Damian Lillard",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
+       "name": "Johnny Furphy",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
+       "name": "Quenton Jackson",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
+       "name": "Ben Sheppard",
+       "status": "Out"
+      },
+      {
+       "team": "POR",
+       "pos": "C",
+       "name": "Yang Hansen",
+       "status": "Out"
+      },
+      {
+       "team": "POR",
+       "pos": "G",
+       "name": "Jrue Holiday",
+       "status": "Out"
+      },
+      {
+       "team": "POR",
+       "pos": "G",
+       "name": "Vit Krejci",
+       "status": "Out"
+      },
+      {
+       "team": "POR",
+       "pos": "G",
+       "name": "Shaedon Sharpe",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "PG",
+       "name": "Tyrese Haliburton",
+       "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "POR",
+       "pos": "PG",
+       "out": "Damian Lillard",
+       "status": "Out",
+       "backup": "Ja Morant",
+       "def": "IND",
+       "rank": 15,
+       "n": 30,
+       "v": 24.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      }
+     ]
+    },
+    "DAL @ PHI": {
+     "trend": {
+      "DAL": {
+       "games": [
+        {
+         "d": "2026-12-01",
+         "opp": "BOS",
+         "home": true,
+         "w": false,
+         "s": "101-125",
+         "line": 2.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
          "d": "2026-12-03",
-         "opp": "NO",
+         "opp": "ORL",
+         "home": true,
+         "w": false,
+         "s": "96-104",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-05",
+         "opp": "SA",
+         "home": true,
+         "w": false,
+         "s": "122-129",
+         "line": 8.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-11",
+         "opp": "POR",
+         "home": true,
+         "w": true,
+         "s": "129-95",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-15",
+         "opp": "MIL",
+         "home": true,
+         "w": true,
+         "s": "119-104",
+         "line": -7.5,
+         "role": "fav",
+         "cov": "c"
+        }
+       ],
+       "wl": [
+        2,
+        3
+       ],
+       "ats": [
+        3,
+        2,
+        0
+       ],
+       "fav": [
+        2,
+        1
+       ],
+       "dog": [
+        0,
+        2
+       ]
+      },
+      "PHI": {
+       "games": [
+        {
+         "d": "2026-12-03",
+         "opp": "DEN",
+         "home": true,
+         "w": true,
+         "s": "119-103",
+         "line": 8.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-05",
+         "opp": "ATL",
+         "home": false,
+         "w": false,
+         "s": "98-107",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-11",
+         "opp": "DET",
+         "home": true,
+         "w": false,
+         "s": "93-110",
+         "line": -4.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-13",
+         "opp": "ORL",
+         "home": true,
+         "w": false,
+         "s": "100-118",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-15",
+         "opp": "ORL",
+         "home": false,
+         "w": false,
+         "s": "101-133",
+         "line": -2.5,
+         "role": "fav",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        1,
+        4
+       ],
+       "ats": [
+        1,
+        4,
+        0
+       ],
+       "fav": [
+        0,
+        4
+       ],
+       "dog": [
+        1,
+        0
+       ]
+      }
+     },
+     "watch": [],
+     "stories": [],
+     "grid": {
+      "DAL": {
+       "n": 30,
+       "unit": "pts",
+       "cells": [
+        {
+         "k": "PG",
+         "v": 23.7,
+         "rank": 9,
+         "tier": "red"
+        },
+        {
+         "k": "SG",
+         "v": 22.2,
+         "rank": 13,
+         "tier": "yellow"
+        },
+        {
+         "k": "SF",
+         "v": 21.3,
+         "rank": 15,
+         "tier": "yellow"
+        },
+        {
+         "k": "PF",
+         "v": 25.2,
+         "rank": 29,
+         "tier": "green"
+        },
+        {
+         "k": "C",
+         "v": 17.5,
+         "rank": 1,
+         "tier": "red"
+        }
+       ],
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.3 possessions (15th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      },
+      "PHI": {
+       "n": 30,
+       "unit": "pts",
+       "cells": [
+        {
+         "k": "PG",
+         "v": 24.2,
+         "rank": 12,
+         "tier": "yellow"
+        },
+        {
+         "k": "SG",
+         "v": 23.1,
+         "rank": 24,
+         "tier": "green"
+        },
+        {
+         "k": "SF",
+         "v": 22.9,
+         "rank": 21,
+         "tier": "green"
+        },
+        {
+         "k": "PF",
+         "v": 22.9,
+         "rank": 19,
+         "tier": "yellow"
+        },
+        {
+         "k": "C",
+         "v": 17.9,
+         "rank": 3,
+         "tier": "red"
+        }
+       ],
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.1 possessions (23rd fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
+      }
+     },
+     "changes": [
+      {
+       "team": "DAL",
+       "pos": "PF",
+       "name": "P.J. Washington",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "SF",
+       "name": "Jaylen Brown",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "F",
+       "name": "Dean Wade",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "C",
+       "name": "Ariel Hukporti",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "F",
+       "name": "Tobi Lawal",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "G",
+       "name": "Jett Howard",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "F",
+       "name": "Sergio de Larrea",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "C",
+       "name": "Dereck Lively II",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "F",
+       "name": "Tarik Biberovic",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "G",
+       "name": "Labaron Philon Jr.",
+       "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "DAL",
+       "pos": "PF",
+       "out": "P.J. Washington",
+       "status": "Out",
+       "backup": "Santi Aldama",
+       "def": "PHI",
+       "rank": 19,
+       "n": 30,
+       "v": 22.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "PHI",
+       "pos": "SF",
+       "out": "Jaylen Brown",
+       "status": "Out",
+       "backup": "Jabari Walker",
+       "def": "DAL",
+       "rank": 15,
+       "n": 30,
+       "v": 21.3,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      }
+     ]
+    },
+    "ATL @ DEN": {
+     "trend": {
+      "ATL": {
+       "games": [
+        {
+         "d": "2026-12-03",
+         "opp": "IND",
+         "home": true,
+         "w": false,
+         "s": "119-127",
+         "line": -5.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-05",
+         "opp": "PHI",
+         "home": true,
+         "w": true,
+         "s": "107-98",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-09",
+         "opp": "BOS",
+         "home": true,
+         "w": false,
+         "s": "97-111",
+         "line": 5.5,
+         "role": "dog",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-13",
+         "opp": "POR",
          "home": false,
          "w": true,
-         "s": "129-123",
+         "s": "121-114",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-15",
+         "opp": "PHX",
+         "home": false,
+         "w": false,
+         "s": "106-124",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "n"
+        }
+       ],
+       "wl": [
+        2,
+        3
+       ],
+       "ats": [
+        2,
+        3,
+        0
+       ],
+       "fav": [
+        0,
+        1
+       ],
+       "dog": [
+        2,
+        2
+       ]
+      },
+      "DEN": {
+       "games": [
+        {
+         "d": "2026-12-03",
+         "opp": "PHI",
+         "home": false,
+         "w": false,
+         "s": "103-119",
          "line": -8.5,
          "role": "fav",
          "cov": "n"
         },
         {
          "d": "2026-12-07",
-         "opp": "OKC",
-         "home": false,
-         "w": true,
-         "s": "117-113",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "UTAH",
+         "opp": "SAC",
          "home": true,
-         "w": false,
-         "s": "119-120",
-         "line": -6.5,
+         "w": true,
+         "s": "115-102",
+         "line": -14.5,
          "role": "fav",
          "cov": "n"
         },
         {
-         "d": "2026-12-15",
-         "opp": "NO",
-         "home": true,
+         "d": "2026-12-11",
+         "opp": "GS",
+         "home": false,
+         "w": false,
+         "s": "117-142",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
+        },
+        {
+         "d": "2026-12-13",
+         "opp": "UTAH",
+         "home": false,
          "w": true,
-         "s": "111-103",
-         "line": -7.5,
+         "s": "137-123",
+         "line": -5.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-16",
+         "opp": "POR",
+         "home": false,
+         "w": true,
+         "s": "120-111",
+         "line": -1.5,
          "role": "fav",
          "cov": "c"
         }
@@ -65,84 +792,13 @@
         2
        ],
        "ats": [
+        2,
         3,
-        2,
         0
        ],
        "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        1,
-        1
-       ]
-      },
-      "MIN": {
-       "games": [
-        {
-         "d": "2026-12-03",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "124-122",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-07",
-         "opp": "LAC",
-         "home": true,
-         "w": true,
-         "s": "105-104",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "SAC",
-         "home": false,
-         "w": false,
-         "s": "106-109",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "PHX",
-         "home": false,
-         "w": true,
-         "s": "131-119",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "UTAH",
-         "home": false,
-         "w": true,
-         "s": "119-115",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        4,
-        1
+        3,
+        2
        ],
        "dog": [
         0,
@@ -150,99 +806,92 @@
        ]
       }
      },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "MIN",
-       "tone": "up",
-       "text": "LaMelo Ball (MIN, 5.8 ast): LAL allows 7.4 assists to PG/SG (+10% vs avg), game pace +1%."
-      }
-     ],
+     "watch": [],
      "stories": [],
      "grid": {
-      "LAL": {
+      "ATL": {
        "n": 30,
        "unit": "pts",
        "cells": [
         {
          "k": "PG",
-         "v": 25.1,
-         "rank": 17,
-         "tier": "yellow"
+         "v": 22.5,
+         "rank": 4,
+         "tier": "red"
         },
         {
          "k": "SG",
-         "v": 23.0,
-         "rank": 21,
-         "tier": "green"
+         "v": 21.6,
+         "rank": 8,
+         "tier": "red"
         },
         {
          "k": "SF",
-         "v": 20.6,
-         "rank": 12,
+         "v": 22.1,
+         "rank": 18,
          "tier": "yellow"
         },
         {
          "k": "PF",
-         "v": 21.1,
-         "rank": 7,
-         "tier": "red"
+         "v": 24.1,
+         "rank": 26,
+         "tier": "green"
         },
         {
          "k": "C",
-         "v": 20.9,
-         "rank": 16,
-         "tier": "yellow"
+         "v": 21.3,
+         "rank": 21,
+         "tier": "green"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "102.9 possessions (10th fastest)",
+         "v": "104.7 possessions (4th fastest)",
          "rank": null,
          "tier": ""
         }
        ]
       },
-      "MIN": {
+      "DEN": {
        "n": 30,
        "unit": "pts",
        "cells": [
         {
          "k": "PG",
-         "v": 25.0,
-         "rank": 16,
-         "tier": "yellow"
+         "v": 22.3,
+         "rank": 3,
+         "tier": "red"
         },
         {
          "k": "SG",
-         "v": 21.9,
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 19.3,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 22.4,
+         "v": 22.5,
          "rank": 17,
          "tier": "yellow"
         },
         {
+         "k": "SF",
+         "v": 24.7,
+         "rank": 30,
+         "tier": "green"
+        },
+        {
+         "k": "PF",
+         "v": 24.4,
+         "rank": 28,
+         "tier": "green"
+        },
+        {
          "k": "C",
-         "v": 17.5,
-         "rank": 2,
-         "tier": "red"
+         "v": 19.9,
+         "rank": 12,
+         "tier": "yellow"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "103.5 possessions (6th fastest)",
+         "v": "102.5 possessions (13th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -251,46 +900,56 @@
      },
      "changes": [
       {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Bones Hyland",
+       "team": "ATL",
+       "pos": "PF",
+       "name": "Jalen Johnson",
        "status": "Out"
       },
       {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Terrence Shannon Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
+       "team": "DEN",
        "pos": "F",
-       "name": "Joan Beringer",
+       "name": "Spencer Jones",
        "status": "Out"
       },
       {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Donte DiVincenzo",
+       "team": "ATL",
+       "pos": "F",
+       "name": "Mouhamed Gueye",
        "status": "Out"
       },
       {
-       "team": "MIN",
+       "team": "ATL",
        "pos": "G",
-       "name": "Anthony Edwards",
+       "name": "CJ McCollum",
        "status": "Out"
       },
       {
-       "team": "LAL",
-       "pos": "G",
-       "name": "Cameron Carr",
+       "team": "ATL",
+       "pos": "F",
+       "name": "Asa Newell",
        "status": "Out"
       },
       {
-       "team": "LAL",
-       "pos": "G",
-       "name": "Bronny James",
+       "team": "ATL",
+       "pos": "C",
+       "name": "Henri Veesaar",
        "status": "Out"
+      }
+     ],
+     "next": [
+      {
+       "team": "ATL",
+       "pos": "PF",
+       "out": "Jalen Johnson",
+       "status": "Out",
+       "backup": "Zuby Ejiofor",
+       "def": "DEN",
+       "rank": 28,
+       "n": 30,
+       "v": 24.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     }
@@ -6803,18 +7462,32 @@
       {
        "kind": "story",
        "team": "VGK",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: VGK lost 4-1 to SJ on November 27."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "VGK LW Victor Olofsson listed Out on the injury report."
       },
       {
        "kind": "mismatch",
        "team": "VGK",
        "tone": "up",
        "text": "Victor Olofsson (VGK, 19 pts in 21 gp): likely goalie Yaroslav Askarov 0.886 sv% (24 starts, lg 0.891), SJ allows 30.2 shots/gm (lg 27.3)."
+      },
+      {
+       "kind": "story",
+       "team": "VGK",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: VGK lost 4-1 to SJ on November 27."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "VGK",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "VGK LW Victor Olofsson listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "VGK",
@@ -6828,7 +7501,7 @@
        "team": "VGK",
        "pos": "LW",
        "name": "Victor Olofsson",
-       "status": "Day-To-Day"
+       "status": "Out"
       }
      ],
      "grid": {
