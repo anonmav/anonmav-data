@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-17T12:00:50-07:00",
+ "updated_az": "2026-12-17T12:30:49-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -279,6 +279,12 @@
       },
       {
        "team": "IND",
+       "pos": "PG",
+       "name": "Tyrese Haliburton",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
        "pos": "G",
        "name": "Johnny Furphy",
        "status": "Out"
@@ -321,12 +327,6 @@
       },
       {
        "team": "IND",
-       "pos": "PG",
-       "name": "Tyrese Haliburton",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
        "pos": "G",
        "name": "T.J. McConnell",
        "status": "Day-To-Day"
@@ -346,6 +346,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "IND",
+       "pos": "PG",
+       "out": "Tyrese Haliburton",
+       "status": "Out",
+       "backup": "T.J. McConnell",
+       "def": "POR",
+       "rank": 23,
+       "n": 30,
+       "v": 26.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -611,6 +625,12 @@
      "changes": [
       {
        "team": "DAL",
+       "pos": "PG",
+       "name": "Kyrie Irving",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
        "pos": "PF",
        "name": "P.J. Washington",
        "status": "Out"
@@ -635,14 +655,14 @@
       },
       {
        "team": "DAL",
-       "pos": "G",
-       "name": "Jett Howard",
+       "pos": "F",
+       "name": "Sergio de Larrea",
        "status": "Out"
       },
       {
        "team": "DAL",
-       "pos": "F",
-       "name": "Sergio de Larrea",
+       "pos": "G",
+       "name": "Jett Howard",
        "status": "Out"
       },
       {
@@ -656,12 +676,6 @@
        "pos": "F",
        "name": "Tarik Biberovic",
        "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "PG",
-       "name": "Kyrie Irving",
-       "status": "Day-To-Day"
       },
       {
        "team": "PHI",
@@ -685,6 +699,20 @@
      "next": [
       {
        "team": "DAL",
+       "pos": "PG",
+       "out": "Kyrie Irving",
+       "status": "Out",
+       "backup": "Walter Clayton Jr.",
+       "def": "PHI",
+       "rank": 12,
+       "n": 30,
+       "v": 24.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "DAL",
        "pos": "PF",
        "out": "P.J. Washington",
        "status": "Out",
@@ -693,20 +721,6 @@
        "rank": 20,
        "n": 30,
        "v": 22.9,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "PHI",
-       "pos": "SF",
-       "out": "Jaylen Brown",
-       "status": "Out",
-       "backup": "Jabari Walker",
-       "def": "DAL",
-       "rank": 15,
-       "n": 30,
-       "v": 21.5,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -972,6 +986,24 @@
       },
       {
        "team": "DEN",
+       "pos": "PF",
+       "name": "Derrick Jones Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "DEN",
+       "pos": "F",
+       "name": "Rui Hachimura",
+       "status": "Out"
+      },
+      {
+       "team": "DEN",
+       "pos": "G",
+       "name": "Kris Dunn",
+       "status": "Out"
+      },
+      {
+       "team": "DEN",
        "pos": "F",
        "name": "Spencer Jones",
        "status": "Out"
@@ -999,24 +1031,6 @@
        "pos": "C",
        "name": "Henri Veesaar",
        "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "PF",
-       "name": "Derrick Jones Jr.",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DEN",
-       "pos": "F",
-       "name": "Rui Hachimura",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DEN",
-       "pos": "G",
-       "name": "Kris Dunn",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1030,6 +1044,20 @@
        "rank": 28,
        "n": 30,
        "v": 24.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
+      {
+       "team": "DEN",
+       "pos": "PF",
+       "out": "Derrick Jones Jr.",
+       "status": "Out",
+       "backup": "Trevon Brazile",
+       "def": "ATL",
+       "rank": 26,
+       "n": 30,
+       "v": 24.1,
        "yds": null,
        "unit": "pts",
        "sleeper": true
@@ -2149,16 +2177,16 @@
        "status": "Out"
       },
       {
+       "team": "CHI",
+       "pos": "S",
+       "name": "Cam Lewis",
+       "status": "Out"
+      },
+      {
        "team": "BUF",
        "pos": "TE",
        "name": "Keleki Latu",
        "status": "Out"
-      },
-      {
-       "team": "CHI",
-       "pos": "S",
-       "name": "Cam Lewis",
-       "status": "Doubtful"
       },
       {
        "team": "BUF",
@@ -2568,9 +2596,9 @@
        "status": "Questionable"
       },
       {
-       "team": "MIA",
-       "pos": "CB",
-       "name": "Jaylin Simpson",
+       "team": "GB",
+       "pos": "WR",
+       "name": "Christian Watson",
        "status": "Questionable"
       },
       {
@@ -2600,13 +2628,13 @@
       {
        "team": "GB",
        "pos": "WR",
-       "name": "Christian Watson",
+       "name": "Skyy Moore",
        "status": "Questionable"
       },
       {
        "team": "GB",
-       "pos": "WR",
-       "name": "Skyy Moore",
+       "pos": "G",
+       "name": "Aaron Banks",
        "status": "Questionable"
       }
      ],
@@ -2979,12 +3007,6 @@
        "team": "TEN",
        "pos": "DT",
        "name": "John Franklin-Myers",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "S",
-       "name": "Tony Adams",
        "status": "Questionable"
       },
       {
@@ -3797,7 +3819,7 @@
        "team": "PIT",
        "pos": "C",
        "name": "Zach Frazier",
-       "status": "Doubtful"
+       "status": "Questionable"
       },
       {
        "team": "PIT",
@@ -4678,6 +4700,20 @@
        "yds": 71.5,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "WSH",
+       "pos": "WR",
+       "out": "Antonio Williams",
+       "status": "Questionable",
+       "backup": "Van Jefferson",
+       "def": "ATL",
+       "rank": 19,
+       "n": 32,
+       "v": 32.9,
+       "yds": 155.2,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
