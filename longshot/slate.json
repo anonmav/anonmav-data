@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-17T21:00:01+00:00",
+ "pulled_utc": "2026-12-17T21:30:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -1507,7 +1507,7 @@
      "fg3": 0.2
     }
    ],
-   "roster_utc": "2026-12-17T21:00:04+00:00",
+   "roster_utc": "2026-12-17T21:30:04+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -1563,7 +1563,7 @@
      "event_id": "401892950",
      "game": "DET @ WSH",
      "start_utc": "2026-12-18T00:00Z",
-     "line": "WSH -180",
+     "line": "WSH -175",
      "total": 6.5,
      "teams": [
       "DET",
@@ -3272,7 +3272,7 @@
      "sog": 1.3333333333333333
     }
    ],
-   "roster_utc": "2026-12-17T21:00:08+00:00",
+   "roster_utc": "2026-12-17T21:30:07+00:00",
    "rosters_checked": 16,
    "teams": 16
   },
@@ -3437,7 +3437,7 @@
      "city": "Pittsburgh, PA",
      "wx": {
       "cond": "Intermittent clouds",
-      "temp_f": 44,
+      "temp_f": 45,
       "wind_mph": 9,
       "gust_mph": 17
      },
@@ -4017,7 +4017,7 @@
      "pos": "WR",
      "game": "SF @ LAC",
      "start_utc": "2026-12-18T01:15Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 10.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -4469,7 +4469,7 @@
      "pos": "RB",
      "game": "SEA @ PHI",
      "start_utc": "2026-12-19T22:00Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 47.4,
@@ -4637,7 +4637,7 @@
      "pos": "WR",
      "game": "SEA @ PHI",
      "start_utc": "2026-12-19T22:00Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -4673,13 +4673,56 @@
      "u_ay": 17.9
     },
     {
+     "id": "4372414",
+     "player": "Elijah Moore",
+     "team": "PHI",
+     "pos": "WR",
+     "game": "SEA @ PHI",
+     "start_utc": "2026-12-19T22:00Z",
+     "injury": "Active",
+     "gp": 11.0,
+     "pass_ypg": null,
+     "rush_ypg": 1.5,
+     "rec_pg": 0.6363636363636364,
+     "rec_ypg": 6.7,
+     "td": 0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 12,
+       "snap": 32.0,
+       "tgt": 16.7,
+       "ay": 24.0,
+       "t": 5
+      },
+      {
+       "w": 13,
+       "snap": 11.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 14,
+       "snap": 39.0,
+       "tgt": 0.0,
+       "ay": 0.0,
+       "t": 0
+      }
+     ],
+     "u_snap": 27.3,
+     "u_tgt": 8.3,
+     "u_ay": 12.0
+    },
+    {
      "id": "3121023",
      "player": "Dallas Goedert",
      "team": "PHI",
      "pos": "TE",
      "game": "SEA @ PHI",
      "start_utc": "2026-12-19T22:00Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.2,
@@ -4713,6 +4756,49 @@
      "u_snap": 15.0,
      "u_tgt": 6.7,
      "u_ay": 2.6
+    },
+    {
+     "id": "15835",
+     "player": "Zach Ertz",
+     "team": "PHI",
+     "pos": "TE",
+     "game": "SEA @ PHI",
+     "start_utc": "2026-12-19T22:00Z",
+     "injury": "Active",
+     "gp": 7.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 1.1428571428571428,
+     "rec_ypg": 7.4,
+     "td": 0,
+     "depth": "TE2",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 12,
+       "snap": 48.0,
+       "tgt": 0.0,
+       "ay": 0.0,
+       "t": 0
+      },
+      {
+       "w": 13,
+       "snap": 17.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 14,
+       "snap": 33.0,
+       "tgt": 23.1,
+       "ay": 15.1,
+       "t": 6
+      }
+     ],
+     "u_snap": 32.7,
+     "u_tgt": 11.6,
+     "u_ay": 7.5
     },
     {
      "id": "4431611",
@@ -5894,7 +5980,7 @@
      "pos": "RB",
      "game": "IND @ TEN",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 26.5,
@@ -6120,7 +6206,7 @@
      "pos": "RB",
      "game": "IND @ TEN",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 75.4,
@@ -8533,7 +8619,7 @@
      "pos": "QB",
      "game": "CIN @ CAR",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Active",
+     "injury": "Questionable",
      "gp": 13.0,
      "pass_ypg": 289.2,
      "rush_ypg": 10.7,
@@ -8591,7 +8677,7 @@
      "pos": "RB",
      "game": "CIN @ CAR",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Active",
+     "injury": "Questionable",
      "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 24.2,
@@ -12322,7 +12408,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-17T21:00:43+00:00",
+   "roster_utc": "2026-12-17T21:30:46+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
