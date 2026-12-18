@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T15:21:07-07:00",
+ "updated_az": "2026-12-18T15:31:07-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -793,6 +793,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS G De'Anthony Melton listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "TOR",
        "tone": "up",
@@ -805,7 +812,15 @@
        "text": "Gui Santos (GS, 3.7 reb): TOR allows 8.8 rebounds to SF/PF (-4% vs avg), game pace -1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS G De'Anthony Melton listed Out on the injury report."
+      }
+     ],
      "grid": {
       "GS": {
        "n": 30,
@@ -912,6 +927,12 @@
       {
        "team": "TOR",
        "pos": "F",
+       "name": "Jamison Battle",
+       "status": "Out"
+      },
+      {
+       "team": "TOR",
+       "pos": "F",
        "name": "Collin Murray-Boyles",
        "status": "Out"
       },
@@ -955,12 +976,6 @@
        "team": "GS",
        "pos": "PG",
        "name": "De'Anthony Melton",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Jamison Battle",
        "status": "Day-To-Day"
       },
       {
@@ -7701,26 +7716,14 @@
       },
       {
        "team": "ARI",
-       "pos": "QB",
-       "name": "Carson Beck",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "LB",
-       "name": "Cody Simon",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "LB",
-       "name": "Eku Leota",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
        "pos": "TE",
        "name": "Teagan Quitoriano",
+       "status": "Questionable"
+      },
+      {
+       "team": "ARI",
+       "pos": "QB",
+       "name": "Carson Beck",
        "status": "Questionable"
       }
      ]
@@ -7898,13 +7901,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "LV WR Jack Bech listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "LV",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "LV WR Jalen Nailor listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -8093,12 +8089,6 @@
        "team": "LV",
        "pos": "CB",
        "name": "Darrell Luter Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "FB",
-       "name": "Connor Heyward",
        "status": "Questionable"
       }
      ],
