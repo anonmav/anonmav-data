@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-17T20:30:53-07:00",
+ "updated_az": "2026-12-17T21:00:53-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "CHA",
+       "tone": "up",
+       "text": "Moussa Diabate (CHA, 10.6 reb): OKC allows 9.8 rebounds to SF/PF (+8% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "down",
+       "text": "Isaiah Hartenstein (OKC, 11.1 reb): CHA allows 11.3 rebounds to C (-23% vs avg), game pace -2%."
+      }
+     ],
      "stories": [],
      "grid": {
       "OKC": {
@@ -469,6 +482,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NY lost 115-112 to WSH on December 6."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "up",
+       "text": "Josh Hart (NY, 4.5 ast): WSH allows 8.1 assists to PG/SG (+20% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Alex Sarr (WSH, 6.1 reb): NY allows 13.7 rebounds to C (-7% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -760,7 +785,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "up",
+       "text": "Immanuel Quickley (TOR, 7.3 ast): GS allows 7.5 assists to PG/SG (+12% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Draymond Green (GS, 6.0 ast): TOR allows 3.9 assists to SF/PF (-8% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "GS": {
@@ -903,6 +941,12 @@
       },
       {
        "team": "GS",
+       "pos": "PG",
+       "name": "De'Anthony Melton",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "GS",
        "pos": "C",
        "name": "Draymond Green",
        "status": "Day-To-Day"
@@ -917,12 +961,6 @@
        "team": "TOR",
        "pos": "G",
        "name": "Kevin McCullar Jr.",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "De'Anthony Melton",
        "status": "Day-To-Day"
       }
      ],
@@ -1088,7 +1126,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Ace Bailey (UTAH, 14.1 pts): BOS allows 20.8 points to PG/SG (-12% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "UTAH": {
@@ -1375,6 +1420,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: BKN lost 113-111 to ORL on November 20."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "up",
+       "text": "Anthony Black (ORL, 5.2 ast): BKN allows 7.2 assists to PG/SG (+7% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "down",
+       "text": "Wendell Carter Jr. (ORL, 8.8 reb): BKN allows 12.3 rebounds to C (-16% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -1682,7 +1739,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "up",
+       "text": "Daniss Jenkins (DET, 4.4 ast): CLE allows 7.5 assists to PG/SG (+12% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "down",
+       "text": "Donovan Mitchell (CLE, 25.2 pts): DET allows 21.0 points to PG/SG (-12% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "CLE": {
@@ -1807,7 +1877,7 @@
       },
       {
        "team": "DET",
-       "pos": "G",
+       "pos": "SG",
        "name": "Isaiah Joe",
        "status": "Day-To-Day"
       }
@@ -1965,6 +2035,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAC lost 117-116 to MIA on November 4."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "up",
+       "text": "Keaton Wagler (LAC, 11.1 pts): MIA allows 26.4 points to PG/SG (+11% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Davion Mitchell (MIA, 8.9 ast): LAC allows 6.4 assists to PG/SG (-5% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -2254,7 +2336,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "Alperen Sengun (HOU, 7.4 ast): MEM allows 4.4 assists to C (+5% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "down",
+       "text": "Zach Edey (MEM, 7.0 reb): HOU allows 12.8 rebounds to C (-13% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "HOU": {
@@ -2542,7 +2637,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "up",
+       "text": "Kel'el Ware (MIL, 7.8 reb): PHX allows 16.9 rebounds to C (+15% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Ryan Rollins (MIL, 4.2 ast): PHX allows 5.9 assists to PG/SG (-12% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "PHX": {
@@ -2873,6 +2981,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 121-118 to LAL on December 16."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "LaMelo Ball (MIN, 6.3 ast): LAL allows 7.5 assists to PG/SG (+12% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAL",
+       "tone": "down",
+       "text": "Jake LaRavia (LAL, 4.5 reb): MIN allows 8.7 rebounds to SF/PF (-5% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3177,6 +3297,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SAC lost 122-110 to NO on December 13."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "up",
+       "text": "Zach LaVine (SAC, 19.9 pts): NO allows 27.1 points to PG/SG (+14% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "down",
+       "text": "De'Andre Hunter (SAC, 14.9 pts): NO allows 20.5 points to SF/PF (-6% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -3485,6 +3617,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CHI lost 124-119 to SA on November 11."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Victor Wembanyama (SA, 32.2 pts): CHI allows 23.1 points to SF/PF (+6% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "down",
+       "text": "Matas Buzelis (CHI, 15.8 pts): SA allows 18.9 points to SF/PF (-13% vs avg), game pace +1%."
       }
      ],
      "stories": [
