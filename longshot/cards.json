@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T10:31:02-07:00",
+ "updated_az": "2026-12-18T11:01:31-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -637,6 +637,12 @@
        "pos": "HC",
        "name": "WSH head coach Adam Caporn took over from Brian Keefe recently.",
        "status": "Coaching"
+      },
+      {
+       "team": "WSH",
+       "pos": "C",
+       "name": "Alex Sarr",
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -787,6 +793,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS F Draymond Green listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "TOR",
        "tone": "up",
@@ -799,7 +812,15 @@
        "text": "Draymond Green (GS, 6.0 ast): TOR allows 3.9 assists to SF/PF (-8% vs avg), game pace -1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS F Draymond Green listed Out on the injury report."
+      }
+     ],
      "grid": {
       "GS": {
        "n": 30,
@@ -1574,6 +1595,12 @@
        "team": "BKN",
        "pos": "G",
        "name": "Egor Demin",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "ORL",
+       "pos": "C",
+       "name": "Wendell Carter Jr.",
        "status": "Day-To-Day"
       }
      ],
@@ -3129,12 +3156,6 @@
        "team": "MIN",
        "pos": "SF",
        "name": "Jonathan Kuminga",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Bones Hyland",
        "status": "Day-To-Day"
       }
      ]
@@ -5227,6 +5248,18 @@
      "changes": [
       {
        "team": "IND",
+       "pos": "TE",
+       "name": "Drew Ogletree",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "TE",
+       "name": "Will Mallory",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
        "pos": "DE",
        "name": "Arden Key",
        "status": "Questionable"
@@ -5247,18 +5280,6 @@
        "team": "TEN",
        "pos": "DE",
        "name": "Truman Jones",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "TE",
-       "name": "Drew Ogletree",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "TE",
-       "name": "Will Mallory",
        "status": "Questionable"
       }
      ]
@@ -5442,14 +5463,14 @@
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "CLE",
        "effect": "hurts",
        "tone": "down",
-       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+       "text": "CLE TE Harold Fannin Jr. listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -6228,28 +6249,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB RB Bucky Irving listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "NO",
        "tone": "up",
        "text": "Spencer Rattler (NO, QB): TB pressure 14% of dropbacks, his line allows 15% (lg 16%)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB RB Bucky Irving listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "NO": {
        "n": 32,
@@ -6384,6 +6390,12 @@
        "status": "Out"
       },
       {
+       "team": "TB",
+       "pos": "OT",
+       "name": "Justin Skule",
+       "status": "Out"
+      },
+      {
        "team": "NO",
        "pos": "WR",
        "name": "Barion Brown",
@@ -6435,12 +6447,6 @@
        "team": "TB",
        "pos": "S",
        "name": "Antoine Winfield Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "TB",
-       "pos": "OT",
-       "name": "Justin Skule",
        "status": "Questionable"
       },
       {
@@ -7065,13 +7071,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "CIN",
        "tone": "up",
@@ -7084,15 +7083,7 @@
        "text": "Andrei Iosivas (CIN) draws Michael Jackson on 49% of routes. ACE 39 est., tough draw."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CIN QB Joe Burrow listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "CIN": {
        "n": 32,
@@ -7228,6 +7219,12 @@
       },
       {
        "team": "CAR",
+       "pos": "TE",
+       "name": "Feleipe Franks",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
        "pos": "OT",
        "name": "Ikem Ekwonu",
        "status": "Out"
@@ -7261,12 +7258,6 @@
        "pos": "TE",
        "name": "Darren Waller",
        "status": "Doubtful"
-      },
-      {
-       "team": "CAR",
-       "pos": "TE",
-       "name": "Feleipe Franks",
-       "status": "Questionable"
       },
       {
        "team": "CIN",
