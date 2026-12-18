@@ -1,5 +1,5 @@
 {
- "pulled_az": "2026-12-18T07:00:02-07:00",
+ "pulled_az": "2026-12-18T15:30:02-07:00",
  "slate": "2026-12-18",
  "tz": "Arizona (MST)",
  "methodology": "Legs are never swapped after posting.",
@@ -21,10 +21,48 @@
  "summary": {
   "wins": 102,
   "losses": 48,
-  "pending": 0,
+  "pending": 2,
   "void": 4
  },
  "picks": [
+  {
+   "id": "2026-12-18:nhl:5037:points",
+   "slate": "2026-12-18",
+   "sport": "nhl",
+   "event_id": "401892955",
+   "game": "NSH @ NYR",
+   "start_utc": "2026-12-19T00:00:00+00:00",
+   "start_az": "5:00 PM",
+   "athlete_id": "5037",
+   "player": "Steven Stamkos",
+   "team": "NSH",
+   "stat": "points",
+   "label": "Over 0.5 points",
+   "line": 0.5,
+   "score": 73.3,
+   "tier": "green",
+   "model": "default-2026-11-09",
+   "posted_az": "2026-12-18T07:00:02-07:00"
+  },
+  {
+   "id": "2026-12-18:nba:4397424:assists",
+   "slate": "2026-12-18",
+   "sport": "nba",
+   "event_id": "401910136",
+   "game": "UTAH @ BOS",
+   "start_utc": "2026-12-19T00:30:00+00:00",
+   "start_az": "5:30 PM",
+   "athlete_id": "4397424",
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "stat": "assists",
+   "label": "Over 1.5 assists",
+   "line": 1.5,
+   "score": 73.8,
+   "tier": "green",
+   "model": "default-2026-11-09",
+   "posted_az": "2026-12-18T07:00:02-07:00"
+  },
   {
    "id": "2026-12-17:nhl:3904173:points",
    "slate": "2026-12-17",
