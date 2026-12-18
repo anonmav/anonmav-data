@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-17T17:30:44-07:00",
+ "updated_az": "2026-12-17T17:40:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -670,6 +670,12 @@
       },
       {
        "team": "LAC",
+       "pos": "QB",
+       "name": "Jake Browning",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
        "pos": "RB",
        "name": "Kimani Vidal",
        "status": "Out"
@@ -690,12 +696,6 @@
        "team": "LAC",
        "pos": "G",
        "name": "Alex Harkey",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "QB",
-       "name": "Jake Browning",
        "status": "Out"
       },
       {
@@ -6710,236 +6710,6 @@
   "nhl": {
    "day": "2026-12-17",
    "games": {
-    "TOR @ NJ": {
-     "trend": {
-      "TOR": {
-       "games": [
-        {
-         "d": "2026-12-06",
-         "opp": "CAR",
-         "home": false,
-         "w": false,
-         "s": "3-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-10",
-         "opp": "DAL",
-         "home": false,
-         "w": false,
-         "s": "0-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "VGK",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "ANA",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        1,
-        3
-       ]
-      },
-      "NJ": {
-       "games": [
-        {
-         "d": "2026-12-05",
-         "opp": "PIT",
-         "home": false,
-         "w": true,
-         "s": "7-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-08",
-         "opp": "NYR",
-         "home": false,
-         "w": true,
-         "s": "9-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-10",
-         "opp": "DET",
-         "home": true,
-         "w": true,
-         "s": "7-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "BOS",
-         "home": false,
-         "w": true,
-         "s": "5-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NYR",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TOR lost 4-0 to NJ on November 8."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TOR lost 4-0 to NJ on November 8."
-      }
-     ],
-     "grid": {
-      "TOR": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.29,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 29.6,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 80.0,
-         "rank": 12,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Sergei Bobrovsky 0.881 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "NJ": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.85,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.0,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 73.0,
-         "rank": 27,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Connor Hellebuyck 0.911 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "DAL @ EDM": {
      "trend": {
       "DAL": {
