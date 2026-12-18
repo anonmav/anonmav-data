@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T16:05:36-07:00",
+ "updated_az": "2026-12-18T16:21:03-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -478,10 +478,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "NY",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NY lost 115-112 to WSH on December 6."
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH F Anthony Davis listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -497,6 +497,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH F Anthony Davis listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "NY",
@@ -599,6 +606,12 @@
       {
        "team": "WSH",
        "pos": "F",
+       "name": "Anthony Davis",
+       "status": "Out"
+      },
+      {
+       "team": "WSH",
+       "pos": "F",
        "name": "Tristan Vukcevic",
        "status": "Out"
       },
@@ -616,14 +629,14 @@
       },
       {
        "team": "NY",
-       "pos": "G",
-       "name": "Landry Shamet",
+       "pos": "F",
+       "name": "Mohamed Diawara",
        "status": "Out"
       },
       {
        "team": "NY",
-       "pos": "F",
-       "name": "Mohamed Diawara",
+       "pos": "G",
+       "name": "Landry Shamet",
        "status": "Out"
       },
       {
@@ -649,12 +662,6 @@
        "pos": "HC",
        "name": "WSH head coach Adam Caporn took over from Brian Keefe recently.",
        "status": "Coaching"
-      },
-      {
-       "team": "WSH",
-       "pos": "F",
-       "name": "Anthony Davis",
-       "status": "Day-To-Day"
       }
      ]
     },
@@ -1442,10 +1449,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "BKN",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BKN lost 113-111 to ORL on November 20."
+       "team": "ORL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ORL C Wendell Carter Jr. listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -1461,6 +1468,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "ORL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ORL C Wendell Carter Jr. listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "BKN",
@@ -6661,14 +6675,14 @@
       },
       {
        "team": "ATL",
-       "pos": "LB",
-       "name": "Josh Woods",
+       "pos": "DE",
+       "name": "LaCale London",
        "status": "Questionable"
       },
       {
        "team": "ATL",
-       "pos": "DE",
-       "name": "LaCale London",
+       "pos": "LB",
+       "name": "Josh Woods",
        "status": "Questionable"
       }
      ],
