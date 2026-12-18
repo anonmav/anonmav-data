@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T08:31:11-07:00",
+ "updated_az": "2026-12-18T09:01:02-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -623,13 +623,13 @@
       {
        "team": "NY",
        "pos": "G",
-       "name": "Jordan Clarkson",
+       "name": "Miles McBride",
        "status": "Out"
       },
       {
        "team": "NY",
        "pos": "G",
-       "name": "Miles McBride",
+       "name": "Jordan Clarkson",
        "status": "Out"
       },
       {
@@ -1542,12 +1542,6 @@
       },
       {
        "team": "BKN",
-       "pos": "C",
-       "name": "Moritz Wagner",
-       "status": "Out"
-      },
-      {
-       "team": "BKN",
        "pos": "G",
        "name": "Nolan Traore",
        "status": "Out"
@@ -1575,6 +1569,12 @@
        "pos": "F",
        "name": "Izaiyah Nelson",
        "status": "Out"
+      },
+      {
+       "team": "BKN",
+       "pos": "G",
+       "name": "Egor Demin",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -7446,10 +7446,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "HOU",
+       "team": "JAX",
        "effect": "hurts",
        "tone": "down",
-       "text": "HOU WR Xavier Hutchinson listed Questionable on the injury report."
+       "text": "JAX QB Trevor Lawrence listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -7467,17 +7467,17 @@
      "stories": [
       {
        "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX QB Trevor Lawrence listed Out on the injury report."
+      },
+      {
+       "kind": "story",
        "team": "HOU",
        "effect": "hurts",
        "tone": "down",
        "text": "HOU WR Xavier Hutchinson listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "JAX",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "JAX QB Trevor Lawrence listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -7618,7 +7618,7 @@
        "team": "JAX",
        "pos": "QB",
        "name": "Trevor Lawrence",
-       "status": "Questionable"
+       "status": "Out"
       },
       {
        "team": "JAX",
@@ -7704,7 +7704,7 @@
        "team": "JAX",
        "pos": "QB",
        "out": "Trevor Lawrence",
-       "status": "Questionable",
+       "status": "Out",
        "backup": "Quinn Ewers",
        "def": "HOU",
        "rank": 15,
