@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-18T18:30:01+00:00",
+ "pulled_utc": "2026-12-18T19:00:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -1867,7 +1867,7 @@
      "fg3": 0.5
     }
    ],
-   "roster_utc": "2026-12-18T18:30:12+00:00",
+   "roster_utc": "2026-12-18T19:00:12+00:00",
    "rosters_checked": 24,
    "teams": 24
   },
@@ -3083,7 +3083,7 @@
      "pos": "RW",
      "game": "SEA @ PIT",
      "start_utc": "2026-12-19T00:00Z",
-     "injury": "Day-To-Day",
+     "injury": "Injured Reserve",
      "gp": 34.0,
      "toi": 19.183333333333334,
      "g": 0.3235294117647059,
@@ -3542,7 +3542,7 @@
      "sog": 1.8285714285714285
     }
    ],
-   "roster_utc": "2026-12-18T18:30:17+00:00",
+   "roster_utc": "2026-12-18T19:00:16+00:00",
    "rosters_checked": 14,
    "teams": 14
   },
@@ -3616,7 +3616,8 @@
       "cond": "Cloudy",
       "temp_f": 39,
       "wind_mph": 13,
-      "gust_mph": 24
+      "gust_mph": 28,
+      "flag": "gusts 28 mph"
      },
      "move": {
       "spread": -3.0,
@@ -3641,7 +3642,7 @@
       "cond": "Sunny",
       "temp_f": 54,
       "wind_mph": 8,
-      "gust_mph": 15
+      "gust_mph": 16
      }
     },
     {
@@ -3662,7 +3663,7 @@
       "cond": "Partly sunny",
       "temp_f": 43,
       "wind_mph": 10,
-      "gust_mph": 18
+      "gust_mph": 16
      }
     },
     {
@@ -3683,7 +3684,7 @@
       "cond": "Mostly cloudy",
       "temp_f": 44,
       "wind_mph": 11,
-      "gust_mph": 20
+      "gust_mph": 22
      },
      "move": {
       "spread": -5.0,
@@ -3733,7 +3734,7 @@
       "cond": "Mostly sunny",
       "temp_f": 45,
       "wind_mph": 8,
-      "gust_mph": 16
+      "gust_mph": 15
      },
      "move": {
       "spread": -2.0,
@@ -6185,7 +6186,7 @@
      "pos": "RB",
      "game": "CLE @ NYG",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 47.5,
@@ -6221,6 +6222,48 @@
      "u_ay": null
     },
     {
+     "id": "4601080",
+     "player": "Raheim Sanders",
+     "team": "CLE",
+     "pos": "RB",
+     "game": "CLE @ NYG",
+     "start_utc": "2026-12-20T18:00Z",
+     "injury": "Active",
+     "gp": 8.0,
+     "pass_ypg": null,
+     "rush_ypg": 20.4,
+     "rec_pg": 1.375,
+     "rec_ypg": 9.3,
+     "td": 2.0,
+     "depth": "RB2",
+     "l3": [
+      {
+       "w": 12,
+       "snap": 0.0,
+       "tgt": 0.0,
+       "ay": null,
+       "t": 0
+      },
+      {
+       "w": 13,
+       "snap": 7.0,
+       "tgt": 0.0,
+       "ay": null,
+       "t": 0
+      },
+      {
+       "w": 14,
+       "snap": 51.0,
+       "tgt": 0.0,
+       "ay": null,
+       "t": 0
+      }
+     ],
+     "u_snap": 19.3,
+     "u_tgt": 0.0,
+     "u_ay": null
+    },
+    {
      "id": "5081397",
      "player": "Dylan Sampson",
      "team": "CLE",
@@ -6234,7 +6277,8 @@
      "rec_pg": 3.25,
      "rec_ypg": 29.3,
      "td": 1.0,
-     "depth": "RB2",
+     "depth": "RB3",
+     "next_up": true,
      "l3": [
       {
        "w": 12,
@@ -12179,7 +12223,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-18T18:30:56+00:00",
+   "roster_utc": "2026-12-18T19:00:58+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
