@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-18T15:30:01+00:00",
+ "pulled_utc": "2026-12-18T16:00:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -1867,7 +1867,7 @@
      "fg3": 0.5
     }
    ],
-   "roster_utc": "2026-12-18T15:30:12+00:00",
+   "roster_utc": "2026-12-18T16:00:09+00:00",
    "rosters_checked": 24,
    "teams": 24
   },
@@ -1938,7 +1938,7 @@
      "event_id": "401892954",
      "game": "MTL @ BUF",
      "start_utc": "2026-12-19T00:30Z",
-     "line": "MTL -118",
+     "line": "MTL -122",
      "total": 6.5,
      "teams": [
       "MTL",
@@ -3602,7 +3602,7 @@
      "sog": 1.8285714285714285
     }
    ],
-   "roster_utc": "2026-12-18T15:30:19+00:00",
+   "roster_utc": "2026-12-18T16:00:15+00:00",
    "rosters_checked": 16,
    "teams": 16
   },
@@ -3650,7 +3650,7 @@
      "city": "Orchard Park, NY",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 31,
+      "temp_f": 32,
       "wind_mph": 8,
       "gust_mph": 24
      },
@@ -3674,7 +3674,7 @@
      "city": "Green Bay, WI",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 40,
+      "temp_f": 39,
       "wind_mph": 12,
       "gust_mph": 24
      },
@@ -3741,7 +3741,7 @@
      "city": "Pittsburgh, PA",
      "wx": {
       "cond": "Mostly cloudy",
-      "temp_f": 45,
+      "temp_f": 44,
       "wind_mph": 10,
       "gust_mph": 20
      },
@@ -3766,7 +3766,7 @@
      "city": "Tampa, FL",
      "wx": {
       "cond": "Partly sunny",
-      "temp_f": 64,
+      "temp_f": 63,
       "wind_mph": 5,
       "gust_mph": 7
      },
@@ -3829,7 +3829,7 @@
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
      "line": "HOU -3.5",
-     "total": 41.5,
+     "total": 40.5,
      "teams": [
       "JAX",
       "HOU"
@@ -3837,7 +3837,10 @@
      "line_open": "HOU -3",
      "total_open": 43.5,
      "indoor": true,
-     "city": "Houston, TX"
+     "city": "Houston, TX",
+     "move": {
+      "total": -3.0
+     }
     },
     {
      "event_id": "401873135",
@@ -8923,7 +8926,7 @@
      "pos": "QB",
      "game": "JAX @ HOU",
      "start_utc": "2026-12-20T18:00Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 13.0,
      "pass_ypg": 243.6,
      "rush_ypg": 12.5,
@@ -8931,6 +8934,23 @@
      "rec_ypg": 0.0,
      "td": 25.0,
      "depth": "QB1"
+    },
+    {
+     "id": "4889929",
+     "player": "Quinn Ewers",
+     "team": "JAX",
+     "pos": "QB",
+     "game": "JAX @ HOU",
+     "start_utc": "2026-12-20T18:00Z",
+     "injury": "Active",
+     "gp": 2.0,
+     "pass_ypg": 4.0,
+     "rush_ypg": 0.0,
+     "rec_pg": 0.0,
+     "rec_ypg": 0.0,
+     "td": 0,
+     "depth": "QB2",
+     "next_up": true
     },
     {
      "id": "4882093",
@@ -12176,7 +12196,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-18T15:31:07+00:00",
+   "roster_utc": "2026-12-18T16:00:58+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
