@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-18T13:31:03+00:00",
+ "pulled_utc": "2026-12-18T14:00:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -23,7 +23,7 @@
      "event_id": "401910135",
      "game": "NY @ WSH",
      "start_utc": "2026-12-19T00:00Z",
-     "line": "NY -6.5",
+     "line": "NY -7.5",
      "total": 219.5,
      "teams": [
       "NY",
@@ -68,7 +68,7 @@
      "event_id": "401910137",
      "game": "ORL @ BKN",
      "start_utc": "2026-12-19T00:30Z",
-     "line": "ORL -3.5",
+     "line": "ORL -4.5",
      "total": 214.5,
      "teams": [
       "ORL",
@@ -114,7 +114,7 @@
      "game": "HOU @ MEM",
      "start_utc": "2026-12-19T01:00Z",
      "line": "HOU -4.5",
-     "total": 222.5,
+     "total": 221.5,
      "teams": [
       "HOU",
       "MEM"
@@ -174,7 +174,7 @@
      "game": "CHI @ SA",
      "start_utc": "2026-12-19T01:00Z",
      "line": "SA -13.5",
-     "total": 225.5,
+     "total": 224.5,
      "teams": [
       "CHI",
       "SA"
@@ -1687,7 +1687,7 @@
      "fg3": 1.7
     }
    ],
-   "roster_utc": "2026-12-18T13:31:07+00:00",
+   "roster_utc": "2026-12-18T14:00:05+00:00",
    "rosters_checked": 24,
    "teams": 24
   },
@@ -1698,7 +1698,7 @@
      "event_id": "401891810",
      "game": "CHI @ OTT",
      "start_utc": "2026-12-18T18:00Z",
-     "line": "OTT -355",
+     "line": "OTT -375",
      "total": 5.5,
      "teams": [
       "CHI",
@@ -3362,7 +3362,7 @@
      "sog": 1.8285714285714285
     }
    ],
-   "roster_utc": "2026-12-18T13:31:12+00:00",
+   "roster_utc": "2026-12-18T14:00:15+00:00",
    "rosters_checked": 16,
    "teams": 16
   },
@@ -3386,8 +3386,8 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 38,
-      "wind_mph": 4,
-      "gust_mph": 11
+      "wind_mph": 5,
+      "gust_mph": 13
      },
      "move": {
       "spread": -13.0,
@@ -3411,8 +3411,8 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 31,
-      "wind_mph": 9,
-      "gust_mph": 20
+      "wind_mph": 8,
+      "gust_mph": 24
      },
      "move": {
       "total": 5.0
@@ -3849,6 +3849,48 @@
      "u_ay": 62.4
     },
     {
+     "id": "4032473",
+     "player": "Rashid Shaheed",
+     "team": "SEA",
+     "pos": "WR",
+     "game": "SEA @ PHI",
+     "start_utc": "2026-12-19T22:00Z",
+     "injury": "Active",
+     "gp": 11.0,
+     "pass_ypg": null,
+     "rush_ypg": 3.5,
+     "rec_pg": 1.9090909090909092,
+     "rec_ypg": 19.1,
+     "td": 1.0,
+     "depth": "WR2",
+     "l3": [
+      {
+       "w": 12,
+       "snap": 69.0,
+       "tgt": 4.2,
+       "ay": 6.8,
+       "t": 1
+      },
+      {
+       "w": 13,
+       "snap": 52.0,
+       "tgt": 23.1,
+       "ay": 16.8,
+       "t": 3
+      },
+      {
+       "w": 14,
+       "snap": 61.0,
+       "tgt": 10.5,
+       "ay": 6.2,
+       "t": 2
+      }
+     ],
+     "u_snap": 60.7,
+     "u_tgt": 12.6,
+     "u_ay": 9.9
+    },
+    {
      "id": "2977187",
      "player": "Cooper Kupp",
      "team": "SEA",
@@ -3862,7 +3904,7 @@
      "rec_pg": 2.230769230769231,
      "rec_ypg": 24.9,
      "td": 5.0,
-     "depth": "WR2",
+     "depth": "WR3",
      "l3": [
       {
        "w": 12,
@@ -3889,48 +3931,6 @@
      "u_snap": 55.0,
      "u_tgt": 11.3,
      "u_ay": 6.4
-    },
-    {
-     "id": "4035693",
-     "player": "Velus Jones Jr.",
-     "team": "SEA",
-     "pos": "RB",
-     "game": "SEA @ PHI",
-     "start_utc": "2026-12-19T22:00Z",
-     "injury": null,
-     "gp": 9.0,
-     "pass_ypg": null,
-     "rush_ypg": 3.0,
-     "rec_pg": 0.2222222222222222,
-     "rec_ypg": 0.8,
-     "td": 0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 12,
-       "snap": 0.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": 5.0,
-       "tgt": 7.7,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 14,
-       "snap": 14.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      }
-     ],
-     "u_snap": 6.3,
-     "u_tgt": 3.9,
-     "u_ay": null
     },
     {
      "id": "4576297",
@@ -11936,7 +11936,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-18T13:31:36+00:00",
+   "roster_utc": "2026-12-18T14:00:59+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
