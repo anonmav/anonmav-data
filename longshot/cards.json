@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T20:30:54-07:00",
+ "updated_az": "2026-12-18T21:00:53-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -721,16 +721,6 @@
       "CHI": {
        "games": [
         {
-         "d": "2026-12-08",
-         "opp": "BKN",
-         "home": true,
-         "w": false,
-         "s": "91-118",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-11",
          "opp": "ORL",
          "home": false,
@@ -769,23 +759,33 @@
          "line": -1.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-19",
+         "opp": "SA",
+         "home": false,
+         "w": true,
+         "s": "111-107",
+         "line": 12.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
-        3,
-        2
+        4,
+        1
        ],
        "ats": [
-        4,
-        1,
+        5,
+        0,
         0
        ],
        "fav": [
         1,
-        1
+        0
        ],
        "dog": [
-        2,
+        3,
         1
        ]
       },
@@ -863,13 +863,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI on the second night of a back-to-back, DAL rested 1 day."
+      },
+      {
        "kind": "mismatch",
        "team": "DAL",
        "tone": "up",
        "text": "Cooper Flagg (DAL, 7.7 ast): CHI allows 4.8 assists to SF/PF (+14% vs avg), game pace +1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHI on the second night of a back-to-back, DAL rested 1 day."
+      }
+     ],
      "grid": {
       "CHI": {
        "n": 30,
@@ -1046,16 +1061,6 @@
       "LAL": {
        "games": [
         {
-         "d": "2026-12-03",
-         "opp": "NO",
-         "home": false,
-         "w": true,
-         "s": "129-123",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-07",
          "opp": "OKC",
          "home": false,
@@ -1094,6 +1099,16 @@
          "line": -1.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-19",
+         "opp": "MIN",
+         "home": false,
+         "w": true,
+         "s": "131-116",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -1101,16 +1116,16 @@
         1
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
-        3,
+        2,
         1
        ],
        "dog": [
-        1,
+        2,
         0
        ]
       },
@@ -1188,6 +1203,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "LAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAL on the second night of a back-to-back, DEN rested 1 day."
+      },
+      {
        "kind": "mismatch",
        "team": "LAL",
        "tone": "up",
@@ -1200,7 +1222,15 @@
        "text": "Nikola Jokic (DEN, 8.8 ast): LAL allows 3.5 assists to C (-16% vs avg), game pace +1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "LAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAL on the second night of a back-to-back, DEN rested 1 day."
+      }
+     ],
      "grid": {
       "LAL": {
        "n": 30,
@@ -8268,16 +8298,6 @@
       "MIN": {
        "games": [
         {
-         "d": "2026-12-06",
-         "opp": "PHI",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-09",
          "opp": "EDM",
          "home": true,
@@ -8316,6 +8336,16 @@
          "line": -1.5,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-19",
+         "opp": "ANA",
+         "home": true,
+         "w": true,
+         "s": "3-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -8341,26 +8371,12 @@
       {
        "kind": "story",
        "team": "MTL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MTL on the second night of a back-to-back, MIN rested 3 days."
-      },
-      {
-       "kind": "story",
-       "team": "MTL",
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MTL lost 2-1 to MIN on November 10."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "MTL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MTL on the second night of a back-to-back, MIN rested 3 days."
-      },
       {
        "kind": "story",
        "team": "MTL",
