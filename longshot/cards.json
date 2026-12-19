@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-19T13:35:33-07:00",
+ "updated_az": "2026-12-19T13:50:56-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1443,13 +1443,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "SEA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "SEA",
        "tone": "up",
@@ -1462,15 +1455,7 @@
        "text": "Joe Milton III (PHI, QB): SEA pressure 20% of dropbacks, his line allows 16% (lg 16%)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "SEA",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SEA RB Zach Charbonnet listed Questionable on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "SEA": {
        "n": 32,
@@ -1624,14 +1609,26 @@
       },
       {
        "team": "PHI",
-       "pos": "CB",
-       "name": "Kelee Ringo",
+       "pos": "QB",
+       "name": "Cole Payton",
        "status": "Out"
       },
       {
        "team": "PHI",
        "pos": "CB",
        "name": "Riq Woolen",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Kelee Ringo",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "OT",
+       "name": "Ajani Cornelius",
        "status": "Out"
       },
       {
@@ -1642,32 +1639,32 @@
       },
       {
        "team": "SEA",
-       "pos": "RB",
-       "name": "Zach Charbonnet",
-       "status": "Questionable"
+       "pos": "OT",
+       "name": "Chase Lundt",
+       "status": "Out"
       },
       {
        "team": "SEA",
-       "pos": "DE",
-       "name": "Jarran Reed",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Nick Mullens",
+       "status": "Out"
       },
       {
-       "team": "PHI",
-       "pos": "C",
-       "name": "Drew Kendall",
-       "status": "Questionable"
+       "team": "SEA",
+       "pos": "OT",
+       "name": "Bobby Hart",
+       "status": "Out"
       },
       {
-       "team": "PHI",
-       "pos": "CB",
-       "name": "Jonathan Jones",
-       "status": "Questionable"
+       "team": "SEA",
+       "pos": "DT",
+       "name": "Deven Eastern",
+       "status": "Out"
       },
       {
-       "team": "PHI",
-       "pos": "CB",
-       "name": "Mac McWilliams",
+       "team": "SEA",
+       "pos": "RB",
+       "name": "Zach Charbonnet",
        "status": "Questionable"
       }
      ],
@@ -6466,7 +6463,7 @@
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
+       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -6487,14 +6484,14 @@
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
+       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
+       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -6739,250 +6736,6 @@
   "nhl": {
    "day": "2026-12-19",
    "games": {
-    "UTA @ EDM": {
-     "trend": {
-      "UTA": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "STL",
-         "home": true,
-         "w": true,
-         "s": "3-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "CHI",
-         "home": false,
-         "w": true,
-         "s": "7-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "COL",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NYI",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "CAR",
-         "home": true,
-         "w": true,
-         "s": "1-0",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        2,
-        0
-       ]
-      },
-      "EDM": {
-       "games": [
-        {
-         "d": "2026-12-09",
-         "opp": "MIN",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "BUF",
-         "home": false,
-         "w": true,
-         "s": "3-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "OTT",
-         "home": false,
-         "w": true,
-         "s": "1-0",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "MTL",
-         "home": false,
-         "w": false,
-         "s": "1-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        3,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "UTA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: UTA lost 6-2 to EDM on October 17."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "UTA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: UTA lost 6-2 to EDM on October 17."
-      }
-     ],
-     "grid": {
-      "UTA": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.33,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 25.7,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 75.0,
-         "rank": 25,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Karel Vejmelka 0.883 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "EDM": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.69,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.6,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 15,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Devon Levi 0.903 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "EDM",
-       "pos": "D",
-       "name": "Shakir Mukhamadullin",
-       "status": "Out"
-      },
-      {
-       "team": "UTA",
-       "pos": "C",
-       "name": "Logan Cooley",
-       "status": "Out"
-      }
-     ]
-    },
     "TB @ TOR": {
      "trend": {
       "TB": {
