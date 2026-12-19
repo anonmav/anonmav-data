@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-19T15:00:50-07:00",
+ "updated_az": "2026-12-19T15:05:32-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -268,12 +268,6 @@
        "pos": "G",
        "name": "Shaedon Sharpe",
        "status": "Out"
-      },
-      {
-       "team": "CHA",
-       "pos": "SF",
-       "name": "Brandon Miller",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -935,20 +929,26 @@
       },
       {
        "team": "CHI",
-       "pos": "G",
+       "pos": "PG",
+       "name": "Josh Giddey",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "CHI",
+       "pos": "SG",
        "name": "Norman Powell",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "CHI",
+       "pos": "C",
+       "name": "Jalen Smith",
        "status": "Day-To-Day"
       },
       {
        "team": "CHI",
        "pos": "F",
        "name": "Patrick Williams",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CHI",
-       "pos": "F",
-       "name": "Jalen Smith",
        "status": "Day-To-Day"
       },
       {
@@ -961,12 +961,6 @@
        "team": "CHI",
        "pos": "F",
        "name": "Noa Essengue",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CHI",
-       "pos": "G",
-       "name": "Josh Giddey",
        "status": "Day-To-Day"
       }
      ],
@@ -1242,6 +1236,12 @@
      },
      "changes": [
       {
+       "team": "LAL",
+       "pos": "PG",
+       "name": "Luka Doncic",
+       "status": "Out"
+      },
+      {
        "team": "DEN",
        "pos": "F",
        "name": "Trevon Brazile",
@@ -1255,20 +1255,8 @@
       },
       {
        "team": "LAL",
-       "pos": "G",
-       "name": "Luka Doncic",
-       "status": "Out"
-      },
-      {
-       "team": "LAL",
        "pos": "SF",
        "name": "Matisse Thybulle",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DEN",
-       "pos": "PF",
-       "name": "Derrick Jones Jr.",
        "status": "Day-To-Day"
       },
       {
@@ -1277,6 +1265,22 @@
        "name": "Adou Thiero",
        "status": "Day-To-Day"
       }
+     ],
+     "next": [
+      {
+       "team": "LAL",
+       "pos": "PG",
+       "out": "Luka Doncic",
+       "status": "Out",
+       "backup": "Collin Sexton",
+       "def": "DEN",
+       "rank": 3,
+       "n": 30,
+       "v": 22.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      }
      ]
     }
    }
@@ -1284,409 +1288,6 @@
   "nfl": {
    "day": "2026-12-19",
    "games": {
-    "SEA @ PHI": {
-     "trend": {
-      "SEA": {
-       "games": [
-        {
-         "d": "2026-11-08",
-         "opp": "ARI",
-         "home": true,
-         "w": true,
-         "s": "17-3",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-15",
-         "opp": "LV",
-         "home": false,
-         "w": true,
-         "s": "21-13",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "SF",
-         "home": false,
-         "w": false,
-         "s": "17-20",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-08",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "36-10",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "NYG",
-         "home": true,
-         "w": true,
-         "s": "38-10",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "PHI": {
-       "games": [
-        {
-         "d": "2026-11-08",
-         "opp": "NYG",
-         "home": true,
-         "w": false,
-         "s": "11-19",
-         "line": 3.0,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-11-22",
-         "opp": "PIT",
-         "home": true,
-         "w": true,
-         "s": "19-16",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "DAL",
-         "home": false,
-         "w": true,
-         "s": "39-38",
-         "line": 9.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "ARI",
-         "home": false,
-         "w": false,
-         "s": "38-39",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "IND",
-         "home": true,
-         "w": false,
-         "s": "0-27",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        2
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "SEA",
-       "tone": "up",
-       "text": "Jaxon Smith-Njigba (SEA) draws Quinyon Mitchell on 49% of routes. ACE 90 est., edge."
-      },
-      {
-       "kind": "mismatch",
-       "team": "PHI",
-       "tone": "down",
-       "text": "Joe Milton III (PHI, QB): SEA pressure 20% of dropbacks, his line allows 16% (lg 16%)."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "SEA": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 11.2,
-         "yds": 192.5,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 18.5,
-         "yds": 92.5,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 22.6,
-         "yds": 106.0,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 11.7,
-         "yds": 46.2,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "6.7 y/tgt",
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "8.3 y/tgt",
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "20.0%",
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "3.5 ypc",
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 25% of dropbacks (avg 31%)",
-       "games": 13
-      },
-      "PHI": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 19.8,
-         "yds": 266.8,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 21.2,
-         "yds": 127.8,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 39.3,
-         "yds": 185.8,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 10.4,
-         "yds": 44.0,
-         "rank": 4,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.9 y/tgt",
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "11.0 y/tgt",
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "13.2%",
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.2 ypc",
-         "rank": 15,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 26% of dropbacks (avg 31%)",
-       "games": 13
-      }
-     },
-     "changes": [
-      {
-       "team": "SEA",
-       "pos": "LB",
-       "name": "DeMarcus Lawrence",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "S",
-       "name": "Ty Okada",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "WR",
-       "name": "Darius Cooper",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "TE",
-       "name": "Dallas Goedert",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "QB",
-       "name": "Cole Payton",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "CB",
-       "name": "Riq Woolen",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "CB",
-       "name": "Kelee Ringo",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "OT",
-       "name": "Ajani Cornelius",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "QB",
-       "name": "Nick Mullens",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "CB",
-       "name": "Nehemiah Pritchett",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "OT",
-       "name": "Chase Lundt",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "OT",
-       "name": "Bobby Hart",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "DT",
-       "name": "Deven Eastern",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "RB",
-       "name": "Zach Charbonnet",
-       "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "SEA",
-       "pos": "RB",
-       "out": "Zach Charbonnet",
-       "status": "Questionable",
-       "backup": "Emanuel Wilson",
-       "def": "PHI",
-       "rank": 13,
-       "n": 32,
-       "v": 21.2,
-       "yds": 127.8,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "PHI",
-       "pos": "WR",
-       "out": "Darius Cooper",
-       "status": "Out",
-       "backup": "Erik Ezukanma",
-       "def": "SEA",
-       "rank": 2,
-       "n": 32,
-       "v": 22.6,
-       "yds": 106.0,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "CHI @ BUF": {
      "trend": {
       "CHI": {
@@ -2338,12 +1939,6 @@
      "changes": [
       {
        "team": "GB",
-       "pos": "DE",
-       "name": "Karl Brooks",
-       "status": "Out"
-      },
-      {
-       "team": "GB",
        "pos": "CB",
        "name": "Brandon Cisse",
        "status": "Out"
@@ -2393,6 +1988,20 @@
       }
      ],
      "next": [
+      {
+       "team": "MIA",
+       "pos": "QB",
+       "out": "Malik Willis",
+       "status": "Questionable",
+       "backup": "Kyle McCord",
+       "def": "GB",
+       "rank": 7,
+       "n": 32,
+       "v": 14.5,
+       "yds": 231.1,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "MIA",
        "pos": "RB",
