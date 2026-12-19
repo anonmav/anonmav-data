@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-19T06:00:51-07:00",
+ "updated_az": "2026-12-19T06:30:58-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,12 +157,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CHA on the second night of a back-to-back, POR rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "POR",
-       "tone": "down",
-       "text": "Donovan Clingan (POR, 11.0 reb): CHA allows 11.3 rebounds to C (-23% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -182,7 +176,7 @@
         {
          "k": "PG",
          "v": 25.8,
-         "rank": 18,
+         "rank": 19,
          "tier": "yellow"
         },
         {
@@ -194,7 +188,7 @@
         {
          "k": "SF",
          "v": 17.1,
-         "rank": 1,
+         "rank": 2,
          "tier": "red"
         },
         {
@@ -210,14 +204,7 @@
          "tier": "green"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.1 possessions (7th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       },
       "CHA": {
        "n": 30,
@@ -225,43 +212,36 @@
        "cells": [
         {
          "k": "PG",
-         "v": 24.4,
-         "rank": 12,
+         "v": 24.8,
+         "rank": 15,
          "tier": "yellow"
         },
         {
          "k": "SG",
          "v": 21.0,
-         "rank": 4,
+         "rank": 3,
          "tier": "red"
         },
         {
          "k": "SF",
-         "v": 22.7,
-         "rank": 20,
+         "v": 22.5,
+         "rank": 19,
          "tier": "yellow"
         },
         {
          "k": "PF",
-         "v": 19.9,
+         "v": 19.8,
          "rank": 2,
          "tier": "red"
         },
         {
          "k": "C",
-         "v": 19.0,
+         "v": 18.7,
          "rank": 7,
          "tier": "red"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "98.0 possessions (30th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       }
      },
      "changes": [
@@ -316,9 +296,9 @@
        "status": "Out",
        "backup": "Ja Morant",
        "def": "CHA",
-       "rank": 12,
+       "rank": 15,
        "n": 30,
-       "v": 24.4,
+       "v": 24.8,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -479,16 +459,11 @@
        "text": "ORL on the second night of a back-to-back, ATL rested 1 day."
       },
       {
-       "kind": "mismatch",
+       "kind": "story",
        "team": "ORL",
+       "effect": "helps",
        "tone": "up",
-       "text": "Tristan da Silva (ORL, 14.1 pts): ATL allows 22.9 points to SF/PF (+5% vs avg)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "ORL",
-       "tone": "down",
-       "text": "Desmond Bane (ORL, 18.9 pts): ATL allows 22.0 points to PG/SG (-7% vs avg)."
+       "text": "Revenge spot: ORL lost 132-125 to ATL on October 21."
       }
      ],
      "stories": [
@@ -514,43 +489,36 @@
        "cells": [
         {
          "k": "PG",
-         "v": 23.4,
+         "v": 23.5,
          "rank": 8,
          "tier": "red"
         },
         {
          "k": "SG",
-         "v": 21.3,
+         "v": 21.2,
          "rank": 7,
          "tier": "red"
         },
         {
          "k": "SF",
-         "v": 23.3,
+         "v": 23.1,
          "rank": 24,
          "tier": "green"
         },
         {
          "k": "PF",
-         "v": 21.9,
-         "rank": 12,
+         "v": 21.6,
+         "rank": 13,
          "tier": "yellow"
         },
         {
          "k": "C",
-         "v": 18.8,
+         "v": 18.7,
          "rank": 6,
          "tier": "red"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "99.7 possessions (28th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       },
       "ATL": {
        "n": 30,
@@ -587,14 +555,7 @@
          "tier": "green"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "104.9 possessions (3rd fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       }
      },
      "changes": [
@@ -693,9 +654,9 @@
        "status": "Out",
        "backup": "Zuby Ejiofor",
        "def": "ORL",
-       "rank": 12,
+       "rank": 13,
        "n": 30,
-       "v": 21.9,
+       "v": 21.6,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -854,12 +815,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CHI on the second night of a back-to-back, DAL rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "DAL",
-       "tone": "up",
-       "text": "Cooper Flagg (DAL, 7.7 ast): CHI allows 4.8 assists to SF/PF (+14% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -879,42 +834,35 @@
         {
          "k": "PG",
          "v": 26.2,
-         "rank": 22,
+         "rank": 21,
          "tier": "green"
         },
         {
          "k": "SG",
+         "v": 22.4,
+         "rank": 14,
+         "tier": "yellow"
+        },
+        {
+         "k": "SF",
+         "v": 23.7,
+         "rank": 26,
+         "tier": "green"
+        },
+        {
+         "k": "PF",
          "v": 22.7,
          "rank": 17,
          "tier": "yellow"
         },
         {
-         "k": "SF",
-         "v": 24.0,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 22.2,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
          "k": "C",
-         "v": 23.0,
+         "v": 22.8,
          "rank": 27,
          "tier": "green"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "105.2 possessions (2nd fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       },
       "DAL": {
        "n": 30,
@@ -923,7 +871,7 @@
         {
          "k": "PG",
          "v": 24.7,
-         "rank": 14,
+         "rank": 13,
          "tier": "yellow"
         },
         {
@@ -935,7 +883,7 @@
         {
          "k": "SF",
          "v": 21.6,
-         "rank": 16,
+         "rank": 17,
          "tier": "yellow"
         },
         {
@@ -951,14 +899,7 @@
          "tier": "red"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "101.8 possessions (19th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       }
      },
      "changes": [
@@ -1019,7 +960,7 @@
        "status": "Out",
        "backup": "Walter Clayton Jr.",
        "def": "CHI",
-       "rank": 22,
+       "rank": 21,
        "n": 30,
        "v": 26.2,
        "yds": null,
@@ -1033,9 +974,9 @@
        "status": "Out",
        "backup": "Santi Aldama",
        "def": "CHI",
-       "rank": 14,
+       "rank": 17,
        "n": 30,
-       "v": 22.2,
+       "v": 22.7,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1194,18 +1135,6 @@
        "effect": "hurts",
        "tone": "down",
        "text": "LAL on the second night of a back-to-back, DEN rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "LAL",
-       "tone": "up",
-       "text": "Walker Kessler (LAL, 11.2 reb): DEN allows 16.1 rebounds to C (+10% vs avg), game pace +1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "DEN",
-       "tone": "down",
-       "text": "Nikola Jokic (DEN, 8.8 ast): LAL allows 3.5 assists to C (-16% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -1224,7 +1153,7 @@
        "cells": [
         {
          "k": "PG",
-         "v": 25.0,
+         "v": 25.1,
          "rank": 17,
          "tier": "yellow"
         },
@@ -1237,30 +1166,23 @@
         {
          "k": "SF",
          "v": 20.6,
+         "rank": 9,
+         "tier": "red"
+        },
+        {
+         "k": "PF",
+         "v": 21.6,
          "rank": 11,
          "tier": "yellow"
         },
         {
-         "k": "PF",
-         "v": 21.5,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
          "k": "C",
-         "v": 20.7,
-         "rank": 17,
+         "v": 20.4,
+         "rank": 15,
          "tier": "yellow"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.0 possessions (9th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       },
       "DEN": {
        "n": 30,
@@ -1287,24 +1209,17 @@
         {
          "k": "PF",
          "v": 24.3,
-         "rank": 28,
+         "rank": 29,
          "tier": "green"
         },
         {
          "k": "C",
          "v": 20.0,
-         "rank": 12,
+         "rank": 13,
          "tier": "yellow"
         }
        ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.7 possessions (13th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
+       "units": []
       }
      },
      "changes": [
@@ -2267,7 +2182,7 @@
        "kind": "mismatch",
        "team": "MIA",
        "tone": "down",
-       "text": "Chris Bell (MIA) draws Keisean Nixon on 41% of routes. ACE 30 est., tough draw."
+       "text": "Kevin Coleman Jr. (MIA) draws Carrington Valentine on 49% of routes. ACE 30 est., tough draw."
       }
      ],
      "stories": [
