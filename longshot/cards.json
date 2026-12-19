@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T21:30:56-07:00",
+ "updated_az": "2026-12-18T22:30:59-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CHA on the second night of a back-to-back, POR rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "POR",
+       "tone": "down",
+       "text": "Donovan Clingan (POR, 11.0 reb): CHA allows 11.3 rebounds to C (-23% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -267,12 +273,6 @@
       },
       {
        "team": "CHA",
-       "pos": "PG",
-       "name": "Coby White",
-       "status": "Out"
-      },
-      {
-       "team": "CHA",
        "pos": "G",
        "name": "Kon Knueppel",
        "status": "Out"
@@ -303,7 +303,7 @@
       },
       {
        "team": "CHA",
-       "pos": "F",
+       "pos": "SF",
        "name": "Brandon Miller",
        "status": "Day-To-Day"
       }
@@ -319,20 +319,6 @@
        "rank": 12,
        "n": 30,
        "v": 24.4,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "CHA",
-       "pos": "PG",
-       "out": "Coby White",
-       "status": "Out",
-       "backup": "Christian Anderson",
-       "def": "POR",
-       "rank": 18,
-       "n": 30,
-       "v": 25.8,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -619,12 +605,6 @@
        "status": "Out"
       },
       {
-       "team": "ORL",
-       "pos": "PF",
-       "name": "Wendell Carter Jr.",
-       "status": "Out"
-      },
-      {
        "team": "ATL",
        "pos": "PF",
        "name": "Jalen Johnson",
@@ -683,6 +663,12 @@
        "pos": "F",
        "name": "Izaiyah Nelson",
        "status": "Out"
+      },
+      {
+       "team": "ORL",
+       "pos": "PF",
+       "name": "Wendell Carter Jr.",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -701,18 +687,18 @@
        "sleeper": false
       },
       {
-       "team": "ORL",
+       "team": "ATL",
        "pos": "PF",
-       "out": "Wendell Carter Jr.",
+       "out": "Jalen Johnson",
        "status": "Out",
-       "backup": "Tristan da Silva",
-       "def": "ATL",
-       "rank": 24,
+       "backup": "Zuby Ejiofor",
+       "def": "ORL",
+       "rank": 12,
        "n": 30,
-       "v": 23.6,
+       "v": 21.9,
        "yds": null,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     },
@@ -1015,14 +1001,14 @@
       {
        "team": "CHI",
        "pos": "F",
-       "name": "Noa Essengue",
+       "name": "Caleb Wilson",
        "status": "Out"
       },
       {
        "team": "CHI",
        "pos": "F",
-       "name": "Caleb Wilson",
-       "status": "Out"
+       "name": "Noa Essengue",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1329,16 +1315,16 @@
        "status": "Out"
       },
       {
-       "team": "DEN",
-       "pos": "F",
-       "name": "Spencer Jones",
-       "status": "Out"
-      },
-      {
        "team": "LAL",
        "pos": "G",
        "name": "Bronny James",
        "status": "Out"
+      },
+      {
+       "team": "LAL",
+       "pos": "SF",
+       "name": "Matisse Thybulle",
+       "status": "Day-To-Day"
       },
       {
        "team": "DEN",
@@ -1356,12 +1342,6 @@
        "team": "DEN",
        "pos": "G",
        "name": "Kris Dunn",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "LAL",
-       "pos": "G",
-       "name": "Matisse Thybulle",
        "status": "Day-To-Day"
       }
      ]
