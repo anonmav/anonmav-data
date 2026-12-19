@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-18T18:31:08-07:00",
+ "updated_az": "2026-12-18T19:30:58-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -81,16 +81,6 @@
       "CHA": {
        "games": [
         {
-         "d": "2026-12-08",
-         "opp": "TOR",
-         "home": false,
-         "w": false,
-         "s": "111-117",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-11",
          "opp": "NY",
          "home": true,
@@ -129,15 +119,25 @@
          "line": -4.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-19",
+         "opp": "OKC",
+         "home": true,
+         "w": true,
+         "s": "121-109",
+         "line": 3.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
-        3,
-        2
+        4,
+        1
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
@@ -145,13 +145,29 @@
         0
        ],
        "dog": [
-        0,
-        2
+        1,
+        1
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "CHA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHA on the second night of a back-to-back, POR rested 1 day."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CHA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CHA on the second night of a back-to-back, POR rested 1 day."
+      }
+     ],
      "grid": {
       "POR": {
        "n": 30,
@@ -284,6 +300,12 @@
        "pos": "G",
        "name": "Shaedon Sharpe",
        "status": "Out"
+      },
+      {
+       "team": "CHA",
+       "pos": "F",
+       "name": "Brandon Miller",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -469,6 +491,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: ORL lost 132-125 to ATL on October 21."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "up",
+       "text": "Tristan da Silva (ORL, 14.1 pts): ATL allows 22.9 points to SF/PF (+5% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "down",
+       "text": "Desmond Bane (ORL, 18.9 pts): ATL allows 22.0 points to PG/SG (-7% vs avg)."
       }
      ],
      "stories": [
@@ -820,7 +854,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DAL",
+       "tone": "up",
+       "text": "Cooper Flagg (DAL, 7.7 ast): CHI allows 4.8 assists to SF/PF (+14% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "CHI": {
@@ -1138,7 +1179,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "LAL",
+       "tone": "up",
+       "text": "Walker Kessler (LAL, 11.2 reb): DEN allows 16.1 rebounds to C (+10% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "down",
+       "text": "Nikola Jokic (DEN, 8.8 ast): LAL allows 3.5 assists to C (-16% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "LAL": {
@@ -1265,6 +1319,12 @@
        "team": "DEN",
        "pos": "G",
        "name": "Kris Dunn",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "LAL",
+       "pos": "G",
+       "name": "Matisse Thybulle",
        "status": "Day-To-Day"
       }
      ]
@@ -2355,14 +2415,14 @@
       },
       {
        "team": "GB",
-       "pos": "CB",
-       "name": "Kamal Hadden",
+       "pos": "WR",
+       "name": "Skyy Moore",
        "status": "Questionable"
       },
       {
        "team": "GB",
-       "pos": "WR",
-       "name": "Skyy Moore",
+       "pos": "CB",
+       "name": "Kamal Hadden",
        "status": "Questionable"
       },
       {
@@ -3418,14 +3478,14 @@
       },
       {
        "team": "BAL",
-       "pos": "WR",
-       "name": "Devontez Walker",
+       "pos": "CB",
+       "name": "Keyon Martin",
        "status": "Out"
       },
       {
        "team": "BAL",
-       "pos": "CB",
-       "name": "Keyon Martin",
+       "pos": "WR",
+       "name": "Devontez Walker",
        "status": "Out"
       },
       {
@@ -4490,14 +4550,14 @@
       },
       {
        "team": "CAR",
-       "pos": "TE",
-       "name": "Feleipe Franks",
+       "pos": "OT",
+       "name": "Ikem Ekwonu",
        "status": "Out"
       },
       {
        "team": "CAR",
-       "pos": "OT",
-       "name": "Ikem Ekwonu",
+       "pos": "TE",
+       "name": "Feleipe Franks",
        "status": "Out"
       },
       {
@@ -6735,256 +6795,6 @@
   "nhl": {
    "day": "2026-12-18",
    "games": {
-    "CAR @ COL": {
-     "trend": {
-      "CAR": {
-       "games": [
-        {
-         "d": "2026-12-09",
-         "opp": "NYR",
-         "home": true,
-         "w": true,
-         "s": "6-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "NYI",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "BOS",
-         "home": true,
-         "w": true,
-         "s": "4-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "CBJ",
-         "home": false,
-         "w": true,
-         "s": "8-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "UTA",
-         "home": false,
-         "w": false,
-         "s": "0-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "COL": {
-       "games": [
-        {
-         "d": "2026-12-07",
-         "opp": "NYI",
-         "home": false,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "STL",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "WSH",
-         "home": true,
-         "w": false,
-         "s": "0-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "UTA",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "NYI",
-         "home": true,
-         "w": true,
-         "s": "5-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        2,
-        3
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "CAR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CAR on the second night of a back-to-back, COL rested 1 day."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CAR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CAR on the second night of a back-to-back, COL rested 1 day."
-      }
-     ],
-     "grid": {
-      "CAR": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.06,
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 22.4,
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 84.0,
-         "rank": 3,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Pyotr Kochetkov 0.913 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "COL": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.73,
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.5,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 82.0,
-         "rank": 7,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Mackenzie Blackwood 0.906 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "COL",
-       "pos": "G",
-       "name": "Mackenzie Blackwood",
-       "status": "Out"
-      },
-      {
-       "team": "COL",
-       "pos": "G",
-       "name": "Trent Miner",
-       "status": "Out"
-      },
-      {
-       "team": "COL",
-       "pos": "RW",
-       "name": "Logan O'Connor",
-       "status": "Out"
-      }
-     ]
-    },
     "NYI @ VGK": {
      "trend": {
       "NYI": {
