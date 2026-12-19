@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-19T10:05:37-07:00",
+ "updated_az": "2026-12-19T10:20:54-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2699,12 +2699,6 @@
        "team": "IND",
        "pos": "TE",
        "name": "Drew Ogletree",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "TE",
-       "name": "Will Mallory",
        "status": "Out"
       },
       {
@@ -6441,7 +6435,7 @@
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
+       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -6462,14 +6456,14 @@
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
+       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "NE",
        "effect": "hurts",
        "tone": "down",
-       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
+       "text": "NE WR DeMario Douglas listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -6727,244 +6721,6 @@
   "nhl": {
    "day": "2026-12-19",
    "games": {
-    "BOS @ NJ": {
-     "trend": {
-      "BOS": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "TB",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "NJ",
-         "home": true,
-         "w": false,
-         "s": "3-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "CAR",
-         "home": false,
-         "w": false,
-         "s": "1-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "FLA",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "STL",
-         "home": true,
-         "w": false,
-         "s": "3-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      },
-      "NJ": {
-       "games": [
-        {
-         "d": "2026-12-08",
-         "opp": "NYR",
-         "home": false,
-         "w": true,
-         "s": "9-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-10",
-         "opp": "DET",
-         "home": true,
-         "w": true,
-         "s": "7-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "BOS",
-         "home": false,
-         "w": true,
-         "s": "5-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NYR",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "TOR",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "BOS",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BOS lost 5-3 to NJ on December 12."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "BOS",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: BOS lost 5-3 to NJ on December 12."
-      }
-     ],
-     "grid": {
-      "BOS": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.03,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 28.5,
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 80.0,
-         "rank": 13,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Jeremy Swayman 0.891 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "NJ": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.85,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.0,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 73.0,
-         "rank": 27,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Connor Hellebuyck 0.911 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "BOS",
-       "pos": "D",
-       "name": "Will Borgen",
-       "status": "Out"
-      }
-     ]
-    },
     "CGY @ FLA": {
      "trend": {
       "CGY": {
@@ -7649,6 +7405,12 @@
        "team": "TB",
        "pos": "G",
        "name": "Andrei Vasilevskiy",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
+       "pos": "C",
+       "name": "Yanni Gourde",
        "status": "Out"
       }
      ]
