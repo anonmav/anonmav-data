@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T15:00:32-07:00",
+ "updated_az": "2026-12-20T15:10:26-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2620,6 +2620,12 @@
      },
      "changes": [
       {
+       "team": "MIN",
+       "pos": "QB",
+       "name": "Carson Wentz",
+       "status": "Out"
+      },
+      {
        "team": "DET",
        "pos": "WR",
        "name": "DeAndre Carter",
@@ -3077,270 +3083,6 @@
   "nhl": {
    "day": "2026-12-20",
    "games": {
-    "TB @ DET": {
-     "trend": {
-      "TB": {
-       "games": [
-        {
-         "d": "2026-12-12",
-         "opp": "PIT",
-         "home": true,
-         "w": false,
-         "s": "1-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "STL",
-         "home": false,
-         "w": true,
-         "s": "7-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "PIT",
-         "home": false,
-         "w": false,
-         "s": "2-6",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "CGY",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "TOR",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "DET": {
-       "games": [
-        {
-         "d": "2026-12-12",
-         "opp": "NYR",
-         "home": true,
-         "w": false,
-         "s": "4-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "FLA",
-         "home": true,
-         "w": false,
-         "s": "4-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "LA",
-         "home": true,
-         "w": true,
-         "s": "3-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "WSH",
-         "home": false,
-         "w": true,
-         "s": "4-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "PHI",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        1,
-        1
-       ],
-       "dog": [
-        1,
-        2
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB on the second night of a back-to-back, DET rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TB lost 2-0 to DET on November 14."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TB on the second night of a back-to-back, DET rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "TB",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TB lost 2-0 to DET on November 14."
-      }
-     ],
-     "grid": {
-      "TB": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.97,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 24.2,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 78.0,
-         "rank": 18,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Andrei Vasilevskiy 0.897 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "DET": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.09,
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 25.2,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 71.0,
-         "rank": 29,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "John Gibson 0.861 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "TB",
-       "pos": "C",
-       "name": "Yanni Gourde",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "G",
-       "name": "Andrei Vasilevskiy",
-       "status": "Out"
-      },
-      {
-       "team": "DET",
-       "pos": "C",
-       "name": "Nate Danielson",
-       "status": "Day-To-Day"
-      }
-     ]
-    },
     "DAL @ WPG": {
      "trend": {
       "DAL": {
@@ -3582,12 +3324,6 @@
        "pos": "D",
        "name": "Tyler Myers",
        "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "D",
-       "name": "Nils Lundkvist",
-       "status": "Day-To-Day"
       }
      ]
     },
