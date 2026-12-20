@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-20T20:00:01+00:00",
+ "pulled_utc": "2026-12-20T20:10:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -24,7 +24,7 @@
      "game": "HOU @ TOR",
      "start_utc": "2026-12-20T20:30Z",
      "line": "HOU -8.5",
-     "total": 222.5,
+     "total": 223.5,
      "teams": [
       "HOU",
       "TOR"
@@ -1732,7 +1732,7 @@
      "fg3": 0.4
     }
    ],
-   "roster_utc": "2026-12-20T20:00:05+00:00",
+   "roster_utc": "2026-12-20T20:10:05+00:00",
    "rosters_checked": 20,
    "teams": 20
   },
@@ -3377,7 +3377,7 @@
      "sog": 2.0
     }
    ],
-   "roster_utc": "2026-12-20T20:00:08+00:00",
+   "roster_utc": "2026-12-20T20:10:10+00:00",
    "rosters_checked": 14,
    "teams": 14
   },
@@ -4486,7 +4486,7 @@
      "pos": "WR",
      "game": "DEN @ LV",
      "start_utc": "2026-12-20T21:25Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -4520,6 +4520,49 @@
      "u_snap": 53.7,
      "u_tgt": 12.0,
      "u_ay": 8.5
+    },
+    {
+     "id": "4401805",
+     "player": "Dareke Young",
+     "team": "LV",
+     "pos": "WR",
+     "game": "DEN @ LV",
+     "start_utc": "2026-12-20T21:25Z",
+     "injury": null,
+     "gp": 13.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 0.15384615384615385,
+     "rec_ypg": 2.8,
+     "td": 0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 11,
+       "snap": 4.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 12,
+       "snap": 20.0,
+       "tgt": 0.0,
+       "ay": 0.0,
+       "t": 0
+      },
+      {
+       "w": 14,
+       "snap": 28.0,
+       "tgt": 2.3,
+       "ay": 3.6,
+       "t": 1
+      }
+     ],
+     "u_snap": 17.3,
+     "u_tgt": 1.1,
+     "u_ay": 1.8
     },
     {
      "id": "4432665",
@@ -4796,7 +4839,7 @@
      "pos": "TE",
      "game": "DAL @ LAR",
      "start_utc": "2026-12-20T21:25Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -4830,6 +4873,49 @@
      "u_snap": null,
      "u_tgt": null,
      "u_ay": null
+    },
+    {
+     "id": "4360967",
+     "player": "Brevyn Spann-Ford",
+     "team": "DAL",
+     "pos": "TE",
+     "game": "DAL @ LAR",
+     "start_utc": "2026-12-20T21:25Z",
+     "injury": "Active",
+     "gp": 13.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.1,
+     "rec_pg": 1.6153846153846154,
+     "rec_ypg": 15.5,
+     "td": 1.0,
+     "depth": "TE2",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 11,
+       "snap": 68.0,
+       "tgt": 6.1,
+       "ay": 0.4,
+       "t": 2
+      },
+      {
+       "w": 12,
+       "snap": 74.0,
+       "tgt": 3.6,
+       "ay": 4.0,
+       "t": 1
+      },
+      {
+       "w": 13,
+       "snap": 77.0,
+       "tgt": 11.1,
+       "ay": 0.7,
+       "t": 3
+      }
+     ],
+     "u_snap": 73.0,
+     "u_tgt": 6.9,
+     "u_ay": 1.7
     },
     {
      "id": "12483",
@@ -6258,7 +6344,7 @@
     }
    ],
    "week": 15,
-   "roster_utc": "2026-12-20T20:00:24+00:00",
+   "roster_utc": "2026-12-20T20:10:31+00:00",
    "rosters_checked": 10,
    "teams": 10
   }
