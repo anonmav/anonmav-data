@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-19T19:30:43-07:00",
+ "updated_az": "2026-12-19T20:00:52-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1495,16 +1495,6 @@
       "ATL": {
        "games": [
         {
-         "d": "2026-12-05",
-         "opp": "PHI",
-         "home": true,
-         "w": true,
-         "s": "107-98",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
          "d": "2026-12-09",
          "opp": "BOS",
          "home": true,
@@ -1543,6 +1533,16 @@
          "line": 3.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-20",
+         "opp": "ORL",
+         "home": true,
+         "w": true,
+         "s": "99-91",
+         "line": -3.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -1555,16 +1555,23 @@
         0
        ],
        "fav": [
-        0,
+        1,
         0
        ],
        "dog": [
-        3,
+        2,
         2
        ]
       }
      },
      "watch": [
+      {
+       "kind": "story",
+       "team": "ATL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ATL on the second night of a back-to-back, OKC rested 1 day."
+      },
       {
        "kind": "story",
        "team": "OKC",
@@ -1574,6 +1581,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "ATL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ATL on the second night of a back-to-back, OKC rested 1 day."
+      },
       {
        "kind": "story",
        "team": "OKC",
