@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-19T22:30:52-07:00",
+ "updated_az": "2026-12-20T06:30:59-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "up",
+       "text": "Danny Wolf (BKN, 5.6 reb): WSH allows 9.9 rebounds to SF/PF (+8% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Alex Sarr (WSH, 6.1 reb): BKN allows 12.6 rebounds to C (-14% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "WSH": {
@@ -172,13 +185,13 @@
         {
          "k": "SF",
          "v": 23.5,
-         "rank": 25,
+         "rank": 26,
          "tier": "green"
         },
         {
          "k": "PF",
          "v": 23.1,
-         "rank": 20,
+         "rank": 19,
          "tier": "yellow"
         },
         {
@@ -188,7 +201,14 @@
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.6 possessions (18th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "BKN": {
        "n": 30,
@@ -221,11 +241,18 @@
         {
          "k": "C",
          "v": 20.8,
-         "rank": 18,
+         "rank": 19,
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.6 possessions (19th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -425,6 +452,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: TOR lost 119-114 to HOU on December 1."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "down",
+       "text": "Alperen Sengun (HOU, 7.4 ast): TOR allows 3.6 assists to C (-14% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -450,7 +483,7 @@
         {
          "k": "SG",
          "v": 23.6,
-         "rank": 27,
+         "rank": 25,
          "tier": "green"
         },
         {
@@ -462,7 +495,7 @@
         {
          "k": "PF",
          "v": 21.3,
-         "rank": 7,
+         "rank": 8,
          "tier": "red"
         },
         {
@@ -472,7 +505,14 @@
          "tier": "red"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "100.8 possessions (24th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "TOR": {
        "n": 30,
@@ -487,7 +527,7 @@
         {
          "k": "SG",
          "v": 22.6,
-         "rank": 17,
+         "rank": 16,
          "tier": "yellow"
         },
         {
@@ -505,11 +545,18 @@
         {
          "k": "C",
          "v": 19.9,
-         "rank": 11,
+         "rank": 12,
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "100.7 possessions (25th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -570,7 +617,7 @@
        "status": "Out",
        "backup": "Jamison Battle",
        "def": "HOU",
-       "rank": 7,
+       "rank": 8,
        "n": 30,
        "v": 21.3,
        "yds": null,
@@ -724,7 +771,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "up",
+       "text": "Zach Edey (MEM, 7.0 reb): PHX allows 16.6 rebounds to C (+13% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "down",
+       "text": "Jaylen Wells (MEM, 10.2 pts): PHX allows 19.2 points to SF/PF (-12% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "PHX": {
@@ -752,8 +812,8 @@
         {
          "k": "PF",
          "v": 21.5,
-         "rank": 10,
-         "tier": "red"
+         "rank": 11,
+         "tier": "yellow"
         },
         {
          "k": "C",
@@ -762,7 +822,14 @@
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.5 possessions (22nd fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "MEM": {
        "n": 30,
@@ -795,11 +862,18 @@
         {
          "k": "C",
          "v": 20.0,
-         "rank": 12,
+         "rank": 13,
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.5 possessions (20th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -1022,7 +1096,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "up",
+       "text": "Keyonte George (UTAH, 6.5 ast): CLE allows 7.5 assists to PG/SG (+11% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "down",
+       "text": "James Harden (CLE, 6.5 ast): UTAH allows 6.3 assists to PG/SG (-6% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "UTAH": {
@@ -1050,17 +1137,24 @@
         {
          "k": "PF",
          "v": 23.3,
-         "rank": 22,
+         "rank": 21,
          "tier": "green"
         },
         {
          "k": "C",
          "v": 18.7,
-         "rank": 5,
+         "rank": 6,
          "tier": "red"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "104.2 possessions (5th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "CLE": {
        "n": 30,
@@ -1069,13 +1163,13 @@
         {
          "k": "PG",
          "v": 24.8,
-         "rank": 16,
+         "rank": 14,
          "tier": "yellow"
         },
         {
          "k": "SG",
          "v": 23.3,
-         "rank": 25,
+         "rank": 24,
          "tier": "green"
         },
         {
@@ -1097,7 +1191,14 @@
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.8 possessions (10th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -1128,7 +1229,7 @@
        "status": "Out",
        "backup": "Svi Mykhailiuk",
        "def": "CLE",
-       "rank": 25,
+       "rank": 24,
        "n": 30,
        "v": 23.3,
        "yds": null,
@@ -1289,6 +1390,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SAC lost 114-108 to MIA on November 8."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "up",
+       "text": "Zach LaVine (SAC, 20.2 pts): MIA allows 26.4 points to PG/SG (+11% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -1314,7 +1421,7 @@
         {
          "k": "SG",
          "v": 23.3,
-         "rank": 24,
+         "rank": 23,
          "tier": "green"
         },
         {
@@ -1326,17 +1433,24 @@
         {
          "k": "PF",
          "v": 22.7,
-         "rank": 18,
+         "rank": 17,
          "tier": "yellow"
         },
         {
          "k": "C",
          "v": 21.3,
-         "rank": 20,
-         "tier": "yellow"
+         "rank": 21,
+         "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.7 possessions (12th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "MIA": {
        "n": 30,
@@ -1373,7 +1487,14 @@
          "tier": "red"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "105.0 possessions (3rd fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -1573,11 +1694,16 @@
        "text": "ATL on the second night of a back-to-back, OKC rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "OKC",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "ATL",
        "tone": "up",
-       "text": "Revenge spot: OKC lost 117-112 to ATL on November 18."
+       "text": "Onyeka Okongwu (ATL, 7.9 reb): OKC allows 9.8 rebounds to SF/PF (+7% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "down",
+       "text": "Kenrich Williams (OKC, 4.1 reb): ATL allows 5.6 rebounds to PG/SG (-9% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -1604,7 +1730,7 @@
         {
          "k": "PG",
          "v": 22.3,
-         "rank": 4,
+         "rank": 3,
          "tier": "red"
         },
         {
@@ -1628,11 +1754,18 @@
         {
          "k": "C",
          "v": 21.2,
-         "rank": 19,
+         "rank": 20,
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.5 possessions (21st fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "ATL": {
        "n": 30,
@@ -1640,19 +1773,19 @@
        "cells": [
         {
          "k": "PG",
-         "v": 22.9,
+         "v": 22.7,
          "rank": 7,
          "tier": "red"
         },
         {
          "k": "SG",
-         "v": 21.2,
-         "rank": 6,
+         "v": 21.5,
+         "rank": 8,
          "tier": "red"
         },
         {
          "k": "SF",
-         "v": 22.1,
+         "v": 22.3,
          "rank": 18,
          "tier": "yellow"
         },
@@ -1664,12 +1797,19 @@
         },
         {
          "k": "C",
-         "v": 21.8,
-         "rank": 24,
-         "tier": "green"
+         "v": 20.7,
+         "rank": 17,
+         "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "104.4 possessions (4th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -1762,7 +1902,7 @@
        "def": "ATL",
        "rank": 18,
        "n": 30,
-       "v": 22.1,
+       "v": 22.3,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1935,6 +2075,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NO lost 114-91 to SA on November 21."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Devin Vassell (SA, 11.9 pts): NO allows 27.1 points to PG/SG (+14% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NO",
+       "tone": "down",
+       "text": "Michael Porter Jr. (NO, 20.3 pts): SA allows 18.9 points to SF/PF (-13% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -1978,11 +2130,18 @@
         {
          "k": "C",
          "v": 21.7,
-         "rank": 23,
+         "rank": 24,
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "101.9 possessions (16th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "NO": {
        "n": 30,
@@ -1997,7 +2156,7 @@
         {
          "k": "SG",
          "v": 23.3,
-         "rank": 22,
+         "rank": 21,
          "tier": "green"
         },
         {
@@ -2009,17 +2168,24 @@
         {
          "k": "PF",
          "v": 23.5,
-         "rank": 23,
+         "rank": 22,
          "tier": "green"
         },
         {
          "k": "C",
          "v": 21.5,
-         "rank": 22,
+         "rank": 23,
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "105.4 possessions (1st fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -2231,6 +2397,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DET lost 117-103 to BOS on December 5."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "up",
+       "text": "Neemias Queta (BOS, 7.3 reb): DET allows 15.4 rebounds to C (+5% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "down",
+       "text": "Isaiah Joe (DET, 14.1 pts): BOS allows 20.9 points to PG/SG (-12% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -2250,7 +2428,7 @@
         {
          "k": "PG",
          "v": 22.4,
-         "rank": 5,
+         "rank": 4,
          "tier": "red"
         },
         {
@@ -2262,7 +2440,7 @@
         {
          "k": "SF",
          "v": 23.0,
-         "rank": 23,
+         "rank": 24,
          "tier": "green"
         },
         {
@@ -2274,11 +2452,18 @@
         {
          "k": "C",
          "v": 20.4,
-         "rank": 16,
+         "rank": 15,
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "100.4 possessions (26th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "BOS": {
        "n": 30,
@@ -2305,7 +2490,7 @@
         {
          "k": "PF",
          "v": 21.4,
-         "rank": 8,
+         "rank": 9,
          "tier": "red"
         },
         {
@@ -2315,7 +2500,14 @@
          "tier": "red"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "100.0 possessions (27th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -2502,7 +2694,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "up",
+       "text": "Ryan Rollins (MIL, 4.3 ast): GS allows 7.5 assists to PG/SG (+11% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Tyler Herro (MIL, 20.9 pts): GS allows 22.8 points to PG/SG (-4% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "GS": {
@@ -2518,7 +2723,7 @@
         {
          "k": "SG",
          "v": 22.9,
-         "rank": 18,
+         "rank": 19,
          "tier": "yellow"
         },
         {
@@ -2540,7 +2745,14 @@
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.2 possessions (15th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "MIL": {
        "n": 30,
@@ -2567,7 +2779,7 @@
         {
          "k": "PF",
          "v": 24.1,
-         "rank": 26,
+         "rank": 27,
          "tier": "green"
         },
         {
@@ -2577,7 +2789,14 @@
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.9 possessions (9th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -2619,6 +2838,12 @@
       },
       {
        "team": "GS",
+       "pos": "PG",
+       "name": "De'Anthony Melton",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "GS",
        "pos": "SF",
        "name": "Gui Santos",
        "status": "Day-To-Day"
@@ -2639,12 +2864,6 @@
        "team": "MIL",
        "pos": "G",
        "name": "Caris LeVert",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "De'Anthony Melton",
        "status": "Day-To-Day"
       }
      ],
@@ -2810,7 +3029,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "up",
+       "text": "Brandon Ingram (LAC, 4.6 ast): IND allows 4.5 assists to SF/PF (+6% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "down",
+       "text": "Andrew Nembhard (IND, 7.4 ast): LAC allows 6.3 assists to PG/SG (-6% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "IND": {
@@ -2820,13 +3052,13 @@
         {
          "k": "PG",
          "v": 24.7,
-         "rank": 14,
+         "rank": 13,
          "tier": "yellow"
         },
         {
          "k": "SG",
          "v": 23.3,
-         "rank": 23,
+         "rank": 22,
          "tier": "green"
         },
         {
@@ -2838,17 +3070,24 @@
         {
          "k": "PF",
          "v": 23.3,
-         "rank": 21,
-         "tier": "green"
+         "rank": 20,
+         "tier": "yellow"
         },
         {
          "k": "C",
          "v": 21.4,
-         "rank": 21,
+         "rank": 22,
          "tier": "green"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.9 possessions (8th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       },
       "LAC": {
        "n": 30,
@@ -2857,7 +3096,7 @@
         {
          "k": "PG",
          "v": 25.4,
-         "rank": 18,
+         "rank": 19,
          "tier": "yellow"
         },
         {
@@ -2875,17 +3114,24 @@
         {
          "k": "PF",
          "v": 24.3,
-         "rank": 28,
+         "rank": 29,
          "tier": "green"
         },
         {
          "k": "C",
          "v": 20.7,
-         "rank": 17,
+         "rank": 18,
          "tier": "yellow"
         }
        ],
-       "units": []
+       "units": [
+        {
+         "k": "Pace",
+         "v": "102.4 possessions (14th fastest)",
+         "rank": null,
+         "tier": ""
+        }
+       ]
       }
      },
      "changes": [
@@ -2964,7 +3210,7 @@
        "status": "Out",
        "backup": "T.J. McConnell",
        "def": "LAC",
-       "rank": 18,
+       "rank": 19,
        "n": 30,
        "v": 25.4,
        "yds": null,
@@ -2978,12 +3224,12 @@
        "status": "Out",
        "backup": "Kobe Sanders",
        "def": "IND",
-       "rank": 21,
+       "rank": 20,
        "n": 30,
        "v": 23.3,
        "yds": null,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     }
@@ -3176,7 +3422,7 @@
          "k": "QB",
          "v": 16.8,
          "yds": 237.8,
-         "rank": 16,
+         "rank": 14,
          "tier": "yellow"
         },
         {
@@ -3273,7 +3519,7 @@
         {
          "k": "S",
          "v": "8.6 y/tgt",
-         "rank": 3,
+         "rank": 2,
          "tier": "red"
         },
         {
@@ -3560,21 +3806,21 @@
          "k": "RB",
          "v": 22.2,
          "yds": 139.5,
-         "rank": 18,
+         "rank": 19,
          "tier": "yellow"
         },
         {
          "k": "WR",
          "v": 30.6,
          "yds": 155.2,
-         "rank": 11,
-         "tier": "yellow"
+         "rank": 10,
+         "tier": "red"
         },
         {
          "k": "TE",
          "v": 12.7,
          "yds": 45.1,
-         "rank": 15,
+         "rank": 16,
          "tier": "yellow"
         }
        ],
@@ -3600,7 +3846,7 @@
         {
          "k": "Run D",
          "v": "4.9 ypc",
-         "rank": 28,
+         "rank": 27,
          "tier": "green"
         }
        ],
@@ -3622,7 +3868,7 @@
          "k": "RB",
          "v": 22.6,
          "yds": 126.6,
-         "rank": 22,
+         "rank": 21,
          "tier": "yellow"
         },
         {
@@ -3662,7 +3908,7 @@
         {
          "k": "Run D",
          "v": "4.3 ypc",
-         "rank": 19,
+         "rank": 17,
          "tier": "yellow"
         }
        ],
@@ -3907,7 +4153,7 @@
          "k": "WR",
          "v": 30.6,
          "yds": 148.2,
-         "rank": 12,
+         "rank": 11,
          "tier": "yellow"
         },
         {
@@ -3955,21 +4201,21 @@
          "k": "QB",
          "v": 19.7,
          "yds": 242.2,
-         "rank": 27,
+         "rank": 28,
          "tier": "green"
         },
         {
          "k": "RB",
          "v": 21.2,
          "yds": 124.7,
-         "rank": 12,
+         "rank": 13,
          "tier": "yellow"
         },
         {
          "k": "WR",
          "v": 33.1,
          "yds": 145.2,
-         "rank": 20,
+         "rank": 19,
          "tier": "yellow"
         },
         {
@@ -3984,13 +4230,13 @@
         {
          "k": "CB",
          "v": "8.4 y/tgt",
-         "rank": 14,
+         "rank": 13,
          "tier": "yellow"
         },
         {
          "k": "S",
          "v": "8.8 y/tgt",
-         "rank": 4,
+         "rank": 3,
          "tier": "red"
         },
         {
@@ -4002,7 +4248,7 @@
         {
          "k": "Run D",
          "v": "4.8 ypc",
-         "rank": 27,
+         "rank": 26,
          "tier": "green"
         }
        ],
@@ -4050,7 +4296,7 @@
        "status": "Questionable",
        "backup": "Malachi Corley",
        "def": "NYG",
-       "rank": 20,
+       "rank": 19,
        "n": 32,
        "v": 33.1,
        "yds": 145.2,
@@ -4064,7 +4310,7 @@
        "status": "Out",
        "backup": "Raheim Sanders",
        "def": "NYG",
-       "rank": 12,
+       "rank": 13,
        "n": 32,
        "v": 21.2,
        "yds": 124.7,
@@ -4283,7 +4529,7 @@
         {
          "k": "S",
          "v": "11.4 y/tgt",
-         "rank": 19,
+         "rank": 18,
          "tier": "yellow"
         },
         {
@@ -4324,14 +4570,14 @@
          "k": "WR",
          "v": 30.6,
          "yds": 150.5,
-         "rank": 10,
+         "rank": 9,
          "tier": "red"
         },
         {
          "k": "TE",
          "v": 10.8,
          "yds": 44.6,
-         "rank": 6,
+         "rank": 7,
          "tier": "red"
         }
        ],
@@ -4345,8 +4591,8 @@
         {
          "k": "S",
          "v": "11.7 y/tgt",
-         "rank": 22,
-         "tier": "yellow"
+         "rank": 23,
+         "tier": "green"
         },
         {
          "k": "Rush",
@@ -4593,7 +4839,7 @@
          "k": "WR",
          "v": 30.8,
          "yds": 152.0,
-         "rank": 13,
+         "rank": 12,
          "tier": "yellow"
         },
         {
@@ -4655,7 +4901,7 @@
          "k": "WR",
          "v": 31.2,
          "yds": 152.2,
-         "rank": 14,
+         "rank": 13,
          "tier": "yellow"
         },
         {
@@ -4987,7 +5233,7 @@
          "k": "WR",
          "v": 32.9,
          "yds": 155.2,
-         "rank": 19,
+         "rank": 17,
          "tier": "yellow"
         },
         {
@@ -5142,7 +5388,7 @@
        "status": "Questionable",
        "backup": "Jaden Bradley",
        "def": "ATL",
-       "rank": 19,
+       "rank": 17,
        "n": 32,
        "v": 32.9,
        "yds": 155.2,
@@ -5403,7 +5649,7 @@
          "k": "TE",
          "v": 12.7,
          "yds": 52.8,
-         "rank": 16,
+         "rank": 17,
          "tier": "yellow"
         }
        ],
@@ -5411,7 +5657,7 @@
         {
          "k": "CB",
          "v": "8.4 y/tgt",
-         "rank": 13,
+         "rank": 12,
          "tier": "yellow"
         },
         {
@@ -5429,7 +5675,7 @@
         {
          "k": "Run D",
          "v": "4.9 ypc",
-         "rank": 29,
+         "rank": 28,
          "tier": "green"
         }
        ],
@@ -5689,7 +5935,7 @@
         {
          "k": "CB",
          "v": "8.7 y/tgt",
-         "rank": 17,
+         "rank": 16,
          "tier": "yellow"
         },
         {
@@ -5722,7 +5968,7 @@
          "k": "QB",
          "v": 16.6,
          "yds": 256.3,
-         "rank": 15,
+         "rank": 13,
          "tier": "yellow"
         },
         {
@@ -5736,14 +5982,14 @@
          "k": "WR",
          "v": 32.5,
          "yds": 165.8,
-         "rank": 17,
+         "rank": 15,
          "tier": "yellow"
         },
         {
          "k": "TE",
          "v": 10.9,
          "yds": 49.9,
-         "rank": 8,
+         "rank": 9,
          "tier": "red"
         }
        ],
@@ -5751,7 +5997,7 @@
         {
          "k": "CB",
          "v": "8.6 y/tgt",
-         "rank": 16,
+         "rank": 15,
          "tier": "yellow"
         },
         {
@@ -5763,7 +6009,7 @@
         {
          "k": "Rush",
          "v": "16.3%",
-         "rank": 10,
+         "rank": 9,
          "tier": "red"
         },
         {
@@ -5853,7 +6099,7 @@
        "status": "Out",
        "backup": "Quinn Ewers",
        "def": "HOU",
-       "rank": 15,
+       "rank": 13,
        "n": 32,
        "v": 16.6,
        "yds": 256.3,
@@ -6072,8 +6318,8 @@
         {
          "k": "Rush",
          "v": "16.1%",
-         "rank": 11,
-         "tier": "yellow"
+         "rank": 10,
+         "tier": "red"
         },
         {
          "k": "Run D",
@@ -6107,7 +6353,7 @@
          "k": "WR",
          "v": 31.4,
          "yds": 142.8,
-         "rank": 15,
+         "rank": 14,
          "tier": "yellow"
         },
         {
@@ -6140,7 +6386,7 @@
         {
          "k": "Run D",
          "v": "4.3 ypc",
-         "rank": 16,
+         "rank": 15,
          "tier": "yellow"
         }
        ],
@@ -6372,14 +6618,14 @@
          "k": "QB",
          "v": 16.2,
          "yds": 248.2,
-         "rank": 12,
+         "rank": 11,
          "tier": "yellow"
         },
         {
          "k": "RB",
          "v": 22.3,
          "yds": 138.7,
-         "rank": 19,
+         "rank": 20,
          "tier": "yellow"
         },
         {
@@ -7111,7 +7357,7 @@
         {
          "k": "S",
          "v": "8.5 y/tgt",
-         "rank": 2,
+         "rank": 1,
          "tier": "red"
         },
         {
@@ -7145,7 +7391,7 @@
          "k": "RB",
          "v": 18.5,
          "yds": 117.7,
-         "rank": 3,
+         "rank": 4,
          "tier": "red"
         },
         {
@@ -7159,7 +7405,7 @@
          "k": "TE",
          "v": 10.8,
          "yds": 47.6,
-         "rank": 7,
+         "rank": 8,
          "tier": "red"
         }
        ],
@@ -7167,7 +7413,7 @@
         {
          "k": "CB",
          "v": "8.4 y/tgt",
-         "rank": 15,
+         "rank": 14,
          "tier": "yellow"
         },
         {
@@ -7185,7 +7431,7 @@
         {
          "k": "Run D",
          "v": "4.3 ypc",
-         "rank": 18,
+         "rank": 16,
          "tier": "yellow"
         }
        ],
@@ -7457,14 +7703,14 @@
          "k": "QB",
          "v": 16.4,
          "yds": 262.7,
-         "rank": 14,
+         "rank": 12,
          "tier": "yellow"
         },
         {
          "k": "RB",
          "v": 22.1,
          "yds": 128.8,
-         "rank": 17,
+         "rank": 18,
          "tier": "yellow"
         },
         {
@@ -7478,7 +7724,7 @@
          "k": "TE",
          "v": 10.6,
          "yds": 45.7,
-         "rank": 5,
+         "rank": 6,
          "tier": "red"
         }
        ],
@@ -7486,13 +7732,13 @@
         {
          "k": "CB",
          "v": "8.3 y/tgt",
-         "rank": 12,
+         "rank": 11,
          "tier": "yellow"
         },
         {
          "k": "S",
          "v": "11.1 y/tgt",
-         "rank": 18,
+         "rank": 17,
          "tier": "yellow"
         },
         {
@@ -7519,7 +7765,7 @@
          "k": "QB",
          "v": 11.8,
          "yds": 220.4,
-         "rank": 3,
+         "rank": 2,
          "tier": "red"
         },
         {
@@ -7638,7 +7884,7 @@
        "status": "Questionable",
        "backup": "Behren Morton",
        "def": "KC",
-       "rank": 3,
+       "rank": 2,
        "n": 32,
        "v": 11.8,
        "yds": 220.4,
@@ -7652,244 +7898,6 @@
   "nhl": {
    "day": "2026-12-20",
    "games": {
-    "CHI @ OTT": {
-     "trend": {
-      "CHI": {
-       "games": [
-        {
-         "d": "2026-12-07",
-         "opp": "EDM",
-         "home": true,
-         "w": false,
-         "s": "2-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-09",
-         "opp": "PIT",
-         "home": false,
-         "w": false,
-         "s": "3-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "WPG",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "UTA",
-         "home": true,
-         "w": false,
-         "s": "1-7",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "OTT",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      },
-      "OTT": {
-       "games": [
-        {
-         "d": "2026-12-09",
-         "opp": "ANA",
-         "home": true,
-         "w": true,
-         "s": "6-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "VGK",
-         "home": true,
-         "w": true,
-         "s": "5-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "EDM",
-         "home": true,
-         "w": false,
-         "s": "0-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "BUF",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "CHI",
-         "home": true,
-         "w": false,
-         "s": "1-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        3
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "OTT",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: OTT lost 5-1 to CHI on December 18."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "OTT",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: OTT lost 5-1 to CHI on December 18."
-      }
-     ],
-     "grid": {
-      "CHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.85,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 30.3,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 81.0,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Spencer Knight 0.884 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "OTT": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.69,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.0,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 81.0,
-         "rank": 11,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Linus Ullmark 0.932 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "CHI",
-       "pos": "G",
-       "name": "Spencer Knight",
-       "status": "Day-To-Day"
-      }
-     ]
-    },
     "PHI @ BOS": {
      "trend": {
       "PHI": {
@@ -8138,7 +8146,7 @@
        "team": "BOS",
        "pos": "D",
        "name": "Will Borgen",
-       "status": "Out"
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -8387,12 +8395,6 @@
      },
      "changes": [
       {
-       "team": "DET",
-       "pos": "C",
-       "name": "Nate Danielson",
-       "status": "Out"
-      },
-      {
        "team": "TB",
        "pos": "C",
        "name": "Yanni Gourde",
@@ -8403,6 +8405,12 @@
        "pos": "G",
        "name": "Andrei Vasilevskiy",
        "status": "Out"
+      },
+      {
+       "team": "DET",
+       "pos": "C",
+       "name": "Nate Danielson",
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -8637,12 +8645,6 @@
      },
      "changes": [
       {
-       "team": "DAL",
-       "pos": "D",
-       "name": "Tyler Myers",
-       "status": "Out"
-      },
-      {
        "team": "WPG",
        "pos": "G",
        "name": "Nico Daws",
@@ -8652,6 +8654,12 @@
        "team": "WPG",
        "pos": "G",
        "name": "Stuart Skinner",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "DAL",
+       "pos": "D",
+       "name": "Tyler Myers",
        "status": "Day-To-Day"
       },
       {
@@ -9645,16 +9653,16 @@
      },
      "changes": [
       {
-       "team": "EDM",
-       "pos": "D",
-       "name": "Shakir Mukhamadullin",
-       "status": "Out"
-      },
-      {
        "team": "ANA",
        "pos": "RW",
        "name": "Troy Terry",
        "status": "Out"
+      },
+      {
+       "team": "EDM",
+       "pos": "D",
+       "name": "Shakir Mukhamadullin",
+       "status": "Day-To-Day"
       }
      ]
     },
