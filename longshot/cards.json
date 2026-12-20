@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T12:00:45-07:00",
+ "updated_az": "2026-12-20T12:10:30-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -568,6 +568,12 @@
       },
       {
        "team": "TOR",
+       "pos": "C",
+       "name": "Jakob Poeltl",
+       "status": "Out"
+      },
+      {
+       "team": "TOR",
        "pos": "F",
        "name": "Kawhi Leonard",
        "status": "Out"
@@ -583,12 +589,6 @@
        "pos": "C",
        "name": "Steven Adams",
        "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "C",
-       "name": "Jakob Poeltl",
-       "status": "Day-To-Day"
       },
       {
        "team": "TOR",
@@ -620,6 +620,20 @@
        "rank": 8,
        "n": 30,
        "v": 21.3,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "TOR",
+       "pos": "C",
+       "out": "Jakob Poeltl",
+       "status": "Out",
+       "backup": "Collin Murray-Boyles",
+       "def": "HOU",
+       "rank": 2,
+       "n": 30,
+       "v": 17.9,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1509,12 +1523,6 @@
        "pos": "G",
        "name": "Ben Simmons",
        "status": "Out"
-      },
-      {
-       "team": "MIA",
-       "pos": "PG",
-       "name": "Davion Mitchell",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1809,12 +1817,6 @@
      "changes": [
       {
        "team": "OKC",
-       "pos": "SF",
-       "name": "Ajay Mitchell",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
        "pos": "PF",
        "name": "Alex Caruso",
        "status": "Out"
@@ -1858,6 +1860,12 @@
       {
        "team": "OKC",
        "pos": "G",
+       "name": "Ajay Mitchell",
+       "status": "Out"
+      },
+      {
+       "team": "OKC",
+       "pos": "G",
        "name": "Jalen Williams",
        "status": "Out"
       },
@@ -1889,20 +1897,6 @@
      "next": [
       {
        "team": "OKC",
-       "pos": "SF",
-       "out": "Ajay Mitchell",
-       "status": "Out",
-       "backup": "Kenrich Williams",
-       "def": "ATL",
-       "rank": 18,
-       "n": 30,
-       "v": 22.3,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "OKC",
        "pos": "PF",
        "out": "Alex Caruso",
        "status": "Out",
@@ -1914,6 +1908,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "ATL",
+       "pos": "PF",
+       "out": "Jalen Johnson",
+       "status": "Out",
+       "backup": "Zuby Ejiofor",
+       "def": "OKC",
+       "rank": 6,
+       "n": 30,
+       "v": 21.0,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -2507,6 +2515,12 @@
      "changes": [
       {
        "team": "DET",
+       "pos": "C",
+       "name": "Jalen Duren",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
        "pos": "G",
        "name": "Javonte Green",
        "status": "Out"
@@ -2530,16 +2544,26 @@
        "status": "Out"
       },
       {
-       "team": "DET",
-       "pos": "C",
-       "name": "Jalen Duren",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "BOS",
        "pos": "C",
        "name": "Neemias Queta",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "DET",
+       "pos": "C",
+       "out": "Jalen Duren",
+       "status": "Out",
+       "backup": "Tolu Smith",
+       "def": "BOS",
+       "rank": 9,
+       "n": 30,
+       "v": 19.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -2810,6 +2834,12 @@
      },
      "changes": [
       {
+       "team": "GS",
+       "pos": "C",
+       "name": "Draymond Green",
+       "status": "Out"
+      },
+      {
        "team": "MIL",
        "pos": "SF",
        "name": "Jaime Jaquez Jr.",
@@ -2868,21 +2898,29 @@
        "pos": "SF",
        "name": "Gui Santos",
        "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "C",
-       "name": "Draymond Green",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
+      {
+       "team": "GS",
+       "pos": "C",
+       "out": "Draymond Green",
+       "status": "Out",
+       "backup": "Charles Bassey",
+       "def": "MIL",
+       "rank": 28,
+       "n": 30,
+       "v": 23.1,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
       {
        "team": "MIL",
        "pos": "SF",
        "out": "Jaime Jaquez Jr.",
        "status": "Out",
-       "backup": "Nate Ament",
+       "backup": "Ousmane Dieng",
        "def": "GS",
        "rank": 22,
        "n": 30,
@@ -3930,7 +3968,7 @@
        "pos": "WR",
        "out": "Jack Bech",
        "status": "Questionable",
-       "backup": "Dont'e Thornton Jr.",
+       "backup": "Malik Benson",
        "def": "DEN",
        "rank": 5,
        "n": 32,
