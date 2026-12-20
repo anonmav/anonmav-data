@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T12:40:35-07:00",
+ "updated_az": "2026-12-20T12:50:31-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -589,12 +589,6 @@
        "pos": "C",
        "name": "Steven Adams",
        "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "G",
-       "name": "Kevin McCullar Jr.",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -775,6 +769,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "PHX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHX F Dillon Brooks listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "MEM",
        "tone": "up",
@@ -787,7 +788,15 @@
        "text": "Jaylen Wells (MEM, 10.2 pts): PHX allows 19.2 points to SF/PF (-12% vs avg), game pace -1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "PHX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHX F Dillon Brooks listed Out on the injury report."
+      }
+     ],
      "grid": {
       "PHX": {
        "n": 30,
@@ -3559,6 +3568,12 @@
       },
       {
        "team": "ARI",
+       "pos": "TE",
+       "name": "Teagan Quitoriano",
+       "status": "Out"
+      },
+      {
+       "team": "ARI",
        "pos": "QB",
        "name": "Josh Johnson",
        "status": "Out"
@@ -3579,12 +3594,6 @@
        "team": "ARI",
        "pos": "QB",
        "name": "Joey Aguilar",
-       "status": "Out"
-      },
-      {
-       "team": "NYJ",
-       "pos": "DE",
-       "name": "Tyler Baron",
        "status": "Out"
       },
       {
@@ -3618,21 +3627,15 @@
        "status": "Out"
       },
       {
+       "team": "NYJ",
+       "pos": "DE",
+       "name": "Tyler Baron",
+       "status": "Out"
+      },
+      {
        "team": "ARI",
        "pos": "S",
        "name": "Wydett Williams Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "QB",
-       "name": "Carson Beck",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "TE",
-       "name": "Teagan Quitoriano",
        "status": "Questionable"
       }
      ]
