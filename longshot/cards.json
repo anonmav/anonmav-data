@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T21:30:28-07:00",
+ "updated_az": "2026-12-20T22:00:25-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -794,11 +794,16 @@
        "text": "SAC on the second night of a back-to-back, ORL rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "SAC",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "ORL",
        "tone": "up",
-       "text": "Revenge spot: SAC lost 107-100 to ORL on November 10."
+       "text": "Wendell Carter Jr. (ORL, 8.8 reb): SAC allows 15.6 rebounds to C (+7% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "down",
+       "text": "Zach LaVine (SAC, 20.2 pts): ORL allows 22.2 points to PG/SG (-6% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -3093,7 +3098,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "up",
+       "text": "Nikola Jokic (DEN, 8.7 ast): LAC allows 4.8 assists to C (+15% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "DEN": {
@@ -3215,6 +3227,12 @@
        "pos": "F",
        "name": "Trevon Brazile",
        "status": "Out"
+      },
+      {
+       "team": "LAC",
+       "pos": "F",
+       "name": "Isaiah Jackson",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
