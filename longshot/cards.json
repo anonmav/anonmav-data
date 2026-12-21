@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T20:30:23-07:00",
+ "updated_az": "2026-12-20T21:00:23-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CHA lost 109-104 to PHI on October 31."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "VJ Edgecombe (PHI, 4.6 ast): CHA allows 6.2 assists to PG/SG (-9% vs avg), game pace -3%."
       }
      ],
      "stories": [
@@ -461,11 +467,16 @@
        "text": "CLE on the second night of a back-to-back, NY rested 2 days."
       },
       {
-       "kind": "story",
-       "team": "CLE",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "NY",
        "tone": "up",
-       "text": "Revenge spot: CLE lost 121-102 to NY on November 25."
+       "text": "Josh Hart (NY, 4.7 ast): CLE allows 7.5 assists to PG/SG (+11% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "down",
+       "text": "Donovan Mitchell (CLE, 25.3 pts): NY allows 20.9 points to PG/SG (-12% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -1129,6 +1140,18 @@
        "effect": "hurts",
        "tone": "down",
        "text": "BKN on the second night of a back-to-back, POR rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "POR",
+       "tone": "up",
+       "text": "Ja Morant (POR, 5.5 ast): BKN allows 7.2 assists to PG/SG (+7% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "POR",
+       "tone": "down",
+       "text": "Donovan Clingan (POR, 11.0 reb): BKN allows 12.6 rebounds to C (-14% vs avg)."
       }
      ],
      "stories": [
@@ -1257,7 +1280,7 @@
       },
       {
        "team": "POR",
-       "pos": "G",
+       "pos": "PG",
        "name": "Jrue Holiday",
        "status": "Day-To-Day"
       }
@@ -1433,6 +1456,12 @@
        "text": "MIA on the second night of a back-to-back, CHI rested 1 day."
       },
       {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "up",
+       "text": "Norman Powell (CHI, 20.7 pts): MIA allows 26.4 points to PG/SG (+11% vs avg), game pace +3%."
+      },
+      {
        "kind": "story",
        "team": "CHI",
        "effect": "helps",
@@ -1567,14 +1596,14 @@
       },
       {
        "team": "CHI",
-       "pos": "F",
-       "name": "Noa Essengue",
+       "pos": "C",
+       "name": "Nic Claxton",
        "status": "Day-To-Day"
       },
       {
        "team": "CHI",
-       "pos": "C",
-       "name": "Nic Claxton",
+       "pos": "F",
+       "name": "Noa Essengue",
        "status": "Day-To-Day"
       }
      ],
@@ -1749,11 +1778,16 @@
        "text": "PHX on the second night of a back-to-back, MIN rested 2 days."
       },
       {
-       "kind": "story",
-       "team": "PHX",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "MIN",
        "tone": "up",
-       "text": "Revenge spot: PHX lost 131-119 to MIN on December 12."
+       "text": "Rudy Gobert (MIN, 10.0 reb): PHX allows 16.6 rebounds to C (+13% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "down",
+       "text": "Jaden McDaniels (MIN, 17.5 pts): PHX allows 19.2 points to SF/PF (-12% vs avg)."
       }
      ],
      "stories": [
@@ -2742,7 +2776,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "up",
+       "text": "Andrew Nembhard (IND, 7.4 ast): LAL allows 7.6 assists to PG/SG (+12% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "IND": {
