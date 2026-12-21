@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-21T12:00:30-07:00",
+ "updated_az": "2026-12-21T12:30:31-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -624,7 +624,7 @@
       },
       {
        "team": "CLE",
-       "pos": "G",
+       "pos": "SF",
        "name": "Peyton Watson",
        "status": "Day-To-Day"
       }
@@ -920,15 +920,21 @@
      },
      "changes": [
       {
-       "team": "ORL",
-       "pos": "SF",
-       "name": "Franz Wagner",
+       "team": "SAC",
+       "pos": "PF",
+       "name": "Keegan Murray",
        "status": "Out"
       },
       {
        "team": "ORL",
        "pos": "F",
        "name": "Paolo Banchero",
+       "status": "Out"
+      },
+      {
+       "team": "ORL",
+       "pos": "F",
+       "name": "Franz Wagner",
        "status": "Out"
       },
       {
@@ -960,25 +966,19 @@
        "pos": "G",
        "name": "Ben Simmons",
        "status": "Out"
-      },
-      {
-       "team": "SAC",
-       "pos": "PF",
-       "name": "Keegan Murray",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
       {
-       "team": "ORL",
-       "pos": "SF",
-       "out": "Franz Wagner",
+       "team": "SAC",
+       "pos": "PF",
+       "out": "Keegan Murray",
        "status": "Out",
-       "backup": "Tristan da Silva",
-       "def": "SAC",
-       "rank": 20,
+       "backup": "Precious Achiuwa",
+       "def": "ORL",
+       "rank": 13,
        "n": 30,
-       "v": 22.6,
+       "v": 21.6,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1259,13 +1259,13 @@
       },
       {
        "team": "BKN",
-       "pos": "G",
+       "pos": "PG",
        "name": "Mikel Brown Jr.",
        "status": "Out"
       },
       {
        "team": "BKN",
-       "pos": "F",
+       "pos": "SG",
        "name": "Trey Murphy III",
        "status": "Out"
       },
@@ -1295,14 +1295,14 @@
       },
       {
        "team": "BKN",
-       "pos": "G",
-       "name": "Egor Demin",
+       "pos": "C",
+       "name": "Day'Ron Sharpe",
        "status": "Day-To-Day"
       },
       {
        "team": "BKN",
-       "pos": "C",
-       "name": "Day'Ron Sharpe",
+       "pos": "G",
+       "name": "Egor Demin",
        "status": "Day-To-Day"
       }
      ],
@@ -1317,6 +1317,20 @@
        "rank": 10,
        "n": 30,
        "v": 24.1,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "BKN",
+       "pos": "PG",
+       "out": "Mikel Brown Jr.",
+       "status": "Out",
+       "backup": "Jordan Poole",
+       "def": "POR",
+       "rank": 18,
+       "n": 30,
+       "v": 25.3,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1919,6 +1933,12 @@
      },
      "changes": [
       {
+       "team": "PHX",
+       "pos": "SF",
+       "name": "Dillon Brooks",
+       "status": "Out"
+      },
+      {
        "team": "MIN",
        "pos": "G",
        "name": "Bones Hyland",
@@ -1968,15 +1988,25 @@
       },
       {
        "team": "PHX",
-       "pos": "SF",
-       "name": "Dillon Brooks",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "PHX",
        "pos": "G",
        "name": "Jordan Goodwin",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "PHX",
+       "pos": "SF",
+       "out": "Dillon Brooks",
+       "status": "Out",
+       "backup": "Jordan Goodwin",
+       "def": "MIN",
+       "rank": 7,
+       "n": 30,
+       "v": 19.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -2247,6 +2277,12 @@
      },
      "changes": [
       {
+       "team": "MEM",
+       "pos": "PF",
+       "name": "Cameron Boozer",
+       "status": "Out"
+      },
+      {
        "team": "NO",
        "pos": "G",
        "name": "Bennedict Mathurin",
@@ -2256,12 +2292,6 @@
        "team": "NO",
        "pos": "F",
        "name": "Karlo Matkovic",
-       "status": "Out"
-      },
-      {
-       "team": "MEM",
-       "pos": "F",
-       "name": "Cameron Boozer",
        "status": "Out"
       },
       {
@@ -2296,14 +2326,20 @@
       },
       {
        "team": "NO",
-       "pos": "F",
-       "name": "Trendon Watford",
+       "pos": "SF",
+       "name": "Michael Porter Jr.",
        "status": "Day-To-Day"
       },
       {
        "team": "NO",
        "pos": "F",
-       "name": "Michael Porter Jr.",
+       "name": "Trendon Watford",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "MEM",
+       "pos": "C",
+       "name": "Isaiah Stewart",
        "status": "Day-To-Day"
       },
       {
@@ -2311,6 +2347,22 @@
        "pos": "C",
        "name": "Lawson Lovering",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "MEM",
+       "pos": "PF",
+       "out": "Cameron Boozer",
+       "status": "Out",
+       "backup": "Kris Murray",
+       "def": "NO",
+       "rank": 25,
+       "n": 30,
+       "v": 23.8,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -2462,10 +2514,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "SA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: SA lost 132-125 to MIL on November 30."
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL G Tyler Herro listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -2481,6 +2533,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL G Tyler Herro listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "SA",
@@ -2582,19 +2641,31 @@
      "changes": [
       {
        "team": "MIL",
+       "pos": "SG",
+       "name": "Tyler Herro",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
        "pos": "SF",
        "name": "Jaime Jaquez Jr.",
        "status": "Out"
       },
       {
+       "team": "MIL",
+       "pos": "PF",
+       "name": "Kyle Kuzma",
+       "status": "Out"
+      },
+      {
        "team": "SA",
-       "pos": "G",
+       "pos": "PF",
        "name": "Devin Vassell",
        "status": "Out"
       },
       {
        "team": "SA",
-       "pos": "F",
+       "pos": "C",
        "name": "Victor Wembanyama",
        "status": "Out"
       },
@@ -2630,18 +2701,26 @@
       },
       {
        "team": "MIL",
-       "pos": "SG",
-       "name": "Tyler Herro",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIL",
        "pos": "G",
        "name": "Caris LeVert",
        "status": "Day-To-Day"
       }
      ],
      "next": [
+      {
+       "team": "MIL",
+       "pos": "SG",
+       "out": "Tyler Herro",
+       "status": "Out",
+       "backup": "AJ Green",
+       "def": "SA",
+       "rank": 2,
+       "n": 30,
+       "v": 20.8,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "MIL",
        "pos": "SF",
@@ -2920,7 +2999,7 @@
      "changes": [
       {
        "team": "IND",
-       "pos": "PG",
+       "pos": "G",
        "name": "Tyrese Haliburton",
        "status": "Out"
       },
@@ -2937,6 +3016,12 @@
        "status": "Out"
       },
       {
+       "team": "IND",
+       "pos": "PG",
+       "name": "Braden Smith",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "LAL",
        "pos": "SF",
        "name": "Matisse Thybulle",
@@ -2947,28 +3032,6 @@
        "pos": "F",
        "name": "Adou Thiero",
        "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Braden Smith",
-       "status": "Day-To-Day"
-      }
-     ],
-     "next": [
-      {
-       "team": "IND",
-       "pos": "PG",
-       "out": "Tyrese Haliburton",
-       "status": "Out",
-       "backup": "T.J. McConnell",
-       "def": "LAL",
-       "rank": 17,
-       "n": 30,
-       "v": 25.2,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -3677,220 +3740,6 @@
   "nhl": {
    "day": "2026-12-21",
    "games": {
-    "WSH @ TOR": {
-     "trend": {
-      "WSH": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "SEA",
-         "home": false,
-         "w": true,
-         "s": "6-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "COL",
-         "home": false,
-         "w": true,
-         "s": "2-0",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "DAL",
-         "home": false,
-         "w": true,
-         "s": "3-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "DET",
-         "home": true,
-         "w": false,
-         "s": "1-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "STL",
-         "home": true,
-         "w": false,
-         "s": "2-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        1,
-        2
-       ],
-       "dog": [
-        2,
-        0
-       ]
-      },
-      "TOR": {
-       "games": [
-        {
-         "d": "2026-12-13",
-         "opp": "VGK",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "ANA",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "NJ",
-         "home": false,
-         "w": false,
-         "s": "1-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "TB",
-         "home": true,
-         "w": false,
-         "s": "1-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        1,
-        3
-       ]
-      }
-     },
-     "watch": [],
-     "stories": [],
-     "grid": {
-      "WSH": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.32,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 25.7,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 16,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Logan Thompson 0.891 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "TOR": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.29,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 29.6,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 80.0,
-         "rank": 12,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Sergei Bobrovsky 0.881 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "STL @ FLA": {
      "trend": {
       "STL": {
