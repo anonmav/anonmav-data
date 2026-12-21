@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T17:00:31-07:00",
+ "updated_az": "2026-12-20T17:10:25-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1165,6 +1165,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL G Tyler Herro listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "MIL",
        "tone": "up",
@@ -1177,7 +1184,15 @@
        "text": "Tyler Herro (MIL, 20.9 pts): GS allows 22.8 points to PG/SG (-4% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL G Tyler Herro listed Out on the injury report."
+      }
+     ],
      "grid": {
       "GS": {
        "n": 30,
@@ -1284,6 +1299,12 @@
       {
        "team": "MIL",
        "pos": "G",
+       "name": "Tyler Herro",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "G",
        "name": "Caris LeVert",
        "status": "Out"
       },
@@ -1333,12 +1354,6 @@
        "team": "GS",
        "pos": "SF",
        "name": "Gui Santos",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIL",
-       "pos": "G",
-       "name": "Tyler Herro",
        "status": "Day-To-Day"
       }
      ],
@@ -1876,9 +1891,9 @@
       {
        "kind": "story",
        "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN TE T.J. Hockenson listed Questionable on the injury report."
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: MIN lost 19-15 to DET on November 1."
       },
       {
        "kind": "mismatch",
@@ -1894,13 +1909,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "MIN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIN TE T.J. Hockenson listed Questionable on the injury report."
-      },
       {
        "kind": "story",
        "team": "MIN",
@@ -2067,21 +2075,9 @@
        "status": "Out"
       },
       {
-       "team": "DET",
-       "pos": "WR",
-       "name": "DeAndre Carter",
-       "status": "Out"
-      },
-      {
-       "team": "DET",
-       "pos": "OT",
-       "name": "Giovanni Manu",
-       "status": "Out"
-      },
-      {
-       "team": "DET",
-       "pos": "DT",
-       "name": "Tyler Lacy",
+       "team": "MIN",
+       "pos": "DE",
+       "name": "Keshawn Banks",
        "status": "Out"
       },
       {
@@ -2098,8 +2094,26 @@
       },
       {
        "team": "DET",
+       "pos": "CB",
+       "name": "Ennis Rakestraw Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
+       "pos": "DT",
+       "name": "Tyler Lacy",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
        "pos": "OT",
        "name": "Blake Miller",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
+       "pos": "WR",
+       "name": "DeAndre Carter",
        "status": "Out"
       },
       {
@@ -2109,16 +2123,10 @@
        "status": "Out"
       },
       {
-       "team": "MIN",
-       "pos": "TE",
-       "name": "T.J. Hockenson",
-       "status": "Questionable"
-      },
-      {
        "team": "DET",
-       "pos": "CB",
-       "name": "Ennis Rakestraw Jr.",
-       "status": "Questionable"
+       "pos": "OT",
+       "name": "Giovanni Manu",
+       "status": "Out"
       }
      ],
      "next": [
@@ -2524,738 +2532,6 @@
   "nhl": {
    "day": "2026-12-20",
    "games": {
-    "NSH @ NJ": {
-     "trend": {
-      "NSH": {
-       "games": [
-        {
-         "d": "2026-12-09",
-         "opp": "CGY",
-         "home": false,
-         "w": false,
-         "s": "5-6",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "VAN",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "SEA",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "SEA",
-         "home": true,
-         "w": false,
-         "s": "2-8",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "NYR",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "NJ": {
-       "games": [
-        {
-         "d": "2026-12-10",
-         "opp": "DET",
-         "home": true,
-         "w": true,
-         "s": "7-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "BOS",
-         "home": false,
-         "w": true,
-         "s": "5-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NYR",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "TOR",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "BOS",
-         "home": true,
-         "w": true,
-         "s": "5-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "NJ",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NJ on the second night of a back-to-back, NSH rested 1 day."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NJ",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "NJ on the second night of a back-to-back, NSH rested 1 day."
-      }
-     ],
-     "grid": {
-      "NSH": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.97,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 29.0,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 89.0,
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Juuse Saros 0.907 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "NJ": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.85,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.0,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 73.0,
-         "rank": 27,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Connor Hellebuyck 0.911 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
-    "NYR @ NYI": {
-     "trend": {
-      "NYR": {
-       "games": [
-        {
-         "d": "2026-12-12",
-         "opp": "DET",
-         "home": false,
-         "w": true,
-         "s": "5-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "CBJ",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NJ",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "PHI",
-         "home": false,
-         "w": false,
-         "s": "2-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "NSH",
-         "home": true,
-         "w": false,
-         "s": "1-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      },
-      "NYI": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "CGY",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-12",
-         "opp": "CAR",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "UTA",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "COL",
-         "home": false,
-         "w": false,
-         "s": "3-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "VGK",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "NYI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NYI lost 5-2 to NYR on October 6."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "NYI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NYI lost 5-2 to NYR on October 6."
-      }
-     ],
-     "grid": {
-      "NYR": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.06,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.9,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 83.0,
-         "rank": 6,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Dylan Garand 0.903 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "NYI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.76,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 29.0,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 84.0,
-         "rank": 4,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Ilya Sorokin 0.917 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "NYI",
-       "pos": "C",
-       "name": "Bo Horvat",
-       "status": "Out"
-      },
-      {
-       "team": "NYI",
-       "pos": "RW",
-       "name": "Mitchell Chaffee",
-       "status": "Out"
-      }
-     ]
-    },
-    "ANA @ EDM": {
-     "trend": {
-      "ANA": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "MTL",
-         "home": false,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "BUF",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "TOR",
-         "home": false,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "VAN",
-         "home": true,
-         "w": true,
-         "s": "4-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        5,
-        0,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      },
-      "EDM": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "BUF",
-         "home": false,
-         "w": true,
-         "s": "3-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "OTT",
-         "home": false,
-         "w": true,
-         "s": "1-0",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "MTL",
-         "home": false,
-         "w": false,
-         "s": "1-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "UTA",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "EDM",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "EDM on the second night of a back-to-back, ANA rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "EDM",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: EDM lost 5-4 to ANA on November 5."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "EDM",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "EDM on the second night of a back-to-back, ANA rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "EDM",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: EDM lost 5-4 to ANA on November 5."
-      }
-     ],
-     "grid": {
-      "ANA": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.77,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 25.7,
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 76.0,
-         "rank": 24,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Lukas Dostal 0.847 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "EDM": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.69,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.6,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 15,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Devon Levi 0.903 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "EDM",
-       "pos": "D",
-       "name": "Shakir Mukhamadullin",
-       "status": "Out"
-      },
-      {
-       "team": "ANA",
-       "pos": "RW",
-       "name": "Troy Terry",
-       "status": "Out"
-      }
-     ]
-    },
     "SEA @ COL": {
      "trend": {
       "SEA": {
