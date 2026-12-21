@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-20T22:30:22-07:00",
+ "updated_az": "2026-12-21T06:00:28-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2659,16 +2659,6 @@
       "IND": {
        "games": [
         {
-         "d": "2026-12-08",
-         "opp": "MIA",
-         "home": true,
-         "w": true,
-         "s": "138-110",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
          "d": "2026-12-11",
          "opp": "WSH",
          "home": false,
@@ -2707,6 +2697,16 @@
          "line": 1.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-21",
+         "opp": "LAC",
+         "home": false,
+         "w": true,
+         "s": "132-124",
+         "line": -5.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -2801,13 +2801,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND on the second night of a back-to-back, LAL rested 1 day."
+      },
+      {
        "kind": "mismatch",
        "team": "IND",
        "tone": "up",
        "text": "Andrew Nembhard (IND, 7.4 ast): LAL allows 7.6 assists to PG/SG (+12% vs avg), game pace +1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND on the second night of a back-to-back, LAL rested 1 day."
+      }
+     ],
      "grid": {
       "IND": {
        "n": 30,
@@ -3029,16 +3044,6 @@
       "LAC": {
        "games": [
         {
-         "d": "2026-12-07",
-         "opp": "MIN",
-         "home": false,
-         "w": false,
-         "s": "104-105",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
          "d": "2026-12-11",
          "opp": "HOU",
          "home": true,
@@ -3077,6 +3082,16 @@
          "line": 9.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-21",
+         "opp": "IND",
+         "home": true,
+         "w": false,
+         "s": "124-132",
+         "line": 5.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -3084,8 +3099,8 @@
         5
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
@@ -3100,13 +3115,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAC on the second night of a back-to-back, DEN rested 1 day."
+      },
+      {
        "kind": "mismatch",
        "team": "DEN",
        "tone": "up",
        "text": "Nikola Jokic (DEN, 8.7 ast): LAC allows 4.8 assists to C (+15% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAC on the second night of a back-to-back, DEN rested 1 day."
+      }
+     ],
      "grid": {
       "DEN": {
        "n": 30,
