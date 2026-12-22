@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-21T19:00:41-07:00",
+ "updated_az": "2026-12-21T19:30:41-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -280,6 +280,12 @@
       {
        "team": "IND",
        "pos": "G",
+       "name": "T.J. McConnell",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
        "name": "Tyrese Haliburton",
        "status": "Out"
       },
@@ -299,18 +305,6 @@
        "team": "LAL",
        "pos": "SF",
        "name": "Matisse Thybulle",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Johnny Furphy",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "T.J. McConnell",
        "status": "Day-To-Day"
       }
      ],
@@ -6412,244 +6406,6 @@
   "nhl": {
    "day": "2026-12-21",
    "games": {
-    "UTA @ VAN": {
-     "trend": {
-      "UTA": {
-       "games": [
-        {
-         "d": "2026-12-13",
-         "opp": "CHI",
-         "home": false,
-         "w": true,
-         "s": "7-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "COL",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-16",
-         "opp": "NYI",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "CAR",
-         "home": true,
-         "w": true,
-         "s": "1-0",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "EDM",
-         "home": false,
-         "w": false,
-         "s": "2-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        1,
-        1
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      },
-      "VAN": {
-       "games": [
-        {
-         "d": "2026-12-11",
-         "opp": "NSH",
-         "home": true,
-         "w": false,
-         "s": "1-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "LA",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "SJ",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "ANA",
-         "home": false,
-         "w": false,
-         "s": "2-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "SJ",
-         "home": true,
-         "w": false,
-         "s": "1-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "UTA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: UTA lost 3-2 to VAN on November 16."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "UTA",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: UTA lost 3-2 to VAN on November 16."
-      }
-     ],
-     "grid": {
-      "UTA": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.33,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 25.7,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 75.0,
-         "rank": 25,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Karel Vejmelka 0.883 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "VAN": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 4.39,
-         "rank": 32,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 29.9,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 58.0,
-         "rank": 32,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Leevi Merilainen 0.875 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "VAN",
-       "pos": "C",
-       "name": "Elias Pettersson",
-       "status": "Out"
-      }
-     ]
-    },
     "CAR @ VGK": {
      "trend": {
       "CAR": {
