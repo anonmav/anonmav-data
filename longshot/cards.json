@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-22T15:20:01-07:00",
+ "updated_az": "2026-12-22T15:30:39-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -938,6 +938,18 @@
       },
       {
        "team": "GS",
+       "pos": "PG",
+       "name": "Stephen Curry",
+       "status": "Out"
+      },
+      {
+       "team": "GS",
+       "pos": "C",
+       "name": "Draymond Green",
+       "status": "Out"
+      },
+      {
+       "team": "GS",
        "pos": "C",
        "name": "Al Horford",
        "status": "Out"
@@ -1001,18 +1013,6 @@
        "pos": "SF",
        "name": "Naji Marshall",
        "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "PG",
-       "name": "Stephen Curry",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "C",
-       "name": "Draymond Green",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1026,6 +1026,20 @@
        "rank": 6,
        "n": 30,
        "v": 22.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "GS",
+       "pos": "PG",
+       "out": "Stephen Curry",
+       "status": "Out",
+       "backup": "Brandon Williams",
+       "def": "DAL",
+       "rank": 16,
+       "n": 30,
+       "v": 25.1,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1351,7 +1365,7 @@
        "team": "HOU",
        "pos": "RG",
        "name": "Ed Ingram",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "HOU",
@@ -1763,8 +1777,20 @@
      "changes": [
       {
        "team": "GB",
+       "pos": "WR",
+       "name": "Christian Watson",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
        "pos": "RB",
        "name": "Josh Jacobs",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
+       "pos": "LB",
+       "name": "Lukas Van Ness",
        "status": "Questionable"
       },
       {
@@ -1781,6 +1807,12 @@
       },
       {
        "team": "CHI",
+       "pos": "RG",
+       "name": "Jonah Jackson",
+       "status": "Questionable"
+      },
+      {
+       "team": "CHI",
        "pos": "S",
        "name": "Dillon Thieneman",
        "status": "Questionable"
@@ -1789,19 +1821,13 @@
        "team": "CHI",
        "pos": "S",
        "name": "Cam Lewis",
-       "status": "Doubtful"
+       "status": "Questionable"
       },
       {
        "team": "CHI",
        "pos": "CB",
        "name": "Kyler Gordon",
        "status": "Doubtful"
-      },
-      {
-       "team": "CHI",
-       "pos": "G",
-       "name": "Jonah Jackson",
-       "status": "Questionable"
       },
       {
        "team": "CHI",
@@ -1829,24 +1855,26 @@
       },
       {
        "team": "GB",
-       "pos": "DE",
-       "name": "Lukas Van Ness",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
        "pos": "CB",
        "name": "Kamal Hadden",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "WR",
-       "name": "Christian Watson",
        "status": "Questionable"
       }
      ],
      "next": [
+      {
+       "team": "GB",
+       "pos": "WR",
+       "out": "Christian Watson",
+       "status": "Questionable",
+       "backup": "Bo Melton",
+       "def": "CHI",
+       "rank": 18,
+       "n": 32,
+       "v": 33.0,
+       "yds": 166.9,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "GB",
        "pos": "RB",
@@ -1858,20 +1886,6 @@
        "n": 32,
        "v": 21.9,
        "yds": 125.1,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "CHI",
-       "pos": "TE",
-       "out": "Colston Loveland",
-       "status": "Questionable",
-       "backup": "Sam Roush",
-       "def": "GB",
-       "rank": 3,
-       "n": 32,
-       "v": 9.8,
-       "yds": 37.7,
        "unit": "pts",
        "sleeper": false
       }
@@ -3209,6 +3223,12 @@
       },
       {
        "team": "MIN",
+       "pos": "TE",
+       "name": "T.J. Hockenson",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIN",
        "pos": "LB",
        "name": "Kyle Van Noy",
        "status": "Doubtful"
@@ -3221,14 +3241,14 @@
       },
       {
        "team": "MIN",
-       "pos": "RB",
-       "name": "Aaron Jones Sr.",
+       "pos": "LB",
+       "name": "Chaz Chambliss",
        "status": "Questionable"
       },
       {
        "team": "MIN",
-       "pos": "TE",
-       "name": "T.J. Hockenson",
+       "pos": "RB",
+       "name": "Aaron Jones Sr.",
        "status": "Questionable"
       },
       {
@@ -3242,6 +3262,22 @@
        "pos": "S",
        "name": "Quan Martin",
        "status": "Doubtful"
+      }
+     ],
+     "next": [
+      {
+       "team": "MIN",
+       "pos": "TE",
+       "out": "T.J. Hockenson",
+       "status": "Questionable",
+       "backup": "Ben Yurosek",
+       "def": "WSH",
+       "rank": 31,
+       "n": 32,
+       "v": 18.3,
+       "yds": 71.2,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
