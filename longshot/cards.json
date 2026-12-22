@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-21T21:00:46-07:00",
+ "updated_az": "2026-12-21T21:30:37-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: TOR lost 103-99 to WSH on November 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "up",
+       "text": "Immanuel Quickley (TOR, 7.2 ast): WSH allows 7.8 assists to PG/SG (+16% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Trae Young (WSH, 8.9 ast): TOR allows 6.3 assists to PG/SG (-6% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -4262,16 +4274,6 @@
       "NE": {
        "games": [
         {
-         "d": "2026-11-08",
-         "opp": "GB",
-         "home": true,
-         "w": false,
-         "s": "27-45",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-11-15",
          "opp": "DET",
          "home": false,
@@ -4310,23 +4312,33 @@
          "line": 4.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-22",
+         "opp": "KC",
+         "home": false,
+         "w": true,
+         "s": "23-20",
+         "line": 11.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
-        2,
-        3
+        3,
+        2
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
         1,
-        1
+        0
        ],
        "dog": [
-        1,
+        2,
         2
        ]
       },
@@ -5654,7 +5666,7 @@
        "pos": "WR",
        "out": "Jack Bech",
        "status": "Out",
-       "backup": "Malik Benson",
+       "backup": "Dont'e Thornton Jr.",
        "def": "TEN",
        "rank": 32,
        "n": 32,
@@ -5741,16 +5753,6 @@
       "KC": {
        "games": [
         {
-         "d": "2026-11-15",
-         "opp": "ATL",
-         "home": false,
-         "w": true,
-         "s": "35-13",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
          "d": "2026-11-22",
          "opp": "ARI",
          "home": true,
@@ -5789,20 +5791,30 @@
          "line": -1.5,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-22",
+         "opp": "NE",
+         "home": true,
+         "w": false,
+         "s": "20-23",
+         "line": -11.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
-        3,
-        2
+        2,
+        3
        ],
        "ats": [
-        3,
-        1,
+        2,
+        2,
         1
        ],
        "fav": [
-        3,
-        1
+        2,
+        2
        ],
        "dog": [
         0,
@@ -5991,6 +6003,12 @@
        "team": "SF",
        "pos": "WR",
        "name": "Deebo Samuel Sr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "KC",
+       "pos": "DE",
+       "name": "Felix Anudike-Uzomah",
        "status": "Questionable"
       }
      ],
