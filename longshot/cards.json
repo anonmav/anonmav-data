@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-21T21:30:37-07:00",
+ "updated_az": "2026-12-21T22:01:04-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -472,7 +472,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "up",
+       "text": "Isaiah Hartenstein (OKC, 11.1 reb): DET allows 15.4 rebounds to C (+5% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "down",
+       "text": "Shai Gilgeous-Alexander (OKC, 30.9 pts): DET allows 20.9 points to PG/SG (-12% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "DET": {
@@ -809,6 +822,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: GS lost 116-94 to DAL on November 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DAL",
+       "tone": "up",
+       "text": "Cooper Flagg (DAL, 7.7 ast): GS allows 4.6 assists to SF/PF (+9% vs avg)."
       }
      ],
      "stories": [
@@ -972,6 +991,12 @@
        "status": "Out"
       },
       {
+       "team": "DAL",
+       "pos": "SF",
+       "name": "Naji Marshall",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "GS",
        "pos": "C",
        "name": "Draymond Green",
@@ -987,12 +1012,6 @@
        "team": "GS",
        "pos": "C",
        "name": "Al Horford",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DAL",
-       "pos": "F",
-       "name": "Naji Marshall",
        "status": "Day-To-Day"
       }
      ],
@@ -6009,7 +6028,7 @@
        "team": "KC",
        "pos": "DE",
        "name": "Felix Anudike-Uzomah",
-       "status": "Questionable"
+       "status": "Doubtful"
       }
      ],
      "next": [
