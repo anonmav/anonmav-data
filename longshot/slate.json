@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-22T05:00:01+00:00",
+ "pulled_utc": "2026-12-22T05:30:02+00:00",
  "sports": {
   "nba": {
    "label": "Tue Dec 22",
@@ -38,12 +38,14 @@
      "event_id": "401910171",
      "game": "DAL @ GS",
      "start_utc": "2026-12-23T03:30Z",
-     "line": null,
-     "total": null,
+     "line": "GS -3.5",
+     "total": 225.5,
      "teams": [
       "DAL",
       "GS"
      ],
+     "line_open": "GS -3.5",
+     "total_open": 225.5,
      "indoor": true,
      "city": "San Francisco, CA"
     }
@@ -1505,7 +1507,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-22T05:00:04+00:00",
+   "roster_utc": "2026-12-22T05:30:05+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -1607,7 +1609,7 @@
      "game": "WPG @ NSH",
      "start_utc": "2026-12-23T01:00Z",
      "line": "NSH -155",
-     "total": 6.5,
+     "total": 5.5,
      "teams": [
       "WPG",
       "NSH"
@@ -3210,7 +3212,7 @@
      "sog": 2.4285714285714284
     }
    ],
-   "roster_utc": "2026-12-22T05:00:12+00:00",
+   "roster_utc": "2026-12-22T05:30:10+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3234,8 +3236,9 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 60,
-      "wind_mph": 8,
-      "gust_mph": 18
+      "wind_mph": 15,
+      "gust_mph": 18,
+      "flag": "wind 15 mph"
      },
      "move": {
       "spread": -9.5,
@@ -3259,7 +3262,7 @@
      "wx": {
       "cond": "Sunny",
       "temp_f": 32,
-      "wind_mph": 12,
+      "wind_mph": 13,
       "gust_mph": 24
      },
      "move": {
@@ -3271,7 +3274,7 @@
      "game": "BUF @ DEN",
      "start_utc": "2026-12-25T21:30Z",
      "line": "BUF -3",
-     "total": 52.5,
+     "total": 51.5,
      "teams": [
       "BUF",
       "DEN"
@@ -3283,11 +3286,11 @@
      "wx": {
       "cond": "Mostly sunny",
       "temp_f": 50,
-      "wind_mph": 5,
+      "wind_mph": 6,
       "gust_mph": 8
      },
      "move": {
-      "total": 6.0
+      "total": 5.0
      }
     },
     {
@@ -3307,7 +3310,7 @@
      "wx": {
       "cond": "Mostly cloudy",
       "temp_f": 47,
-      "wind_mph": 5,
+      "wind_mph": 4,
       "gust_mph": 15
      },
      "move": {
@@ -3387,7 +3390,7 @@
      "wx": {
       "cond": "Partly sunny",
       "temp_f": 73,
-      "wind_mph": 13,
+      "wind_mph": 14,
       "gust_mph": 14
      },
      "move": {
@@ -3414,7 +3417,7 @@
      "event_id": "401873151",
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
-     "line": "NYJ -3",
+     "line": "NYJ -2.5",
      "total": 40.5,
      "teams": [
       "NE",
@@ -3426,12 +3429,12 @@
      "city": "East Rutherford, NJ",
      "wx": {
       "cond": "Rain",
-      "temp_f": 47,
-      "wind_mph": 10,
+      "temp_f": 46,
+      "wind_mph": 7,
       "gust_mph": 16
      },
      "move": {
-      "spread": -9.5
+      "spread": -9.0
      }
     },
     {
@@ -3451,7 +3454,7 @@
      "wx": {
       "cond": "Showers",
       "temp_f": 42,
-      "wind_mph": 6,
+      "wind_mph": 11,
       "gust_mph": 9
      },
      "move": {
@@ -3475,7 +3478,7 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 45,
-      "wind_mph": 8,
+      "wind_mph": 6,
       "gust_mph": 12
      },
      "move": {
@@ -3518,7 +3521,7 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 45,
-      "wind_mph": 3,
+      "wind_mph": 5,
       "gust_mph": 3
      },
      "move": {
@@ -8727,12 +8730,12 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": "Active",
-     "gp": 6.0,
-     "pass_ypg": 124.7,
-     "rush_ypg": 11.2,
+     "gp": 7.0,
+     "pass_ypg": 143.3,
+     "rush_ypg": 9.9,
      "rec_pg": 0.0,
      "rec_ypg": 0.0,
-     "td": 5.0,
+     "td": 7.0,
      "depth": "QB1"
     },
     {
@@ -8743,11 +8746,11 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": "Active",
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
-     "rush_ypg": 49.1,
-     "rec_pg": 3.0,
-     "rec_ypg": 24.2,
+     "rush_ypg": 51.4,
+     "rec_pg": 3.0714285714285716,
+     "rec_ypg": 25.6,
      "td": 8.0,
      "depth": "RB1",
      "l3": [
@@ -8785,11 +8788,11 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": null,
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
-     "rush_ypg": 24.9,
-     "rec_pg": 0.15384615384615385,
-     "rec_ypg": 1.2,
+     "rush_ypg": 24.7,
+     "rec_pg": 0.14285714285714285,
+     "rec_ypg": 1.1,
      "td": 1.0,
      "depth": "RB2",
      "l3": [
@@ -8827,11 +8830,11 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": null,
-     "gp": 8.0,
+     "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
-     "rec_pg": 2.375,
-     "rec_ypg": 43.0,
+     "rec_pg": 2.4444444444444446,
+     "rec_ypg": 41.2,
      "td": 3.0,
      "depth": "WR1",
      "l3": [
@@ -8869,11 +8872,11 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": null,
-     "gp": 9.0,
+     "gp": 10.0,
      "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 3.6666666666666665,
-     "rec_ypg": 42.3,
+     "rush_ypg": -0.1,
+     "rec_pg": 3.8,
+     "rec_ypg": 41.4,
      "td": 2.0,
      "depth": "WR2",
      "l3": [
@@ -8911,11 +8914,11 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": "Active",
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
-     "rush_ypg": 0.2,
-     "rec_pg": 3.230769230769231,
-     "rec_ypg": 44.8,
+     "rush_ypg": 0.1,
+     "rec_pg": 3.142857142857143,
+     "rec_ypg": 43.4,
      "td": 4.0,
      "depth": "WR3",
      "l3": [
@@ -8953,12 +8956,12 @@
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
      "injury": null,
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
-     "rec_pg": 3.3846153846153846,
-     "rec_ypg": 38.2,
-     "td": 3.0,
+     "rec_pg": 3.5,
+     "rec_ypg": 38.4,
+     "td": 4.0,
      "depth": "TE1",
      "l3": [
       {
@@ -11242,9 +11245,9 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": 264.7,
-     "rush_ypg": 11.5,
+     "gp": 14.0,
+     "pass_ypg": 253.6,
+     "rush_ypg": 12.2,
      "rec_pg": 0.0,
      "rec_ypg": 0.0,
      "td": 25.0,
@@ -11258,12 +11261,12 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 10.0,
+     "gp": 11.0,
      "pass_ypg": null,
-     "rush_ypg": 99.1,
-     "rec_pg": 3.2,
-     "rec_ypg": 22.8,
-     "td": 12.0,
+     "rush_ypg": 100.4,
+     "rec_pg": 3.0,
+     "rec_ypg": 21.2,
+     "td": 14.0,
      "depth": "RB1",
      "l3": [
       {
@@ -11300,11 +11303,11 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
-     "rush_ypg": 30.1,
-     "rec_pg": 2.3846153846153846,
-     "rec_ypg": 30.8,
+     "rush_ypg": 29.3,
+     "rec_pg": 2.2142857142857144,
+     "rec_ypg": 28.6,
      "td": 6.0,
      "depth": "RB2",
      "l3": [
@@ -11342,11 +11345,11 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 11.0,
+     "gp": 12.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
-     "rec_pg": 4.090909090909091,
-     "rec_ypg": 47.5,
+     "rec_pg": 3.9166666666666665,
+     "rec_ypg": 44.2,
      "td": 2.0,
      "depth": "WR1",
      "l3": [
@@ -11384,11 +11387,11 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 14.0,
+     "gp": 15.0,
      "pass_ypg": null,
      "rush_ypg": 0.5,
-     "rec_pg": 3.7142857142857144,
-     "rec_ypg": 41.6,
+     "rec_pg": 3.533333333333333,
+     "rec_ypg": 39.2,
      "td": 2.0,
      "depth": "WR2",
      "l3": [
@@ -11426,11 +11429,11 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 2.923076923076923,
-     "rec_ypg": 28.5,
+     "rush_ypg": 0.1,
+     "rec_pg": 2.7857142857142856,
+     "rec_ypg": 27.2,
      "td": 2.0,
      "depth": "WR3",
      "l3": [
@@ -11468,11 +11471,11 @@
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
      "injury": "Active",
-     "gp": 13.0,
+     "gp": 14.0,
      "pass_ypg": null,
      "rush_ypg": 0.1,
-     "rec_pg": 4.230769230769231,
-     "rec_ypg": 59.3,
+     "rec_pg": 4.285714285714286,
+     "rec_ypg": 59.5,
      "td": 6.0,
      "depth": "TE1",
      "l3": [
@@ -12806,7 +12809,7 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-22T05:01:00+00:00",
+   "roster_utc": "2026-12-22T05:30:35+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
