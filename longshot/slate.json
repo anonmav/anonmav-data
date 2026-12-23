@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-22T23:30:02+00:00",
+ "pulled_utc": "2026-12-23T00:00:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -883,7 +883,7 @@
      "pos": "F",
      "game": "DET @ OKC",
      "start_utc": "2026-12-23T01:00Z",
-     "injury": "Day-To-Day",
+     "injury": "Out",
      "gp": 12.0,
      "min": 17.3,
      "pts": 2.8,
@@ -1507,7 +1507,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-22T23:30:04+00:00",
+   "roster_utc": "2026-12-23T00:00:06+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -1579,7 +1579,7 @@
      "game": "MTL @ CBJ",
      "start_utc": "2026-12-23T00:00Z",
      "line": "MTL -162",
-     "total": 6.5,
+     "total": 5.5,
      "teams": [
       "MTL",
       "CBJ"
@@ -1593,7 +1593,7 @@
      "event_id": "401892988",
      "game": "TOR @ DET",
      "start_utc": "2026-12-23T00:00Z",
-     "line": "DET -155",
+     "line": "DET -170",
      "total": 5.5,
      "teams": [
       "TOR",
@@ -3407,7 +3407,7 @@
      "sog": 1.8333333333333333
     }
    ],
-   "roster_utc": "2026-12-22T23:30:08+00:00",
+   "roster_utc": "2026-12-23T00:00:11+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3432,8 +3432,8 @@
       "cond": "Rain",
       "temp_f": 58,
       "wind_mph": 17,
-      "gust_mph": 29,
-      "flag": "wind 17 mph, gusts 29 mph"
+      "gust_mph": 30,
+      "flag": "wind 17 mph, gusts 30 mph"
      },
      "move": {
       "spread": -9.5,
@@ -3458,8 +3458,8 @@
       "cond": "Sunny",
       "temp_f": 32,
       "wind_mph": 14,
-      "gust_mph": 29,
-      "flag": "gusts 29 mph"
+      "gust_mph": 28,
+      "flag": "gusts 28 mph"
      },
      "move": {
       "spread": -2.0
@@ -3507,7 +3507,7 @@
       "cond": "Mostly cloudy",
       "temp_f": 46,
       "wind_mph": 5,
-      "gust_mph": 3
+      "gust_mph": 7
      },
      "move": {
       "spread": -2.0,
@@ -3587,7 +3587,7 @@
       "cond": "Intermittent clouds",
       "temp_f": 77,
       "wind_mph": 2,
-      "gust_mph": 5
+      "gust_mph": 2
      },
      "move": {
       "spread": 2.5,
@@ -3627,7 +3627,7 @@
       "cond": "Mostly cloudy",
       "temp_f": 47,
       "wind_mph": 1,
-      "gust_mph": 5
+      "gust_mph": 1
      },
      "move": {
       "spread": -8.0
@@ -3651,7 +3651,7 @@
       "cond": "Mostly cloudy",
       "temp_f": 43,
       "wind_mph": 6,
-      "gust_mph": 14
+      "gust_mph": 17
      },
      "move": {
       "spread": -6.5
@@ -3675,7 +3675,7 @@
       "cond": "Mostly cloudy",
       "temp_f": 48,
       "wind_mph": 6,
-      "gust_mph": 11
+      "gust_mph": 7
      },
      "move": {
       "spread": 6.5,
@@ -3718,7 +3718,7 @@
       "cond": "Intermittent clouds",
       "temp_f": 46,
       "wind_mph": 5,
-      "gust_mph": 9
+      "gust_mph": 8
      },
      "move": {
       "spread": -5.5
@@ -4029,6 +4029,22 @@
      "u_ay": 9.7
     },
     {
+     "id": "4360698",
+     "player": "Joe Milton III",
+     "team": "PHI",
+     "pos": "QB",
+     "game": "HOU @ PHI",
+     "start_utc": "2026-12-25T01:15Z",
+     "injury": "Doubtful",
+     "gp": 6.0,
+     "pass_ypg": 183.3,
+     "rush_ypg": 21.3,
+     "rec_pg": 0.0,
+     "rec_ypg": 0.0,
+     "td": 8.0,
+     "depth": "QB1"
+    },
+    {
      "id": "4685201",
      "player": "Tanner McKee",
      "team": "PHI",
@@ -4042,7 +4058,8 @@
      "rec_pg": 0.0,
      "rec_ypg": 0.0,
      "td": 2.0,
-     "depth": "QB1"
+     "depth": "QB2",
+     "next_up": true
     },
     {
      "id": "3929630",
@@ -4087,45 +4104,45 @@
      "u_ay": null
     },
     {
-     "id": "4429013",
-     "player": "Tank Bigsby",
+     "id": "4431545",
+     "player": "Will Shipley",
      "team": "PHI",
      "pos": "RB",
      "game": "HOU @ PHI",
      "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 6.0,
+     "injury": "Questionable",
+     "gp": 10.0,
      "pass_ypg": null,
-     "rush_ypg": 18.2,
+     "rush_ypg": 16.0,
      "rec_pg": 0.5,
-     "rec_ypg": 1.7,
+     "rec_ypg": 3.1,
      "td": 1.0,
      "depth": "RB2",
      "l3": [
       {
        "w": 13,
-       "snap": null,
-       "tgt": null,
+       "snap": 49.0,
+       "tgt": 3.8,
        "ay": null,
-       "t": null
+       "t": 1
       },
       {
        "w": 14,
-       "snap": 24.0,
+       "snap": 22.0,
        "tgt": 0.0,
        "ay": null,
        "t": 0
       },
       {
        "w": 15,
-       "snap": 24.0,
-       "tgt": 3.8,
+       "snap": 52.0,
+       "tgt": 7.7,
        "ay": null,
-       "t": 1
+       "t": 2
       }
      ],
-     "u_snap": 24.0,
-     "u_tgt": 1.9,
+     "u_snap": 41.0,
+     "u_tgt": 3.8,
      "u_ay": null
     },
     {
@@ -4135,7 +4152,7 @@
      "pos": "WR",
      "game": "HOU @ PHI",
      "start_utc": "2026-12-25T01:15Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -4261,7 +4278,7 @@
      "pos": "TE",
      "game": "HOU @ PHI",
      "start_utc": "2026-12-25T01:15Z",
-     "injury": "Questionable",
+     "injury": "Active",
      "gp": 9.0,
      "pass_ypg": null,
      "rush_ypg": 0.2,
@@ -5969,7 +5986,7 @@
      "pos": "RB",
      "game": "CIN @ IND",
      "start_utc": "2026-12-26T21:30Z",
-     "injury": "Active",
+     "injury": "Questionable",
      "gp": 14.0,
      "pass_ypg": null,
      "rush_ypg": 22.8,
@@ -12457,7 +12474,7 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-22T23:30:41+00:00",
+   "roster_utc": "2026-12-23T00:00:35+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
