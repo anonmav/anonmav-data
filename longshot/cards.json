@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-22T22:30:41-07:00",
+ "updated_az": "2026-12-23T06:00:38-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -4193,16 +4193,6 @@
       "DAL": {
        "games": [
         {
-         "d": "2026-12-11",
-         "opp": "POR",
-         "home": true,
-         "w": true,
-         "s": "129-95",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
          "d": "2026-12-15",
          "opp": "MIL",
          "home": true,
@@ -4239,6 +4229,16 @@
          "w": true,
          "s": "128-107",
          "line": -5.5,
+         "role": "fav",
+         "cov": "c"
+        },
+        {
+         "d": "2026-12-23",
+         "opp": "GS",
+         "home": false,
+         "w": true,
+         "s": "128-118",
+         "line": -3.5,
          "role": "fav",
          "cov": "c"
         }
@@ -4337,18 +4337,32 @@
       {
        "kind": "story",
        "team": "DAL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: DAL lost 115-100 to SAC on November 2."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DAL on the second night of a back-to-back, SAC rested 1 day."
       },
       {
        "kind": "mismatch",
        "team": "SAC",
        "tone": "up",
        "text": "De'Andre Hunter (SAC, 15.0 pts): DAL allows 22.8 points to SF/PF (+5% vs avg)."
+      },
+      {
+       "kind": "story",
+       "team": "DAL",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: DAL lost 115-100 to SAC on November 2."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "DAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DAL on the second night of a back-to-back, SAC rested 1 day."
+      },
       {
        "kind": "story",
        "team": "DAL",
@@ -4545,16 +4559,6 @@
       "GS": {
        "games": [
         {
-         "d": "2026-12-13",
-         "opp": "CLE",
-         "home": false,
-         "w": true,
-         "s": "116-106",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
          "d": "2026-12-15",
          "opp": "MEM",
          "home": false,
@@ -4593,15 +4597,25 @@
          "line": -8.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-23",
+         "opp": "DAL",
+         "home": true,
+         "w": false,
+         "s": "118-128",
+         "line": 3.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
-        2,
-        3
+        1,
+        4
        ],
        "ats": [
-        2,
-        3,
+        1,
+        4,
         0
        ],
        "fav": [
@@ -4609,8 +4623,8 @@
         1
        ],
        "dog": [
-        1,
-        2
+        0,
+        3
        ]
       },
       "LAC": {
@@ -4688,19 +4702,33 @@
      "watch": [
       {
        "kind": "story",
-       "team": "LAC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: LAC lost 105-103 to GS on November 29."
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS on the second night of a back-to-back, LAC rested 1 day."
       },
       {
        "kind": "mismatch",
        "team": "LAC",
        "tone": "up",
        "text": "Darius Garland (LAC, 7.0 ast): GS allows 7.3 assists to PG/SG (+9% vs avg)."
+      },
+      {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: LAC lost 105-103 to GS on November 29."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS on the second night of a back-to-back, LAC rested 1 day."
+      },
       {
        "kind": "story",
        "team": "LAC",
@@ -11258,22 +11286,22 @@
      },
      "changes": [
       {
+       "team": "NYI",
+       "pos": "RW",
+       "name": "Mitchell Chaffee",
+       "status": "Out"
+      },
+      {
        "team": "BOS",
        "pos": "D",
        "name": "Will Borgen",
-       "status": "Out"
+       "status": "Day-To-Day"
       },
       {
        "team": "NYI",
        "pos": "G",
        "name": "Ilya Sorokin",
-       "status": "Out"
-      },
-      {
-       "team": "NYI",
-       "pos": "RW",
-       "name": "Mitchell Chaffee",
-       "status": "Out"
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -11495,13 +11523,13 @@
        "team": "BUF",
        "pos": "C",
        "name": "Jiri Kulich",
-       "status": "Out"
+       "status": "Day-To-Day"
       },
       {
        "team": "BUF",
        "pos": "G",
        "name": "Ukko-Pekka Luukkonen",
-       "status": "Out"
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -11739,7 +11767,7 @@
        "team": "MTL",
        "pos": "RW",
        "name": "Ivan Demidov",
-       "status": "Out"
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -11960,20 +11988,20 @@
       {
        "team": "PIT",
        "pos": "D",
-       "name": "Samuel Girard",
+       "name": "Owen Pickering",
        "status": "Out"
       },
       {
        "team": "PIT",
        "pos": "C",
        "name": "Evgeni Malkin",
-       "status": "Out"
+       "status": "Day-To-Day"
       },
       {
        "team": "PIT",
        "pos": "D",
-       "name": "Owen Pickering",
-       "status": "Out"
+       "name": "Samuel Girard",
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -12211,7 +12239,7 @@
        "team": "DET",
        "pos": "D",
        "name": "Ben Chiarot",
-       "status": "Out"
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -12447,15 +12475,15 @@
      "changes": [
       {
        "team": "WPG",
-       "pos": "D",
-       "name": "Elias Salomonsson",
-       "status": "Out"
+       "pos": "G",
+       "name": "Nico Daws",
+       "status": "Day-To-Day"
       },
       {
        "team": "WPG",
-       "pos": "G",
-       "name": "Nico Daws",
-       "status": "Out"
+       "pos": "D",
+       "name": "Elias Salomonsson",
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -12673,6 +12701,12 @@
       }
      },
      "changes": [
+      {
+       "team": "CBJ",
+       "pos": "C",
+       "name": "Adam Fantilli",
+       "status": "Day-To-Day"
+      },
       {
        "team": "CBJ",
        "pos": "LW",
@@ -12912,16 +12946,16 @@
      },
      "changes": [
       {
-       "team": "CGY",
-       "pos": "D",
-       "name": "Zayne Parekh",
-       "status": "Out"
-      },
-      {
        "team": "VAN",
        "pos": "C",
        "name": "Elias Pettersson",
        "status": "Out"
+      },
+      {
+       "team": "CGY",
+       "pos": "D",
+       "name": "Zayne Parekh",
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -13159,7 +13193,7 @@
        "team": "LA",
        "pos": "LW",
        "name": "Kevin Fiala",
-       "status": "Out"
+       "status": "Day-To-Day"
       }
      ]
     },
@@ -13397,18 +13431,24 @@
        "team": "SJ",
        "pos": "LW",
        "name": "Ivar Stenberg",
-       "status": "Out"
-      },
-      {
-       "team": "VGK",
-       "pos": "LW",
-       "name": "Victor Olofsson",
-       "status": "Out"
+       "status": "Day-To-Day"
       },
       {
        "team": "SJ",
        "pos": "C",
        "name": "Michael Misa",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "VGK",
+       "pos": "D",
+       "name": "Rasmus Andersson",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "VGK",
+       "pos": "LW",
+       "name": "Victor Olofsson",
        "status": "Day-To-Day"
       }
      ]
