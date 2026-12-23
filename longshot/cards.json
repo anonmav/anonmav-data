@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-23T14:20:38-07:00",
+ "updated_az": "2026-12-23T14:30:49-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -4531,6 +4531,12 @@
       },
       {
        "team": "SAC",
+       "pos": "F",
+       "name": "Leaky Black",
+       "status": "Out"
+      },
+      {
+       "team": "SAC",
        "pos": "G",
        "name": "Ben Simmons",
        "status": "Out"
@@ -4563,18 +4569,6 @@
        "team": "SAC",
        "pos": "C",
        "name": "Domantas Sabonis",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SAC",
-       "pos": "F",
-       "name": "Leaky Black",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SAC",
-       "pos": "G",
-       "name": "Daeqwon Plowden",
        "status": "Day-To-Day"
       },
       {
@@ -5153,13 +5147,6 @@
       },
       {
        "kind": "story",
-       "team": "PHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PHI TE Eli Stowers listed Questionable on the injury report."
-      },
-      {
-       "kind": "story",
        "team": "HOU",
        "effect": "hurts",
        "tone": "down",
@@ -5302,14 +5289,14 @@
      "changes": [
       {
        "team": "PHI",
-       "pos": "RB",
-       "name": "Will Shipley",
+       "pos": "CB",
+       "name": "Riq Woolen",
        "status": "Out"
       },
       {
        "team": "PHI",
-       "pos": "DT",
-       "name": "Byron Young",
+       "pos": "RB",
+       "name": "Will Shipley",
        "status": "Out"
       },
       {
@@ -8732,10 +8719,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "NYJ",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NYJ lost 26-19 to NE on October 18."
+       "team": "NE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NE RB Rhamondre Stevenson listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -8751,6 +8738,20 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "NE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NE RB Rhamondre Stevenson listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "NE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NE QB Tommy DeVito listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "NYJ",
@@ -8909,6 +8910,24 @@
        "pos": "FB",
        "name": "Reggie Gilliam",
        "status": "Doubtful"
+      },
+      {
+       "team": "NE",
+       "pos": "OT",
+       "name": "Morgan Moses",
+       "status": "Questionable"
+      },
+      {
+       "team": "NE",
+       "pos": "RB",
+       "name": "Rhamondre Stevenson",
+       "status": "Questionable"
+      },
+      {
+       "team": "NE",
+       "pos": "QB",
+       "name": "Tommy DeVito",
+       "status": "Questionable"
       }
      ]
     },
@@ -10583,7 +10602,7 @@
        "team": "JAX",
        "effect": "hurts",
        "tone": "down",
-       "text": "JAX QB Trevor Lawrence listed Questionable on the injury report."
+       "text": "JAX RB Bhayshul Tuten listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -10599,6 +10618,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "JAX",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "JAX RB Bhayshul Tuten listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "JAX",
@@ -10757,6 +10783,36 @@
        "team": "DAL",
        "pos": "CB",
        "name": "Shavon Revel Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "RB",
+       "name": "Chris Rodriguez Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "RB",
+       "name": "Bhayshul Tuten",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "WR",
+       "name": "Travis Hunter",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "S",
+       "name": "Antonio Johnson",
+       "status": "Questionable"
+      },
+      {
+       "team": "JAX",
+       "pos": "QB",
+       "name": "Quinn Ewers",
        "status": "Questionable"
       },
       {
