@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-23T12:00:38-07:00",
+ "updated_az": "2026-12-23T12:05:36-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -993,7 +993,7 @@
       },
       {
        "team": "WSH",
-       "pos": "F",
+       "pos": "PF",
        "name": "Anthony Davis",
        "status": "Day-To-Day"
       }
@@ -1146,28 +1146,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "POR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "POR G Ja Morant listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "BOS",
        "tone": "down",
        "text": "Derrick White (BOS, 5.2 ast): POR allows 5.5 assists to PG/SG (-18% vs avg)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "POR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "POR G Ja Morant listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "POR": {
        "n": 30,
@@ -1260,6 +1245,12 @@
      },
      "changes": [
       {
+       "team": "POR",
+       "pos": "PG",
+       "name": "Ja Morant",
+       "status": "Out"
+      },
+      {
        "team": "BOS",
        "pos": "F",
        "name": "Amari Williams",
@@ -1284,12 +1275,6 @@
        "status": "Out"
       },
       {
-       "team": "POR",
-       "pos": "PG",
-       "name": "Ja Morant",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "BOS",
        "pos": "C",
        "name": "Neemias Queta",
@@ -1300,6 +1285,22 @@
        "pos": "C",
        "name": "Robert Williams III",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "POR",
+       "pos": "PG",
+       "out": "Ja Morant",
+       "status": "Out",
+       "backup": "Jrue Holiday",
+       "def": "BOS",
+       "rank": 2,
+       "n": 30,
+       "v": 21.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -1577,12 +1578,6 @@
        "pos": "F",
        "name": "Keldon Johnson",
        "status": "Out"
-      },
-      {
-       "team": "BKN",
-       "pos": "C",
-       "name": "Day'Ron Sharpe",
-       "status": "Day-To-Day"
       },
       {
        "team": "SA",
@@ -3537,7 +3532,7 @@
       },
       {
        "team": "NO",
-       "pos": "F",
+       "pos": "PF",
        "name": "Zion Williamson",
        "status": "Out"
       },
@@ -3604,6 +3599,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "NO",
+       "pos": "PF",
+       "out": "Zion Williamson",
+       "status": "Out",
+       "backup": "Trendon Watford",
+       "def": "OKC",
+       "rank": 10,
+       "n": 30,
+       "v": 21.3,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -3908,7 +3917,7 @@
       },
       {
        "team": "PHX",
-       "pos": "F",
+       "pos": "PF",
        "name": "Miles Bridges",
        "status": "Day-To-Day"
       },
@@ -5305,15 +5314,16 @@
       },
       {
        "team": "PHI",
-       "pos": "WR",
-       "name": "Darius Cooper",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Tanner McKee",
+       "status": "New starter",
+       "prev": "Joe Milton III"
       },
       {
        "team": "PHI",
-       "pos": "QB",
-       "name": "Joe Milton III",
-       "status": "Doubtful"
+       "pos": "WR",
+       "name": "Darius Cooper",
+       "status": "Questionable"
       },
       {
        "team": "PHI",
@@ -5359,26 +5369,12 @@
       },
       {
        "team": "PHI",
-       "pos": "RB",
-       "name": "Will Shipley",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Joe Milton III",
+       "status": "Doubtful"
       }
      ],
      "next": [
-      {
-       "team": "PHI",
-       "pos": "QB",
-       "out": "Joe Milton III",
-       "status": "Doubtful",
-       "backup": "Tanner McKee",
-       "def": "HOU",
-       "rank": 10,
-       "n": 32,
-       "v": 15.5,
-       "yds": 244.3,
-       "unit": "pts",
-       "sleeper": false
-      },
       {
        "team": "PHI",
        "pos": "RB",
@@ -7734,13 +7730,7 @@
        "team": "TB",
        "pos": "RB",
        "name": "Bucky Irving",
-       "status": "Questionable"
-      },
-      {
-       "team": "TB",
-       "pos": "LT",
-       "name": "Tristan Wirfs",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "TB",
@@ -7785,7 +7775,7 @@
        "team": "TB",
        "pos": "RB",
        "out": "Bucky Irving",
-       "status": "Questionable",
+       "status": "Doubtful",
        "backup": "Sean Tucker",
        "def": "ATL",
        "rank": 29,
@@ -8147,7 +8137,7 @@
        "team": "MIA",
        "pos": "RG",
        "name": "Jonah Savaiinaea",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "MIA",
@@ -10363,15 +10353,15 @@
       },
       {
        "team": "KC",
-       "pos": "DE",
-       "name": "Felix Anudike-Uzomah",
-       "status": "Doubtful"
-      },
-      {
-       "team": "KC",
        "pos": "C",
        "name": "Creed Humphrey",
        "status": "Questionable"
+      },
+      {
+       "team": "KC",
+       "pos": "DE",
+       "name": "Felix Anudike-Uzomah",
+       "status": "Doubtful"
       },
       {
        "team": "KC",
@@ -10734,12 +10724,6 @@
       },
       {
        "team": "DAL",
-       "pos": "TE",
-       "name": "Jake Ferguson",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
        "pos": "CB",
        "name": "Cobie Durant",
        "status": "Questionable"
@@ -10783,20 +10767,6 @@
        "yds": 265.5,
        "unit": "pts",
        "sleeper": true
-      },
-      {
-       "team": "DAL",
-       "pos": "TE",
-       "out": "Jake Ferguson",
-       "status": "Questionable",
-       "backup": "Brevyn Spann-Ford",
-       "def": "JAX",
-       "rank": 2,
-       "n": 32,
-       "v": 9.7,
-       "yds": 34.4,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
