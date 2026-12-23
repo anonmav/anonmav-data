@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-23T21:20:01+00:00",
+ "pulled_utc": "2026-12-23T21:30:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -38,7 +38,7 @@
      "event_id": "401910174",
      "game": "CLE @ WSH",
      "start_utc": "2026-12-24T00:00Z",
-     "line": "CLE -8.5",
+     "line": "CLE -9.5",
      "total": 225.5,
      "teams": [
       "CLE",
@@ -84,7 +84,7 @@
      "game": "CHI @ MIA",
      "start_utc": "2026-12-24T00:30Z",
      "line": "MIA -8.5",
-     "total": 236.5,
+     "total": 235.5,
      "teams": [
       "CHI",
       "MIA"
@@ -144,7 +144,7 @@
      "game": "MIN @ MIL",
      "start_utc": "2026-12-24T01:00Z",
      "line": "MIN -11.5",
-     "total": 226.5,
+     "total": 227.5,
      "teams": [
       "MIN",
       "MIL"
@@ -173,7 +173,7 @@
      "event_id": "401910183",
      "game": "IND @ PHX",
      "start_utc": "2026-12-24T02:00Z",
-     "line": "PHX -2.5",
+     "line": "PHX -1.5",
      "total": 223.5,
      "teams": [
       "IND",
@@ -219,7 +219,7 @@
      "game": "GS @ LAC",
      "start_utc": "2026-12-24T03:30Z",
      "line": "GS -4.5",
-     "total": 229.5,
+     "total": 228.5,
      "teams": [
       "GS",
       "LAC"
@@ -1318,7 +1318,7 @@
      "pos": "F",
      "game": "DAL @ SAC",
      "start_utc": "2026-12-24T03:00Z",
-     "injury": "Day-To-Day",
+     "injury": null,
      "gp": 27.0,
      "min": 31.2,
      "pts": 14.1,
@@ -1987,7 +1987,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-23T21:20:05+00:00",
+   "roster_utc": "2026-12-23T21:30:07+00:00",
    "rosters_checked": 30,
    "teams": 30
   },
@@ -3662,7 +3662,7 @@
      "sog": 1.0
     }
    ],
-   "roster_utc": "2026-12-23T21:20:14+00:00",
+   "roster_utc": "2026-12-23T21:30:14+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3759,7 +3759,7 @@
      "city": "Seattle, WA",
      "wx": {
       "cond": "Mostly cloudy",
-      "temp_f": 46,
+      "temp_f": 47,
       "wind_mph": 12,
       "gust_mph": 23
      },
@@ -4157,48 +4157,6 @@
      "u_ay": 21.6
     },
     {
-     "id": "4686422",
-     "player": "Xavier Hutchinson",
-     "team": "HOU",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.1,
-     "rec_pg": 3.2142857142857144,
-     "rec_ypg": 37.4,
-     "td": 4.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 80.0,
-       "tgt": 18.4,
-       "ay": 30.6,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 62.0,
-       "tgt": 20.4,
-       "ay": 31.7,
-       "t": 10
-      },
-      {
-       "w": 15,
-       "snap": 87.0,
-       "tgt": 15.0,
-       "ay": 21.8,
-       "t": 6
-      }
-     ],
-     "u_snap": 76.3,
-     "u_tgt": 17.9,
-     "u_ay": 28.0
-    },
-    {
      "id": "4432708",
      "player": "Marvin Harrison Jr.",
      "team": "HOU",
@@ -4212,7 +4170,7 @@
      "rec_pg": 2.5454545454545454,
      "rec_ypg": 32.0,
      "td": 4.0,
-     "depth": "WR3",
+     "depth": "WR2",
      "l3": [
       {
        "w": 13,
@@ -4239,6 +4197,48 @@
      "u_snap": 60.3,
      "u_tgt": 14.9,
      "u_ay": 20.0
+    },
+    {
+     "id": "4686422",
+     "player": "Xavier Hutchinson",
+     "team": "HOU",
+     "pos": "WR",
+     "game": "HOU @ PHI",
+     "start_utc": "2026-12-25T01:15Z",
+     "injury": "Active",
+     "gp": 14.0,
+     "pass_ypg": null,
+     "rush_ypg": 1.1,
+     "rec_pg": 3.2142857142857144,
+     "rec_ypg": 37.4,
+     "td": 4.0,
+     "depth": "WR3",
+     "l3": [
+      {
+       "w": 13,
+       "snap": 80.0,
+       "tgt": 18.4,
+       "ay": 30.6,
+       "t": 7
+      },
+      {
+       "w": 14,
+       "snap": 62.0,
+       "tgt": 20.4,
+       "ay": 31.7,
+       "t": 10
+      },
+      {
+       "w": 15,
+       "snap": 87.0,
+       "tgt": 15.0,
+       "ay": 21.8,
+       "t": 6
+      }
+     ],
+     "u_snap": 76.3,
+     "u_tgt": 17.9,
+     "u_ay": 28.0
     },
     {
      "id": "3117256",
@@ -9034,7 +9034,7 @@
      "pos": "QB",
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
-     "injury": "Active",
+     "injury": "Questionable",
      "gp": 7.0,
      "pass_ypg": 143.3,
      "rush_ypg": 9.9,
@@ -9050,7 +9050,7 @@
      "pos": "RB",
      "game": "NE @ NYJ",
      "start_utc": "2026-12-27T18:00Z",
-     "injury": "Active",
+     "injury": "Questionable",
      "gp": 14.0,
      "pass_ypg": null,
      "rush_ypg": 51.4,
@@ -12781,7 +12781,7 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-23T21:20:34+00:00",
+   "roster_utc": "2026-12-23T21:30:44+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
