@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-22T22:00:40-07:00",
+ "updated_az": "2026-12-22T22:30:41-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -159,11 +159,16 @@
        "text": "DET on the second night of a back-to-back, ATL rested 2 days."
       },
       {
-       "kind": "story",
-       "team": "DET",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "ATL",
        "tone": "up",
-       "text": "Revenge spot: DET lost 107-97 to ATL on November 22."
+       "text": "Onyeka Okongwu (ATL, 8.0 reb): DET allows 10.1 rebounds to SF/PF (+11% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "down",
+       "text": "Nickeil Alexander-Walker (ATL, 20.9 pts): DET allows 20.9 points to PG/SG (-12% vs avg)."
       }
      ],
      "stories": [
@@ -504,7 +509,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "down",
+       "text": "Wendell Carter Jr. (ORL, 8.7 reb): CHA allows 11.3 rebounds to C (-23% vs avg), game pace -3%."
+      }
+     ],
      "stories": [],
      "grid": {
       "CHA": {
@@ -817,6 +829,12 @@
        "text": "WSH on the second night of a back-to-back, CLE rested 1 day."
       },
       {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "up",
+       "text": "James Harden (CLE, 6.6 ast): WSH allows 7.8 assists to PG/SG (+16% vs avg)."
+      },
+      {
        "kind": "story",
        "team": "WSH",
        "effect": "helps",
@@ -957,7 +975,7 @@
       },
       {
        "team": "CLE",
-       "pos": "G",
+       "pos": "SF",
        "name": "Peyton Watson",
        "status": "Day-To-Day"
       },
@@ -1114,7 +1132,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "Derrick White (BOS, 5.2 ast): POR allows 5.5 assists to PG/SG (-18% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "POR": {
@@ -1390,7 +1415,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Stephon Castle (SA, 6.9 ast): BKN allows 7.1 assists to PG/SG (+5% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "down",
+       "text": "Julius Randle (BKN, 22.2 pts): SA allows 18.7 points to SF/PF (-14% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "SA": {
@@ -1673,6 +1711,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CHI lost 128-122 to MIA on December 21."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "up",
+       "text": "Norman Powell (CHI, 21.7 pts): MIA allows 26.6 points to PG/SG (+12% vs avg), game pace +3%."
       }
      ],
      "stories": [
@@ -1956,7 +2000,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "up",
+       "text": "Jalen Brunson (NY, 25.4 pts): UTAH allows 25.9 points to PG/SG (+9% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Ace Bailey (UTAH, 14.5 pts): NY allows 20.8 points to PG/SG (-12% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "UTAH": {
@@ -2261,6 +2318,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: PHI lost 131-93 to HOU on November 28."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "Amen Thompson (HOU, 7.0 reb): PHI allows 7.2 rebounds to PG/SG (+19% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "Kentavious Caldwell-Pope (PHI, 2.5 reb): HOU allows 5.1 rebounds to PG/SG (-16% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -2388,6 +2457,12 @@
        "status": "Out"
       },
       {
+       "team": "HOU",
+       "pos": "SF",
+       "name": "Tari Eason",
+       "status": "Day-To-Day"
+      },
+      {
        "team": "PHI",
        "pos": "G",
        "name": "Rayan Rupert",
@@ -2397,12 +2472,6 @@
        "team": "HOU",
        "pos": "G",
        "name": "Marcus Smart",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "HOU",
-       "pos": "F",
-       "name": "Tari Eason",
        "status": "Day-To-Day"
       }
      ],
@@ -2589,6 +2658,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "TOR on the second night of a back-to-back, MEM rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Immanuel Quickley (TOR, 7.2 ast): MEM allows 6.0 assists to PG/SG (-11% vs avg), game pace -1%."
       },
       {
        "kind": "story",
@@ -2947,6 +3022,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIL lost 112-100 to MIN on November 2."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Rudy Gobert (MIN, 10.2 reb): MIL allows 16.5 rebounds to C (+12% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Kyle Kuzma (MIL, 12.7 pts): MIN allows 20.3 points to SF/PF (-7% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3295,11 +3382,16 @@
        "text": "OKC on the second night of a back-to-back, NO rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "NO",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "OKC",
        "tone": "up",
-       "text": "Revenge spot: NO lost 126-120 to OKC on November 20."
+       "text": "Shai Gilgeous-Alexander (OKC, 30.9 pts): NO allows 26.8 points to PG/SG (+13% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NO",
+       "tone": "down",
+       "text": "Jalen Green (NO, 13.9 pts): OKC allows 21.9 points to PG/SG (-8% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3626,7 +3718,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "up",
+       "text": "Ivica Zubac (IND, 10.3 reb): PHX allows 16.6 rebounds to C (+13% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "down",
+       "text": "Pascal Siakam (IND, 22.0 pts): PHX allows 18.9 points to SF/PF (-13% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "IND": {
@@ -3955,6 +4060,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DEN lost 114-106 to LAL on December 19."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAL",
+       "tone": "up",
+       "text": "Walker Kessler (LAL, 11.4 reb): DEN allows 15.8 rebounds to C (+8% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "down",
+       "text": "Nikola Jokic (DEN, 8.9 ast): LAL allows 3.5 assists to C (-16% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -4223,6 +4340,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DAL lost 115-100 to SAC on November 2."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "up",
+       "text": "De'Andre Hunter (SAC, 15.0 pts): DAL allows 22.8 points to SF/PF (+5% vs avg)."
       }
      ],
      "stories": [
@@ -4569,6 +4692,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAC lost 105-103 to GS on November 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "up",
+       "text": "Darius Garland (LAC, 7.0 ast): GS allows 7.3 assists to PG/SG (+9% vs avg)."
       }
      ],
      "stories": [
@@ -5151,15 +5280,15 @@
        "status": "Questionable"
       },
       {
-       "team": "HOU",
+       "team": "PHI",
        "pos": "TE",
-       "name": "Marlin Klein",
+       "name": "Eli Stowers",
        "status": "Questionable"
       },
       {
-       "team": "HOU",
-       "pos": "WR",
-       "name": "Tank Dell",
+       "team": "PHI",
+       "pos": "RB",
+       "name": "Will Shipley",
        "status": "Questionable"
       }
      ],
@@ -5929,6 +6058,18 @@
        "status": "Questionable"
       },
       {
+       "team": "DEN",
+       "pos": "S",
+       "name": "JL Skinner",
+       "status": "Questionable"
+      },
+      {
+       "team": "DEN",
+       "pos": "DE",
+       "name": "Eyioma Uwazurike",
+       "status": "Questionable"
+      },
+      {
        "team": "BUF",
        "pos": "TE",
        "name": "Keleki Latu",
@@ -5944,18 +6085,6 @@
        "team": "BUF",
        "pos": "DE",
        "name": "Landon Jackson",
-       "status": "Questionable"
-      },
-      {
-       "team": "DEN",
-       "pos": "S",
-       "name": "JL Skinner",
-       "status": "Questionable"
-      },
-      {
-       "team": "DEN",
-       "pos": "DE",
-       "name": "Eyioma Uwazurike",
        "status": "Questionable"
       }
      ]
@@ -6621,6 +6750,18 @@
        "status": "Questionable"
       },
       {
+       "team": "IND",
+       "pos": "TE",
+       "name": "Drew Ogletree",
+       "status": "Questionable"
+      },
+      {
+       "team": "IND",
+       "pos": "DE",
+       "name": "Micheal Clemons",
+       "status": "Questionable"
+      },
+      {
        "team": "CIN",
        "pos": "WR",
        "name": "Colbie Young",
@@ -6636,18 +6777,6 @@
        "team": "CIN",
        "pos": "S",
        "name": "PJ Jules",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "TE",
-       "name": "Drew Ogletree",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "DE",
-       "name": "Micheal Clemons",
        "status": "Questionable"
       }
      ],
@@ -7766,18 +7895,6 @@
        "status": "Questionable"
       },
       {
-       "team": "LAC",
-       "pos": "RB",
-       "name": "Kimani Vidal",
-       "status": "Doubtful"
-      },
-      {
-       "team": "LAC",
-       "pos": "S",
-       "name": "RJ Mickens",
-       "status": "Questionable"
-      },
-      {
        "team": "MIA",
        "pos": "WR",
        "name": "Jalen Reagor",
@@ -7787,6 +7904,18 @@
        "team": "MIA",
        "pos": "RB",
        "name": "Jaylen Wright",
+       "status": "Questionable"
+      },
+      {
+       "team": "LAC",
+       "pos": "RB",
+       "name": "Kimani Vidal",
+       "status": "Doubtful"
+      },
+      {
+       "team": "LAC",
+       "pos": "S",
+       "name": "RJ Mickens",
        "status": "Questionable"
       }
      ],
@@ -8088,6 +8217,12 @@
        "status": "Out"
       },
       {
+       "team": "NO",
+       "pos": "WR",
+       "name": "Barion Brown",
+       "status": "Out"
+      },
+      {
        "team": "ARI",
        "pos": "DE",
        "name": "L.J. Collier",
@@ -8103,12 +8238,6 @@
        "team": "ARI",
        "pos": "C",
        "name": "Hjalte Froholdt",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "WR",
-       "name": "Barion Brown",
        "status": "Out"
       },
       {
@@ -8469,15 +8598,15 @@
      },
      "changes": [
       {
-       "team": "NE",
-       "pos": "QB",
-       "name": "Drake Maye",
-       "status": "Out"
-      },
-      {
        "team": "NYJ",
        "pos": "DE",
        "name": "Tyler Baron",
+       "status": "Out"
+      },
+      {
+       "team": "NE",
+       "pos": "QB",
+       "name": "Drake Maye",
        "status": "Out"
       },
       {
@@ -8775,15 +8904,15 @@
        "status": "Out"
       },
       {
-       "team": "CAR",
-       "pos": "OT",
-       "name": "Ikem Ekwonu",
-       "status": "Out"
-      },
-      {
        "team": "PIT",
        "pos": "CB",
        "name": "Donte Kent",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
+       "pos": "OT",
+       "name": "Ikem Ekwonu",
        "status": "Out"
       },
       {
@@ -8805,12 +8934,6 @@
        "status": "Questionable"
       },
       {
-       "team": "CAR",
-       "pos": "TE",
-       "name": "Darren Waller",
-       "status": "Questionable"
-      },
-      {
        "team": "PIT",
        "pos": "LB",
        "name": "Jack Sawyer",
@@ -8826,6 +8949,12 @@
        "team": "PIT",
        "pos": "PK",
        "name": "Chris Boswell",
+       "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "TE",
+       "name": "Darren Waller",
        "status": "Questionable"
       }
      ],
@@ -13039,16 +13168,6 @@
       "VGK": {
        "games": [
         {
-         "d": "2026-12-11",
-         "opp": "OTT",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-13",
          "opp": "TOR",
          "home": false,
@@ -13087,6 +13206,16 @@
          "line": 1.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-23",
+         "opp": "ANA",
+         "home": false,
+         "w": false,
+         "s": "1-3",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -13100,25 +13229,15 @@
        ],
        "fav": [
         0,
-        3
+        4
        ],
        "dog": [
         1,
-        1
+        0
        ]
       },
       "SJ": {
        "games": [
-        {
-         "d": "2026-12-10",
-         "opp": "LA",
-         "home": false,
-         "w": false,
-         "s": "3-6",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
         {
          "d": "2026-12-12",
          "opp": "LA",
@@ -13158,24 +13277,34 @@
          "line": -1.5,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-23",
+         "opp": "SEA",
+         "home": false,
+         "w": true,
+         "s": "5-2",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
-        4,
-        1
+        5,
+        0
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
-        2,
+        3,
         0
        ],
        "dog": [
         2,
-        1
+        0
        ]
       }
      },
@@ -13287,7 +13416,5 @@
    }
   }
  },
- "gaps": [
-  "nfl slate not on the current public week"
- ]
+ "gaps": []
 }
