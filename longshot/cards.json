@@ -1,1080 +1,10 @@
 {
- "updated_az": "2026-12-23T18:00:41-07:00",
+ "updated_az": "2026-12-23T18:30:56-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-12-23",
    "games": {
-    "TOR @ MEM": {
-     "trend": {
-      "TOR": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "CHA",
-         "home": false,
-         "w": false,
-         "s": "99-110",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "SA",
-         "home": true,
-         "w": false,
-         "s": "93-106",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "GS",
-         "home": true,
-         "w": true,
-         "s": "115-112",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "HOU",
-         "home": true,
-         "w": true,
-         "s": "108-106",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "WSH",
-         "home": false,
-         "w": false,
-         "s": "102-109",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        2,
-        2
-       ]
-      },
-      "MEM": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "GS",
-         "home": true,
-         "w": true,
-         "s": "135-129",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "MIA",
-         "home": true,
-         "w": true,
-         "s": "113-106",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "HOU",
-         "home": true,
-         "w": false,
-         "s": "104-131",
-         "line": 5.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "PHX",
-         "home": true,
-         "w": false,
-         "s": "96-105",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "NO",
-         "home": false,
-         "w": true,
-         "s": "102-90",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        1,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TOR on the second night of a back-to-back, MEM rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "TOR",
-       "tone": "up",
-       "text": "Ja'Kobe Walter (TOR, 11.3 pts): MEM allows 24.8 points to PG/SG (+4% vs avg), game pace -1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "TOR",
-       "tone": "down",
-       "text": "RJ Barrett (TOR, 19.3 pts): MEM allows 19.4 points to SF/PF (-11% vs avg), game pace -1%."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "TOR on the second night of a back-to-back, MEM rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "TOR",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: TOR lost 118-102 to MEM on November 9."
-      }
-     ],
-     "grid": {
-      "TOR": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.0,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 22.0,
-         "rank": 12,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 20.2,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 22.2,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 20.5,
-         "rank": 14,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.7 possessions (24th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "MEM": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 28.2,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 21.4,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 18.2,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 20.6,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 19.4,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "101.5 possessions (20th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MEM",
-       "pos": "C",
-       "name": "Quinten Post",
-       "status": "Out"
-      },
-      {
-       "team": "MEM",
-       "pos": "F",
-       "name": "Karim Lopez",
-       "status": "Out"
-      },
-      {
-       "team": "MEM",
-       "pos": "G",
-       "name": "Ty Jerome",
-       "status": "Out"
-      },
-      {
-       "team": "MEM",
-       "pos": "F",
-       "name": "GG Jackson",
-       "status": "Out"
-      },
-      {
-       "team": "MEM",
-       "pos": "G",
-       "name": "Richie Saunders",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Jamison Battle",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Trayce Jackson-Davis",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Scottie Barnes",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "F",
-       "name": "Kawhi Leonard",
-       "status": "Out"
-      },
-      {
-       "team": "TOR",
-       "pos": "C",
-       "name": "Jakob Poeltl",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MEM",
-       "pos": "SG",
-       "name": "Cedric Coward",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MEM",
-       "pos": "SF",
-       "name": "Jaylen Wells",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MEM",
-       "pos": "C",
-       "name": "Lawson Lovering",
-       "status": "Day-To-Day"
-      }
-     ]
-    },
-    "MIN @ MIL": {
-     "trend": {
-      "MIN": {
-       "games": [
-        {
-         "d": "2026-12-13",
-         "opp": "PHX",
-         "home": false,
-         "w": true,
-         "s": "131-119",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "UTAH",
-         "home": false,
-         "w": true,
-         "s": "119-115",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "LAL",
-         "home": true,
-         "w": false,
-         "s": "118-121",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "LAL",
-         "home": true,
-         "w": false,
-         "s": "116-131",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "PHX",
-         "home": true,
-         "w": false,
-         "s": "113-119",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        2,
-        2
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      },
-      "MIL": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "DAL",
-         "home": false,
-         "w": false,
-         "s": "104-119",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "HOU",
-         "home": false,
-         "w": false,
-         "s": "111-122",
-         "line": 16.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "PHX",
-         "home": true,
-         "w": false,
-         "s": "113-119",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "GS",
-         "home": true,
-         "w": false,
-         "s": "101-116",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "SA",
-         "home": false,
-         "w": false,
-         "s": "103-118",
-         "line": 12.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        0,
-        5
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        0,
-        5
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIL lost 112-100 to MIN on November 2."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIN",
-       "tone": "up",
-       "text": "Rudy Gobert (MIN, 10.2 reb): MIL allows 16.5 rebounds to C (+12% vs avg), game pace +1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIL",
-       "tone": "down",
-       "text": "Kyle Kuzma (MIL, 12.7 pts): MIN allows 20.3 points to SF/PF (-7% vs avg), game pace +1%."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIL lost 112-100 to MIN on November 2."
-      }
-     ],
-     "grid": {
-      "MIN": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.5,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 23.2,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 19.2,
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 21.4,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 17.0,
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.4 possessions (6th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "MIL": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.4,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 23.7,
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 23.1,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 24.4,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 22.4,
-         "rank": 27,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.8 possessions (10th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MIL",
-       "pos": "SG",
-       "name": "Tyler Herro",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "SF",
-       "name": "Jaime Jaquez Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "F",
-       "name": "Nate Ament",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "G",
-       "name": "Caris LeVert",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "C",
-       "name": "Myles Turner",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Terrence Shannon Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Anthony Edwards",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Donte DiVincenzo",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "F",
-       "name": "Joan Beringer",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "MIL",
-       "pos": "SG",
-       "out": "Tyler Herro",
-       "status": "Out",
-       "backup": "AJ Green",
-       "def": "MIN",
-       "rank": 23,
-       "n": 30,
-       "v": 23.2,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": true
-      },
-      {
-       "team": "MIL",
-       "pos": "SF",
-       "out": "Jaime Jaquez Jr.",
-       "status": "Out",
-       "backup": "Nate Ament",
-       "def": "MIN",
-       "rank": 6,
-       "n": 30,
-       "v": 19.2,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
-    "OKC @ NO": {
-     "trend": {
-      "OKC": {
-       "games": [
-        {
-         "d": "2026-12-13",
-         "opp": "TOR",
-         "home": true,
-         "w": true,
-         "s": "116-110",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "SAC",
-         "home": true,
-         "w": true,
-         "s": "113-102",
-         "line": -15.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "CHA",
-         "home": false,
-         "w": false,
-         "s": "109-121",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "ATL",
-         "home": false,
-         "w": true,
-         "s": "120-110",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "DET",
-         "home": true,
-         "w": false,
-         "s": "117-127",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        1,
-        1
-       ]
-      },
-      "NO": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "LAL",
-         "home": false,
-         "w": false,
-         "s": "103-111",
-         "line": 7.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "NY",
-         "home": true,
-         "w": false,
-         "s": "113-114",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "SAC",
-         "home": true,
-         "w": false,
-         "s": "112-123",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "SA",
-         "home": true,
-         "w": false,
-         "s": "96-109",
-         "line": 10.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "MEM",
-         "home": true,
-         "w": false,
-         "s": "90-102",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        0,
-        5
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        0,
-        4
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "OKC",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "OKC on the second night of a back-to-back, NO rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "OKC",
-       "tone": "up",
-       "text": "Shai Gilgeous-Alexander (OKC, 30.9 pts): NO allows 26.8 points to PG/SG (+13% vs avg), game pace +1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "NO",
-       "tone": "down",
-       "text": "Jalen Green (NO, 13.9 pts): OKC allows 22.0 points to PG/SG (-7% vs avg), game pace +1%."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "OKC",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "OKC on the second night of a back-to-back, NO rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "NO",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: NO lost 126-120 to OKC on November 20."
-      }
-     ],
-     "grid": {
-      "OKC": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 22.1,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 21.9,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 24.3,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 21.3,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 21.5,
-         "rank": 22,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "101.1 possessions (22nd fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "NO": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 30.0,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 23.6,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 17.7,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 23.3,
-         "rank": 22,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 21.5,
-         "rank": 20,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "105.2 possessions (1st fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "OKC",
-       "pos": "PF",
-       "name": "Alex Caruso",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "PF",
-       "name": "Zion Williamson",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "F",
-       "name": "Karlo Matkovic",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
-       "pos": "G",
-       "name": "Bennedict Mathurin",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "F",
-       "name": "Jaylin Williams",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "G",
-       "name": "Ajay Mitchell",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "G",
-       "name": "Jalen Williams",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "C",
-       "name": "Thomas Sorber",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "G",
-       "name": "Cason Wallace",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "C",
-       "name": "Chet Holmgren",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "OKC",
-       "pos": "PF",
-       "out": "Alex Caruso",
-       "status": "Out",
-       "backup": "Aday Mara",
-       "def": "NO",
-       "rank": 22,
-       "n": 30,
-       "v": 23.3,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": true
-      },
-      {
-       "team": "NO",
-       "pos": "PF",
-       "out": "Zion Williamson",
-       "status": "Out",
-       "backup": "Trendon Watford",
-       "def": "OKC",
-       "rank": 10,
-       "n": 30,
-       "v": 21.3,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "IND @ PHX": {
      "trend": {
       "IND": {
@@ -1353,6 +283,12 @@
       {
        "team": "IND",
        "pos": "G",
+       "name": "Braden Smith",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
        "name": "Tyrese Haliburton",
        "status": "Out"
       },
@@ -1367,42 +303,6 @@
        "pos": "G",
        "name": "Ben Sheppard",
        "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "SF",
-       "name": "Kelly Oubre Jr.",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "C",
-       "name": "Ivica Zubac",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "PHX",
-       "pos": "PF",
-       "name": "Miles Bridges",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "T.J. McConnell",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Johnny Furphy",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Braden Smith",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1693,12 +593,6 @@
        "pos": "F",
        "name": "Trevon Brazile",
        "status": "Out"
-      },
-      {
-       "team": "LAL",
-       "pos": "F",
-       "name": "Adou Thiero",
-       "status": "Day-To-Day"
       }
      ]
     },
@@ -2740,6 +1634,24 @@
      },
      "changes": [
       {
+       "team": "HOU",
+       "pos": "RG",
+       "name": "Ed Ingram",
+       "status": "Out"
+      },
+      {
+       "team": "HOU",
+       "pos": "DT",
+       "name": "Tommy Togiai",
+       "status": "Out"
+      },
+      {
+       "team": "HOU",
+       "pos": "LB",
+       "name": "Henry To'oTo'o",
+       "status": "Out"
+      },
+      {
        "team": "PHI",
        "pos": "WR",
        "name": "Darius Cooper",
@@ -2762,24 +1674,6 @@
        "pos": "TE",
        "name": "Marlin Klein",
        "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "RG",
-       "name": "Ed Ingram",
-       "status": "Doubtful"
-      },
-      {
-       "team": "HOU",
-       "pos": "DT",
-       "name": "Tommy Togiai",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "LB",
-       "name": "Henry To'oTo'o",
-       "status": "Questionable"
       },
       {
        "team": "PHI",
@@ -3545,6 +2439,18 @@
       },
       {
        "team": "DEN",
+       "pos": "NT",
+       "name": "D.J. Jones",
+       "status": "Questionable"
+      },
+      {
+       "team": "DEN",
+       "pos": "DE",
+       "name": "Tyler Onyedim",
+       "status": "Questionable"
+      },
+      {
+       "team": "DEN",
        "pos": "LB",
        "name": "Jonathon Cooper",
        "status": "Questionable"
@@ -3558,19 +2464,7 @@
       {
        "team": "DEN",
        "pos": "DT",
-       "name": "Tyler Onyedim",
-       "status": "Questionable"
-      },
-      {
-       "team": "DEN",
-       "pos": "DT",
        "name": "Malcolm Roach",
-       "status": "Questionable"
-      },
-      {
-       "team": "DEN",
-       "pos": "DT",
-       "name": "D.J. Jones",
        "status": "Questionable"
       },
       {
@@ -3905,12 +2799,6 @@
       {
        "team": "LAR",
        "pos": "LB",
-       "name": "Byron Young",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAR",
-       "pos": "LB",
        "name": "Omar Speights",
        "status": "Doubtful"
       },
@@ -3918,12 +2806,6 @@
        "team": "LAR",
        "pos": "LB",
        "name": "Myles Garrett",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAR",
-       "pos": "CB",
-       "name": "Josh Wallace",
        "status": "Questionable"
       },
       {
@@ -4309,6 +3191,12 @@
        "status": "Questionable"
       },
       {
+       "team": "CIN",
+       "pos": "DE",
+       "name": "Boye Mafe",
+       "status": "Questionable"
+      },
+      {
        "team": "IND",
        "pos": "WR",
        "name": "Anthony Gould",
@@ -4318,12 +3206,6 @@
        "team": "IND",
        "pos": "CB",
        "name": "Justin Walley",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "DE",
-       "name": "Boye Mafe",
        "status": "Questionable"
       },
       {
@@ -5546,14 +4428,14 @@
       },
       {
        "team": "LAC",
-       "pos": "LB",
-       "name": "Daiyan Henley",
+       "pos": "TE",
+       "name": "David Njoku",
        "status": "Questionable"
       },
       {
        "team": "LAC",
-       "pos": "CB",
-       "name": "Donte Jackson",
+       "pos": "LB",
+       "name": "Daiyan Henley",
        "status": "Questionable"
       },
       {
@@ -5572,7 +4454,7 @@
        "team": "MIA",
        "pos": "RG",
        "name": "Jonah Savaiinaea",
-       "status": "Doubtful"
+       "status": "Questionable"
       },
       {
        "team": "MIA",
@@ -5582,14 +4464,14 @@
       },
       {
        "team": "MIA",
-       "pos": "S",
-       "name": "Zayne Anderson",
+       "pos": "CB",
+       "name": "JuJu Brents",
        "status": "Questionable"
       },
       {
        "team": "MIA",
-       "pos": "CB",
-       "name": "JuJu Brents",
+       "pos": "S",
+       "name": "Zayne Anderson",
        "status": "Questionable"
       },
       {
@@ -5606,18 +4488,26 @@
       },
       {
        "team": "LAC",
-       "pos": "TE",
-       "name": "David Njoku",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
        "pos": "S",
        "name": "RJ Mickens",
        "status": "Questionable"
       }
      ],
      "next": [
+      {
+       "team": "LAC",
+       "pos": "TE",
+       "out": "David Njoku",
+       "status": "Questionable",
+       "backup": "Charlie Kolar",
+       "def": "MIA",
+       "rank": 16,
+       "n": 32,
+       "v": 12.7,
+       "yds": 49.4,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "MIA",
        "pos": "RB",
@@ -5993,7 +4883,7 @@
       },
       {
        "team": "NO",
-       "pos": "S",
+       "pos": "CB",
        "name": "Jonas Sanker",
        "status": "Questionable"
       },
@@ -6821,14 +5711,14 @@
       },
       {
        "team": "PIT",
-       "pos": "PK",
-       "name": "Chris Boswell",
+       "pos": "TE",
+       "name": "Pat Freiermuth",
        "status": "Questionable"
       },
       {
        "team": "PIT",
-       "pos": "TE",
-       "name": "Pat Freiermuth",
+       "pos": "PK",
+       "name": "Chris Boswell",
        "status": "Questionable"
       },
       {
@@ -6854,6 +5744,22 @@
        "pos": "TE",
        "name": "Darren Waller",
        "status": "Questionable"
+      }
+     ],
+     "next": [
+      {
+       "team": "PIT",
+       "pos": "TE",
+       "out": "Pat Freiermuth",
+       "status": "Questionable",
+       "backup": "Darnell Washington",
+       "def": "CAR",
+       "rank": 11,
+       "n": 32,
+       "v": 11.9,
+       "yds": 49.4,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -7186,8 +6092,32 @@
       },
       {
        "team": "CLE",
+       "pos": "C",
+       "name": "Elgton Jenkins",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
        "pos": "RT",
        "name": "Tytus Howard",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DT",
+       "name": "Mason Graham",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DT",
+       "name": "Maliek Collins",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DE",
+       "name": "Jared Verse",
        "status": "Questionable"
       },
       {
@@ -7203,6 +6133,12 @@
        "status": "Questionable"
       },
       {
+       "team": "CLE",
+       "pos": "CB",
+       "name": "Myles Harden",
+       "status": "Questionable"
+      },
+      {
        "team": "BAL",
        "pos": "RT",
        "name": "Roger Rosengarten",
@@ -7210,44 +6146,14 @@
       },
       {
        "team": "BAL",
-       "pos": "CB",
-       "name": "Nate Wiggins",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "CB",
-       "name": "Marlon Humphrey",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "TE",
-       "name": "Josh Cuevas",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "S",
-       "name": "Keondre Jackson",
+       "pos": "DE",
+       "name": "Calais Campbell",
        "status": "Questionable"
       },
       {
        "team": "BAL",
        "pos": "LB",
        "name": "Mike Green",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "S",
-       "name": "Kyle Hamilton",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "LB",
-       "name": "Ethan Burke",
        "status": "Questionable"
       }
      ],
@@ -7605,14 +6511,14 @@
       },
       {
        "team": "LV",
-       "pos": "WR",
-       "name": "Jack Bech",
+       "pos": "TE",
+       "name": "Brock Bowers",
        "status": "Questionable"
       },
       {
        "team": "LV",
-       "pos": "RG",
-       "name": "Trey Zuhn III",
+       "pos": "DE",
+       "name": "Folorunso Fatukasi",
        "status": "Questionable"
       },
       {
@@ -7629,20 +6535,8 @@
       },
       {
        "team": "LV",
-       "pos": "DT",
-       "name": "Folorunso Fatukasi",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
        "pos": "TE",
        "name": "Michael Mayer",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "TE",
-       "name": "Brock Bowers",
        "status": "Questionable"
       },
       {
@@ -7669,17 +6563,17 @@
       },
       {
        "team": "LV",
-       "pos": "WR",
-       "out": "Jack Bech",
+       "pos": "TE",
+       "out": "Brock Bowers",
        "status": "Questionable",
-       "backup": "Dont'e Thornton Jr.",
+       "backup": "Michael Mayer",
        "def": "TEN",
-       "rank": 32,
+       "rank": 12,
        "n": 32,
-       "v": 41.3,
-       "yds": 202.9,
+       "v": 12.3,
+       "yds": 44.4,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     },
@@ -8014,12 +6908,6 @@
        "team": "SF",
        "pos": "CB",
        "name": "Deommodore Lenoir",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
-       "pos": "LT",
-       "name": "Jaylon Moore",
        "status": "Questionable"
       },
       {
@@ -8420,14 +7308,14 @@
       },
       {
        "team": "DAL",
-       "pos": "CB",
-       "name": "Cobie Durant",
+       "pos": "NT",
+       "name": "Otito Ogbonnia",
        "status": "Questionable"
       },
       {
        "team": "DAL",
-       "pos": "DT",
-       "name": "Otito Ogbonnia",
+       "pos": "CB",
+       "name": "Cobie Durant",
        "status": "Questionable"
       },
       {
