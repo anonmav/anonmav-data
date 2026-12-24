@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-24T06:00:36-07:00",
+ "updated_az": "2026-12-24T06:30:39-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "down",
+       "text": "OG Anunoby (NY, 16.1 pts): SA allows 18.6 points to SF/PF (-14% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "SA": {
@@ -159,7 +166,7 @@
        "cells": [
         {
          "k": "PG",
-         "v": 26.4,
+         "v": 26.1,
          "rank": 22,
          "tier": "green"
         },
@@ -177,13 +184,13 @@
         },
         {
          "k": "PF",
-         "v": 19.6,
+         "v": 19.5,
          "rank": 2,
          "tier": "red"
         },
         {
          "k": "C",
-         "v": 21.5,
+         "v": 21.3,
          "rank": 21,
          "tier": "green"
         }
@@ -191,7 +198,7 @@
        "units": [
         {
          "k": "Pace",
-         "v": "101.9 possessions (16th fastest)",
+         "v": "101.6 possessions (17th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -209,33 +216,33 @@
         },
         {
          "k": "SG",
-         "v": 21.8,
+         "v": 21.9,
          "rank": 9,
          "tier": "red"
         },
         {
          "k": "SF",
          "v": 21.6,
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 22.6,
          "rank": 17,
          "tier": "yellow"
         },
         {
+         "k": "PF",
+         "v": 22.9,
+         "rank": 18,
+         "tier": "yellow"
+        },
+        {
          "k": "C",
-         "v": 19.1,
-         "rank": 8,
+         "v": 19.2,
+         "rank": 9,
          "tier": "red"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "99.3 possessions (29th fastest)",
+         "v": "99.4 possessions (29th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -438,7 +445,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "up",
+       "text": "Derrick White (BOS, 5.2 ast): MIA allows 7.4 assists to PG/SG (+10% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Klay Thompson (MIA, 14.2 pts): BOS allows 21.1 points to PG/SG (-11% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "MIA": {
@@ -447,39 +467,39 @@
        "cells": [
         {
          "k": "PG",
-         "v": 28.1,
-         "rank": 26,
+         "v": 28.2,
+         "rank": 28,
          "tier": "green"
         },
         {
          "k": "SG",
-         "v": 25.1,
+         "v": 25.0,
          "rank": 30,
          "tier": "green"
         },
         {
          "k": "SF",
-         "v": 20.4,
-         "rank": 9,
-         "tier": "red"
+         "v": 21.2,
+         "rank": 13,
+         "tier": "yellow"
         },
         {
          "k": "PF",
-         "v": 20.8,
+         "v": 20.9,
          "rank": 6,
          "tier": "red"
         },
         {
          "k": "C",
-         "v": 20.0,
-         "rank": 11,
+         "v": 20.2,
+         "rank": 13,
          "tier": "yellow"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "105.1 possessions (3rd fastest)",
+         "v": "105.1 possessions (2nd fastest)",
          "rank": null,
          "tier": ""
         }
@@ -491,7 +511,7 @@
        "cells": [
         {
          "k": "PG",
-         "v": 21.4,
+         "v": 21.0,
          "rank": 2,
          "tier": "red"
         },
@@ -503,7 +523,7 @@
         },
         {
          "k": "SF",
-         "v": 20.7,
+         "v": 20.9,
          "rank": 11,
          "tier": "yellow"
         },
@@ -515,15 +535,15 @@
         },
         {
          "k": "C",
-         "v": 19.2,
-         "rank": 9,
+         "v": 18.8,
+         "rank": 5,
          "tier": "red"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "100.1 possessions (27th fastest)",
+         "v": "100.4 possessions (26th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -684,7 +704,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "VJ Edgecombe (PHI, 4.5 ast): LAL allows 7.7 assists to PG/SG (+13% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "down",
+       "text": "Dean Wade (PHI, 4.3 reb): LAL allows 8.5 rebounds to SF/PF (-6% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "PHI": {
@@ -693,32 +726,32 @@
        "cells": [
         {
          "k": "PG",
-         "v": 23.9,
-         "rank": 9,
+         "v": 23.4,
+         "rank": 8,
          "tier": "red"
         },
         {
          "k": "SG",
-         "v": 23.2,
-         "rank": 24,
+         "v": 23.3,
+         "rank": 26,
          "tier": "green"
         },
         {
          "k": "SF",
-         "v": 22.9,
-         "rank": 22,
+         "v": 22.8,
+         "rank": 21,
          "tier": "green"
         },
         {
          "k": "PF",
-         "v": 22.7,
-         "rank": 18,
+         "v": 23.0,
+         "rank": 19,
          "tier": "yellow"
         },
         {
          "k": "C",
-         "v": 18.2,
-         "rank": 5,
+         "v": 18.8,
+         "rank": 6,
          "tier": "red"
         }
        ],
@@ -737,14 +770,14 @@
        "cells": [
         {
          "k": "PG",
-         "v": 25.0,
-         "rank": 15,
+         "v": 25.7,
+         "rank": 18,
          "tier": "yellow"
         },
         {
          "k": "SG",
-         "v": 22.5,
-         "rank": 15,
+         "v": 22.6,
+         "rank": 16,
          "tier": "yellow"
         },
         {
@@ -755,21 +788,21 @@
         },
         {
          "k": "PF",
-         "v": 22.2,
+         "v": 21.9,
          "rank": 13,
          "tier": "yellow"
         },
         {
          "k": "C",
          "v": 20.2,
-         "rank": 13,
+         "rank": 12,
          "tier": "yellow"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "102.6 possessions (12th fastest)",
+         "v": "102.7 possessions (11th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -812,7 +845,7 @@
        "def": "LAL",
        "rank": 13,
        "n": 30,
-       "v": 22.2,
+       "v": 21.9,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -824,7 +857,7 @@
        "status": "Out",
        "backup": "Adem Bona",
        "def": "LAL",
-       "rank": 13,
+       "rank": 12,
        "n": 30,
        "v": 20.2,
        "yds": null,
@@ -985,6 +1018,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: OKC lost 113-106 to MIN on November 25."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "up",
+       "text": "Kenrich Williams (OKC, 4.1 reb): MIN allows 6.5 rebounds to PG/SG (+6% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "down",
+       "text": "Ayo Dosunmu (MIN, 18.0 pts): OKC allows 22.1 points to PG/SG (-7% vs avg)."
       }
      ],
      "stories": [
@@ -1003,8 +1048,8 @@
        "cells": [
         {
          "k": "PG",
-         "v": 22.1,
-         "rank": 3,
+         "v": 22.3,
+         "rank": 5,
          "tier": "red"
         },
         {
@@ -1015,27 +1060,27 @@
         },
         {
          "k": "SF",
-         "v": 24.3,
+         "v": 24.1,
          "rank": 30,
          "tier": "green"
         },
         {
          "k": "PF",
-         "v": 21.3,
-         "rank": 10,
+         "v": 21.2,
+         "rank": 8,
          "tier": "red"
         },
         {
          "k": "C",
-         "v": 21.5,
-         "rank": 22,
-         "tier": "green"
+         "v": 21.0,
+         "rank": 18,
+         "tier": "yellow"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "101.1 possessions (22nd fastest)",
+         "v": "100.9 possessions (22nd fastest)",
          "rank": null,
          "tier": ""
         }
@@ -1053,25 +1098,25 @@
         },
         {
          "k": "SG",
-         "v": 23.2,
-         "rank": 23,
+         "v": 23.1,
+         "rank": 22,
          "tier": "green"
         },
         {
          "k": "SF",
-         "v": 19.2,
-         "rank": 6,
+         "v": 19.0,
+         "rank": 7,
          "tier": "red"
         },
         {
          "k": "PF",
-         "v": 21.4,
-         "rank": 11,
-         "tier": "yellow"
+         "v": 21.3,
+         "rank": 10,
+         "tier": "red"
         },
         {
          "k": "C",
-         "v": 17.0,
+         "v": 17.2,
          "rank": 1,
          "tier": "red"
         }
@@ -1079,7 +1124,7 @@
        "units": [
         {
          "k": "Pace",
-         "v": "103.4 possessions (6th fastest)",
+         "v": "103.3 possessions (7th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -1162,9 +1207,9 @@
        "status": "Out",
        "backup": "Aday Mara",
        "def": "MIN",
-       "rank": 11,
+       "rank": 10,
        "n": 30,
-       "v": 21.4,
+       "v": 21.3,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1323,6 +1368,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DEN lost 142-117 to GS on December 10."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "up",
+       "text": "Yaxel Lendeborg (GS, 18.3 pts): DEN allows 23.9 points to SF/PF (+9% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Gui Santos (GS, 3.6 reb): DEN allows 8.6 rebounds to SF/PF (-6% vs avg)."
       }
      ],
      "stories": [
@@ -1341,39 +1398,39 @@
        "cells": [
         {
          "k": "PG",
-         "v": 22.4,
-         "rank": 5,
+         "v": 22.8,
+         "rank": 6,
          "tier": "red"
         },
         {
          "k": "SG",
-         "v": 22.8,
-         "rank": 19,
+         "v": 22.7,
+         "rank": 20,
          "tier": "yellow"
         },
         {
          "k": "SF",
-         "v": 24.2,
+         "v": 24.1,
          "rank": 29,
          "tier": "green"
         },
         {
          "k": "PF",
-         "v": 23.8,
-         "rank": 26,
+         "v": 23.6,
+         "rank": 24,
          "tier": "green"
         },
         {
          "k": "C",
-         "v": 20.1,
-         "rank": 12,
+         "v": 19.8,
+         "rank": 11,
          "tier": "yellow"
         }
        ],
        "units": [
         {
          "k": "Pace",
-         "v": "102.8 possessions (9th fastest)",
+         "v": "102.9 possessions (8th fastest)",
          "rank": null,
          "tier": ""
         }
@@ -1391,26 +1448,26 @@
         },
         {
          "k": "SG",
-         "v": 23.1,
-         "rank": 22,
+         "v": 23.0,
+         "rank": 21,
          "tier": "green"
         },
         {
          "k": "SF",
-         "v": 23.0,
-         "rank": 23,
+         "v": 22.8,
+         "rank": 22,
          "tier": "green"
         },
         {
          "k": "PF",
          "v": 23.6,
-         "rank": 24,
+         "rank": 25,
          "tier": "green"
         },
         {
          "k": "C",
-         "v": 20.5,
-         "rank": 15,
+         "v": 20.9,
+         "rank": 17,
          "tier": "yellow"
         }
        ],
@@ -6876,9 +6933,9 @@
       },
       {
        "kind": "mismatch",
-       "team": "SF",
+       "team": "KC",
        "tone": "down",
-       "text": "Keenan Allen (SF) draws Nohl Williams on 49% of routes. ACE 39 est., tough draw."
+       "text": "Josh Downs (KC) draws Deommodore Lenoir on 49% of routes. ACE 38 est., tough draw."
       }
      ],
      "stories": [
@@ -7715,6 +7772,13 @@
        "effect": "hurts",
        "tone": "down",
        "text": "DET WR Amon-Ra St. Brown listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "NYG",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYG WR Darnell Mooney listed Questionable on the injury report."
       }
      ],
      "grid": {
