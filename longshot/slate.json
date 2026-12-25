@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T21:35:02+00:00",
+ "pulled_utc": "2026-12-25T21:50:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -1537,7 +1537,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-25T21:35:05+00:00",
+   "roster_utc": "2026-12-25T21:50:04+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -3212,37 +3212,13 @@
      "sog": 1.0
     }
    ],
-   "roster_utc": "2026-12-25T21:35:11+00:00",
+   "roster_utc": "2026-12-25T21:50:09+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
   "nfl": {
    "label": "Tonight",
    "games": [
-    {
-     "event_id": "401873142",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "line": "BUF -3",
-     "total": 53.5,
-     "teams": [
-      "BUF",
-      "DEN"
-     ],
-     "line_open": "BUF -1.5",
-     "total_open": 46.5,
-     "indoor": false,
-     "city": "Denver, CO",
-     "wx": {
-      "cond": "6",
-      "temp_f": 54,
-      "wind_mph": 3,
-      "gust_mph": 12
-     },
-     "move": {
-      "total": 7.0
-     }
-    },
     {
      "event_id": "401873143",
      "game": "LAR @ SEA",
@@ -3260,7 +3236,7 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 45,
-      "wind_mph": 5,
+      "wind_mph": 6,
       "gust_mph": 18
      },
      "move": {
@@ -3512,542 +3488,6 @@
     }
    ],
    "players": [
-    {
-     "id": "3918298",
-     "player": "Josh Allen",
-     "team": "BUF",
-     "pos": "QB",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": 241.2,
-     "rush_ypg": 35.6,
-     "rec_pg": 0.07142857142857142,
-     "rec_ypg": 0.1,
-     "td": 36.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4379399",
-     "player": "James Cook III",
-     "team": "BUF",
-     "pos": "RB",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 102.9,
-     "rec_pg": 1.4285714285714286,
-     "rec_ypg": 10.9,
-     "td": 14.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 66.0,
-       "tgt": 6.5,
-       "ay": null,
-       "t": 2
-      },
-      {
-       "w": 14,
-       "snap": 60.0,
-       "tgt": 9.1,
-       "ay": null,
-       "t": 3
-      },
-      {
-       "w": 15,
-       "snap": 64.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      }
-     ],
-     "u_snap": 63.3,
-     "u_tgt": 5.2,
-     "u_ay": null
-    },
-    {
-     "id": "3915411",
-     "player": "Ty Johnson",
-     "team": "BUF",
-     "pos": "RB",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.7,
-     "rec_pg": 2.5833333333333335,
-     "rec_ypg": 26.3,
-     "td": 0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 28.0,
-       "tgt": 6.5,
-       "ay": null,
-       "t": 2
-      },
-      {
-       "w": 14,
-       "snap": 31.0,
-       "tgt": 3.0,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 15,
-       "snap": 28.0,
-       "tgt": 7.4,
-       "ay": null,
-       "t": 2
-      }
-     ],
-     "u_snap": 29.0,
-     "u_tgt": 5.6,
-     "u_ay": null
-    },
-    {
-     "id": "3915416",
-     "player": "DJ Moore",
-     "team": "BUF",
-     "pos": "WR",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.3,
-     "rec_pg": 4.166666666666667,
-     "rec_ypg": 60.6,
-     "td": 7.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 67.0,
-       "tgt": 16.1,
-       "ay": 18.6,
-       "t": 5
-      },
-      {
-       "w": 14,
-       "snap": 74.0,
-       "tgt": 24.2,
-       "ay": 19.8,
-       "t": 8
-      },
-      {
-       "w": 15,
-       "snap": 56.0,
-       "tgt": 29.6,
-       "ay": 42.1,
-       "t": 8
-      }
-     ],
-     "u_snap": 65.7,
-     "u_tgt": 23.3,
-     "u_ay": 26.8
-    },
-    {
-     "id": "4373678",
-     "player": "Khalil Shakir",
-     "team": "BUF",
-     "pos": "WR",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 2.6,
-     "rec_pg": 4.285714285714286,
-     "rec_ypg": 61.4,
-     "td": 4.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 70.0,
-       "tgt": 22.6,
-       "ay": 10.7,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 80.0,
-       "tgt": 27.3,
-       "ay": 7.0,
-       "t": 9
-      },
-      {
-       "w": 15,
-       "snap": 57.0,
-       "tgt": 18.5,
-       "ay": 11.9,
-       "t": 5
-      }
-     ],
-     "u_snap": 69.0,
-     "u_tgt": 22.8,
-     "u_ay": 9.9
-    },
-    {
-     "id": "4635008",
-     "player": "Keon Coleman",
-     "team": "BUF",
-     "pos": "WR",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 2.3076923076923075,
-     "rec_ypg": 28.5,
-     "td": 4.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 78.0,
-       "tgt": 12.1,
-       "ay": 50.0,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 87.0,
-       "tgt": 22.2,
-       "ay": 21.2,
-       "t": 6
-      }
-     ],
-     "u_snap": 82.5,
-     "u_tgt": 17.1,
-     "u_ay": 35.6
-    },
-    {
-     "id": "4385690",
-     "player": "Dalton Kincaid",
-     "team": "BUF",
-     "pos": "TE",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 3.3076923076923075,
-     "rec_ypg": 45.0,
-     "td": 3.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 61.0,
-       "tgt": 22.6,
-       "ay": 25.2,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 62.0,
-       "tgt": 15.2,
-       "ay": 17.4,
-       "t": 5
-      },
-      {
-       "w": 15,
-       "snap": 57.0,
-       "tgt": 14.8,
-       "ay": 11.6,
-       "t": 4
-      }
-     ],
-     "u_snap": 60.0,
-     "u_tgt": 17.5,
-     "u_ay": 18.1
-    },
-    {
-     "id": "4426338",
-     "player": "Bo Nix",
-     "team": "DEN",
-     "pos": "QB",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": 215.9,
-     "rush_ypg": 9.6,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 21.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4702555",
-     "player": "Jonah Coleman",
-     "team": "DEN",
-     "pos": "RB",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 10.0,
-     "pass_ypg": null,
-     "rush_ypg": 50.5,
-     "rec_pg": 3.1,
-     "rec_ypg": 22.9,
-     "td": 9.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 55.0,
-       "tgt": 3.7,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 14,
-       "snap": 46.0,
-       "tgt": 3.0,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 15,
-       "snap": 46.0,
-       "tgt": 10.3,
-       "ay": null,
-       "t": 4
-      }
-     ],
-     "u_snap": 49.0,
-     "u_tgt": 5.7,
-     "u_ay": null
-    },
-    {
-     "id": "4568490",
-     "player": "RJ Harvey",
-     "team": "DEN",
-     "pos": "RB",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 9.0,
-     "pass_ypg": null,
-     "rush_ypg": 15.2,
-     "rec_pg": 4.777777777777778,
-     "rec_ypg": 41.2,
-     "td": 3.0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 25.0,
-       "tgt": 18.5,
-       "ay": null,
-       "t": 5
-      },
-      {
-       "w": 14,
-       "snap": 37.0,
-       "tgt": 21.2,
-       "ay": null,
-       "t": 7
-      },
-      {
-       "w": 15,
-       "snap": 48.0,
-       "tgt": 15.4,
-       "ay": null,
-       "t": 6
-      }
-     ],
-     "u_snap": 36.7,
-     "u_tgt": 18.4,
-     "u_ay": null
-    },
-    {
-     "id": "4600981",
-     "player": "Pat Bryant",
-     "team": "DEN",
-     "pos": "WR",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 10.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.6,
-     "rec_pg": 3.9,
-     "rec_ypg": 54.1,
-     "td": 6.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 61.0,
-       "tgt": 29.6,
-       "ay": 55.6,
-       "t": 8
-      },
-      {
-       "w": 14,
-       "snap": 78.0,
-       "tgt": 18.2,
-       "ay": 37.6,
-       "t": 6
-      },
-      {
-       "w": 15,
-       "snap": 70.0,
-       "tgt": 23.1,
-       "ay": 25.7,
-       "t": 9
-      }
-     ],
-     "u_snap": 69.7,
-     "u_tgt": 23.6,
-     "u_ay": 39.6
-    },
-    {
-     "id": "4372016",
-     "player": "Jaylen Waddle",
-     "team": "DEN",
-     "pos": "WR",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 2.5,
-     "rec_pg": 3.5714285714285716,
-     "rec_ypg": 40.4,
-     "td": 3.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 43.0,
-       "tgt": 18.5,
-       "ay": 12.5,
-       "t": 5
-      },
-      {
-       "w": 14,
-       "snap": 68.0,
-       "tgt": 12.1,
-       "ay": 13.9,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 59.0,
-       "tgt": 20.5,
-       "ay": 39.4,
-       "t": 8
-      }
-     ],
-     "u_snap": 56.7,
-     "u_tgt": 17.0,
-     "u_ay": 21.9
-    },
-    {
-     "id": "3128429",
-     "player": "Courtland Sutton",
-     "team": "DEN",
-     "pos": "WR",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 2.0714285714285716,
-     "rec_ypg": 22.2,
-     "td": 2.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 52.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 73.0,
-       "tgt": 18.2,
-       "ay": 23.3,
-       "t": 6
-      },
-      {
-       "w": 15,
-       "snap": 57.0,
-       "tgt": 2.6,
-       "ay": 5.8,
-       "t": 1
-      }
-     ],
-     "u_snap": 60.7,
-     "u_tgt": 10.4,
-     "u_ay": 14.6
-    },
-    {
-     "id": "3051876",
-     "player": "Evan Engram",
-     "team": "DEN",
-     "pos": "TE",
-     "game": "BUF @ DEN",
-     "start_utc": "2026-12-25T21:30Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 1.8571428571428572,
-     "rec_ypg": 21.4,
-     "td": 2.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 40.0,
-       "tgt": 0.0,
-       "ay": 0.0,
-       "t": 0
-      },
-      {
-       "w": 14,
-       "snap": 40.0,
-       "tgt": 6.1,
-       "ay": 9.0,
-       "t": 2
-      },
-      {
-       "w": 15,
-       "snap": 59.0,
-       "tgt": 7.7,
-       "ay": 4.0,
-       "t": 3
-      }
-     ],
-     "u_snap": 46.3,
-     "u_tgt": 4.6,
-     "u_ay": 4.3
-    },
     {
      "id": "12483",
      "player": "Matthew Stafford",
@@ -6598,7 +6038,7 @@
      "pos": "WR",
      "game": "LAC @ MIA",
      "start_utc": "2026-12-27T18:00Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 11.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -6634,13 +6074,56 @@
      "u_ay": 7.0
     },
     {
+     "id": "4362477",
+     "player": "Derius Davis",
+     "team": "LAC",
+     "pos": "WR",
+     "game": "LAC @ MIA",
+     "start_utc": "2026-12-27T18:00Z",
+     "injury": "Active",
+     "gp": 13.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.1,
+     "rec_pg": 0.5384615384615384,
+     "rec_ypg": 6.1,
+     "td": 2.0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 13,
+       "snap": null,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 14,
+       "snap": 60.0,
+       "tgt": 4.0,
+       "ay": 4.6,
+       "t": 1
+      },
+      {
+       "w": 15,
+       "snap": 54.0,
+       "tgt": 11.9,
+       "ay": 16.5,
+       "t": 5
+      }
+     ],
+     "u_snap": 57.0,
+     "u_tgt": 8.0,
+     "u_ay": 10.6
+    },
+    {
      "id": "3123076",
      "player": "David Njoku",
      "team": "LAC",
      "pos": "TE",
      "game": "LAC @ MIA",
      "start_utc": "2026-12-27T18:00Z",
-     "injury": "Active",
+     "injury": "Questionable",
      "gp": 8.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -9748,7 +9231,7 @@
      "pos": "RB",
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 14.0,
      "pass_ypg": null,
      "rush_ypg": 34.3,
@@ -9874,7 +9357,7 @@
      "pos": "WR",
      "game": "SF @ KC",
      "start_utc": "2026-12-27T21:25Z",
-     "injury": null,
+     "injury": "Active",
      "gp": 14.0,
      "pass_ypg": null,
      "rush_ypg": 0.0,
@@ -11379,9 +10862,9 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-25T21:35:30+00:00",
-   "rosters_checked": 28,
-   "teams": 28
+   "roster_utc": "2026-12-25T21:50:30+00:00",
+   "rosters_checked": 26,
+   "teams": 26
   }
  }
 }
