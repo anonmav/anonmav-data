@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-25T01:10:01+00:00",
+ "pulled_utc": "2026-12-25T01:20:01+00:00",
  "sports": {
   "nba": {
    "label": "Fri Dec 25",
@@ -38,13 +38,13 @@
      "event_id": "401909099",
      "game": "PHI @ LAL",
      "start_utc": "2026-12-25T22:00Z",
-     "line": "LAL -3.5",
-     "total": 223.5,
+     "line": "PHI -1.5",
+     "total": 220.5,
      "teams": [
       "PHI",
       "LAL"
      ],
-     "line_open": "LAL -1.5",
+     "line_open": "PHI +1.5",
      "total_open": 234.5,
      "indoor": true,
      "city": "Los Angeles, CA"
@@ -69,7 +69,7 @@
      "game": "DEN @ GS",
      "start_utc": "2026-12-26T03:30Z",
      "line": "DEN -4.5",
-     "total": 233.5,
+     "total": 234.5,
      "teams": [
       "DEN",
       "GS"
@@ -103,7 +103,7 @@
      "pos": "G",
      "game": "PHI @ LAL",
      "start_utc": "2026-12-25T22:00Z",
-     "injury": "Day-To-Day",
+     "injury": "Out",
      "gp": 25.0,
      "min": 35.9,
      "pts": 36.0,
@@ -1582,7 +1582,7 @@
      "fg3": 0.4
     }
    ],
-   "roster_utc": "2026-12-25T01:10:05+00:00",
+   "roster_utc": "2026-12-25T01:20:05+00:00",
    "rosters_checked": 10,
    "teams": 10
   },
@@ -3257,39 +3257,13 @@
      "sog": 1.0
     }
    ],
-   "roster_utc": "2026-12-25T01:10:11+00:00",
+   "roster_utc": "2026-12-25T01:20:11+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
   "nfl": {
-   "label": "Tonight",
+   "label": "Week 16",
    "games": [
-    {
-     "event_id": "401873140",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "line": "HOU -6.5",
-     "total": 35.5,
-     "teams": [
-      "HOU",
-      "PHI"
-     ],
-     "line_open": "HOU +2.5",
-     "total_open": 41.5,
-     "indoor": false,
-     "city": "Philadelphia, PA",
-     "wx": {
-      "cond": "Rain",
-      "temp_f": 61,
-      "wind_mph": 9,
-      "gust_mph": 29,
-      "flag": "gusts 29 mph"
-     },
-     "move": {
-      "spread": -9.0,
-      "total": -6.0
-     }
-    },
     {
      "event_id": "401873141",
      "game": "GB @ CHI",
@@ -3606,628 +3580,6 @@
     }
    ],
    "players": [
-    {
-     "id": "4432577",
-     "player": "C.J. Stroud",
-     "team": "HOU",
-     "pos": "QB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": 266.4,
-     "rush_ypg": 14.5,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 28.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4429059",
-     "player": "Woody Marks",
-     "team": "HOU",
-     "pos": "RB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 38.2,
-     "rec_pg": 2.1538461538461537,
-     "rec_ypg": 14.3,
-     "td": 2.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 53.0,
-       "tgt": 7.9,
-       "ay": null,
-       "t": 3
-      },
-      {
-       "w": 14,
-       "snap": 50.0,
-       "tgt": 10.2,
-       "ay": null,
-       "t": 5
-      },
-      {
-       "w": 15,
-       "snap": 57.0,
-       "tgt": 12.5,
-       "ay": null,
-       "t": 5
-      }
-     ],
-     "u_snap": 53.3,
-     "u_tgt": 10.2,
-     "u_ay": null
-    },
-    {
-     "id": "4362478",
-     "player": "Emari Demercado",
-     "team": "HOU",
-     "pos": "RB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 9.0,
-     "pass_ypg": null,
-     "rush_ypg": 8.9,
-     "rec_pg": 0.4444444444444444,
-     "rec_ypg": 0.3,
-     "td": 0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 2.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 0.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 15,
-       "snap": 0.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      }
-     ],
-     "u_snap": 0.7,
-     "u_tgt": null,
-     "u_ay": null
-    },
-    {
-     "id": "4258173",
-     "player": "Nico Collins",
-     "team": "HOU",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.0,
-     "rec_pg": 5.083333333333333,
-     "rec_ypg": 64.4,
-     "td": 6.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 83.0,
-       "tgt": 18.4,
-       "ay": 21.8,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 90.0,
-       "tgt": 18.4,
-       "ay": 28.7,
-       "t": 9
-      },
-      {
-       "w": 15,
-       "snap": 82.0,
-       "tgt": 17.5,
-       "ay": 14.2,
-       "t": 7
-      }
-     ],
-     "u_snap": 85.0,
-     "u_tgt": 18.1,
-     "u_ay": 21.6
-    },
-    {
-     "id": "4686422",
-     "player": "Xavier Hutchinson",
-     "team": "HOU",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.1,
-     "rec_pg": 3.2142857142857144,
-     "rec_ypg": 37.4,
-     "td": 4.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 80.0,
-       "tgt": 18.4,
-       "ay": 30.6,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 62.0,
-       "tgt": 20.4,
-       "ay": 31.7,
-       "t": 10
-      },
-      {
-       "w": 15,
-       "snap": 87.0,
-       "tgt": 15.0,
-       "ay": 21.8,
-       "t": 6
-      }
-     ],
-     "u_snap": 76.3,
-     "u_tgt": 17.9,
-     "u_ay": 28.0
-    },
-    {
-     "id": "4432708",
-     "player": "Marvin Harrison Jr.",
-     "team": "HOU",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 11.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 2.5454545454545454,
-     "rec_ypg": 32.0,
-     "td": 4.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 52.0,
-       "tgt": 15.8,
-       "ay": 25.8,
-       "t": 6
-      },
-      {
-       "w": 14,
-       "snap": 77.0,
-       "tgt": 16.3,
-       "ay": 17.7,
-       "t": 8
-      },
-      {
-       "w": 15,
-       "snap": 52.0,
-       "tgt": 12.5,
-       "ay": 16.6,
-       "t": 5
-      }
-     ],
-     "u_snap": 60.3,
-     "u_tgt": 14.9,
-     "u_ay": 20.0
-    },
-    {
-     "id": "3117256",
-     "player": "Dalton Schultz",
-     "team": "HOU",
-     "pos": "TE",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 3.5,
-     "rec_ypg": 34.6,
-     "td": 2.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 56.0,
-       "tgt": 5.3,
-       "ay": 4.8,
-       "t": 2
-      },
-      {
-       "w": 14,
-       "snap": 59.0,
-       "tgt": 14.3,
-       "ay": 16.6,
-       "t": 7
-      },
-      {
-       "w": 15,
-       "snap": 67.0,
-       "tgt": 20.0,
-       "ay": 7.6,
-       "t": 8
-      }
-     ],
-     "u_snap": 60.7,
-     "u_tgt": 13.2,
-     "u_ay": 9.7
-    },
-    {
-     "id": "4685201",
-     "player": "Tanner McKee",
-     "team": "PHI",
-     "pos": "QB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 5.0,
-     "pass_ypg": 140.8,
-     "rush_ypg": 9.2,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 2.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4429013",
-     "player": "Tank Bigsby",
-     "team": "PHI",
-     "pos": "RB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 6.0,
-     "pass_ypg": null,
-     "rush_ypg": 18.2,
-     "rec_pg": 0.5,
-     "rec_ypg": 1.7,
-     "td": 1.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 24.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 15,
-       "snap": 24.0,
-       "tgt": 3.8,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 24.0,
-     "u_tgt": 1.9,
-     "u_ay": null
-    },
-    {
-     "id": "4431545",
-     "player": "Will Shipley",
-     "team": "PHI",
-     "pos": "RB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Out",
-     "gp": 10.0,
-     "pass_ypg": null,
-     "rush_ypg": 16.0,
-     "rec_pg": 0.5,
-     "rec_ypg": 3.1,
-     "td": 1.0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 49.0,
-       "tgt": 3.8,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 14,
-       "snap": 22.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 15,
-       "snap": 52.0,
-       "tgt": 7.7,
-       "ay": null,
-       "t": 2
-      }
-     ],
-     "u_snap": 41.0,
-     "u_tgt": 3.8,
-     "u_ay": null
-    },
-    {
-     "id": "4239934",
-     "player": "AJ Dillon",
-     "team": "PHI",
-     "pos": "RB",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 5.0,
-     "pass_ypg": null,
-     "rush_ypg": 8.6,
-     "rec_pg": 0.6,
-     "rec_ypg": 3.8,
-     "td": 0,
-     "depth": "RB3",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 13,
-       "snap": 15.0,
-       "tgt": 7.7,
-       "ay": null,
-       "t": 2
-      },
-      {
-       "w": 14,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 15,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      }
-     ],
-     "u_snap": 15.0,
-     "u_tgt": 7.7,
-     "u_ay": null
-    },
-    {
-     "id": "4241478",
-     "player": "DeVonta Smith",
-     "team": "PHI",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": null,
-     "gp": 9.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 5.555555555555555,
-     "rec_ypg": 78.9,
-     "td": 6.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 87.0,
-       "tgt": 30.8,
-       "ay": 29.4,
-       "t": 8
-      },
-      {
-       "w": 14,
-       "snap": 76.0,
-       "tgt": 15.4,
-       "ay": 22.4,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 95.0,
-       "tgt": 26.9,
-       "ay": 24.9,
-       "t": 7
-      }
-     ],
-     "u_snap": 86.0,
-     "u_tgt": 24.4,
-     "u_ay": 25.6
-    },
-    {
-     "id": "4870795",
-     "player": "Makai Lemon",
-     "team": "PHI",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": null,
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": -0.4,
-     "rec_pg": 3.857142857142857,
-     "rec_ypg": 35.6,
-     "td": 2.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 94.0,
-       "tgt": 15.4,
-       "ay": 14.5,
-       "t": 4
-      },
-      {
-       "w": 14,
-       "snap": 87.0,
-       "tgt": 19.2,
-       "ay": 24.3,
-       "t": 5
-      },
-      {
-       "w": 15,
-       "snap": 89.0,
-       "tgt": 19.2,
-       "ay": 29.6,
-       "t": 5
-      }
-     ],
-     "u_snap": 90.0,
-     "u_tgt": 17.9,
-     "u_ay": 22.8
-    },
-    {
-     "id": "4715355",
-     "player": "Darius Cooper",
-     "team": "PHI",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Out",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 1.6923076923076923,
-     "rec_ypg": 23.5,
-     "td": 5.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 72.0,
-       "tgt": 19.2,
-       "ay": 37.9,
-       "t": 5
-      },
-      {
-       "w": 14,
-       "snap": 59.0,
-       "tgt": 11.5,
-       "ay": 5.9,
-       "t": 3
-      },
-      {
-       "w": 15,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      }
-     ],
-     "u_snap": 65.5,
-     "u_tgt": 15.3,
-     "u_ay": 21.9
-    },
-    {
-     "id": "4372414",
-     "player": "Elijah Moore",
-     "team": "PHI",
-     "pos": "WR",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.3,
-     "rec_pg": 0.75,
-     "rec_ypg": 8.0,
-     "td": 0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 13,
-       "snap": 11.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 39.0,
-       "tgt": 0.0,
-       "ay": 0.0,
-       "t": 0
-      },
-      {
-       "w": 15,
-       "snap": 60.0,
-       "tgt": 7.7,
-       "ay": 7.9,
-       "t": 2
-      }
-     ],
-     "u_snap": 36.7,
-     "u_tgt": 3.9,
-     "u_ay": 4.0
-    },
-    {
-     "id": "3121023",
-     "player": "Dallas Goedert",
-     "team": "PHI",
-     "pos": "TE",
-     "game": "HOU @ PHI",
-     "start_utc": "2026-12-25T01:15Z",
-     "injury": null,
-     "gp": 9.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.2,
-     "rec_pg": 3.6666666666666665,
-     "rec_ypg": 39.4,
-     "td": 2.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 15,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      }
-     ],
-     "u_snap": null,
-     "u_tgt": null,
-     "u_ay": null
-    },
     {
      "id": "4036378",
      "player": "Jordan Love",
@@ -12416,9 +11768,9 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-25T01:10:34+00:00",
-   "rosters_checked": 32,
-   "teams": 32
+   "roster_utc": "2026-12-25T01:21:04+00:00",
+   "rosters_checked": 30,
+   "teams": 30
   }
  }
 }
