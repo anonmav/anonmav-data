@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-25T14:35:33-07:00",
+ "updated_az": "2026-12-25T14:50:34-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1001,394 +1001,6 @@
   "nfl": {
    "day": "2026-12-25",
    "games": {
-    "BUF @ DEN": {
-     "trend": {
-      "BUF": {
-       "games": [
-        {
-         "d": "2026-11-22",
-         "opp": "MIA",
-         "home": true,
-         "w": true,
-         "s": "26-9",
-         "line": -16.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-27",
-         "opp": "KC",
-         "home": true,
-         "w": true,
-         "s": "13-10",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "p"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "NE",
-         "home": false,
-         "w": false,
-         "s": "24-26",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-14",
-         "opp": "GB",
-         "home": false,
-         "w": true,
-         "s": "40-37",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "CHI",
-         "home": true,
-         "w": true,
-         "s": "34-28",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        1,
-        1
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "DEN": {
-       "games": [
-        {
-         "d": "2026-11-22",
-         "opp": "LV",
-         "home": true,
-         "w": true,
-         "s": "38-24",
-         "line": -11.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-27",
-         "opp": "PIT",
-         "home": false,
-         "w": false,
-         "s": "5-27",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "MIA",
-         "home": true,
-         "w": true,
-         "s": "41-10",
-         "line": -16.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "NYJ",
-         "home": false,
-         "w": true,
-         "s": "24-22",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "LV",
-         "home": false,
-         "w": true,
-         "s": "31-30",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "DEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "DEN on a short week (5 days since last game), BUF had 6."
-      },
-      {
-       "kind": "mismatch",
-       "team": "BUF",
-       "tone": "up",
-       "text": "Dalton Kincaid (BUF) draws Justin Strnad on 58% of routes. ACE 61 est., edge."
-      },
-      {
-       "kind": "history",
-       "team": "DEN",
-       "tone": "up",
-       "text": "Jaylen Waddle (DEN) vs this defense: 2 games, 123 yds, 2 TD (62 yds per game)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "DEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "DEN on a short week (5 days since last game), BUF had 6."
-      }
-     ],
-     "grid": {
-      "BUF": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 17.3,
-         "yds": 267.1,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 23.0,
-         "yds": 117.6,
-         "rank": 22,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 33.4,
-         "yds": 157.9,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 12.6,
-         "yds": 60.5,
-         "rank": 14,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.9 y/tgt",
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "11.6 y/tgt",
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "19.1%",
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "4.4 ypc",
-         "rank": 19,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 34% of dropbacks (avg 31%)",
-       "games": 14
-      },
-      "DEN": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 17.1,
-         "yds": 251.5,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "RB",
-         "v": 22.8,
-         "yds": 142.3,
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 26.0,
-         "yds": 123.2,
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 16.4,
-         "yds": 66.4,
-         "rank": 29,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "7.8 y/tgt",
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "13.2 y/tgt",
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "Rush",
-         "v": "20.4%",
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "4.6 ypc",
-         "rank": 24,
-         "tier": "green"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 36% of dropbacks (avg 31%)",
-       "games": 14
-      }
-     },
-     "changes": [
-      {
-       "team": "DEN",
-       "pos": "LB",
-       "name": "Jonathon Cooper",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "LB",
-       "name": "Alex Singleton",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "QB",
-       "name": "Sam Ehlinger",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "DT",
-       "name": "Tyler Onyedim",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "S",
-       "name": "Taylor Rapp",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "TE",
-       "name": "Dallen Bentley",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "OT",
-       "name": "Kage Casey",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "S",
-       "name": "Jalon Kilgore",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "OT",
-       "name": "Jude Bowry",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "DE",
-       "name": "Mike Danna",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "WR",
-       "name": "Skyler Bell",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "DE",
-       "name": "Landon Jackson",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "TE",
-       "name": "Keleki Latu",
-       "status": "Out"
-      },
-      {
-       "team": "BUF",
-       "pos": "LB",
-       "name": "Greg Rousseau",
-       "status": "Questionable"
-      }
-     ]
-    },
     "LAR @ SEA": {
      "trend": {
       "LAR": {
@@ -2729,6 +2341,12 @@
      },
      "changes": [
       {
+       "team": "ATL",
+       "pos": "CB",
+       "name": "Billy Bowman Jr.",
+       "status": "Out"
+      },
+      {
        "team": "TB",
        "pos": "RB",
        "name": "Bucky Irving",
@@ -3115,6 +2733,18 @@
      },
      "changes": [
       {
+       "team": "MIA",
+       "pos": "WR",
+       "name": "Jalen Reagor",
+       "status": "Out"
+      },
+      {
+       "team": "MIA",
+       "pos": "S",
+       "name": "Zayne Anderson",
+       "status": "Out"
+      },
+      {
        "team": "LAC",
        "pos": "OT",
        "name": "Isaiah World",
@@ -3160,18 +2790,6 @@
        "team": "MIA",
        "pos": "CB",
        "name": "JuJu Brents",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "WR",
-       "name": "Jalen Reagor",
-       "status": "Doubtful"
-      },
-      {
-       "team": "MIA",
-       "pos": "S",
-       "name": "Zayne Anderson",
        "status": "Questionable"
       },
       {
@@ -3932,6 +3550,12 @@
       },
       {
        "team": "NE",
+       "pos": "FB",
+       "name": "Reggie Gilliam",
+       "status": "Out"
+      },
+      {
+       "team": "NE",
        "pos": "QB",
        "name": "Drake Maye",
        "status": "Out"
@@ -3971,12 +3595,6 @@
        "pos": "TE",
        "name": "Jeremy Ruckert",
        "status": "Questionable"
-      },
-      {
-       "team": "NE",
-       "pos": "FB",
-       "name": "Reggie Gilliam",
-       "status": "Doubtful"
       }
      ],
      "next": [
