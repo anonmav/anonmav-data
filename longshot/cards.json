@@ -1,269 +1,10 @@
 {
- "updated_az": "2026-12-25T12:35:32-07:00",
+ "updated_az": "2026-12-25T12:50:32-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-12-25",
    "games": {
-    "MIA @ BOS": {
-     "trend": {
-      "MIA": {
-       "games": [
-        {
-         "d": "2026-12-17",
-         "opp": "MEM",
-         "home": false,
-         "w": false,
-         "s": "106-113",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "LAC",
-         "home": true,
-         "w": true,
-         "s": "117-106",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "SAC",
-         "home": true,
-         "w": true,
-         "s": "119-107",
-         "line": -14.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "CHI",
-         "home": true,
-         "w": true,
-         "s": "128-122",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "CHI",
-         "home": true,
-         "w": false,
-         "s": "110-143",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "BOS": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "WSH",
-         "home": true,
-         "w": true,
-         "s": "134-103",
-         "line": -7.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "WSH",
-         "home": true,
-         "w": true,
-         "s": "119-114",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "UTAH",
-         "home": true,
-         "w": true,
-         "s": "144-129",
-         "line": -12.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "DET",
-         "home": true,
-         "w": true,
-         "s": "118-115",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "POR",
-         "home": true,
-         "w": true,
-         "s": "107-104",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        5,
-        0
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        5,
-        0
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "mismatch",
-       "team": "BOS",
-       "tone": "up",
-       "text": "Derrick White (BOS, 5.2 ast): MIA allows 7.4 assists to PG/SG (+10% vs avg), game pace +1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIA",
-       "tone": "down",
-       "text": "Klay Thompson (MIA, 14.2 pts): BOS allows 21.1 points to PG/SG (-11% vs avg), game pace +1%."
-      }
-     ],
-     "stories": [],
-     "grid": {
-      "MIA": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 28.2,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 25.0,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 21.2,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 20.9,
-         "rank": 6,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 20.2,
-         "rank": 13,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "105.1 possessions (2nd fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "BOS": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 21.0,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 21.1,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 20.9,
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "PF",
-         "v": 21.3,
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 18.8,
-         "rank": 5,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.4 possessions (26th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "BOS",
-       "pos": "F",
-       "name": "Amari Williams",
-       "status": "Out"
-      }
-     ]
-    },
     "PHI @ LAL": {
      "trend": {
       "PHI": {
@@ -4812,10 +4553,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "CLE",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CLE WR KC Concepcion listed Questionable on the injury report."
+       "team": "BAL",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: BAL lost 13-10 to CLE on October 18."
       },
       {
        "kind": "mismatch",
@@ -4831,13 +4572,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "CLE",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CLE WR KC Concepcion listed Questionable on the injury report."
-      },
       {
        "kind": "story",
        "team": "BAL",
@@ -4981,6 +4715,12 @@
       },
       {
        "team": "CLE",
+       "pos": "DT",
+       "name": "Mike Hall Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "CLE",
        "pos": "WR",
        "name": "KC Concepcion",
        "status": "Questionable"
@@ -5049,12 +4789,6 @@
        "team": "BAL",
        "pos": "CB",
        "name": "Nate Wiggins",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "S",
-       "name": "Jaylinn Hawkins",
        "status": "Questionable"
       }
      ],
