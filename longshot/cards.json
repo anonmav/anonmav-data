@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-24T19:00:33-07:00",
+ "updated_az": "2026-12-24T19:30:35-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -817,6 +817,12 @@
        "status": "Out"
       },
       {
+       "team": "LAL",
+       "pos": "PG",
+       "name": "Luka Doncic",
+       "status": "Out"
+      },
+      {
        "team": "PHI",
        "pos": "C",
        "name": "Ariel Hukporti",
@@ -826,12 +832,6 @@
        "team": "PHI",
        "pos": "PF",
        "name": "LeBron James",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "LAL",
-       "pos": "PG",
-       "name": "Luka Doncic",
        "status": "Day-To-Day"
       },
       {
@@ -852,6 +852,20 @@
        "rank": 12,
        "n": 30,
        "v": 20.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "LAL",
+       "pos": "PG",
+       "out": "Luka Doncic",
+       "status": "Out",
+       "backup": "Collin Sexton",
+       "def": "PHI",
+       "rank": 8,
+       "n": 30,
+       "v": 23.4,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -1466,14 +1480,14 @@
      "changes": [
       {
        "team": "GS",
-       "pos": "G",
-       "name": "De'Anthony Melton",
+       "pos": "C",
+       "name": "Draymond Green",
        "status": "Out"
       },
       {
        "team": "GS",
-       "pos": "F",
-       "name": "Draymond Green",
+       "pos": "G",
+       "name": "De'Anthony Melton",
        "status": "Out"
       },
       {
@@ -1514,9 +1528,25 @@
       },
       {
        "team": "GS",
-       "pos": "G",
+       "pos": "PG",
        "name": "Stephen Curry",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "GS",
+       "pos": "C",
+       "out": "Draymond Green",
+       "status": "Out",
+       "backup": "Charles Bassey",
+       "def": "DEN",
+       "rank": 11,
+       "n": 30,
+       "v": 19.8,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     }
@@ -5638,8 +5668,8 @@
       },
       {
        "team": "BAL",
-       "pos": "CB",
-       "name": "Marlon Humphrey",
+       "pos": "S",
+       "name": "Jaylinn Hawkins",
        "status": "Questionable"
       }
      ],
