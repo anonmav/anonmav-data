@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-24T18:10:38-07:00",
+ "updated_az": "2026-12-24T18:30:40-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -706,6 +706,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "LAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAL G Luka Doncic listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "PHI",
        "tone": "up",
@@ -718,7 +725,15 @@
        "text": "LeBron James (PHI, 6.5 ast): LAL allows 3.8 assists to SF/PF (-10% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "LAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAL G Luka Doncic listed Out on the injury report."
+      }
+     ],
      "grid": {
       "PHI": {
        "n": 30,
@@ -832,6 +847,12 @@
        "team": "LAL",
        "pos": "PG",
        "name": "Luka Doncic",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "PHI",
+       "pos": "C",
+       "name": "Adem Bona",
        "status": "Day-To-Day"
       }
      ],
@@ -1467,14 +1488,14 @@
      "changes": [
       {
        "team": "GS",
-       "pos": "F",
-       "name": "Draymond Green",
+       "pos": "G",
+       "name": "De'Anthony Melton",
        "status": "Out"
       },
       {
        "team": "GS",
-       "pos": "G",
-       "name": "De'Anthony Melton",
+       "pos": "F",
+       "name": "Draymond Green",
        "status": "Out"
       },
       {
@@ -1503,14 +1524,14 @@
       },
       {
        "team": "DEN",
-       "pos": "G",
-       "name": "DeMar DeRozan",
+       "pos": "F",
+       "name": "Trevon Brazile",
        "status": "Out"
       },
       {
        "team": "DEN",
-       "pos": "F",
-       "name": "Trevon Brazile",
+       "pos": "G",
+       "name": "DeMar DeRozan",
        "status": "Out"
       },
       {
@@ -1524,420 +1545,8 @@
    }
   },
   "nfl": {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "games": {
-    "HOU @ PHI": {
-     "trend": {
-      "HOU": {
-       "games": [
-        {
-         "d": "2026-11-20",
-         "opp": "IND",
-         "home": true,
-         "w": true,
-         "s": "26-3",
-         "line": -12.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "BAL",
-         "home": true,
-         "w": true,
-         "s": "26-23",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-07",
-         "opp": "PIT",
-         "home": false,
-         "w": false,
-         "s": "10-13",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "WSH",
-         "home": false,
-         "w": false,
-         "s": "19-22",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "JAX",
-         "home": true,
-         "w": false,
-         "s": "10-16",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        2,
-        3
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "PHI": {
-       "games": [
-        {
-         "d": "2026-11-22",
-         "opp": "PIT",
-         "home": true,
-         "w": true,
-         "s": "19-16",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "DAL",
-         "home": false,
-         "w": true,
-         "s": "39-38",
-         "line": 9.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-06",
-         "opp": "ARI",
-         "home": false,
-         "w": false,
-         "s": "38-39",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "IND",
-         "home": true,
-         "w": false,
-         "s": "0-27",
-         "line": -3.0,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "SEA",
-         "home": true,
-         "w": false,
-         "s": "17-25",
-         "line": 11.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        0,
-        2
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "HOU",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "HOU on a short week (4 days since last game), PHI had 5."
-      },
-      {
-       "kind": "mismatch",
-       "team": "HOU",
-       "tone": "up",
-       "text": "C.J. Stroud (HOU, QB): PHI pressure 13% of dropbacks, his line allows 13% (lg 16%)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "HOU",
-       "tone": "down",
-       "text": "Xavier Hutchinson (HOU) draws Cooper DeJean on 44% of routes. ACE 40 est., tough draw."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "HOU",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "HOU on a short week (4 days since last game), PHI had 5."
-      },
-      {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PHI on a short week (5 days since last game), HOU had 4."
-      }
-     ],
-     "grid": {
-      "HOU": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 15.5,
-         "yds": 244.3,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 21.5,
-         "yds": 118.9,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 31.2,
-         "yds": 159.3,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "TE",
-         "v": 10.4,
-         "yds": 47.8,
-         "rank": 5,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.2 y/tgt",
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "9.5 y/tgt",
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "16.1%",
-         "rank": 11,
-         "tier": "yellow"
-        },
-        {
-         "k": "Run D",
-         "v": "4.1 ypc",
-         "rank": 8,
-         "tier": "red"
-        }
-       ],
-       "scheme": "4-3 base, blitzes 27% of dropbacks (avg 31%)",
-       "games": 14
-      },
-      "PHI": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 19.6,
-         "yds": 263.5,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "RB",
-         "v": 21.1,
-         "yds": 129.6,
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "WR",
-         "v": 39.2,
-         "yds": 182.4,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "TE",
-         "v": 10.4,
-         "yds": 45.1,
-         "rank": 6,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "8.7 y/tgt",
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "S",
-         "v": "11.0 y/tgt",
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "13.2%",
-         "rank": 29,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.3 ypc",
-         "rank": 17,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 26% of dropbacks (avg 31%)",
-       "games": 14
-      }
-     },
-     "changes": [
-      {
-       "team": "HOU",
-       "pos": "RG",
-       "name": "Ed Ingram",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "DT",
-       "name": "Tommy Togiai",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "LB",
-       "name": "Henry To'oTo'o",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "WR",
-       "name": "Darius Cooper",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "CB",
-       "name": "Riq Woolen",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "RB",
-       "name": "Will Shipley",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "TE",
-       "name": "Grant Calcaterra",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "OT",
-       "name": "Ajani Cornelius",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "WR",
-       "name": "Tank Dell",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "G",
-       "name": "Wyatt Teller",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "DT",
-       "name": "Jaden Crumedy",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "TE",
-       "name": "Marlin Klein",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "QB",
-       "name": "Tanner McKee",
-       "status": "New starter",
-       "prev": "Joe Milton III"
-      },
-      {
-       "team": "PHI",
-       "pos": "NT",
-       "name": "Jalen Carter",
-       "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "PHI",
-       "pos": "WR",
-       "out": "Darius Cooper",
-       "status": "Out",
-       "backup": "Erik Ezukanma",
-       "def": "HOU",
-       "rank": 13,
-       "n": 32,
-       "v": 31.2,
-       "yds": 159.3,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "GB @ CHI": {
      "trend": {
       "GB": {
