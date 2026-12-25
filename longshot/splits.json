@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-24T16:45:02-07:00",
- "slate": "2026-12-24",
+ "pulled_az": "2026-12-25T07:00:01-07:00",
+ "slate": "2026-12-25",
  "tz": "Arizona (MST)",
  "methodology": "Legs are never swapped after posting.",
  "note": "Legs are never swapped after posting. Starting November 16, NBA threes are left out of the live model card. The November 15 card included Devin Booker and Naz Reid Over 1.5 threes, and the November 16 card included Davion Mitchell Over 1.5 threes and Donovan Clingan Over 0.5 threes. They count.",
@@ -20,72 +20,473 @@
  },
  "splits": {
   "nba": {
-   "pulled_az": "2026-12-24T16:45:02-07:00",
-   "games": []
-  },
-  "nhl": {
-   "pulled_az": "2026-12-24T16:45:02-07:00",
-   "games": []
-  },
-  "nfl": {
-   "pulled_az": "2026-12-24T16:45:02-07:00",
+   "pulled_az": "2026-12-25T07:00:01-07:00",
    "games": [
     {
-     "game": "HOU @ PHI",
-     "start_az": "6:15 PM",
+     "game": "SAS @ NYK",
+     "start_az": "10:00 AM",
      "markets": {
       "moneyline": [
        {
-        "side": "PHI",
+        "side": "SAS",
         "line": 0,
-        "odds": 240,
-        "bets_pct": 22,
-        "money_pct": 40
+        "odds": -202,
+        "bets_pct": 65,
+        "money_pct": 73
        },
        {
-        "side": "HOU",
+        "side": "NYK",
         "line": 0,
-        "odds": -303,
-        "bets_pct": 78,
-        "money_pct": 60
+        "odds": 169,
+        "bets_pct": 35,
+        "money_pct": 27
        }
       ],
       "spread": [
        {
-        "side": "PHI",
-        "line": 6.5,
-        "odds": -108,
-        "bets_pct": 36,
-        "money_pct": 34
+        "side": "SAS",
+        "line": -5.5,
+        "odds": -102,
+        "bets_pct": 60,
+        "money_pct": 75
        },
        {
-        "side": "HOU",
-        "line": -6.5,
-        "odds": -110,
-        "bets_pct": 64,
-        "money_pct": 66
+        "side": "NYK",
+        "line": 5.5,
+        "odds": -118,
+        "bets_pct": 40,
+        "money_pct": 25
        }
       ],
       "total": [
        {
         "side": "over",
-        "line": 35.5,
-        "odds": -112,
-        "bets_pct": 72,
-        "money_pct": 53
+        "line": 213.5,
+        "odds": -110,
+        "bets_pct": 64,
+        "money_pct": 64
        },
        {
         "side": "under",
-        "line": 35.5,
-        "odds": -108,
-        "bets_pct": 28,
-        "money_pct": 47
+        "line": 213.5,
+        "odds": -110,
+        "bets_pct": 36,
+        "money_pct": 36
        }
       ]
      },
-     "public_side": "HOU",
+     "public_side": "SAS",
+     "notes": [
+      "SAS: money well ahead of tickets"
+     ]
+    },
+    {
+     "game": "MIA @ BOS",
+     "start_az": "12:30 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "BOS",
+        "line": 0,
+        "odds": -230,
+        "bets_pct": 85,
+        "money_pct": 71
+       },
+       {
+        "side": "MIA",
+        "line": 0,
+        "odds": 186,
+        "bets_pct": 15,
+        "money_pct": 29
+       }
+      ],
+      "spread": [
+       {
+        "side": "BOS",
+        "line": -6.5,
+        "odds": -108,
+        "bets_pct": 38,
+        "money_pct": 32
+       },
+       {
+        "side": "MIA",
+        "line": 6.5,
+        "odds": -114,
+        "bets_pct": 62,
+        "money_pct": 68
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 226.5,
+        "odds": -114,
+        "bets_pct": 66,
+        "money_pct": 54
+       },
+       {
+        "side": "under",
+        "line": 226.5,
+        "odds": -111,
+        "bets_pct": 34,
+        "money_pct": 46
+       }
+      ]
+     },
+     "public_side": "BOS",
+     "notes": []
+    },
+    {
+     "game": "PHI @ LAL",
+     "start_az": "3:00 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "PHI",
+        "line": 0,
+        "odds": -111,
+        "bets_pct": 30,
+        "money_pct": 58
+       },
+       {
+        "side": "LAL",
+        "line": 0,
+        "odds": -106,
+        "bets_pct": 70,
+        "money_pct": 42
+       }
+      ],
+      "spread": [
+       {
+        "side": "LAL",
+        "line": 1.5,
+        "odds": -118,
+        "bets_pct": 41,
+        "money_pct": 35
+       },
+       {
+        "side": "PHI",
+        "line": -1.5,
+        "odds": -102,
+        "bets_pct": 59,
+        "money_pct": 65
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 219.5,
+        "odds": -112,
+        "bets_pct": 53,
+        "money_pct": 50
+       },
+       {
+        "side": "under",
+        "line": 219.5,
+        "odds": -110,
+        "bets_pct": 47,
+        "money_pct": 50
+       }
+      ]
+     },
+     "public_side": "LAL",
      "notes": [
       "PHI: money well ahead of tickets"
+     ]
+    },
+    {
+     "game": "OKC @ MIN",
+     "start_az": "6:00 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "MIN",
+        "line": 0,
+        "odds": -202,
+        "bets_pct": 43,
+        "money_pct": 74
+       },
+       {
+        "side": "OKC",
+        "line": 0,
+        "odds": 167,
+        "bets_pct": 57,
+        "money_pct": 26
+       }
+      ],
+      "spread": [
+       {
+        "side": "MIN",
+        "line": -5.5,
+        "odds": -106,
+        "bets_pct": 65,
+        "money_pct": 60
+       },
+       {
+        "side": "OKC",
+        "line": 5.5,
+        "odds": -114,
+        "bets_pct": 35,
+        "money_pct": 40
+       }
+      ],
+      "total": [
+       {
+        "side": "under",
+        "line": 223.5,
+        "odds": -109,
+        "bets_pct": 44,
+        "money_pct": 46
+       },
+       {
+        "side": "over",
+        "line": 223.5,
+        "odds": -110,
+        "bets_pct": 56,
+        "money_pct": 54
+       }
+      ]
+     },
+     "public_side": "OKC",
+     "notes": [
+      "MIN: money well ahead of tickets"
+     ]
+    },
+    {
+     "game": "DEN @ GSW",
+     "start_az": "8:30 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "GSW",
+        "line": 0,
+        "odds": 162,
+        "bets_pct": 29,
+        "money_pct": 56
+       },
+       {
+        "side": "DEN",
+        "line": 0,
+        "odds": -194,
+        "bets_pct": 71,
+        "money_pct": 44
+       }
+      ],
+      "spread": [
+       {
+        "side": "DEN",
+        "line": -4.5,
+        "odds": -116,
+        "bets_pct": 64,
+        "money_pct": 68
+       },
+       {
+        "side": "GSW",
+        "line": 4.5,
+        "odds": -105,
+        "bets_pct": 36,
+        "money_pct": 32
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 234.5,
+        "odds": -107,
+        "bets_pct": 62,
+        "money_pct": 34
+       },
+       {
+        "side": "under",
+        "line": 234.5,
+        "odds": -112,
+        "bets_pct": 38,
+        "money_pct": 66
+       }
+      ]
+     },
+     "public_side": "DEN",
+     "notes": [
+      "GSW: money well ahead of tickets"
+     ]
+    }
+   ]
+  },
+  "nhl": {
+   "pulled_az": "2026-12-25T07:00:01-07:00",
+   "games": []
+  },
+  "nfl": {
+   "pulled_az": "2026-12-25T07:00:01-07:00",
+   "games": [
+    {
+     "game": "GB @ CHI",
+     "start_az": "11:00 AM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "CHI",
+        "line": 0,
+        "odds": -185,
+        "bets_pct": 87,
+        "money_pct": 92
+       },
+       {
+        "side": "GB",
+        "line": 0,
+        "odds": 154,
+        "bets_pct": 13,
+        "money_pct": 8
+       }
+      ],
+      "spread": [
+       {
+        "side": "GB",
+        "line": 3.5,
+        "odds": -118,
+        "bets_pct": 40,
+        "money_pct": 49
+       },
+       {
+        "side": "CHI",
+        "line": -3.5,
+        "odds": -103,
+        "bets_pct": 60,
+        "money_pct": 51
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 48,
+        "odds": -110,
+        "bets_pct": 84,
+        "money_pct": 85
+       },
+       {
+        "side": "under",
+        "line": 48,
+        "odds": -108,
+        "bets_pct": 16,
+        "money_pct": 15
+       }
+      ]
+     },
+     "public_side": "CHI",
+     "notes": []
+    },
+    {
+     "game": "BUF @ DEN",
+     "start_az": "2:30 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "DEN",
+        "line": 0,
+        "odds": 150,
+        "bets_pct": 14,
+        "money_pct": 9
+       },
+       {
+        "side": "BUF",
+        "line": 0,
+        "odds": -180,
+        "bets_pct": 86,
+        "money_pct": 91
+       }
+      ],
+      "spread": [
+       {
+        "side": "BUF",
+        "line": -3,
+        "odds": -118,
+        "bets_pct": 53,
+        "money_pct": 45
+       },
+       {
+        "side": "DEN",
+        "line": 3,
+        "odds": -102,
+        "bets_pct": 47,
+        "money_pct": 55
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 52.5,
+        "odds": -115,
+        "bets_pct": 77,
+        "money_pct": 78
+       },
+       {
+        "side": "under",
+        "line": 52.5,
+        "odds": -108,
+        "bets_pct": 23,
+        "money_pct": 22
+       }
+      ]
+     },
+     "public_side": "BUF",
+     "notes": []
+    },
+    {
+     "game": "LA @ SEA",
+     "start_az": "6:15 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "SEA",
+        "line": 0,
+        "odds": -195,
+        "bets_pct": 83,
+        "money_pct": 66
+       },
+       {
+        "side": "LA",
+        "line": 0,
+        "odds": 162,
+        "bets_pct": 17,
+        "money_pct": 34
+       }
+      ],
+      "spread": [
+       {
+        "side": "SEA",
+        "line": -3.5,
+        "odds": -110,
+        "bets_pct": 52,
+        "money_pct": 43
+       },
+       {
+        "side": "LA",
+        "line": 3.5,
+        "odds": -109,
+        "bets_pct": 48,
+        "money_pct": 57
+       }
+      ],
+      "total": [
+       {
+        "side": "under",
+        "line": 38.5,
+        "odds": -105,
+        "bets_pct": 16,
+        "money_pct": 22
+       },
+       {
+        "side": "over",
+        "line": 38.5,
+        "odds": -120,
+        "bets_pct": 84,
+        "money_pct": 78
+       }
+      ]
+     },
+     "public_side": "SEA",
+     "notes": [
+      "LA: money well ahead of tickets"
      ]
     }
    ]
