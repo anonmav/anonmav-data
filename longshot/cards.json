@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-25T22:00:38-07:00",
+ "updated_az": "2026-12-25T22:30:35-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "POR",
+       "tone": "up",
+       "text": "Ja Morant (POR, 5.4 ast): WSH allows 7.7 assists to PG/SG (+14% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Trae Young (WSH, 8.9 ast): POR allows 5.5 assists to PG/SG (-18% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "POR": {
@@ -445,6 +458,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CHA lost 111-97 to ATL on November 20."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHA",
+       "tone": "up",
+       "text": "Naz Reid (CHA, 8.6 reb): ATL allows 15.6 rebounds to C (+6% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "down",
+       "text": "Onyeka Okongwu (ATL, 7.9 reb): CHA allows 8.3 rebounds to SF/PF (-9% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -784,7 +809,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "up",
+       "text": "Aaron Nesmith (IND, 13.5 pts): UTAH allows 25.9 points to PG/SG (+9% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "IND": {
@@ -1089,6 +1121,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: NO lost 121-116 to BKN on December 10."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "up",
+       "text": "Mikel Brown Jr. (BKN, 14.9 pts): NO allows 26.5 points to PG/SG (+12% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "down",
+       "text": "Julius Randle (BKN, 22.1 pts): NO allows 20.4 points to SF/PF (-6% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -1363,6 +1407,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: TOR lost 121-114 to ORL on October 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "Ja'Kobe Walter (TOR, 11.1 pts): ORL allows 22.1 points to PG/SG (-6% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -1700,7 +1750,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "up",
+       "text": "Duncan Robinson (DET, 15.3 pts): CHI allows 23.7 points to SF/PF (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "down",
+       "text": "Norman Powell (CHI, 21.3 pts): DET allows 20.8 points to PG/SG (-12% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "DET": {
@@ -2019,6 +2082,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: PHX lost 113-109 to DAL on November 27."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DAL",
+       "tone": "down",
+       "text": "Zaccharie Risacher (DAL, 4.4 reb): PHX allows 8.4 rebounds to SF/PF (-8% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -2177,14 +2246,14 @@
       },
       {
        "team": "DAL",
-       "pos": "F",
-       "name": "Tobi Lawal",
+       "pos": "SF",
+       "name": "Naji Marshall",
        "status": "Day-To-Day"
       },
       {
        "team": "DAL",
        "pos": "F",
-       "name": "Naji Marshall",
+       "name": "Tobi Lawal",
        "status": "Day-To-Day"
       }
      ],
@@ -2371,6 +2440,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAC lost 115-97 to MEM on November 25."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "up",
+       "text": "Cameron Boozer (MEM, 8.8 reb): LAC allows 9.7 rebounds to SF/PF (+7% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "down",
+       "text": "Brandon Ingram (LAC, 15.8 pts): MEM allows 19.2 points to SF/PF (-12% vs avg)."
       }
      ],
      "stories": [
