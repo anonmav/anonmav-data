@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-26T10:05:31-07:00",
+ "updated_az": "2026-12-26T10:20:32-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -152,6 +152,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH F Kyshawn George listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "POR",
        "tone": "up",
@@ -164,7 +171,22 @@
        "text": "Trae Young (WSH, 8.9 ast): POR allows 5.5 assists to PG/SG (-18% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH F Kyshawn George listed Out on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "WSH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "WSH F Anthony Davis listed Out on the injury report."
+      }
+     ],
      "grid": {
       "POR": {
        "n": 30,
@@ -256,6 +278,12 @@
       }
      },
      "changes": [
+      {
+       "team": "WSH",
+       "pos": "C",
+       "name": "Deandre Ayton",
+       "status": "Out"
+      },
       {
        "team": "WSH",
        "pos": "F",
