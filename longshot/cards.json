@@ -1,360 +1,10 @@
 {
- "updated_az": "2026-12-25T18:00:36-07:00",
+ "updated_az": "2026-12-25T18:30:37-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-12-25",
    "games": {
-    "OKC @ MIN": {
-     "trend": {
-      "OKC": {
-       "games": [
-        {
-         "d": "2026-12-17",
-         "opp": "SAC",
-         "home": true,
-         "w": true,
-         "s": "113-102",
-         "line": -15.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "CHA",
-         "home": false,
-         "w": false,
-         "s": "109-121",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "ATL",
-         "home": false,
-         "w": true,
-         "s": "120-110",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "DET",
-         "home": true,
-         "w": false,
-         "s": "117-127",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "NO",
-         "home": false,
-         "w": true,
-         "s": "108-98",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        1
-       ],
-       "dog": [
-        1,
-        1
-       ]
-      },
-      "MIN": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "UTAH",
-         "home": false,
-         "w": true,
-         "s": "119-115",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "LAL",
-         "home": true,
-         "w": false,
-         "s": "118-121",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "LAL",
-         "home": true,
-         "w": false,
-         "s": "116-131",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "PHX",
-         "home": true,
-         "w": false,
-         "s": "113-119",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "MIL",
-         "home": false,
-         "w": true,
-         "s": "104-96",
-         "line": -11.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        0,
-        5,
-        0
-       ],
-       "fav": [
-        2,
-        2
-       ],
-       "dog": [
-        0,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "OKC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: OKC lost 113-106 to MIN on November 25."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIN",
-       "tone": "up",
-       "text": "Trey Lyles (MIN, 4.7 reb): OKC allows 9.6 rebounds to SF/PF (+6% vs avg)."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIN",
-       "tone": "down",
-       "text": "Ayo Dosunmu (MIN, 18.0 pts): OKC allows 22.1 points to PG/SG (-7% vs avg)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "OKC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: OKC lost 113-106 to MIN on November 25."
-      }
-     ],
-     "grid": {
-      "OKC": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 22.3,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 21.9,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "SF",
-         "v": 24.1,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 21.2,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 21.0,
-         "rank": 18,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.9 possessions (22nd fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "MIN": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.5,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 23.1,
-         "rank": 22,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 19.0,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 21.3,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "C",
-         "v": 17.2,
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "103.3 possessions (7th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MIN",
-       "pos": "SF",
-       "name": "Jonathan Kuminga",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Terrence Shannon Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Bones Hyland",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "F",
-       "name": "Joan Beringer",
-       "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Anthony Edwards",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "F",
-       "name": "Jaylin Williams",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "G",
-       "name": "Ajay Mitchell",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "G",
-       "name": "Jalen Williams",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "C",
-       "name": "Thomas Sorber",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "G",
-       "name": "Cason Wallace",
-       "status": "Out"
-      },
-      {
-       "team": "OKC",
-       "pos": "C",
-       "name": "Chet Holmgren",
-       "status": "Out"
-      }
-     ],
-     "next": [
-      {
-       "team": "MIN",
-       "pos": "SF",
-       "out": "Jonathan Kuminga",
-       "status": "Out",
-       "backup": "Zyon Pullin",
-       "def": "OKC",
-       "rank": 30,
-       "n": 30,
-       "v": 24.1,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": true
-      }
-     ]
-    },
     "DEN @ GS": {
      "trend": {
       "DEN": {
@@ -716,412 +366,8 @@
    }
   },
   "nfl": {
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "games": {
-    "LAR @ SEA": {
-     "trend": {
-      "LAR": {
-       "games": [
-        {
-         "d": "2026-11-15",
-         "opp": "ARI",
-         "home": false,
-         "w": true,
-         "s": "34-6",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-26",
-         "opp": "GB",
-         "home": true,
-         "w": true,
-         "s": "26-13",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-04",
-         "opp": "KC",
-         "home": true,
-         "w": false,
-         "s": "10-17",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "SF",
-         "home": false,
-         "w": false,
-         "s": "12-27",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "30-23",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        3,
-        0
-       ],
-       "dog": [
-        0,
-        2
-       ]
-      },
-      "SEA": {
-       "games": [
-        {
-         "d": "2026-11-15",
-         "opp": "LV",
-         "home": false,
-         "w": true,
-         "s": "21-13",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-11-29",
-         "opp": "SF",
-         "home": false,
-         "w": false,
-         "s": "17-20",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-08",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "36-10",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "NYG",
-         "home": true,
-         "w": true,
-         "s": "38-10",
-         "line": -9.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "PHI",
-         "home": false,
-         "w": true,
-         "s": "25-17",
-         "line": -11.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        4,
-        1
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "LAR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "LAR on a short week (5 days since last game), SEA had 6."
-      },
-      {
-       "kind": "mismatch",
-       "team": "SEA",
-       "tone": "up",
-       "text": "Jaxon Smith-Njigba (SEA) draws Cam Lampkin on 49% of routes. ACE 85 est., edge."
-      },
-      {
-       "kind": "history",
-       "team": "SEA",
-       "tone": "up",
-       "text": "Jaxon Smith-Njigba (SEA) vs this defense: 2 games, 201 yds, 1 TD (100 yds per game)."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "LAR",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "LAR on a short week (5 days since last game), SEA had 6."
-      }
-     ],
-     "grid": {
-      "LAR": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 14.9,
-         "yds": 230.6,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 18.8,
-         "yds": 113.6,
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 26.7,
-         "yds": 127.5,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 9.6,
-         "yds": 41.1,
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "5.9 y/tgt",
-         "rank": 1,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "10.6 y/tgt",
-         "rank": 13,
-         "tier": "yellow"
-        },
-        {
-         "k": "Rush",
-         "v": "11.2%",
-         "rank": 32,
-         "tier": "green"
-        },
-        {
-         "k": "Run D",
-         "v": "4.1 ypc",
-         "rank": 11,
-         "tier": "yellow"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 29% of dropbacks (avg 31%)",
-       "games": 14
-      },
-      "SEA": {
-       "n": 32,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "QB",
-         "v": 12.1,
-         "yds": 200.7,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "RB",
-         "v": 17.9,
-         "yds": 92.0,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "WR",
-         "v": 23.5,
-         "yds": 112.4,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "TE",
-         "v": 11.7,
-         "yds": 46.5,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "CB",
-         "v": "6.5 y/tgt",
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "S",
-         "v": "8.8 y/tgt",
-         "rank": 4,
-         "tier": "red"
-        },
-        {
-         "k": "Rush",
-         "v": "20.0%",
-         "rank": 3,
-         "tier": "red"
-        },
-        {
-         "k": "Run D",
-         "v": "3.6 ypc",
-         "rank": 1,
-         "tier": "red"
-        }
-       ],
-       "scheme": "3-4 base, blitzes 24% of dropbacks (avg 31%)",
-       "games": 14
-      }
-     },
-     "changes": [
-      {
-       "team": "LAR",
-       "pos": "LB",
-       "name": "Omar Speights",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "RB",
-       "name": "Zach Charbonnet",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "CB",
-       "name": "Josh Jobe",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "WR",
-       "name": "Irv Charles",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "QB",
-       "name": "Nick Mullens",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "OT",
-       "name": "Chase Lundt",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "OT",
-       "name": "Bobby Hart",
-       "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "DT",
-       "name": "Deven Eastern",
-       "status": "Out"
-      },
-      {
-       "team": "LAR",
-       "pos": "QB",
-       "name": "Ty Simpson",
-       "status": "Out"
-      },
-      {
-       "team": "LAR",
-       "pos": "WR",
-       "name": "Brennan Presley",
-       "status": "Out"
-      },
-      {
-       "team": "LAR",
-       "pos": "S",
-       "name": "Maximus Pulley",
-       "status": "Out"
-      },
-      {
-       "team": "LAR",
-       "pos": "DE",
-       "name": "Larrell Murchison",
-       "status": "Out"
-      },
-      {
-       "team": "LAR",
-       "pos": "DE",
-       "name": "Desjuan Johnson",
-       "status": "Out"
-      },
-      {
-       "team": "LAR",
-       "pos": "LB",
-       "name": "Myles Garrett",
-       "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "SEA",
-       "pos": "RB",
-       "out": "Zach Charbonnet",
-       "status": "Out",
-       "backup": "Emanuel Wilson",
-       "def": "LAR",
-       "rank": 4,
-       "n": 32,
-       "v": 18.8,
-       "yds": 113.6,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "CIN @ IND": {
      "trend": {
       "CIN": {
@@ -2852,6 +2098,12 @@
       },
       {
        "team": "NO",
+       "pos": "CB",
+       "name": "Martin Emerson Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "NO",
        "pos": "LB",
        "name": "Anfernee Jennings",
        "status": "Out"
@@ -2885,18 +2137,6 @@
        "team": "ARI",
        "pos": "S",
        "name": "Wydett Williams Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "LB",
-       "name": "Pete Werner",
-       "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "CB",
-       "name": "Martin Emerson Jr.",
        "status": "Questionable"
       },
       {
@@ -4384,6 +3624,12 @@
       },
       {
        "team": "LV",
+       "pos": "S",
+       "name": "Jeremy Chinn",
+       "status": "Out"
+      },
+      {
+       "team": "LV",
        "pos": "TE",
        "name": "Michael Mayer",
        "status": "Out"
@@ -4396,26 +3642,8 @@
       },
       {
        "team": "LV",
-       "pos": "DE",
-       "name": "Folorunso Fatukasi",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "NT",
-       "name": "Adam Butler",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
        "pos": "LB",
        "name": "Maxx Crosby",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "S",
-       "name": "Jeremy Chinn",
        "status": "Questionable"
       }
      ],
@@ -4749,6 +3977,12 @@
       },
       {
        "team": "KC",
+       "pos": "DE",
+       "name": "Felix Anudike-Uzomah",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
        "pos": "DT",
        "name": "Omarr Norman-Lott",
        "status": "Out"
@@ -4769,18 +4003,6 @@
        "team": "KC",
        "pos": "C",
        "name": "Creed Humphrey",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
-       "pos": "DE",
-       "name": "Felix Anudike-Uzomah",
-       "status": "Doubtful"
-      },
-      {
-       "team": "KC",
-       "pos": "CB",
-       "name": "L'Jarius Sneed",
        "status": "Questionable"
       }
      ],
@@ -5123,12 +4345,6 @@
       },
       {
        "team": "JAX",
-       "pos": "RB",
-       "name": "Bhayshul Tuten",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
        "pos": "RT",
        "name": "Daniel Faalele",
        "status": "Questionable"
@@ -5140,38 +4356,10 @@
        "status": "Questionable"
       },
       {
-       "team": "JAX",
-       "pos": "S",
-       "name": "Antonio Johnson",
-       "status": "Questionable"
-      },
-      {
        "team": "DAL",
        "pos": "NT",
        "name": "Otito Ogbonnia",
        "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "CB",
-       "name": "Cobie Durant",
-       "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "JAX",
-       "pos": "RB",
-       "out": "Bhayshul Tuten",
-       "status": "Questionable",
-       "backup": "J.K. Dobbins",
-       "def": "DAL",
-       "rank": 31,
-       "n": 32,
-       "v": 27.9,
-       "yds": 153.1,
-       "unit": "pts",
-       "sleeper": true
       }
      ]
     },
