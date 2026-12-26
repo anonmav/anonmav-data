@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-26T21:05:01+00:00",
+ "pulled_utc": "2026-12-26T21:20:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -463,7 +463,7 @@
      "pos": "F",
      "game": "IND @ UTAH",
      "start_utc": "2026-12-26T22:00Z",
-     "injury": "Day-To-Day",
+     "injury": null,
      "gp": 15.0,
      "min": 30.8,
      "pts": 18.0,
@@ -1378,7 +1378,7 @@
      "pos": "C",
      "game": "IND @ UTAH",
      "start_utc": "2026-12-26T22:00Z",
-     "injury": "Day-To-Day",
+     "injury": "Out",
      "gp": 12.0,
      "min": 21.0,
      "pts": 7.1,
@@ -1597,7 +1597,7 @@
      "fg3": 1.3
     }
    ],
-   "roster_utc": "2026-12-26T21:05:05+00:00",
+   "roster_utc": "2026-12-26T21:20:05+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
@@ -1713,7 +1713,7 @@
      "event_id": "401892998",
      "game": "CBJ @ WSH",
      "start_utc": "2026-12-27T01:00Z",
-     "line": "WSH -192",
+     "line": "WSH -185",
      "total": 6.5,
      "teams": [
       "CBJ",
@@ -3497,7 +3497,7 @@
      "sog": 1.641025641025641
     }
    ],
-   "roster_utc": "2026-12-26T21:05:09+00:00",
+   "roster_utc": "2026-12-26T21:20:11+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3639,7 +3639,7 @@
      "city": "Pittsburgh, PA",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 47,
+      "temp_f": 46,
       "wind_mph": 8,
       "gust_mph": 15
      },
@@ -5225,7 +5225,7 @@
      "pos": "QB",
      "game": "TB @ ATL",
      "start_utc": "2026-12-27T18:00Z",
-     "injury": null,
+     "injury": "Active",
      "gp": 11.0,
      "pass_ypg": 179.5,
      "rush_ypg": 8.9,
@@ -10283,7 +10283,7 @@
      "pos": "WR",
      "game": "NYG @ DET",
      "start_utc": "2026-12-29T01:15Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 13.0,
      "pass_ypg": null,
      "rush_ypg": 2.5,
@@ -10317,6 +10317,49 @@
      "u_snap": 53.5,
      "u_tgt": 9.0,
      "u_ay": 22.9
+    },
+    {
+     "id": "4692590",
+     "player": "Jalin Hyatt",
+     "team": "NYG",
+     "pos": "WR",
+     "game": "NYG @ DET",
+     "start_utc": "2026-12-29T01:15Z",
+     "injury": "Active",
+     "gp": 8.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 0.125,
+     "rec_ypg": 0.5,
+     "td": 0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 13,
+       "snap": 5.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 14,
+       "snap": 14.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      },
+      {
+       "w": 15,
+       "snap": 41.0,
+       "tgt": 5.6,
+       "ay": 10.0,
+       "t": 1
+      }
+     ],
+     "u_snap": 20.0,
+     "u_tgt": 5.6,
+     "u_ay": 10.0
     },
     {
      "id": "4361050",
@@ -10630,7 +10673,7 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-26T21:05:28+00:00",
+   "roster_utc": "2026-12-26T21:20:30+00:00",
    "rosters_checked": 24,
    "teams": 24
   }
