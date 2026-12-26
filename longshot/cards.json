@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-26T15:05:31-07:00",
+ "updated_az": "2026-12-26T15:20:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -258,6 +258,12 @@
       },
       {
        "team": "UTAH",
+       "pos": "C",
+       "name": "Jusuf Nurkic",
+       "status": "Out"
+      },
+      {
+       "team": "UTAH",
        "pos": "G",
        "name": "Josh Green",
        "status": "Out"
@@ -279,18 +285,6 @@
        "pos": "G",
        "name": "Ben Sheppard",
        "status": "Out"
-      },
-      {
-       "team": "UTAH",
-       "pos": "SF",
-       "name": "Lauri Markkanen",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "UTAH",
-       "pos": "C",
-       "name": "Jusuf Nurkic",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -307,6 +301,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "UTAH",
+       "pos": "C",
+       "out": "Jusuf Nurkic",
+       "status": "Out",
+       "backup": "Jaxson Hayes",
+       "def": "IND",
+       "rank": 22,
+       "n": 30,
+       "v": 21.6,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -2273,12 +2281,6 @@
       },
       {
        "team": "WSH",
-       "pos": "WR",
-       "name": "Brandon Aiyuk",
-       "status": "Out"
-      },
-      {
-       "team": "WSH",
        "pos": "S",
        "name": "Quan Martin",
        "status": "Out"
@@ -2294,6 +2296,22 @@
        "pos": "CB",
        "name": "James Pierre",
        "status": "Questionable"
+      }
+     ],
+     "next": [
+      {
+       "team": "WSH",
+       "pos": "WR",
+       "out": "Treylon Burks",
+       "status": "Out",
+       "backup": "Nick DeGennaro",
+       "def": "MIN",
+       "rank": 3,
+       "n": 32,
+       "v": 26.0,
+       "yds": 130.5,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -3043,6 +3061,20 @@
      "next": [
       {
        "team": "LAC",
+       "pos": "WR",
+       "out": "Tre' Harris",
+       "status": "Out",
+       "backup": "Luke Grimm",
+       "def": "MIA",
+       "rank": 11,
+       "n": 32,
+       "v": 30.6,
+       "yds": 143.6,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "LAC",
        "pos": "TE",
        "out": "David Njoku",
        "status": "Questionable",
@@ -3352,12 +3384,6 @@
       },
       {
        "team": "NO",
-       "pos": "CB",
-       "name": "Martin Emerson Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "NO",
        "pos": "LB",
        "name": "Anfernee Jennings",
        "status": "Out"
@@ -3390,12 +3416,6 @@
       {
        "team": "ARI",
        "pos": "S",
-       "name": "Wydett Williams Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "S",
        "name": "Andrew Wingard",
        "status": "Questionable"
       },
@@ -3403,6 +3423,12 @@
        "team": "ARI",
        "pos": "WR",
        "name": "Ke'Shawn Williams",
+       "status": "Questionable"
+      },
+      {
+       "team": "ARI",
+       "pos": "S",
+       "name": "Wydett Williams Jr.",
        "status": "Questionable"
       }
      ],
@@ -4152,17 +4178,17 @@
        "status": "Questionable"
       },
       {
+       "team": "CAR",
+       "pos": "LT",
+       "name": "Ikem Ekwonu",
+       "status": "Questionable"
+      },
+      {
        "team": "PIT",
        "pos": "QB",
        "name": "Will Howard",
        "status": "New starter",
        "prev": "Mason Rudolph"
-      },
-      {
-       "team": "CAR",
-       "pos": "OT",
-       "name": "Ikem Ekwonu",
-       "status": "Questionable"
       },
       {
        "team": "CAR",
@@ -4512,8 +4538,8 @@
       },
       {
        "team": "BAL",
-       "pos": "LB",
-       "name": "Mike Green",
+       "pos": "CB",
+       "name": "Nate Wiggins",
        "status": "Out"
       },
       {
@@ -4539,12 +4565,6 @@
        "pos": "RT",
        "name": "Tytus Howard",
        "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "CB",
-       "name": "Nate Wiggins",
-       "status": "Doubtful"
       },
       {
        "team": "BAL",
@@ -5915,6 +5935,30 @@
      },
      "changes": [
       {
+       "team": "NYG",
+       "pos": "WR",
+       "name": "Darnell Mooney",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "LG",
+       "name": "Jon Runyan",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "CB",
+       "name": "Deonte Banks",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
+       "pos": "CB",
+       "name": "Paulson Adebo",
+       "status": "Out"
+      },
+      {
        "team": "DET",
        "pos": "OT",
        "name": "Blake Miller",
@@ -5925,36 +5969,6 @@
        "pos": "OT",
        "name": "Giovanni Manu",
        "status": "Out"
-      },
-      {
-       "team": "NYG",
-       "pos": "WR",
-       "name": "Darnell Mooney",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "LG",
-       "name": "Jon Runyan",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "LB",
-       "name": "Kayvon Thibodeaux",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "CB",
-       "name": "Deonte Banks",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "CB",
-       "name": "Paulson Adebo",
-       "status": "Questionable"
       },
       {
        "team": "DET",
@@ -5998,7 +6012,7 @@
        "team": "NYG",
        "pos": "WR",
        "out": "Darnell Mooney",
-       "status": "Questionable",
+       "status": "Out",
        "backup": "Calvin Austin III",
        "def": "DET",
        "rank": 27,
