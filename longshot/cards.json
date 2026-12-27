@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-26T22:30:31-07:00",
+ "updated_az": "2026-12-27T06:00:34-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1566,18 +1566,6 @@
       },
       {
        "team": "ORL",
-       "pos": "G",
-       "name": "Kevin Porter Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "ORL",
-       "pos": "G",
-       "name": "Jase Richardson",
-       "status": "Out"
-      },
-      {
-       "team": "ORL",
        "pos": "F",
        "name": "Franz Wagner",
        "status": "Out"
@@ -1634,6 +1622,18 @@
        "team": "MIL",
        "pos": "C",
        "name": "Kel'el Ware",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "ORL",
+       "pos": "G",
+       "name": "Jase Richardson",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "ORL",
+       "pos": "G",
+       "name": "Kevin Porter Jr.",
        "status": "Day-To-Day"
       }
      ],
@@ -2243,12 +2243,6 @@
      "changes": [
       {
        "team": "DET",
-       "pos": "PF",
-       "name": "John Collins",
-       "status": "Out"
-      },
-      {
-       "team": "DET",
        "pos": "C",
        "name": "Jalen Duren",
        "status": "Out"
@@ -2282,6 +2276,12 @@
        "pos": "G",
        "name": "Shaedon Sharpe",
        "status": "Out"
+      },
+      {
+       "team": "DET",
+       "pos": "PF",
+       "name": "John Collins",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -3384,16 +3384,6 @@
       "LAC": {
        "games": [
         {
-         "d": "2026-12-17",
-         "opp": "CHA",
-         "home": false,
-         "w": false,
-         "s": "86-109",
-         "line": 4.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-19",
          "opp": "MIA",
          "home": false,
@@ -3432,6 +3422,16 @@
          "line": 5.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-27",
+         "opp": "MEM",
+         "home": true,
+         "w": false,
+         "s": "100-122",
+         "line": 9.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -3455,6 +3455,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAC on the second night of a back-to-back, PHI rested 1 day."
+      },
+      {
        "kind": "mismatch",
        "team": "LAC",
        "tone": "up",
@@ -3467,7 +3474,15 @@
        "text": "Brook Lopez (LAC, 13.2 pts): PHI allows 18.6 points to C (-10% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAC on the second night of a back-to-back, PHI rested 1 day."
+      }
+     ],
      "grid": {
       "PHI": {
        "n": 30,
@@ -3567,12 +3582,6 @@
       },
       {
        "team": "LAC",
-       "pos": "PG",
-       "name": "Darius Garland",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
        "pos": "F",
        "name": "Isaiah Jackson",
        "status": "Out"
@@ -3594,6 +3603,12 @@
        "pos": "C",
        "name": "Ariel Hukporti",
        "status": "Out"
+      },
+      {
+       "team": "LAC",
+       "pos": "PG",
+       "name": "Darius Garland",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -3610,20 +3625,6 @@
        "yds": null,
        "unit": "pts",
        "sleeper": false
-      },
-      {
-       "team": "LAC",
-       "pos": "PG",
-       "out": "Darius Garland",
-       "status": "Out",
-       "backup": "Keaton Wagler",
-       "def": "PHI",
-       "rank": 9,
-       "n": 30,
-       "v": 23.7,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -3631,16 +3632,6 @@
      "trend": {
       "MEM": {
        "games": [
-        {
-         "d": "2026-12-17",
-         "opp": "MIA",
-         "home": true,
-         "w": true,
-         "s": "113-106",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
         {
          "d": "2026-12-19",
          "opp": "HOU",
@@ -3680,6 +3671,16 @@
          "line": -5.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-27",
+         "opp": "LAC",
+         "home": false,
+         "w": true,
+         "s": "122-100",
+         "line": -9.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -3692,11 +3693,11 @@
         0
        ],
        "fav": [
-        2,
+        3,
         1
        ],
        "dog": [
-        1,
+        0,
         1
        ]
       },
@@ -3776,9 +3777,9 @@
       {
        "kind": "story",
        "team": "MEM",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MEM lost 103-95 to LAL on November 29."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MEM on the second night of a back-to-back, LAL rested 1 day."
       },
       {
        "kind": "mismatch",
@@ -3794,6 +3795,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "MEM",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MEM on the second night of a back-to-back, LAL rested 1 day."
+      },
       {
        "kind": "story",
        "team": "MEM",
