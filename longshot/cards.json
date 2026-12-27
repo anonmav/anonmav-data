@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-26T22:00:32-07:00",
+ "updated_az": "2026-12-26T22:30:31-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: OKC lost 119-98 to HOU on October 31."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "Alperen Sengun (HOU, 7.4 ast): OKC allows 4.5 assists to C (+7% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "down",
+       "text": "Kenrich Williams (OKC, 4.2 reb): HOU allows 5.2 rebounds to PG/SG (-15% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -505,6 +517,12 @@
        "text": "WSH on the second night of a back-to-back, CLE rested 3 days."
       },
       {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "up",
+       "text": "James Harden (CLE, 6.7 ast): WSH allows 7.7 assists to PG/SG (+14% vs avg)."
+      },
+      {
        "kind": "story",
        "team": "WSH",
        "effect": "helps",
@@ -817,11 +835,16 @@
        "text": "CHA on the second night of a back-to-back, MIA rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "MIA",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "CHA",
        "tone": "up",
-       "text": "Revenge spot: MIA lost 115-110 to CHA on October 24."
+       "text": "Grayson Allen (CHA, 14.0 pts): MIA allows 26.8 points to PG/SG (+13% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Bam Adebayo (MIA, 8.5 reb): CHA allows 11.3 rebounds to C (-23% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -1111,11 +1134,16 @@
        "text": "BKN on the second night of a back-to-back, NY rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "BKN",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "NY",
        "tone": "up",
-       "text": "Revenge spot: BKN lost 103-90 to NY on November 2."
+       "text": "Josh Hart (NY, 4.7 ast): BKN allows 7.1 assists to PG/SG (+5% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "down",
+       "text": "Karl-Anthony Towns (NY, 13.4 reb): BKN allows 12.6 rebounds to C (-14% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -1405,11 +1433,16 @@
        "text": "ORL on the second night of a back-to-back, MIL rested 3 days."
       },
       {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "ORL",
        "tone": "up",
-       "text": "Revenge spot: MIL lost 107-99 to ORL on November 13."
+       "text": "Wendell Carter Jr. (ORL, 8.5 reb): MIL allows 16.6 rebounds to C (+13% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Brayden Burries (MIL, 5.6 reb): ORL allows 5.7 rebounds to PG/SG (-7% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -1787,6 +1820,12 @@
        "effect": "hurts",
        "tone": "down",
        "text": "UTAH on the second night of a back-to-back, SAC rested 3 days."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "up",
+       "text": "Zach LaVine (SAC, 19.7 pts): UTAH allows 25.9 points to PG/SG (+9% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -2102,7 +2141,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "DET",
+       "tone": "down",
+       "text": "Daniss Jenkins (DET, 4.4 ast): POR allows 5.5 assists to PG/SG (-18% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "POR": {
@@ -2407,6 +2453,18 @@
        "effect": "hurts",
        "tone": "down",
        "text": "ATL on the second night of a back-to-back, SA rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Victor Wembanyama (SA, 31.9 pts): ATL allows 22.9 points to SF/PF (+5% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "down",
+       "text": "Devin Vassell (SA, 12.1 pts): ATL allows 22.3 points to PG/SG (-6% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -2747,11 +2805,16 @@
        "text": "IND on the second night of a back-to-back, DEN rested 1 day."
       },
       {
-       "kind": "story",
+       "kind": "mismatch",
        "team": "IND",
-       "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: IND lost 114-102 to DEN on November 7."
+       "text": "Pascal Siakam (IND, 21.9 pts): DEN allows 23.8 points to SF/PF (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "down",
+       "text": "Nikola Jokic (DEN, 9.1 ast): IND allows 4.0 assists to C (-5% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3057,6 +3120,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIN lost 119-114 to GS on October 28."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "LaMelo Ball (MIN, 6.4 ast): GS allows 7.3 assists to PG/SG (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Draymond Green (GS, 5.9 ast): MIN allows 3.4 assists to SF/PF (-19% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -3378,7 +3453,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "up",
+       "text": "Max Strus (LAC, 4.4 reb): PHI allows 7.2 rebounds to PG/SG (+18% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "down",
+       "text": "Brook Lopez (LAC, 13.2 pts): PHI allows 18.6 points to C (-10% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "PHI": {
@@ -3691,6 +3779,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MEM lost 103-95 to LAL on November 29."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "up",
+       "text": "Cam Spencer (MEM, 6.1 ast): LAL allows 7.6 assists to PG/SG (+12% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAL",
+       "tone": "down",
+       "text": "Walker Kessler (LAL, 11.3 reb): MEM allows 13.3 rebounds to C (-9% vs avg)."
       }
      ],
      "stories": [
