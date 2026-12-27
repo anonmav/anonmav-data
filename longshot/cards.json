@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T16:00:32-07:00",
+ "updated_az": "2026-12-27T16:10:30-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -4493,256 +4493,6 @@
   "nhl": {
    "day": "2026-12-27",
    "games": {
-    "EDM @ CBJ": {
-     "trend": {
-      "EDM": {
-       "games": [
-        {
-         "d": "2026-12-13",
-         "opp": "OTT",
-         "home": false,
-         "w": true,
-         "s": "1-0",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-15",
-         "opp": "MTL",
-         "home": false,
-         "w": false,
-         "s": "1-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "UTA",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "ANA",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      },
-      "CBJ": {
-       "games": [
-        {
-         "d": "2026-12-18",
-         "opp": "SEA",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "LA",
-         "home": true,
-         "w": true,
-         "s": "6-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "PHI",
-         "home": false,
-         "w": true,
-         "s": "4-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "MTL",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "WSH",
-         "home": false,
-         "w": false,
-         "s": "4-6",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "CBJ",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CBJ on the second night of a back-to-back, EDM rested 6 days."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CBJ",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "CBJ on the second night of a back-to-back, EDM rested 6 days."
-      }
-     ],
-     "grid": {
-      "EDM": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.69,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 26.6,
-         "rank": 15,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 15,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Devon Levi 0.903 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "CBJ": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.19,
-         "rank": 18,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 28.6,
-         "rank": 22,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 77.0,
-         "rank": 21,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Jet Greaves 0.890 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "CBJ",
-       "pos": "C",
-       "name": "Adam Fantilli",
-       "status": "Out"
-      },
-      {
-       "team": "CBJ",
-       "pos": "LW",
-       "name": "Dmitri Voronkov",
-       "status": "Out"
-      },
-      {
-       "team": "EDM",
-       "pos": "D",
-       "name": "Shakir Mukhamadullin",
-       "status": "Out"
-      }
-     ]
-    },
     "DAL @ MTL": {
      "trend": {
       "DAL": {
@@ -5497,15 +5247,15 @@
      "changes": [
       {
        "team": "NYI",
-       "pos": "RW",
-       "name": "Mitchell Chaffee",
+       "pos": "G",
+       "name": "Ilya Sorokin",
        "status": "Out"
       },
       {
        "team": "NYI",
-       "pos": "G",
-       "name": "Ilya Sorokin",
-       "status": "Day-To-Day"
+       "pos": "RW",
+       "name": "Mitchell Chaffee",
+       "status": "Out"
       }
      ]
     },
