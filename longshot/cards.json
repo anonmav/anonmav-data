@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T13:00:34-07:00",
+ "updated_az": "2026-12-27T13:10:35-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -517,11 +517,10 @@
        "text": "James Harden (CLE, 6.7 ast): WSH allows 7.5 assists to PG/SG (+12% vs avg)."
       },
       {
-       "kind": "story",
+       "kind": "mismatch",
        "team": "WSH",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: WSH lost 125-112 to CLE on December 23."
+       "tone": "down",
+       "text": "Bilal Coulibaly (WSH, 3.5 reb): CLE allows 5.8 rebounds to PG/SG (-6% vs avg)."
       }
      ],
      "stories": [
@@ -2869,7 +2868,7 @@
        "team": "IND",
        "effect": "hurts",
        "tone": "down",
-       "text": "IND on the second night of a back-to-back, DEN rested 1 day."
+       "text": "IND F Pascal Siakam listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -2885,6 +2884,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND F Pascal Siakam listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "IND",
@@ -3028,9 +3034,21 @@
        "status": "Out"
       },
       {
+       "team": "IND",
+       "pos": "F",
+       "name": "Pascal Siakam",
+       "status": "Out"
+      },
+      {
        "team": "DEN",
        "pos": "PF",
        "name": "Rui Hachimura",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
+       "name": "Johnny Furphy",
        "status": "Day-To-Day"
       }
      ]
@@ -4731,8 +4749,32 @@
       },
       {
        "team": "KC",
+       "pos": "OT",
+       "name": "Diego Pounds",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
        "pos": "DT",
        "name": "Omarr Norman-Lott",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
+       "pos": "QB",
+       "name": "Garrett Nussmeier",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
+       "pos": "DT",
+       "name": "Marcus Harris",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
+       "pos": "OT",
+       "name": "Fred Johnson",
        "status": "Out"
       },
       {
@@ -4743,14 +4785,20 @@
       },
       {
        "team": "SF",
-       "pos": "LB",
-       "name": "Dre Greenlaw",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Kurtis Rourke",
+       "status": "Out"
       },
       {
-       "team": "KC",
-       "pos": "C",
-       "name": "Creed Humphrey",
+       "team": "SF",
+       "pos": "DE",
+       "name": "Khalid Kareem",
+       "status": "Out"
+      },
+      {
+       "team": "SF",
+       "pos": "LB",
+       "name": "Dre Greenlaw",
        "status": "Questionable"
       }
      ],
