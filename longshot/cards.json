@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T15:15:01-07:00",
+ "updated_az": "2026-12-27T15:20:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2317,7 +2317,7 @@
       },
       {
        "team": "SA",
-       "pos": "G",
+       "pos": "SG",
        "name": "Stephon Castle",
        "status": "Day-To-Day"
       },
@@ -2633,6 +2633,18 @@
      },
      "changes": [
       {
+       "team": "IND",
+       "pos": "SG",
+       "name": "Aaron Nesmith",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "PF",
+       "name": "Pascal Siakam",
+       "status": "Out"
+      },
+      {
        "team": "DEN",
        "pos": "F",
        "name": "Spencer Jones",
@@ -2648,18 +2660,6 @@
        "team": "DEN",
        "pos": "G",
        "name": "DeMar DeRozan",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Aaron Nesmith",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "F",
-       "name": "Pascal Siakam",
        "status": "Out"
       },
       {
@@ -2697,6 +2697,36 @@
        "pos": "G",
        "name": "Johnny Furphy",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "IND",
+       "pos": "SG",
+       "out": "Aaron Nesmith",
+       "status": "Out",
+       "backup": "Braden Smith",
+       "def": "DEN",
+       "rank": 16,
+       "n": 30,
+       "v": 22.5,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "IND",
+       "pos": "PF",
+       "out": "Pascal Siakam",
+       "status": "Out",
+       "backup": "Obi Toppin",
+       "def": "DEN",
+       "rank": 22,
+       "n": 30,
+       "v": 23.3,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -3308,20 +3338,32 @@
      "changes": [
       {
        "team": "PHI",
+       "pos": "PF",
+       "name": "LeBron James",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
        "pos": "C",
        "name": "Joel Embiid",
        "status": "Out"
       },
       {
        "team": "LAC",
-       "pos": "F",
-       "name": "Isaiah Jackson",
+       "pos": "PG",
+       "name": "Darius Garland",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
+       "pos": "SG",
+       "name": "Brandon Ingram",
        "status": "Out"
       },
       {
        "team": "LAC",
        "pos": "F",
-       "name": "Brandon Ingram",
+       "name": "Isaiah Jackson",
        "status": "Out"
       },
       {
@@ -3338,21 +3380,9 @@
       },
       {
        "team": "PHI",
-       "pos": "F",
-       "name": "LeBron James",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
        "pos": "C",
        "name": "Ariel Hukporti",
        "status": "Out"
-      },
-      {
-       "team": "LAC",
-       "pos": "PG",
-       "name": "Darius Garland",
-       "status": "Day-To-Day"
       },
       {
        "team": "LAC",
@@ -3362,6 +3392,20 @@
       }
      ],
      "next": [
+      {
+       "team": "PHI",
+       "pos": "PF",
+       "out": "LeBron James",
+       "status": "Out",
+       "backup": "Dominick Barlow",
+       "def": "LAC",
+       "rank": 29,
+       "n": 30,
+       "v": 24.5,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
       {
        "team": "PHI",
        "pos": "C",
