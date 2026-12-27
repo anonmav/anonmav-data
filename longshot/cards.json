@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T12:10:33-07:00",
+ "updated_az": "2026-12-27T12:15:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -324,12 +324,6 @@
        "pos": "C",
        "name": "Chet Holmgren",
        "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "PF",
-       "name": "Jabari Smith Jr.",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -638,6 +632,12 @@
      },
      "changes": [
       {
+       "team": "WSH",
+       "pos": "SG",
+       "name": "Kyshawn George",
+       "status": "Out"
+      },
+      {
        "team": "CLE",
        "pos": "G",
        "name": "Jaylon Tyson",
@@ -669,21 +669,25 @@
       },
       {
        "team": "WSH",
-       "pos": "SG",
-       "name": "Kyshawn George",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "WSH",
-       "pos": "PF",
-       "name": "Anthony Davis",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "WSH",
        "pos": "G",
        "name": "Will Riley",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "WSH",
+       "pos": "SG",
+       "out": "Kyshawn George",
+       "status": "Out",
+       "backup": "Bilal Coulibaly",
+       "def": "CLE",
+       "rank": 23,
+       "n": 30,
+       "v": 23.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -968,8 +972,14 @@
       },
       {
        "team": "CHA",
-       "pos": "C",
+       "pos": "PF",
        "name": "Naz Reid",
+       "status": "Out"
+      },
+      {
+       "team": "CHA",
+       "pos": "C",
+       "name": "Moussa Diabate",
        "status": "Out"
       },
       {
@@ -977,18 +987,6 @@
        "pos": "G",
        "name": "Kon Knueppel",
        "status": "Out"
-      },
-      {
-       "team": "CHA",
-       "pos": "SG",
-       "name": "Grayson Allen",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CHA",
-       "pos": "C",
-       "name": "Moussa Diabate",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1005,6 +1003,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "CHA",
+       "pos": "PF",
+       "out": "Naz Reid",
+       "status": "Out",
+       "backup": "Tidjane Salaun",
+       "def": "MIA",
+       "rank": 4,
+       "n": 30,
+       "v": 20.8,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -1648,12 +1660,6 @@
        "status": "Out"
       },
       {
-       "team": "MIL",
-       "pos": "C",
-       "name": "Kel'el Ware",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "ORL",
        "pos": "G",
        "name": "Kevin Porter Jr.",
@@ -1958,6 +1964,12 @@
        "status": "Out"
       },
       {
+       "team": "UTAH",
+       "pos": "C",
+       "name": "Jusuf Nurkic",
+       "status": "Out"
+      },
+      {
        "team": "SAC",
        "pos": "PF",
        "name": "Keegan Murray",
@@ -1980,12 +1992,6 @@
        "pos": "G",
        "name": "Josh Green",
        "status": "Out"
-      },
-      {
-       "team": "UTAH",
-       "pos": "C",
-       "name": "Jusuf Nurkic",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -2004,15 +2010,15 @@
        "sleeper": false
       },
       {
-       "team": "SAC",
-       "pos": "PF",
-       "out": "Keegan Murray",
+       "team": "UTAH",
+       "pos": "C",
+       "out": "Jusuf Nurkic",
        "status": "Out",
-       "backup": "Precious Achiuwa",
-       "def": "UTAH",
-       "rank": 23,
+       "backup": "Jaxson Hayes",
+       "def": "SAC",
+       "rank": 24,
        "n": 30,
-       "v": 23.3,
+       "v": 21.9,
        "yds": null,
        "unit": "pts",
        "sleeper": true
@@ -2272,6 +2278,12 @@
      "changes": [
       {
        "team": "DET",
+       "pos": "PF",
+       "name": "John Collins",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
        "pos": "C",
        "name": "Jalen Duren",
        "status": "Out"
@@ -2311,12 +2323,6 @@
        "pos": "G",
        "name": "Shaedon Sharpe",
        "status": "Out"
-      },
-      {
-       "team": "DET",
-       "pos": "PF",
-       "name": "John Collins",
-       "status": "Day-To-Day"
       },
       {
        "team": "DET",
@@ -2610,6 +2616,12 @@
       },
       {
        "team": "SA",
+       "pos": "C",
+       "name": "Victor Wembanyama",
+       "status": "Out"
+      },
+      {
+       "team": "SA",
        "pos": "F",
        "name": "Jayden Quaintance",
        "status": "Out"
@@ -2664,12 +2676,6 @@
       },
       {
        "team": "SA",
-       "pos": "C",
-       "name": "Victor Wembanyama",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SA",
        "pos": "G",
        "name": "Jordan McLaughlin",
        "status": "Day-To-Day"
@@ -2692,6 +2698,20 @@
        "rank": 2,
        "n": 30,
        "v": 19.5,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "SA",
+       "pos": "C",
+       "out": "Victor Wembanyama",
+       "status": "Out",
+       "backup": "Luke Kornet",
+       "def": "ATL",
+       "rank": 16,
+       "n": 30,
+       "v": 20.8,
        "yds": null,
        "unit": "pts",
        "sleeper": false
