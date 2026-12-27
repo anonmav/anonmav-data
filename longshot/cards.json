@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T13:15:01-07:00",
+ "updated_az": "2026-12-27T13:20:30-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2868,7 +2868,7 @@
        "team": "IND",
        "effect": "hurts",
        "tone": "down",
-       "text": "IND F Pascal Siakam listed Out on the injury report."
+       "text": "IND G Aaron Nesmith listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -2884,6 +2884,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "IND",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "IND G Aaron Nesmith listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "IND",
@@ -3018,6 +3025,18 @@
       {
        "team": "IND",
        "pos": "G",
+       "name": "Aaron Nesmith",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "F",
+       "name": "Pascal Siakam",
+       "status": "Out"
+      },
+      {
+       "team": "IND",
+       "pos": "G",
        "name": "Tyrese Haliburton",
        "status": "Out"
       },
@@ -3031,12 +3050,6 @@
        "team": "IND",
        "pos": "G",
        "name": "Ben Sheppard",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "F",
-       "name": "Pascal Siakam",
        "status": "Out"
       },
       {
@@ -5570,220 +5583,6 @@
   "nhl": {
    "day": "2026-12-27",
    "games": {
-    "PHI @ CHI": {
-     "trend": {
-      "PHI": {
-       "games": [
-        {
-         "d": "2026-12-15",
-         "opp": "FLA",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-17",
-         "opp": "NYR",
-         "home": true,
-         "w": true,
-         "s": "4-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "DET",
-         "home": true,
-         "w": true,
-         "s": "5-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "BOS",
-         "home": false,
-         "w": true,
-         "s": "4-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "CBJ",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        5,
-        0,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        2,
-        1
-       ]
-      },
-      "CHI": {
-       "games": [
-        {
-         "d": "2026-12-09",
-         "opp": "PIT",
-         "home": false,
-         "w": false,
-         "s": "3-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-11",
-         "opp": "WPG",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-13",
-         "opp": "UTA",
-         "home": true,
-         "w": false,
-         "s": "1-7",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "OTT",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "OTT",
-         "home": true,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        1,
-        4
-       ]
-      }
-     },
-     "watch": [],
-     "stories": [],
-     "grid": {
-      "PHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.23,
-         "rank": 19,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 27.3,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 78.0,
-         "rank": 19,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Joseph Woll 0.893 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "CHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.85,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 30.3,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 81.0,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Spencer Knight 0.884 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "NYR @ STL": {
      "trend": {
       "NYR": {
