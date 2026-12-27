@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-27T21:20:02+00:00",
+ "pulled_utc": "2026-12-27T21:30:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -9,7 +9,7 @@
      "game": "WSH @ CLE",
      "start_utc": "2026-12-27T23:00Z",
      "line": "CLE -10.5",
-     "total": 227.5,
+     "total": 228.5,
      "teams": [
       "WSH",
       "CLE"
@@ -68,7 +68,7 @@
      "event_id": "401910200",
      "game": "UTAH @ SAC",
      "start_utc": "2026-12-27T23:00Z",
-     "line": "UTAH -2.5",
+     "line": "UTAH -3.5",
      "total": 234.5,
      "teams": [
       "UTAH",
@@ -84,7 +84,7 @@
      "game": "POR @ DET",
      "start_utc": "2026-12-28T00:00Z",
      "line": "DET -1.5",
-     "total": 218.5,
+     "total": 219.5,
      "teams": [
       "POR",
       "DET"
@@ -1018,7 +1018,7 @@
      "pos": "G",
      "game": "PHI @ LAC",
      "start_utc": "2026-12-28T02:00Z",
-     "injury": "Day-To-Day",
+     "injury": "Out",
      "gp": 28.0,
      "min": 31.4,
      "pts": 18.9,
@@ -1792,7 +1792,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-27T21:20:07+00:00",
+   "roster_utc": "2026-12-27T21:30:05+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3407,37 +3407,13 @@
      "sog": 2.0526315789473686
     }
    ],
-   "roster_utc": "2026-12-27T21:20:13+00:00",
+   "roster_utc": "2026-12-27T21:30:10+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
   "nfl": {
    "label": "Tonight",
    "games": [
-    {
-     "event_id": "401873153",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "line": "SF -1.5",
-     "total": 47.5,
-     "teams": [
-      "SF",
-      "KC"
-     ],
-     "line_open": "SF +2.5",
-     "total_open": 46.5,
-     "indoor": false,
-     "city": "Kansas City, MO",
-     "wx": {
-      "cond": "Partly sunny",
-      "temp_f": 48,
-      "wind_mph": 1,
-      "gust_mph": 2
-     },
-     "move": {
-      "spread": -4.0
-     }
-    },
     {
      "event_id": "401873154",
      "game": "JAX @ DAL",
@@ -3474,628 +3450,6 @@
     }
    ],
    "players": [
-    {
-     "id": "4361741",
-     "player": "Brock Purdy",
-     "team": "SF",
-     "pos": "QB",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": null,
-     "gp": 13.0,
-     "pass_ypg": 267.4,
-     "rush_ypg": 21.2,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 34.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "3117251",
-     "player": "Christian McCaffrey",
-     "team": "SF",
-     "pos": "RB",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": null,
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 59.0,
-     "rec_pg": 4.428571428571429,
-     "rec_ypg": 47.4,
-     "td": 17.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 81.0,
-       "tgt": 24.2,
-       "ay": null,
-       "t": 8
-      },
-      {
-       "w": 14,
-       "snap": 74.0,
-       "tgt": 14.8,
-       "ay": null,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 65.0,
-       "tgt": 21.2,
-       "ay": null,
-       "t": 7
-      }
-     ],
-     "u_snap": 73.3,
-     "u_tgt": 20.1,
-     "u_ay": null
-    },
-    {
-     "id": "4696044",
-     "player": "Kaelon Black",
-     "team": "SF",
-     "pos": "RB",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": null,
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 34.3,
-     "rec_pg": 0.5714285714285714,
-     "rec_ypg": 2.6,
-     "td": 4.0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 19.0,
-       "tgt": 3.0,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 14,
-       "snap": 24.0,
-       "tgt": 3.7,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 15,
-       "snap": 25.0,
-       "tgt": 3.0,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 22.7,
-     "u_tgt": 3.2,
-     "u_ay": null
-    },
-    {
-     "id": "16737",
-     "player": "Mike Evans",
-     "team": "SF",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Out",
-     "gp": 11.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 4.090909090909091,
-     "rec_ypg": 67.8,
-     "td": 4.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 66.0,
-       "tgt": 18.2,
-       "ay": 26.6,
-       "t": 6
-      },
-      {
-       "w": 14,
-       "snap": 68.0,
-       "tgt": 11.1,
-       "ay": 18.6,
-       "t": 3
-      },
-      {
-       "w": 15,
-       "snap": 50.0,
-       "tgt": 21.2,
-       "ay": 40.1,
-       "t": 7
-      }
-     ],
-     "u_snap": 61.3,
-     "u_tgt": 16.8,
-     "u_ay": 28.4
-    },
-    {
-     "id": "3126486",
-     "player": "Deebo Samuel Sr.",
-     "team": "SF",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Out",
-     "gp": 10.0,
-     "pass_ypg": null,
-     "rush_ypg": 21.1,
-     "rec_pg": 3.8,
-     "rec_ypg": 47.5,
-     "td": 5.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 45.0,
-       "tgt": 29.6,
-       "ay": 23.6,
-       "t": 8
-      },
-      {
-       "w": 15,
-       "snap": 43.0,
-       "tgt": 15.2,
-       "ay": 11.7,
-       "t": 5
-      }
-     ],
-     "u_snap": 44.0,
-     "u_tgt": 22.4,
-     "u_ay": 17.6
-    },
-    {
-     "id": "15818",
-     "player": "Keenan Allen",
-     "team": "SF",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 4.428571428571429,
-     "rec_ypg": 43.1,
-     "td": 2.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 63.0,
-       "tgt": 21.2,
-       "ay": 29.2,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 50.0,
-       "tgt": 11.1,
-       "ay": 13.0,
-       "t": 3
-      },
-      {
-       "w": 15,
-       "snap": 60.0,
-       "tgt": 9.1,
-       "ay": 10.2,
-       "t": 3
-      }
-     ],
-     "u_snap": 57.7,
-     "u_tgt": 13.8,
-     "u_ay": 17.5
-    },
-    {
-     "id": "3043116",
-     "player": "Demarcus Robinson",
-     "team": "SF",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 8.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 1.125,
-     "rec_ypg": 15.3,
-     "td": 1.0,
-     "depth": "WR4",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 13,
-       "snap": 28.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 29.0,
-       "tgt": 3.7,
-       "ay": 9.3,
-       "t": 1
-      },
-      {
-       "w": 15,
-       "snap": 39.0,
-       "tgt": 3.0,
-       "ay": 6.9,
-       "t": 1
-      }
-     ],
-     "u_snap": 32.0,
-     "u_tgt": 3.4,
-     "u_ay": 8.1
-    },
-    {
-     "id": "4575665",
-     "player": "Jacob Cowing",
-     "team": "SF",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.0,
-     "rec_pg": 0.4166666666666667,
-     "rec_ypg": 4.3,
-     "td": 0,
-     "depth": "WR5",
-     "next_up": true,
-     "l3": [
-      {
-       "w": 13,
-       "snap": 3.0,
-       "tgt": 0.0,
-       "ay": 0.0,
-       "t": 0
-      },
-      {
-       "w": 14,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 15,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      }
-     ],
-     "u_snap": 3.0,
-     "u_tgt": 0.0,
-     "u_ay": 0.0
-    },
-    {
-     "id": "3040151",
-     "player": "George Kittle",
-     "team": "SF",
-     "pos": "TE",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": null,
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 4.214285714285714,
-     "rec_ypg": 54.4,
-     "td": 11.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 88.0,
-       "tgt": 15.2,
-       "ay": 18.5,
-       "t": 5
-      },
-      {
-       "w": 14,
-       "snap": 87.0,
-       "tgt": 14.8,
-       "ay": 11.2,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 83.0,
-       "tgt": 18.2,
-       "ay": 23.7,
-       "t": 6
-      }
-     ],
-     "u_snap": 86.0,
-     "u_tgt": 16.1,
-     "u_ay": 17.8
-    },
-    {
-     "id": "3139477",
-     "player": "Patrick Mahomes",
-     "team": "KC",
-     "pos": "QB",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": 253.6,
-     "rush_ypg": 12.2,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 25.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4567048",
-     "player": "Kenneth Walker III",
-     "team": "KC",
-     "pos": "RB",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 11.0,
-     "pass_ypg": null,
-     "rush_ypg": 100.4,
-     "rec_pg": 3.0,
-     "rec_ypg": 21.2,
-     "td": 14.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 62.0,
-       "tgt": 7.3,
-       "ay": null,
-       "t": 3
-      },
-      {
-       "w": 14,
-       "snap": 81.0,
-       "tgt": 12.9,
-       "ay": null,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 79.0,
-       "tgt": 12.0,
-       "ay": null,
-       "t": 3
-      }
-     ],
-     "u_snap": 74.0,
-     "u_tgt": 10.7,
-     "u_ay": null
-    },
-    {
-     "id": "4832955",
-     "player": "Emmett Johnson",
-     "team": "KC",
-     "pos": "RB",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 29.3,
-     "rec_pg": 2.2142857142857144,
-     "rec_ypg": 28.6,
-     "td": 6.0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 42.0,
-       "tgt": 7.3,
-       "ay": null,
-       "t": 3
-      },
-      {
-       "w": 14,
-       "snap": 19.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 15,
-       "snap": 21.0,
-       "tgt": 4.0,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 27.3,
-     "u_tgt": 3.8,
-     "u_ay": null
-    },
-    {
-     "id": "4428331",
-     "player": "Rashee Rice",
-     "team": "KC",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 3.9166666666666665,
-     "rec_ypg": 44.2,
-     "td": 2.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 74.0,
-       "tgt": 17.1,
-       "ay": 9.7,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 65.0,
-       "tgt": 12.9,
-       "ay": 15.6,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 89.0,
-       "tgt": 16.0,
-       "ay": 18.3,
-       "t": 4
-      }
-     ],
-     "u_snap": 76.0,
-     "u_tgt": 15.3,
-     "u_ay": 14.5
-    },
-    {
-     "id": "4683062",
-     "player": "Xavier Worthy",
-     "team": "KC",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 2.7857142857142856,
-     "rec_ypg": 27.2,
-     "td": 2.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 63.0,
-       "tgt": 9.8,
-       "ay": 31.6,
-       "t": 4
-      },
-      {
-       "w": 14,
-       "snap": 52.0,
-       "tgt": 6.5,
-       "ay": 10.3,
-       "t": 2
-      },
-      {
-       "w": 15,
-       "snap": 52.0,
-       "tgt": 8.0,
-       "ay": 14.4,
-       "t": 2
-      }
-     ],
-     "u_snap": 55.7,
-     "u_tgt": 8.1,
-     "u_ay": 18.8
-    },
-    {
-     "id": "4688813",
-     "player": "Josh Downs",
-     "team": "KC",
-     "pos": "WR",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 15.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.5,
-     "rec_pg": 3.533333333333333,
-     "rec_ypg": 39.2,
-     "td": 2.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 43.0,
-       "tgt": 24.4,
-       "ay": 25.9,
-       "t": 10
-      },
-      {
-       "w": 14,
-       "snap": 60.0,
-       "tgt": 16.1,
-       "ay": 21.3,
-       "t": 5
-      },
-      {
-       "w": 15,
-       "snap": 38.0,
-       "tgt": 8.0,
-       "ay": 17.3,
-       "t": 2
-      }
-     ],
-     "u_snap": 47.0,
-     "u_tgt": 16.2,
-     "u_ay": 21.5
-    },
-    {
-     "id": "15847",
-     "player": "Travis Kelce",
-     "team": "KC",
-     "pos": "TE",
-     "game": "SF @ KC",
-     "start_utc": "2026-12-27T21:25Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 4.285714285714286,
-     "rec_ypg": 59.5,
-     "td": 6.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 91.0,
-       "tgt": 17.1,
-       "ay": 17.8,
-       "t": 7
-      },
-      {
-       "w": 14,
-       "snap": 87.0,
-       "tgt": 32.3,
-       "ay": 18.3,
-       "t": 10
-      },
-      {
-       "w": 15,
-       "snap": 82.0,
-       "tgt": 32.0,
-       "ay": 51.0,
-       "t": 8
-      }
-     ],
-     "u_snap": 86.7,
-     "u_tgt": 27.1,
-     "u_ay": 29.0
-    },
     {
      "id": "4360310",
      "player": "Trevor Lawrence",
@@ -5213,9 +4567,9 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-27T21:20:27+00:00",
-   "rosters_checked": 6,
-   "teams": 6
+   "roster_utc": "2026-12-27T21:30:29+00:00",
+   "rosters_checked": 4,
+   "teams": 4
   }
  }
 }
