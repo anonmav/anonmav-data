@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-28T12:00:23-07:00",
+ "updated_az": "2026-12-28T12:30:27-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -259,13 +259,13 @@
       {
        "team": "TOR",
        "pos": "F",
-       "name": "Trayce Jackson-Davis",
+       "name": "Scottie Barnes",
        "status": "Out"
       },
       {
        "team": "TOR",
        "pos": "F",
-       "name": "Scottie Barnes",
+       "name": "Trayce Jackson-Davis",
        "status": "Out"
       },
       {
@@ -1197,12 +1197,6 @@
        "status": "Out"
       },
       {
-       "team": "DEN",
-       "pos": "G",
-       "name": "DeMar DeRozan",
-       "status": "Out"
-      },
-      {
        "team": "MIN",
        "pos": "G",
        "name": "Terrence Shannon Jr.",
@@ -1668,256 +1662,6 @@
   "nhl": {
    "day": "2026-12-28",
    "games": {
-    "VGK @ MIN": {
-     "trend": {
-      "VGK": {
-       "games": [
-        {
-         "d": "2026-12-17",
-         "opp": "SJ",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "NYI",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "CAR",
-         "home": true,
-         "w": true,
-         "s": "4-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "ANA",
-         "home": false,
-         "w": false,
-         "s": "1-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "SJ",
-         "home": false,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        1,
-        4
-       ],
-       "ats": [
-        1,
-        4,
-        0
-       ],
-       "fav": [
-        0,
-        4
-       ],
-       "dog": [
-        1,
-        0
-       ]
-      },
-      "MIN": {
-       "games": [
-        {
-         "d": "2026-12-16",
-         "opp": "TOR",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "ANA",
-         "home": true,
-         "w": true,
-         "s": "3-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "MTL",
-         "home": true,
-         "w": false,
-         "s": "3-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "LA",
-         "home": true,
-         "w": false,
-         "s": "3-9",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "WPG",
-         "home": true,
-         "w": false,
-         "s": "2-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        0,
-        5,
-        0
-       ],
-       "fav": [
-        2,
-        3
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "VGK",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: VGK lost 4-2 to MIN on October 12."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "VGK",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: VGK lost 4-2 to MIN on October 12."
-      }
-     ],
-     "grid": {
-      "VGK": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.91,
-         "rank": 10,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 25.7,
-         "rank": 9,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 82.0,
-         "rank": 8,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Carter Hart 0.883 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "MIN": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.5,
-         "rank": 2,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 25.2,
-         "rank": 5,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 76.0,
-         "rank": 23,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Jesper Wallstedt 0.910 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MIN",
-       "pos": "D",
-       "name": "Zach Bogosian",
-       "status": "Out"
-      },
-      {
-       "team": "VGK",
-       "pos": "D",
-       "name": "Rasmus Andersson",
-       "status": "Out"
-      },
-      {
-       "team": "VGK",
-       "pos": "LW",
-       "name": "Victor Olofsson",
-       "status": "Out"
-      }
-     ]
-    },
     "DET @ BUF": {
      "trend": {
       "DET": {
@@ -3105,6 +2849,12 @@
       {
        "team": "SJ",
        "pos": "C",
+       "name": "Michael Misa",
+       "status": "Out"
+      },
+      {
+       "team": "SJ",
+       "pos": "C",
        "name": "Zack Ostapchuk",
        "status": "Out"
       },
@@ -3112,12 +2862,6 @@
        "team": "WPG",
        "pos": "C",
        "name": "Vladislav Namestnikov",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "SJ",
-       "pos": "C",
-       "name": "Michael Misa",
        "status": "Day-To-Day"
       }
      ]
