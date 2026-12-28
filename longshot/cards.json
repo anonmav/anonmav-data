@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-28T13:00:23-07:00",
+ "updated_az": "2026-12-28T13:30:24-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1080,6 +1080,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "MIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIN F Jonathan Kuminga listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "MIN",
        "tone": "up",
@@ -1092,7 +1099,15 @@
        "text": "Cameron Johnson (DEN, 12.0 pts): MIN allows 20.2 points to SF/PF (-7% vs avg), game pace +1%."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "MIN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIN F Jonathan Kuminga listed Out on the injury report."
+      }
+     ],
      "grid": {
       "MIN": {
        "n": 30,
@@ -1187,13 +1202,25 @@
       {
        "team": "DEN",
        "pos": "F",
-       "name": "Spencer Jones",
+       "name": "Trevon Brazile",
        "status": "Out"
       },
       {
        "team": "DEN",
        "pos": "F",
-       "name": "Trevon Brazile",
+       "name": "Spencer Jones",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "F",
+       "name": "Joan Beringer",
+       "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "G",
+       "name": "Jaylen Clark",
        "status": "Out"
       },
       {
@@ -1204,8 +1231,8 @@
       },
       {
        "team": "MIN",
-       "pos": "F",
-       "name": "Joan Beringer",
+       "pos": "G",
+       "name": "Bones Hyland",
        "status": "Out"
       },
       {
@@ -1224,24 +1251,6 @@
        "team": "DEN",
        "pos": "PF",
        "name": "Rui Hachimura",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Donte DiVincenzo",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Bones Hyland",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIN",
-       "pos": "G",
-       "name": "Jaylen Clark",
        "status": "Day-To-Day"
       }
      ]
@@ -2108,15 +2117,7 @@
         }
        ]
       }
-     },
-     "changes": [
-      {
-       "team": "NSH",
-       "pos": "C",
-       "name": "Mavrik Bourque",
-       "status": "Day-To-Day"
-      }
-     ]
+     }
     },
     "EDM @ WSH": {
      "trend": {
