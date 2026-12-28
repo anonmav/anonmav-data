@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-28T01:20:02+00:00",
+ "pulled_utc": "2026-12-28T01:30:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -23,7 +23,7 @@
      "event_id": "401910205",
      "game": "PHI @ LAC",
      "start_utc": "2026-12-28T02:00Z",
-     "line": "PHI -10.5",
+     "line": "PHI -11.5",
      "total": 220.5,
      "teams": [
       "PHI",
@@ -38,13 +38,13 @@
      "event_id": "401910206",
      "game": "MEM @ LAL",
      "start_utc": "2026-12-28T02:00Z",
-     "line": "MEM -1.5",
-     "total": 220.5,
+     "line": "LAL -1.5",
+     "total": 223.5,
      "teams": [
       "MEM",
       "LAL"
      ],
-     "line_open": "MEM +2.5",
+     "line_open": "LAL -2.5",
      "total_open": 220.5,
      "indoor": true,
      "city": "Los Angeles, CA"
@@ -73,7 +73,7 @@
      "pos": "G",
      "game": "MEM @ LAL",
      "start_utc": "2026-12-28T02:00Z",
-     "injury": "Day-To-Day",
+     "injury": null,
      "gp": 25.0,
      "min": 35.9,
      "pts": 25.1,
@@ -1522,7 +1522,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-28T01:20:06+00:00",
+   "roster_utc": "2026-12-28T01:30:08+00:00",
    "rosters_checked": 6,
    "teams": 6
   },
@@ -3137,32 +3137,13 @@
      "sog": 1.4594594594594594
     }
    ],
-   "roster_utc": "2026-12-28T01:20:11+00:00",
+   "roster_utc": "2026-12-28T01:30:13+00:00",
    "rosters_checked": 14,
    "teams": 14
   },
   "nfl": {
-   "label": "Tonight",
+   "label": "Week 16",
    "games": [
-    {
-     "event_id": "401873154",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "line": "JAX -3",
-     "total": 56.5,
-     "teams": [
-      "JAX",
-      "DAL"
-     ],
-     "line_open": "JAX +2.5",
-     "total_open": 51.5,
-     "indoor": true,
-     "city": "Arlington, TX",
-     "move": {
-      "spread": -5.5,
-      "total": 5.0
-     }
-    },
     {
      "event_id": "401873155",
      "game": "NYG @ DET",
@@ -3180,542 +3161,6 @@
     }
    ],
    "players": [
-    {
-     "id": "4360310",
-     "player": "Trevor Lawrence",
-     "team": "JAX",
-     "pos": "QB",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": 243.6,
-     "rush_ypg": 12.5,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 25.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4882093",
-     "player": "Bhayshul Tuten",
-     "team": "JAX",
-     "pos": "RB",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 65.9,
-     "rec_pg": 1.8333333333333333,
-     "rec_ypg": 18.8,
-     "td": 10.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 58.0,
-       "tgt": 3.8,
-       "ay": null,
-       "t": 1
-      },
-      {
-       "w": 15,
-       "snap": 49.0,
-       "tgt": 8.7,
-       "ay": null,
-       "t": 2
-      }
-     ],
-     "u_snap": 53.5,
-     "u_tgt": 6.2,
-     "u_ay": null
-    },
-    {
-     "id": "4241985",
-     "player": "J.K. Dobbins",
-     "team": "JAX",
-     "pos": "RB",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 12.0,
-     "pass_ypg": null,
-     "rush_ypg": 35.3,
-     "rec_pg": 0.8333333333333334,
-     "rec_ypg": 2.8,
-     "td": 4.0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 20.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
-       "w": 15,
-       "snap": 32.0,
-       "tgt": 4.3,
-       "ay": null,
-       "t": 1
-      }
-     ],
-     "u_snap": 26.0,
-     "u_tgt": 2.1,
-     "u_ay": null
-    },
-    {
-     "id": "4432620",
-     "player": "Parker Washington",
-     "team": "JAX",
-     "pos": "WR",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 11.0,
-     "pass_ypg": null,
-     "rush_ypg": 1.2,
-     "rec_pg": 4.454545454545454,
-     "rec_ypg": 71.0,
-     "td": 6.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 15,
-       "snap": 64.0,
-       "tgt": 34.8,
-       "ay": 33.5,
-       "t": 8
-      }
-     ],
-     "u_snap": 64.0,
-     "u_tgt": 34.8,
-     "u_ay": 33.5
-    },
-    {
-     "id": "3916433",
-     "player": "Jakobi Meyers",
-     "team": "JAX",
-     "pos": "WR",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 4.071428571428571,
-     "rec_ypg": 51.7,
-     "td": 3.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 92.0,
-       "tgt": 40.5,
-       "ay": 37.6,
-       "t": 15
-      },
-      {
-       "w": 14,
-       "snap": 78.0,
-       "tgt": 46.2,
-       "ay": 31.2,
-       "t": 12
-      },
-      {
-       "w": 15,
-       "snap": 84.0,
-       "tgt": 21.7,
-       "ay": 35.9,
-       "t": 5
-      }
-     ],
-     "u_snap": 84.7,
-     "u_tgt": 36.1,
-     "u_ay": 34.9
-    },
-    {
-     "id": "4432773",
-     "player": "Brian Thomas Jr.",
-     "team": "JAX",
-     "pos": "WR",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 1.1428571428571428,
-     "rec_ypg": 12.9,
-     "td": 3.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 13,
-       "snap": 56.0,
-       "tgt": 8.1,
-       "ay": 19.3,
-       "t": 3
-      },
-      {
-       "w": 14,
-       "snap": 61.0,
-       "tgt": 15.4,
-       "ay": 42.0,
-       "t": 4
-      },
-      {
-       "w": 15,
-       "snap": 42.0,
-       "tgt": 8.7,
-       "ay": 12.6,
-       "t": 2
-      }
-     ],
-     "u_snap": 53.0,
-     "u_tgt": 10.7,
-     "u_ay": 24.6
-    },
-    {
-     "id": "4430539",
-     "player": "Brenton Strange",
-     "team": "JAX",
-     "pos": "TE",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.0,
-     "rec_pg": 3.230769230769231,
-     "rec_ypg": 35.3,
-     "td": 2.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 14,
-       "snap": 67.0,
-       "tgt": 3.8,
-       "ay": 7.8,
-       "t": 1
-      },
-      {
-       "w": 15,
-       "snap": 78.0,
-       "tgt": 8.7,
-       "ay": 7.8,
-       "t": 2
-      }
-     ],
-     "u_snap": 72.5,
-     "u_tgt": 6.2,
-     "u_ay": 7.8
-    },
-    {
-     "id": "2577417",
-     "player": "Dak Prescott",
-     "team": "DAL",
-     "pos": "QB",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": 265.3,
-     "rush_ypg": 14.7,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 34.0,
-     "depth": "QB1"
-    },
-    {
-     "id": "4361579",
-     "player": "Javonte Williams",
-     "team": "DAL",
-     "pos": "RB",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 68.4,
-     "rec_pg": 2.5714285714285716,
-     "rec_ypg": 14.6,
-     "td": 15.0,
-     "depth": "RB1",
-     "l3": [
-      {
-       "w": 12,
-       "snap": 84.0,
-       "tgt": 10.7,
-       "ay": null,
-       "t": 3
-      },
-      {
-       "w": 13,
-       "snap": 61.0,
-       "tgt": 11.1,
-       "ay": null,
-       "t": 3
-      },
-      {
-       "w": 15,
-       "snap": 91.0,
-       "tgt": 8.0,
-       "ay": null,
-       "t": 2
-      }
-     ],
-     "u_snap": 78.7,
-     "u_tgt": 9.9,
-     "u_ay": null
-    },
-    {
-     "id": "4429676",
-     "player": "Tyler Goodson",
-     "team": "DAL",
-     "pos": "RB",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 7.0,
-     "pass_ypg": null,
-     "rush_ypg": 23.3,
-     "rec_pg": 0.5714285714285714,
-     "rec_ypg": 3.3,
-     "td": 0,
-     "depth": "RB2",
-     "l3": [
-      {
-       "w": 12,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 15,
-       "snap": null,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      }
-     ],
-     "u_snap": null,
-     "u_tgt": null,
-     "u_ay": null
-    },
-    {
-     "id": "4241389",
-     "player": "CeeDee Lamb",
-     "team": "DAL",
-     "pos": "WR",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": -0.4,
-     "rec_pg": 7.285714285714286,
-     "rec_ypg": 97.3,
-     "td": 10.0,
-     "depth": "WR1",
-     "l3": [
-      {
-       "w": 12,
-       "snap": 88.0,
-       "tgt": 35.7,
-       "ay": 36.6,
-       "t": 10
-      },
-      {
-       "w": 13,
-       "snap": 77.0,
-       "tgt": 33.3,
-       "ay": 42.6,
-       "t": 9
-      },
-      {
-       "w": 15,
-       "snap": 93.0,
-       "tgt": 16.0,
-       "ay": 17.3,
-       "t": 4
-      }
-     ],
-     "u_snap": 86.0,
-     "u_tgt": 28.3,
-     "u_ay": 32.2
-    },
-    {
-     "id": "4426354",
-     "player": "George Pickens",
-     "team": "DAL",
-     "pos": "WR",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 13.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.5,
-     "rec_pg": 5.384615384615385,
-     "rec_ypg": 73.8,
-     "td": 6.0,
-     "depth": "WR2",
-     "l3": [
-      {
-       "w": 12,
-       "snap": 77.0,
-       "tgt": 32.1,
-       "ay": 53.5,
-       "t": 9
-      },
-      {
-       "w": 13,
-       "snap": 73.0,
-       "tgt": 18.5,
-       "ay": 27.9,
-       "t": 5
-      },
-      {
-       "w": 15,
-       "snap": 74.0,
-       "tgt": 44.0,
-       "ay": 69.5,
-       "t": 11
-      }
-     ],
-     "u_snap": 74.7,
-     "u_tgt": 31.5,
-     "u_ay": 50.3
-    },
-    {
-     "id": "5083754",
-     "player": "Ryan Flournoy",
-     "team": "DAL",
-     "pos": "WR",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.2,
-     "rec_pg": 3.4285714285714284,
-     "rec_ypg": 38.7,
-     "td": 3.0,
-     "depth": "WR3",
-     "l3": [
-      {
-       "w": 12,
-       "snap": 71.0,
-       "tgt": null,
-       "ay": null,
-       "t": null
-      },
-      {
-       "w": 13,
-       "snap": 79.0,
-       "tgt": 18.5,
-       "ay": 15.4,
-       "t": 5
-      },
-      {
-       "w": 15,
-       "snap": 74.0,
-       "tgt": 24.0,
-       "ay": 2.0,
-       "t": 6
-      }
-     ],
-     "u_snap": 74.7,
-     "u_tgt": 21.2,
-     "u_ay": 8.7
-    },
-    {
-     "id": "4360967",
-     "player": "Brevyn Spann-Ford",
-     "team": "DAL",
-     "pos": "TE",
-     "game": "JAX @ DAL",
-     "start_utc": "2026-12-28T01:20Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": null,
-     "rush_ypg": 0.1,
-     "rec_pg": 1.5714285714285714,
-     "rec_ypg": 16.1,
-     "td": 1.0,
-     "depth": "TE1",
-     "l3": [
-      {
-       "w": 12,
-       "snap": 74.0,
-       "tgt": 3.6,
-       "ay": 4.0,
-       "t": 1
-      },
-      {
-       "w": 13,
-       "snap": 77.0,
-       "tgt": 11.1,
-       "ay": 0.7,
-       "t": 3
-      },
-      {
-       "w": 15,
-       "snap": 83.0,
-       "tgt": 8.0,
-       "ay": 8.5,
-       "t": 2
-      }
-     ],
-     "u_snap": 78.0,
-     "u_tgt": 7.6,
-     "u_ay": 4.4
-    },
     {
      "id": "4433970",
      "player": "J.J. McCarthy",
@@ -4297,9 +3742,9 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-28T01:20:29+00:00",
-   "rosters_checked": 4,
-   "teams": 4
+   "roster_utc": "2026-12-28T01:30:28+00:00",
+   "rosters_checked": 2,
+   "teams": 2
   }
  }
 }
