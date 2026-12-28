@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T20:30:25-07:00",
+ "updated_az": "2026-12-27T21:00:25-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "up",
+       "text": "Ja'Kobe Walter (TOR, 10.9 pts): NO allows 26.5 points to PG/SG (+12% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "TOR",
+       "tone": "down",
+       "text": "RJ Barrett (TOR, 19.7 pts): NO allows 20.5 points to SF/PF (-6% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "NO": {
@@ -421,6 +434,18 @@
        "effect": "hurts",
        "tone": "down",
        "text": "CLE on the second night of a back-to-back, BOS rested 2 days."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "up",
+       "text": "Derrick White (BOS, 5.1 ast): CLE allows 7.4 assists to PG/SG (+10% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "down",
+       "text": "Donovan Mitchell (CLE, 25.0 pts): BOS allows 20.6 points to PG/SG (-13% vs avg)."
       }
      ],
      "stories": [
@@ -542,16 +567,6 @@
       "GS": {
        "games": [
         {
-         "d": "2026-12-19",
-         "opp": "TOR",
-         "home": false,
-         "w": false,
-         "s": "112-115",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-21",
          "opp": "MIL",
          "home": false,
@@ -590,11 +605,21 @@
          "line": 3.5,
          "role": "dog",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-28",
+         "opp": "MIN",
+         "home": true,
+         "w": true,
+         "s": "105-104",
+         "line": -1.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
-        1,
-        4
+        2,
+        3
        ],
        "ats": [
         1,
@@ -602,8 +627,8 @@
         0
        ],
        "fav": [
-        1,
-        2
+        2,
+        1
        ],
        "dog": [
         0,
@@ -685,13 +710,32 @@
      "watch": [
       {
        "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS on the second night of a back-to-back, PHX rested 1 day."
+      },
+      {
+       "kind": "mismatch",
        "team": "PHX",
-       "effect": "helps",
        "tone": "up",
-       "text": "Revenge spot: PHX lost 116-113 to GS on November 2."
+       "text": "Dejounte Murray (PHX, 3.6 ast): GS allows 7.3 assists to PG/SG (+9% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Yaxel Lendeborg (GS, 18.2 pts): PHX allows 19.7 points to SF/PF (-10% vs avg)."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "GS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GS on the second night of a back-to-back, PHX rested 1 day."
+      },
       {
        "kind": "story",
        "team": "PHX",
@@ -856,16 +900,6 @@
       "MIN": {
        "games": [
         {
-         "d": "2026-12-17",
-         "opp": "LAL",
-         "home": true,
-         "w": false,
-         "s": "118-121",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-19",
          "opp": "LAL",
          "home": true,
@@ -904,6 +938,16 @@
          "line": -3.5,
          "role": "fav",
          "cov": "n"
+        },
+        {
+         "d": "2026-12-28",
+         "opp": "GS",
+         "home": false,
+         "w": false,
+         "s": "104-105",
+         "line": 1.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -911,8 +955,8 @@
         4
        ],
        "ats": [
-        0,
-        5,
+        1,
+        4,
         0
        ],
        "fav": [
@@ -998,22 +1042,19 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "DEN",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "DEN on the second night of a back-to-back, MIN rested 2 days."
-      }
-     ],
-     "stories": [
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Jaden McDaniels (MIN, 17.2 pts): DEN allows 23.8 points to SF/PF (+9% vs avg), game pace +1%."
+      },
       {
-       "kind": "story",
+       "kind": "mismatch",
        "team": "DEN",
-       "effect": "hurts",
        "tone": "down",
-       "text": "DEN on the second night of a back-to-back, MIN rested 2 days."
+       "text": "Cameron Johnson (DEN, 12.2 pts): MIN allows 20.0 points to SF/PF (-8% vs avg), game pace +1%."
       }
      ],
+     "stories": [],
      "grid": {
       "MIN": {
        "n": 30,
