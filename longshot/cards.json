@@ -1,381 +1,10 @@
 {
- "updated_az": "2026-12-27T18:10:31-07:00",
+ "updated_az": "2026-12-27T18:20:32-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2026-12-27",
    "games": {
-    "IND @ DEN": {
-     "trend": {
-      "IND": {
-       "games": [
-        {
-         "d": "2026-12-18",
-         "opp": "POR",
-         "home": true,
-         "w": false,
-         "s": "100-108",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "132-124",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "LAL",
-         "home": false,
-         "w": false,
-         "s": "108-109",
-         "line": 10.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "PHX",
-         "home": false,
-         "w": true,
-         "s": "111-82",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-26",
-         "opp": "UTAH",
-         "home": false,
-         "w": true,
-         "s": "118-114",
-         "line": -2.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        4,
-        1,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        1,
-        2
-       ]
-      },
-      "DEN": {
-       "games": [
-        {
-         "d": "2026-12-18",
-         "opp": "ATL",
-         "home": true,
-         "w": false,
-         "s": "115-122",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "LAL",
-         "home": true,
-         "w": false,
-         "s": "106-114",
-         "line": -6.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-22",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "126-88",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "LAL",
-         "home": false,
-         "w": true,
-         "s": "132-110",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-26",
-         "opp": "GS",
-         "home": false,
-         "w": true,
-         "s": "116-108",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        2,
-        2
-       ],
-       "dog": [
-        1,
-        0
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "IND on the second night of a back-to-back, DEN rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "IND",
-       "tone": "up",
-       "text": "Obi Toppin (IND, 11.6 pts): DEN allows 23.8 points to SF/PF (+9% vs avg), game pace +1%."
-      },
-      {
-       "kind": "mismatch",
-       "team": "DEN",
-       "tone": "down",
-       "text": "Nikola Jokic (DEN, 9.1 ast): IND allows 4.0 assists to C (-5% vs avg), game pace +1%."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "IND on the second night of a back-to-back, DEN rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "IND",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: IND lost 114-102 to DEN on November 7."
-      }
-     ],
-     "grid": {
-      "IND": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 25.4,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "SG",
-         "v": 22.8,
-         "rank": 20,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 20.2,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "PF",
-         "v": 22.9,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 21.6,
-         "rank": 23,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.5 possessions (12th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "DEN": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 23.0,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 22.5,
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "SF",
-         "v": 24.2,
-         "rank": 30,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 23.3,
-         "rank": 22,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 19.9,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.8 possessions (9th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "IND",
-       "pos": "SG",
-       "name": "Aaron Nesmith",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "PF",
-       "name": "Pascal Siakam",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "F",
-       "name": "Spencer Jones",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "F",
-       "name": "Trevon Brazile",
-       "status": "Out"
-      },
-      {
-       "team": "DEN",
-       "pos": "G",
-       "name": "DeMar DeRozan",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Johnny Furphy",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Tyrese Haliburton",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Quenton Jackson",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "G",
-       "name": "Ben Sheppard",
-       "status": "Out"
-      },
-      {
-       "team": "IND",
-       "pos": "PG",
-       "name": "T.J. McConnell",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DEN",
-       "pos": "PF",
-       "name": "Rui Hachimura",
-       "status": "Day-To-Day"
-      }
-     ],
-     "next": [
-      {
-       "team": "IND",
-       "pos": "SG",
-       "out": "Aaron Nesmith",
-       "status": "Out",
-       "backup": "Braden Smith",
-       "def": "DEN",
-       "rank": 16,
-       "n": 30,
-       "v": 22.5,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "IND",
-       "pos": "PF",
-       "out": "Pascal Siakam",
-       "status": "Out",
-       "backup": "Obi Toppin",
-       "def": "DEN",
-       "rank": 22,
-       "n": 30,
-       "v": 23.3,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": true
-      }
-     ]
-    },
     "MIN @ GS": {
      "trend": {
       "MIN": {
@@ -701,18 +330,6 @@
        "pos": "G",
        "name": "Anthony Edwards",
        "status": "Out"
-      },
-      {
-       "team": "MIN",
-       "pos": "SF",
-       "name": "Jonathan Kuminga",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "PG",
-       "name": "Stephen Curry",
-       "status": "Day-To-Day"
       }
      ]
     },
@@ -1343,8 +960,20 @@
      "changes": [
       {
        "team": "LAL",
+       "pos": "PG",
+       "name": "Luka Doncic",
+       "status": "Out"
+      },
+      {
+       "team": "LAL",
        "pos": "G",
        "name": "Cameron Carr",
+       "status": "Out"
+      },
+      {
+       "team": "MEM",
+       "pos": "F",
+       "name": "Kris Murray",
        "status": "Out"
       },
       {
@@ -1380,25 +1009,7 @@
       {
        "team": "LAL",
        "pos": "PG",
-       "name": "Luka Doncic",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "LAL",
-       "pos": "G",
        "name": "Austin Reaves",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MEM",
-       "pos": "G",
-       "name": "Scotty Pippen Jr.",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MEM",
-       "pos": "F",
-       "name": "Kris Murray",
        "status": "Day-To-Day"
       },
       {
@@ -1406,6 +1017,22 @@
        "pos": "C",
        "name": "Lawson Lovering",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "LAL",
+       "pos": "PG",
+       "out": "Luka Doncic",
+       "status": "Out",
+       "backup": "Collin Sexton",
+       "def": "MEM",
+       "rank": 26,
+       "n": 30,
+       "v": 27.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     }
@@ -1702,6 +1329,24 @@
      },
      "changes": [
       {
+       "team": "JAX",
+       "pos": "RT",
+       "name": "Daniel Faalele",
+       "status": "Out"
+      },
+      {
+       "team": "JAX",
+       "pos": "CB",
+       "name": "Travis Hunter",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "NT",
+       "name": "Otito Ogbonnia",
+       "status": "Out"
+      },
+      {
        "team": "DAL",
        "pos": "S",
        "name": "Malik Hooker",
@@ -1761,24 +1406,6 @@
        "name": "Trevor Lawrence",
        "status": "New starter",
        "prev": "Quinn Ewers"
-      },
-      {
-       "team": "JAX",
-       "pos": "RT",
-       "name": "Daniel Faalele",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
-       "pos": "CB",
-       "name": "Travis Hunter",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "NT",
-       "name": "Otito Ogbonnia",
-       "status": "Questionable"
       }
      ]
     },
