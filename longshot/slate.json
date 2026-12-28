@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-28T19:30:01+00:00",
+ "pulled_utc": "2026-12-28T20:00:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -8,7 +8,7 @@
      "event_id": "401910207",
      "game": "NO @ TOR",
      "start_utc": "2026-12-29T00:30Z",
-     "line": "TOR -3.5",
+     "line": "TOR -4.5",
      "total": 222.5,
      "teams": [
       "NO",
@@ -952,21 +952,6 @@
      "fg3": 0.8
     },
     {
-     "id": "3978",
-     "player": "DeMar DeRozan",
-     "team": "DEN",
-     "pos": "G",
-     "game": "MIN @ DEN",
-     "start_utc": "2026-12-29T03:30Z",
-     "injury": "Out",
-     "gp": 26.0,
-     "min": 20.7,
-     "pts": 9.8,
-     "reb": 2.3,
-     "ast": 2.2,
-     "fg3": 0.2
-    },
-    {
      "id": "4431893",
      "player": "Jamison Battle",
      "team": "TOR",
@@ -1565,9 +1550,24 @@
      "reb": 0.9,
      "ast": 2.3,
      "fg3": 0.3
+    },
+    {
+     "id": "4433149",
+     "player": "LJ Cryer",
+     "team": "GS",
+     "pos": "G",
+     "game": "GS @ PHX",
+     "start_utc": "2026-12-29T02:00Z",
+     "injury": null,
+     "gp": 18.0,
+     "min": 10.7,
+     "pts": 6.2,
+     "reb": 0.7,
+     "ast": 1.4,
+     "fg3": 1.5
     }
    ],
-   "roster_utc": "2026-12-28T19:30:05+00:00",
+   "roster_utc": "2026-12-28T20:00:04+00:00",
    "rosters_checked": 8,
    "teams": 8
   },
@@ -3212,7 +3212,7 @@
      "sog": 1.675
     }
    ],
-   "roster_utc": "2026-12-28T19:30:08+00:00",
+   "roster_utc": "2026-12-28T20:00:07+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
@@ -3421,46 +3421,89 @@
      "u_ay": 20.3
     },
     {
-     "id": "4427278",
-     "player": "Xavier Gipson",
+     "id": "4040655",
+     "player": "Darnell Mooney",
+     "team": "NYG",
+     "pos": "WR",
+     "game": "NYG @ DET",
+     "start_utc": "2026-12-29T01:15Z",
+     "injury": "Out",
+     "gp": 13.0,
+     "pass_ypg": null,
+     "rush_ypg": 2.5,
+     "rec_pg": 1.3846153846153846,
+     "rec_ypg": 21.5,
+     "td": 0,
+     "depth": "WR3",
+     "l3": [
+      {
+       "w": 13,
+       "snap": 57.0,
+       "tgt": 14.7,
+       "ay": 34.2,
+       "t": 5
+      },
+      {
+       "w": 14,
+       "snap": 50.0,
+       "tgt": 3.3,
+       "ay": 11.6,
+       "t": 1
+      },
+      {
+       "w": 15,
+       "snap": null,
+       "tgt": null,
+       "ay": null,
+       "t": null
+      }
+     ],
+     "u_snap": 53.5,
+     "u_tgt": 9.0,
+     "u_ay": 22.9
+    },
+    {
+     "id": "4692590",
+     "player": "Jalin Hyatt",
      "team": "NYG",
      "pos": "WR",
      "game": "NYG @ DET",
      "start_utc": "2026-12-29T01:15Z",
      "injury": "Active",
-     "gp": 5.0,
+     "gp": 8.0,
      "pass_ypg": null,
-     "rush_ypg": 11.4,
-     "rec_pg": 0.6,
-     "rec_ypg": 6.2,
-     "td": 1.0,
-     "depth": "WR3",
+     "rush_ypg": 0.0,
+     "rec_pg": 0.125,
+     "rec_ypg": 0.5,
+     "td": 0,
+     "depth": "WR4",
+     "next_up": true,
      "l3": [
       {
        "w": 13,
-       "snap": 13.0,
-       "tgt": 2.9,
-       "ay": -0.9,
-       "t": 1
+       "snap": 5.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
       },
       {
        "w": 14,
-       "snap": 20.0,
-       "tgt": 3.3,
-       "ay": 4.1,
-       "t": 1
+       "snap": 14.0,
+       "tgt": null,
+       "ay": null,
+       "t": null
       },
       {
        "w": 15,
-       "snap": 8.0,
-       "tgt": 0.0,
-       "ay": 0.0,
-       "t": 0
+       "snap": 41.0,
+       "tgt": 5.6,
+       "ay": 10.0,
+       "t": 1
       }
      ],
-     "u_snap": 13.7,
-     "u_tgt": 2.1,
-     "u_ay": 1.1
+     "u_snap": 20.0,
+     "u_tgt": 5.6,
+     "u_ay": 10.0
     },
     {
      "id": "4361050",
@@ -3774,7 +3817,7 @@
     }
    ],
    "week": 16,
-   "roster_utc": "2026-12-28T19:30:23+00:00",
+   "roster_utc": "2026-12-28T20:00:20+00:00",
    "rosters_checked": 2,
    "teams": 2
   }
