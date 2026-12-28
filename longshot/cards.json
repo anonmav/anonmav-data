@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T20:00:23-07:00",
+ "updated_az": "2026-12-27T20:30:25-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -927,16 +927,6 @@
       "DEN": {
        "games": [
         {
-         "d": "2026-12-18",
-         "opp": "ATL",
-         "home": true,
-         "w": false,
-         "s": "115-122",
-         "line": -3.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-20",
          "opp": "LAL",
          "home": true,
@@ -975,20 +965,30 @@
          "line": -3.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-28",
+         "opp": "IND",
+         "home": true,
+         "w": true,
+         "s": "125-102",
+         "line": -12.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
-        3,
-        2
+        4,
+        1
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
-        2,
-        2
+        3,
+        1
        ],
        "dog": [
         1,
@@ -996,8 +996,24 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "DEN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DEN on the second night of a back-to-back, MIN rested 2 days."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "DEN",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DEN on the second night of a back-to-back, MIN rested 2 days."
+      }
+     ],
      "grid": {
       "MIN": {
        "n": 30,
@@ -1148,6 +1164,12 @@
        "pos": "G",
        "name": "Anthony Edwards",
        "status": "Out"
+      },
+      {
+       "team": "MIN",
+       "pos": "F",
+       "name": "Jonathan Kuminga",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
