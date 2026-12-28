@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-27T22:30:31-07:00",
+ "updated_az": "2026-12-28T06:00:25-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -713,7 +713,7 @@
        "team": "GS",
        "effect": "hurts",
        "tone": "down",
-       "text": "GS F Draymond Green listed Out on the injury report."
+       "text": "GS on the second night of a back-to-back, PHX rested 1 day."
       },
       {
        "kind": "mismatch",
@@ -729,20 +729,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "GS",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "GS F Draymond Green listed Out on the injury report."
-      },
-      {
-       "kind": "story",
-       "team": "GS",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "GS G Stephen Curry listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "GS",
@@ -850,6 +836,18 @@
      },
      "changes": [
       {
+       "team": "GS",
+       "pos": "PG",
+       "name": "Stephen Curry",
+       "status": "Out"
+      },
+      {
+       "team": "GS",
+       "pos": "C",
+       "name": "Draymond Green",
+       "status": "Out"
+      },
+      {
        "team": "PHX",
        "pos": "SF",
        "name": "Dillon Brooks",
@@ -869,12 +867,6 @@
       },
       {
        "team": "GS",
-       "pos": "F",
-       "name": "Draymond Green",
-       "status": "Out"
-      },
-      {
-       "team": "GS",
        "pos": "G",
        "name": "De'Anthony Melton",
        "status": "Out"
@@ -883,12 +875,6 @@
        "team": "GS",
        "pos": "C",
        "name": "Al Horford",
-       "status": "Out"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "Stephen Curry",
        "status": "Out"
       },
       {
@@ -912,15 +898,29 @@
      ],
      "next": [
       {
-       "team": "PHX",
-       "pos": "SF",
-       "out": "Dillon Brooks",
+       "team": "GS",
+       "pos": "PG",
+       "out": "Stephen Curry",
        "status": "Out",
-       "backup": "Jordan Goodwin",
-       "def": "GS",
-       "rank": 22,
+       "backup": "Brandon Williams",
+       "def": "PHX",
+       "rank": 27,
        "n": 30,
-       "v": 22.6,
+       "v": 28.0,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
+      {
+       "team": "GS",
+       "pos": "C",
+       "out": "Draymond Green",
+       "status": "Out",
+       "backup": "Charles Bassey",
+       "def": "PHX",
+       "rank": 29,
+       "n": 30,
+       "v": 23.4,
        "yds": null,
        "unit": "pts",
        "sleeper": true
