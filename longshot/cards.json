@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-29T11:30:43-07:00",
+ "updated_az": "2026-12-29T12:00:44-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1845,10 +1845,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL G Ryan Rollins listed Out on the injury report."
+       "team": "OKC",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: OKC lost 119-111 to MIL on November 28."
       },
       {
        "kind": "mismatch",
@@ -1864,13 +1864,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL G Ryan Rollins listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "OKC",
@@ -1972,6 +1965,12 @@
      "changes": [
       {
        "team": "MIL",
+       "pos": "PG",
+       "name": "Ryan Rollins",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
        "pos": "SF",
        "name": "Jaime Jaquez Jr.",
        "status": "Out"
@@ -2020,18 +2019,26 @@
       },
       {
        "team": "MIL",
-       "pos": "G",
-       "name": "Ryan Rollins",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
        "pos": "C",
        "name": "Myles Turner",
        "status": "Out"
       }
      ],
      "next": [
+      {
+       "team": "MIL",
+       "pos": "PG",
+       "out": "Ryan Rollins",
+       "status": "Out",
+       "backup": "Brayden Burries",
+       "def": "OKC",
+       "rank": 4,
+       "n": 30,
+       "v": 21.7,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "MIL",
        "pos": "SF",
@@ -2045,20 +2052,6 @@
        "yds": null,
        "unit": "pts",
        "sleeper": true
-      },
-      {
-       "team": "MIL",
-       "pos": "PF",
-       "out": "Kyle Kuzma",
-       "status": "Out",
-       "backup": "Ousmane Dieng",
-       "def": "OKC",
-       "rank": 11,
-       "n": 30,
-       "v": 21.4,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -2647,6 +2640,12 @@
       },
       {
        "team": "PHI",
+       "pos": "SF",
+       "name": "Jaylen Brown",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "PHI",
        "pos": "PF",
        "name": "LeBron James",
        "status": "Day-To-Day"
@@ -2655,12 +2654,6 @@
        "team": "PHI",
        "pos": "C",
        "name": "Joel Embiid",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "PHI",
-       "pos": "G",
-       "name": "Jaylen Brown",
        "status": "Day-To-Day"
       }
      ],
@@ -4026,9 +4019,15 @@
       },
       {
        "team": "KC",
+       "pos": "WR",
+       "name": "Xavier Worthy",
+       "status": "Questionable"
+      },
+      {
+       "team": "KC",
        "pos": "DE",
        "name": "Felix Anudike-Uzomah",
-       "status": "Doubtful"
+       "status": "Questionable"
       },
       {
        "team": "LAC",
@@ -4050,12 +4049,6 @@
       },
       {
        "team": "KC",
-       "pos": "WR",
-       "name": "Xavier Worthy",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
        "pos": "DT",
        "name": "Omarr Norman-Lott",
        "status": "Questionable"
@@ -4071,6 +4064,22 @@
        "pos": "S",
        "name": "RJ Mickens",
        "status": "Questionable"
+      }
+     ],
+     "next": [
+      {
+       "team": "KC",
+       "pos": "WR",
+       "out": "Xavier Worthy",
+       "status": "Questionable",
+       "backup": "Andrew Armstrong",
+       "def": "LAC",
+       "rank": 18,
+       "n": 32,
+       "v": 33.0,
+       "yds": 158.3,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -5062,7 +5071,7 @@
        "team": "NYG",
        "pos": "QB",
        "name": "J.J. McCarthy",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "NYG",
@@ -5120,7 +5129,7 @@
        "team": "NYG",
        "pos": "QB",
        "out": "J.J. McCarthy",
-       "status": "Questionable",
+       "status": "Doubtful",
        "backup": "Jameis Winston",
        "def": "DAL",
        "rank": 28,
@@ -6209,7 +6218,7 @@
        "team": "NYJ",
        "pos": "LG",
        "name": "Dylan Parham",
-       "status": "Doubtful"
+       "status": "Questionable"
       },
       {
        "team": "NYJ",
@@ -7930,6 +7939,12 @@
      },
      "changes": [
       {
+       "team": "PHI",
+       "pos": "LB",
+       "name": "Jeremiah Trotter Jr.",
+       "status": "Out"
+      },
+      {
        "team": "SF",
        "pos": "DE",
        "name": "Romello Height",
@@ -7946,12 +7961,6 @@
        "pos": "WR",
        "name": "Darius Cooper",
        "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "LB",
-       "name": "Jeremiah Trotter Jr.",
-       "status": "Doubtful"
       },
       {
        "team": "PHI",
@@ -8649,14 +8658,14 @@
      "changes": [
       {
        "team": "HOU",
-       "pos": "RG",
-       "name": "Ed Ingram",
-       "status": "Questionable"
+       "pos": "DT",
+       "name": "Tommy Togiai",
+       "status": "Out"
       },
       {
        "team": "HOU",
-       "pos": "DT",
-       "name": "Tommy Togiai",
+       "pos": "RG",
+       "name": "Ed Ingram",
        "status": "Questionable"
       },
       {
@@ -10467,12 +10476,6 @@
      },
      "changes": [
       {
-       "team": "CGY",
-       "pos": "D",
-       "name": "Zayne Parekh",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "SJ",
        "pos": "C",
        "name": "Michael Misa",
@@ -11429,16 +11432,16 @@
      },
      "changes": [
       {
+       "team": "ANA",
+       "pos": "G",
+       "name": "Ville Husso",
+       "status": "Out"
+      },
+      {
        "team": "TOR",
        "pos": "HC",
        "name": "TOR head coach Gerard Gallant took over from Jim Hiller recently.",
        "status": "Coaching"
-      },
-      {
-       "team": "ANA",
-       "pos": "G",
-       "name": "Ville Husso",
-       "status": "Day-To-Day"
       }
      ]
     }
