@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-29T11:00:45-07:00",
+ "updated_az": "2026-12-29T11:20:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1845,10 +1845,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "OKC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: OKC lost 119-111 to MIL on November 28."
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL G Ryan Rollins listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -1864,6 +1864,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "MIL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "MIL G Ryan Rollins listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "OKC",
@@ -2009,6 +2016,12 @@
        "team": "OKC",
        "pos": "C",
        "name": "Chet Holmgren",
+       "status": "Out"
+      },
+      {
+       "team": "MIL",
+       "pos": "G",
+       "name": "Ryan Rollins",
        "status": "Out"
       },
       {
@@ -2642,6 +2655,12 @@
        "team": "PHI",
        "pos": "C",
        "name": "Joel Embiid",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "PHI",
+       "pos": "G",
+       "name": "Jaylen Brown",
        "status": "Day-To-Day"
       }
      ],
