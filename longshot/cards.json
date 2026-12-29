@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-29T15:30:45-07:00",
+ "updated_az": "2026-12-29T16:00:44-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -300,18 +300,6 @@
        "pos": "C",
        "name": "Henri Veesaar",
        "status": "Out"
-      },
-      {
-       "team": "CHI",
-       "pos": "F",
-       "name": "Zach Collins",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "CHI",
-       "pos": "C",
-       "name": "Nic Claxton",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -846,18 +834,32 @@
       {
        "kind": "story",
        "team": "LAC",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: LAC lost 132-124 to IND on December 20."
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAC G Darius Garland listed Out on the injury report."
       },
       {
        "kind": "mismatch",
        "team": "LAC",
        "tone": "up",
        "text": "Brook Lopez (LAC, 13.5 pts): IND allows 22.1 points to C (+7% vs avg), game pace +1%."
+      },
+      {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: LAC lost 132-124 to IND on December 20."
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "LAC",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LAC G Darius Garland listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "LAC",
@@ -977,12 +979,6 @@
       },
       {
        "team": "LAC",
-       "pos": "F",
-       "name": "Isaiah Jackson",
-       "status": "Out"
-      },
-      {
-       "team": "LAC",
        "pos": "G",
        "name": "Bradley Beal",
        "status": "Out"
@@ -995,6 +991,12 @@
       },
       {
        "team": "LAC",
+       "pos": "F",
+       "name": "Isaiah Jackson",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
        "pos": "PG",
        "name": "Darius Garland",
        "status": "Day-To-Day"
@@ -1003,12 +1005,6 @@
        "team": "IND",
        "pos": "PF",
        "name": "Pascal Siakam",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "IND",
-       "pos": "F",
-       "name": "Jarace Walker",
        "status": "Day-To-Day"
       },
       {
@@ -3271,12 +3267,6 @@
       },
       {
        "team": "BAL",
-       "pos": "S",
-       "name": "Jaylinn Hawkins",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
        "pos": "CB",
        "name": "Marlon Humphrey",
        "status": "Questionable"
@@ -3313,18 +3303,6 @@
       },
       {
        "team": "BAL",
-       "pos": "LB",
-       "name": "Kaimon Rucker",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "S",
-       "name": "Keondre Jackson",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
        "pos": "CB",
        "name": "Chidobe Awuzie",
        "status": "Questionable"
@@ -3340,6 +3318,18 @@
        "pos": "LB",
        "name": "Joe Giles-Harris",
        "status": "Questionable"
+      },
+      {
+       "team": "CIN",
+       "pos": "DE",
+       "name": "Cedric Johnson",
+       "status": "Questionable"
+      },
+      {
+       "team": "CIN",
+       "pos": "DE",
+       "name": "Shemar Stewart",
+       "status": "Doubtful"
       }
      ]
     },
