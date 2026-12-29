@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-28T21:00:42-07:00",
+ "updated_az": "2026-12-28T21:30:42-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: ATL lost 125-117 to CHI on November 13."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "up",
+       "text": "Dyson Daniels (ATL, 5.7 ast): CHI allows 7.1 assists to PG/SG (+5% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -497,6 +503,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: ORL lost 129-114 to CHA on December 23."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "down",
+       "text": "Wendell Carter Jr. (ORL, 8.6 reb): CHA allows 11.4 rebounds to C (-22% vs avg), game pace -3%."
       }
      ],
      "stories": [
@@ -849,6 +861,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAC lost 132-124 to IND on December 20."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "up",
+       "text": "Brook Lopez (LAC, 13.5 pts): IND allows 22.1 points to C (+7% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -1165,6 +1183,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIA lost 113-109 to DAL on October 26."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DAL",
+       "tone": "up",
+       "text": "Cooper Flagg (DAL, 8.2 ast): MIA allows 4.7 assists to SF/PF (+12% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Bam Adebayo (MIA, 8.6 reb): DAL allows 13.5 rebounds to C (-8% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -1467,6 +1497,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MEM lost 109-91 to SA on December 8."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Devin Vassell (SA, 12.1 pts): MEM allows 24.7 points to PG/SG (+4% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MEM",
+       "tone": "down",
+       "text": "Jaylen Wells (MEM, 9.9 pts): SA allows 18.4 points to SF/PF (-16% vs avg)."
       }
      ],
      "stories": [
@@ -1801,6 +1843,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: OKC lost 119-111 to MIL on November 28."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "up",
+       "text": "Kenrich Williams (OKC, 4.1 reb): MIL allows 6.8 rebounds to PG/SG (+12% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Tyler Herro (MIL, 20.6 pts): OKC allows 21.8 points to PG/SG (-8% vs avg)."
       }
      ],
      "stories": [
@@ -2141,6 +2195,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: POR lost 112-95 to BKN on December 21."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "up",
+       "text": "Day'Ron Sharpe (BKN, 7.9 reb): POR allows 15.5 rebounds to C (+5% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "POR",
+       "tone": "down",
+       "text": "Donovan Clingan (POR, 10.8 reb): BKN allows 12.9 rebounds to C (-12% vs avg)."
       }
      ],
      "stories": [
@@ -2420,7 +2486,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "PHI",
+       "tone": "up",
+       "text": "VJ Edgecombe (PHI, 4.5 ast): SAC allows 7.1 assists to PG/SG (+5% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "PHI": {
@@ -2719,6 +2792,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: LAL lost 110-105 to HOU on November 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "up",
+       "text": "Fred VanVleet (HOU, 5.6 ast): LAL allows 7.6 assists to PG/SG (+12% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAL",
+       "tone": "down",
+       "text": "Walker Kessler (LAL, 11.3 reb): HOU allows 12.7 rebounds to C (-14% vs avg)."
       }
      ],
      "stories": [
@@ -4629,16 +4714,6 @@
       "NYG": {
        "games": [
         {
-         "d": "2026-11-22",
-         "opp": "JAX",
-         "home": true,
-         "w": true,
-         "s": "23-18",
-         "line": 6.0,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
          "d": "2026-11-29",
          "opp": "IND",
          "home": false,
@@ -4677,11 +4752,21 @@
          "line": -2.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-29",
+         "opp": "DET",
+         "home": false,
+         "w": false,
+         "s": "10-17",
+         "line": 7.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
-        3,
-        2
+        2,
+        3
        ],
        "ats": [
         3,
@@ -4693,8 +4778,8 @@
         0
        ],
        "dog": [
-        1,
-        2
+        0,
+        3
        ]
       },
       "DAL": {
@@ -7160,16 +7245,6 @@
       "DET": {
        "games": [
         {
-         "d": "2026-11-22",
-         "opp": "TB",
-         "home": true,
-         "w": true,
-         "s": "31-21",
-         "line": -4.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
          "d": "2026-11-26",
          "opp": "CHI",
          "home": true,
@@ -7208,6 +7283,16 @@
          "line": 3.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2026-12-29",
+         "opp": "NYG",
+         "home": true,
+         "w": true,
+         "s": "17-10",
+         "line": -7.5,
+         "role": "fav",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -7215,8 +7300,8 @@
         1
        ],
        "ats": [
-        3,
         2,
+        3,
         0
        ],
        "fav": [
