@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-29T22:00:01+00:00",
+ "pulled_utc": "2026-12-29T22:30:01+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -38,8 +38,8 @@
      "event_id": "401910213",
      "game": "LAC @ IND",
      "start_utc": "2026-12-30T00:00Z",
-     "line": "IND -8.5",
-     "total": 221.5,
+     "line": "IND -9.5",
+     "total": 222.5,
      "teams": [
       "LAC",
       "IND"
@@ -1378,7 +1378,7 @@
      "pos": "G",
      "game": "CHI @ ATL",
      "start_utc": "2026-12-30T00:00Z",
-     "injury": "Out",
+     "injury": null,
      "gp": 14.0,
      "min": 26.4,
      "pts": 14.5,
@@ -1672,7 +1672,7 @@
      "fg3": 0.9
     }
    ],
-   "roster_utc": "2026-12-29T22:00:04+00:00",
+   "roster_utc": "2026-12-29T22:30:05+00:00",
    "rosters_checked": 18,
    "teams": 18
   },
@@ -3632,7 +3632,7 @@
      "sog": 1.8157894736842106
     }
    ],
-   "roster_utc": "2026-12-29T22:00:09+00:00",
+   "roster_utc": "2026-12-29T22:30:10+00:00",
    "rosters_checked": 22,
    "teams": 22
   },
@@ -3668,7 +3668,7 @@
      "game": "WSH @ JAX",
      "start_utc": "2027-01-02T21:30Z",
      "line": "JAX -6.5",
-     "total": 45.5,
+     "total": 43.5,
      "teams": [
       "WSH",
       "JAX"
@@ -3685,7 +3685,7 @@
      },
      "move": {
       "spread": -3.0,
-      "total": -3.0
+      "total": -5.0
      }
     },
     {
@@ -3789,7 +3789,7 @@
      "city": "Nashville, TN",
      "wx": {
       "cond": "Hazy sunshine",
-      "temp_f": 56,
+      "temp_f": 55,
       "wind_mph": 4,
       "gust_mph": 13
      },
@@ -3801,7 +3801,7 @@
      "event_id": "401873161",
      "game": "BUF @ MIA",
      "start_utc": "2027-01-03T18:00Z",
-     "line": "BUF -16.5",
+     "line": "BUF -17.5",
      "total": 43.5,
      "teams": [
       "BUF",
@@ -3813,12 +3813,12 @@
      "city": "Miami Gardens, FL",
      "wx": {
       "cond": "Sunny",
-      "temp_f": 74,
+      "temp_f": 75,
       "wind_mph": 10,
       "gust_mph": 8
      },
      "move": {
-      "spread": -9.0,
+      "spread": -10.0,
       "total": -5.0
      }
     },
@@ -3838,7 +3838,7 @@
      "city": "East Rutherford, NJ",
      "wx": {
       "cond": "Sunny",
-      "temp_f": 41,
+      "temp_f": 40,
       "wind_mph": 14,
       "gust_mph": 22
      },
@@ -3886,7 +3886,7 @@
      "city": "Charlotte, NC",
      "wx": {
       "cond": "Intermittent clouds",
-      "temp_f": 46,
+      "temp_f": 50,
       "wind_mph": 4,
       "gust_mph": 4
      },
@@ -3969,7 +3969,7 @@
      "event_id": "401873157",
      "game": "DEN @ NE",
      "start_utc": "2027-01-04T01:20Z",
-     "line": "DEN -3",
+     "line": "DEN -2.5",
      "total": 38.5,
      "teams": [
       "DEN",
@@ -3981,13 +3981,13 @@
      "city": "Foxborough, MA",
      "wx": {
       "cond": "Partly cloudy",
-      "temp_f": 29,
+      "temp_f": 31,
       "wind_mph": 11,
       "gust_mph": 31,
       "flag": "gusts 31 mph"
      },
      "move": {
-      "spread": -5.5,
+      "spread": -5.0,
       "total": -5.0
      }
     },
@@ -4007,7 +4007,7 @@
      "city": "Green Bay, WI",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 36,
+      "temp_f": 37,
       "wind_mph": 16,
       "gust_mph": 31,
       "flag": "wind 16 mph, gusts 31 mph"
@@ -10850,46 +10850,46 @@
      "u_ay": null
     },
     {
-     "id": "4426386",
-     "player": "Roschon Johnson",
+     "id": "4243315",
+     "player": "Salvon Ahmed",
      "team": "CHI",
      "pos": "RB",
      "game": "DET @ CHI",
      "start_utc": "2027-01-03T21:25Z",
      "injury": "Active",
-     "gp": 14.0,
+     "gp": 5.0,
      "pass_ypg": null,
-     "rush_ypg": 7.4,
-     "rec_pg": 0.6428571428571429,
-     "rec_ypg": 6.1,
-     "td": 1.0,
+     "rush_ypg": 24.6,
+     "rec_pg": 0.6,
+     "rec_ypg": 4.4,
+     "td": 0,
      "depth": "RB3",
      "next_up": true,
      "l3": [
       {
        "w": 14,
-       "snap": 3.0,
+       "snap": 15.0,
+       "tgt": 4.3,
+       "ay": null,
+       "t": 1
+      },
+      {
+       "w": 15,
+       "snap": null,
        "tgt": null,
        "ay": null,
        "t": null
       },
       {
-       "w": 15,
-       "snap": 0.0,
-       "tgt": 0.0,
-       "ay": null,
-       "t": 0
-      },
-      {
        "w": 16,
-       "snap": 0.0,
-       "tgt": 0.0,
+       "snap": null,
+       "tgt": null,
        "ay": null,
-       "t": 0
+       "t": null
       }
      ],
-     "u_snap": 1.0,
-     "u_tgt": 0.0,
+     "u_snap": 15.0,
+     "u_tgt": 4.3,
      "u_ay": null
     },
     {
@@ -12687,7 +12687,7 @@
     }
    ],
    "week": 17,
-   "roster_utc": "2026-12-29T22:00:36+00:00",
+   "roster_utc": "2026-12-29T22:30:41+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
