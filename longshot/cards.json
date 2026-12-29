@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-29T15:00:40-07:00",
+ "updated_az": "2026-12-29T15:20:01-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -279,12 +279,6 @@
       },
       {
        "team": "ATL",
-       "pos": "G",
-       "name": "CJ McCollum",
-       "status": "Out"
-      },
-      {
-       "team": "ATL",
        "pos": "F",
        "name": "Mouhamed Gueye",
        "status": "Out"
@@ -306,12 +300,6 @@
        "pos": "C",
        "name": "Henri Veesaar",
        "status": "Out"
-      },
-      {
-       "team": "ATL",
-       "pos": "F",
-       "name": "Corey Kispert",
-       "status": "Day-To-Day"
       },
       {
        "team": "CHI",
@@ -2317,12 +2305,6 @@
      "changes": [
       {
        "team": "POR",
-       "pos": "SG",
-       "name": "Damian Lillard",
-       "status": "Out"
-      },
-      {
-       "team": "POR",
        "pos": "G",
        "name": "Vit Krejci",
        "status": "Out"
@@ -2344,22 +2326,6 @@
        "pos": "C",
        "name": "Donovan Clingan",
        "status": "Day-To-Day"
-      }
-     ],
-     "next": [
-      {
-       "team": "POR",
-       "pos": "SG",
-       "out": "Damian Lillard",
-       "status": "Out",
-       "backup": "Scoot Henderson",
-       "def": "BKN",
-       "rank": 20,
-       "n": 30,
-       "v": 22.7,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -2510,28 +2476,13 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PHI G Jaylen Brown listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "PHI",
        "tone": "up",
        "text": "VJ Edgecombe (PHI, 4.5 ast): SAC allows 7.1 assists to PG/SG (+5% vs avg)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "PHI",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "PHI G Jaylen Brown listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "PHI": {
        "n": 30,
@@ -2624,6 +2575,12 @@
      },
      "changes": [
       {
+       "team": "PHI",
+       "pos": "SF",
+       "name": "Jaylen Brown",
+       "status": "Out"
+      },
+      {
        "team": "SAC",
        "pos": "PF",
        "name": "Keegan Murray",
@@ -2649,12 +2606,6 @@
       },
       {
        "team": "PHI",
-       "pos": "SF",
-       "name": "Jaylen Brown",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "PHI",
        "pos": "PF",
        "name": "LeBron James",
        "status": "Day-To-Day"
@@ -2667,6 +2618,20 @@
       }
      ],
      "next": [
+      {
+       "team": "PHI",
+       "pos": "SF",
+       "out": "Jaylen Brown",
+       "status": "Out",
+       "backup": "Dean Wade",
+       "def": "SAC",
+       "rank": 28,
+       "n": 30,
+       "v": 23.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
+      },
       {
        "team": "SAC",
        "pos": "PF",
@@ -3678,12 +3643,6 @@
       },
       {
        "team": "JAX",
-       "pos": "LB",
-       "name": "Dennis Gardeck",
-       "status": "Questionable"
-      },
-      {
-       "team": "JAX",
        "pos": "CB",
        "name": "Travis Hunter",
        "status": "Questionable"
@@ -4045,6 +4004,12 @@
        "status": "Questionable"
       },
       {
+       "team": "KC",
+       "pos": "CB",
+       "name": "L'Jarius Sneed",
+       "status": "Questionable"
+      },
+      {
        "team": "LAC",
        "pos": "WR",
        "name": "Tre' Harris",
@@ -4052,20 +4017,8 @@
       },
       {
        "team": "LAC",
-       "pos": "DE",
-       "name": "Teair Tart",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAC",
        "pos": "LB",
        "name": "Daiyan Henley",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
-       "pos": "CB",
-       "name": "L'Jarius Sneed",
        "status": "Questionable"
       },
       {
@@ -5059,6 +5012,12 @@
      },
      "changes": [
       {
+       "team": "NYG",
+       "pos": "QB",
+       "name": "J.J. McCarthy",
+       "status": "Out"
+      },
+      {
        "team": "DAL",
        "pos": "TE",
        "name": "Luke Schoonmaker",
@@ -5075,12 +5034,6 @@
        "pos": "WR",
        "name": "Darnell Mooney",
        "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "QB",
-       "name": "J.J. McCarthy",
-       "status": "Doubtful"
       },
       {
        "team": "NYG",
@@ -5138,7 +5091,7 @@
        "team": "NYG",
        "pos": "QB",
        "out": "J.J. McCarthy",
-       "status": "Doubtful",
+       "status": "Out",
        "backup": "Jameis Winston",
        "def": "DAL",
        "rank": 28,
@@ -5836,12 +5789,6 @@
        "team": "MIA",
        "pos": "CB",
        "name": "JuJu Brents",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "CB",
-       "name": "Jaylin Simpson",
        "status": "Questionable"
       },
       {
@@ -7197,7 +7144,7 @@
      "changes": [
       {
        "team": "ARI",
-       "pos": "C",
+       "pos": "G",
        "name": "Jon Gaines II",
        "status": "Out"
       },
@@ -7247,12 +7194,6 @@
        "team": "ARI",
        "pos": "QB",
        "name": "Kedon Slovis",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "DE",
-       "name": "Jared Harrison-Hunte",
        "status": "Questionable"
       },
       {
@@ -7573,6 +7514,12 @@
       },
       {
        "team": "DET",
+       "pos": "G",
+       "name": "Chris Hubbard",
+       "status": "Out"
+      },
+      {
+       "team": "DET",
        "pos": "OT",
        "name": "Giovanni Manu",
        "status": "Out"
@@ -7585,8 +7532,8 @@
       },
       {
        "team": "DET",
-       "pos": "LT",
-       "name": "Chris Hubbard",
+       "pos": "RT",
+       "name": "Blake Miller",
        "status": "Questionable"
       },
       {
@@ -7617,12 +7564,6 @@
        "team": "CHI",
        "pos": "LB",
        "name": "Buddy Johnson",
-       "status": "Questionable"
-      },
-      {
-       "team": "DET",
-       "pos": "OT",
-       "name": "Blake Miller",
        "status": "Questionable"
       },
       {
@@ -7935,12 +7876,6 @@
       }
      },
      "changes": [
-      {
-       "team": "PHI",
-       "pos": "LB",
-       "name": "Jeremiah Trotter Jr.",
-       "status": "Out"
-      },
       {
        "team": "SF",
        "pos": "DE",
