@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-29T14:00:47-07:00",
+ "updated_az": "2026-12-29T14:30:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2510,13 +2510,28 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "PHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHI G Jaylen Brown listed Out on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "PHI",
        "tone": "up",
        "text": "VJ Edgecombe (PHI, 4.5 ast): SAC allows 7.1 assists to PG/SG (+5% vs avg)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "PHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHI G Jaylen Brown listed Out on the injury report."
+      }
+     ],
      "grid": {
       "PHI": {
        "n": 30,
@@ -4399,12 +4414,6 @@
       },
       {
        "team": "ATL",
-       "pos": "CB",
-       "name": "Billy Bowman Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
        "pos": "S",
        "name": "Jammie Robinson",
        "status": "Questionable"
@@ -5462,12 +5471,6 @@
        "team": "TEN",
        "pos": "DE",
        "name": "Truman Jones",
-       "status": "Questionable"
-      },
-      {
-       "team": "TEN",
-       "pos": "CB",
-       "name": "Alontae Taylor",
        "status": "Questionable"
       }
      ],
@@ -7618,14 +7621,14 @@
       },
       {
        "team": "DET",
-       "pos": "DT",
-       "name": "Tyler Lacy",
+       "pos": "OT",
+       "name": "Devin Cochran",
        "status": "Questionable"
       },
       {
        "team": "DET",
-       "pos": "OT",
-       "name": "Devin Cochran",
+       "pos": "DT",
+       "name": "Tyler Lacy",
        "status": "Questionable"
       },
       {
@@ -9417,12 +9420,6 @@
        "team": "TB",
        "pos": "RW",
        "name": "Sam O'Reilly",
-       "status": "Out"
-      },
-      {
-       "team": "TB",
-       "pos": "C",
-       "name": "Yanni Gourde",
        "status": "Out"
       },
       {
