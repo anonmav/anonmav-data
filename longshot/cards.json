@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T15:30:46-07:00",
+ "updated_az": "2026-12-30T15:35:59-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -279,6 +279,12 @@
      },
      "changes": [
       {
+       "team": "NO",
+       "pos": "SF",
+       "name": "Michael Porter Jr.",
+       "status": "Out"
+      },
+      {
        "team": "DET",
        "pos": "C",
        "name": "Jalen Duren",
@@ -309,12 +315,6 @@
        "status": "Out"
       },
       {
-       "team": "NO",
-       "pos": "SF",
-       "name": "Michael Porter Jr.",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "DET",
        "pos": "C",
        "name": "Ugonna Onyenso",
@@ -329,15 +329,15 @@
      ],
      "next": [
       {
-       "team": "DET",
-       "pos": "C",
-       "out": "Jalen Duren",
+       "team": "NO",
+       "pos": "SF",
+       "out": "Michael Porter Jr.",
        "status": "Out",
-       "backup": "Paul Reed",
-       "def": "NO",
-       "rank": 23,
+       "backup": "Herbert Jones",
+       "def": "DET",
+       "rank": 27,
        "n": 30,
-       "v": 21.8,
+       "v": 23.4,
        "yds": null,
        "unit": "pts",
        "sleeper": true
@@ -1294,6 +1294,18 @@
      },
      "changes": [
       {
+       "team": "PHI",
+       "pos": "PF",
+       "name": "LeBron James",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "C",
+       "name": "Joel Embiid",
+       "status": "Out"
+      },
+      {
        "team": "PHX",
        "pos": "SF",
        "name": "Dillon Brooks",
@@ -1314,42 +1326,38 @@
       {
        "team": "PHI",
        "pos": "C",
-       "name": "Joel Embiid",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "F",
-       "name": "LeBron James",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "C",
        "name": "Ariel Hukporti",
        "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "SF",
-       "name": "Jaylen Brown",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
       {
-       "team": "PHX",
-       "pos": "SF",
-       "out": "Dillon Brooks",
+       "team": "PHI",
+       "pos": "PF",
+       "out": "LeBron James",
        "status": "Out",
-       "backup": "Jordan Goodwin",
-       "def": "PHI",
-       "rank": 20,
+       "backup": "Dominick Barlow",
+       "def": "PHX",
+       "rank": 13,
        "n": 30,
        "v": 22.2,
        "yds": null,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "PHI",
+       "pos": "C",
+       "out": "Joel Embiid",
+       "status": "Out",
+       "backup": "Adem Bona",
+       "def": "PHX",
+       "rank": 29,
+       "n": 30,
+       "v": 23.1,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -1967,6 +1975,18 @@
      },
      "changes": [
       {
+       "team": "HOU",
+       "pos": "PG",
+       "name": "Fred VanVleet",
+       "status": "Out"
+      },
+      {
+       "team": "HOU",
+       "pos": "SF",
+       "name": "Kevin Durant",
+       "status": "Out"
+      },
+      {
        "team": "GS",
        "pos": "PG",
        "name": "Stephen Curry",
@@ -1992,15 +2012,9 @@
       },
       {
        "team": "HOU",
-       "pos": "G",
-       "name": "Fred VanVleet",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
-       "pos": "F",
-       "name": "Kevin Durant",
-       "status": "Out"
+       "pos": "PF",
+       "name": "Alperen Sengun",
+       "status": "Day-To-Day"
       },
       {
        "team": "GS",
@@ -2022,12 +2036,6 @@
       },
       {
        "team": "HOU",
-       "pos": "C",
-       "name": "Alperen Sengun",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "HOU",
        "pos": "F",
        "name": "Julian Phillips",
        "status": "Day-To-Day"
@@ -2035,32 +2043,32 @@
      ],
      "next": [
       {
-       "team": "GS",
+       "team": "HOU",
        "pos": "PG",
-       "out": "Stephen Curry",
+       "out": "Fred VanVleet",
        "status": "Out",
-       "backup": "Brandon Williams",
-       "def": "HOU",
-       "rank": 17,
+       "backup": "Marcus Smart",
+       "def": "GS",
+       "rank": 3,
        "n": 30,
-       "v": 25.4,
+       "v": 21.5,
        "yds": null,
        "unit": "pts",
        "sleeper": false
       },
       {
-       "team": "GS",
-       "pos": "C",
-       "out": "Anthony Davis",
+       "team": "HOU",
+       "pos": "SF",
+       "out": "Kevin Durant",
        "status": "Out",
-       "backup": "Charles Bassey",
-       "def": "HOU",
-       "rank": 2,
+       "backup": "Tari Eason",
+       "def": "GS",
+       "rank": 22,
        "n": 30,
-       "v": 18.1,
+       "v": 22.6,
        "yds": null,
        "unit": "pts",
-       "sleeper": false
+       "sleeper": true
       }
      ]
     }
@@ -2386,6 +2394,42 @@
      },
      "changes": [
       {
+       "team": "BAL",
+       "pos": "LT",
+       "name": "Ronnie Stanley",
+       "status": "Out"
+      },
+      {
+       "team": "BAL",
+       "pos": "CB",
+       "name": "Marlon Humphrey",
+       "status": "Out"
+      },
+      {
+       "team": "BAL",
+       "pos": "CB",
+       "name": "Kyle Hamilton",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "RG",
+       "name": "Dalton Risner",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "LB",
+       "name": "Swayze Bozeman",
+       "status": "Out"
+      },
+      {
+       "team": "CIN",
+       "pos": "CB",
+       "name": "Dax Hill",
+       "status": "Out"
+      },
+      {
        "team": "CIN",
        "pos": "DE",
        "name": "Shemar Stewart",
@@ -2402,48 +2446,6 @@
        "pos": "CB",
        "name": "Chidobe Awuzie",
        "status": "Out"
-      },
-      {
-       "team": "BAL",
-       "pos": "LT",
-       "name": "Ronnie Stanley",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "CB",
-       "name": "Nate Wiggins",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "CB",
-       "name": "Marlon Humphrey",
-       "status": "Questionable"
-      },
-      {
-       "team": "BAL",
-       "pos": "CB",
-       "name": "Kyle Hamilton",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "RG",
-       "name": "Dalton Risner",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "LB",
-       "name": "Swayze Bozeman",
-       "status": "Questionable"
-      },
-      {
-       "team": "CIN",
-       "pos": "CB",
-       "name": "Dax Hill",
-       "status": "Questionable"
       }
      ]
     },
@@ -3551,9 +3553,9 @@
      "changes": [
       {
        "team": "NO",
-       "pos": "QB",
-       "name": "Tyler Shough",
-       "status": "Out"
+       "pos": "LG",
+       "name": "David Edwards",
+       "status": "Questionable"
       },
       {
        "team": "ATL",
@@ -3563,14 +3565,20 @@
       },
       {
        "team": "ATL",
-       "pos": "RB",
-       "name": "Bijan Robinson",
+       "pos": "TE",
+       "name": "Kyle Pitts Sr.",
        "status": "Questionable"
       },
       {
        "team": "ATL",
-       "pos": "CB",
-       "name": "C.J. Henderson",
+       "pos": "C",
+       "name": "Corey Levin",
+       "status": "Questionable"
+      },
+      {
+       "team": "ATL",
+       "pos": "NT",
+       "name": "Gervon Dexter Sr.",
        "status": "Questionable"
       },
       {
@@ -3586,21 +3594,15 @@
        "status": "Questionable"
       },
       {
-       "team": "ATL",
-       "pos": "G",
-       "name": "Corey Levin",
+       "team": "NO",
+       "pos": "RB",
+       "name": "Audric Estime",
        "status": "Questionable"
       },
       {
-       "team": "ATL",
-       "pos": "DT",
-       "name": "Gervon Dexter Sr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ATL",
-       "pos": "TE",
-       "name": "Kyle Pitts Sr.",
+       "team": "NO",
+       "pos": "WR",
+       "name": "Barion Brown",
        "status": "Questionable"
       },
       {
@@ -3608,41 +3610,9 @@
        "pos": "LB",
        "name": "Anfernee Jennings",
        "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "WR",
-       "name": "Barion Brown",
-       "status": "Doubtful"
-      },
-      {
-       "team": "NO",
-       "pos": "G",
-       "name": "David Edwards",
-       "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "RB",
-       "name": "Audric Estime",
-       "status": "Questionable"
       }
      ],
      "next": [
-      {
-       "team": "NO",
-       "pos": "QB",
-       "out": "Tyler Shough",
-       "status": "Out",
-       "backup": "Spencer Rattler",
-       "def": "ATL",
-       "rank": 19,
-       "n": 32,
-       "v": 17.4,
-       "yds": 252.0,
-       "unit": "pts",
-       "sleeper": false
-      },
       {
        "team": "ATL",
        "pos": "WR",
@@ -3654,6 +3624,20 @@
        "n": 32,
        "v": 29.1,
        "yds": 144.0,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "ATL",
+       "pos": "TE",
+       "out": "Kyle Pitts Sr.",
+       "status": "Questionable",
+       "backup": "Charlie Woerner",
+       "def": "NO",
+       "rank": 22,
+       "n": 32,
+       "v": 14.1,
+       "yds": 58.3,
        "unit": "pts",
        "sleeper": false
       }
@@ -3948,8 +3932,32 @@
      "changes": [
       {
        "team": "IND",
+       "pos": "C",
+       "name": "Tanor Bortolini",
+       "status": "Questionable"
+      },
+      {
+       "team": "IND",
        "pos": "CB",
        "name": "Justin Walley",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "C",
+       "name": "Elgton Jenkins",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "RT",
+       "name": "Tytus Howard",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "DT",
+       "name": "Mason Graham",
        "status": "Questionable"
       },
       {
@@ -3957,12 +3965,6 @@
        "pos": "DT",
        "name": "Mike Hall Jr.",
        "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "CB",
-       "name": "Tyson Campbell",
-       "status": "Doubtful"
       },
       {
        "team": "CLE",
@@ -3979,31 +3981,7 @@
       {
        "team": "CLE",
        "pos": "S",
-       "name": "Emmanuel McNeil-Warren",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "OT",
-       "name": "Tytus Howard",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "C",
-       "name": "Elgton Jenkins",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "DT",
-       "name": "Mason Graham",
-       "status": "Questionable"
-      },
-      {
-       "team": "CLE",
-       "pos": "CB",
-       "name": "Myles Harden",
+       "name": "Grant Delpit",
        "status": "Questionable"
       },
       {
@@ -4014,20 +3992,26 @@
       },
       {
        "team": "CLE",
+       "pos": "CB",
+       "name": "Tyson Campbell",
+       "status": "Doubtful"
+      },
+      {
+       "team": "CLE",
+       "pos": "CB",
+       "name": "Myles Harden",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
        "pos": "S",
-       "name": "Grant Delpit",
+       "name": "Emmanuel McNeil-Warren",
        "status": "Questionable"
       },
       {
        "team": "IND",
        "pos": "DE",
        "name": "Jaylahn Tuimoloau",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "C",
-       "name": "Tanor Bortolini",
        "status": "Questionable"
       }
      ]
@@ -4397,6 +4381,18 @@
       },
       {
        "team": "DAL",
+       "pos": "LT",
+       "name": "Tyler Guyton",
+       "status": "Questionable"
+      },
+      {
+       "team": "DAL",
+       "pos": "DE",
+       "name": "Quinnen Williams",
+       "status": "Questionable"
+      },
+      {
+       "team": "DAL",
        "pos": "NT",
        "name": "Otito Ogbonnia",
        "status": "Questionable"
@@ -4405,18 +4401,6 @@
        "team": "DAL",
        "pos": "S",
        "name": "Malik Hooker",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "DT",
-       "name": "Quinnen Williams",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "OT",
-       "name": "Tyler Guyton",
        "status": "Questionable"
       },
       {
@@ -4789,14 +4773,14 @@
       },
       {
        "team": "TEN",
-       "pos": "CB",
-       "name": "Cor'Dale Flott",
+       "pos": "DT",
+       "name": "Solomon Thomas",
        "status": "Questionable"
       },
       {
        "team": "TEN",
-       "pos": "DT",
-       "name": "Solomon Thomas",
+       "pos": "CB",
+       "name": "Cor'Dale Flott",
        "status": "Questionable"
       },
       {
@@ -5184,11 +5168,29 @@
        "status": "Questionable"
       },
       {
+       "team": "BUF",
+       "pos": "LB",
+       "name": "Greg Rousseau",
+       "status": "Questionable"
+      },
+      {
+       "team": "BUF",
+       "pos": "LB",
+       "name": "Terrel Bernard",
+       "status": "Questionable"
+      },
+      {
        "team": "MIA",
        "pos": "QB",
        "name": "Kyle McCord",
        "status": "New starter",
        "prev": "Malik Willis"
+      },
+      {
+       "team": "MIA",
+       "pos": "RB",
+       "name": "Ollie Gordon II",
+       "status": "Questionable"
       },
       {
        "team": "MIA",
@@ -5200,18 +5202,6 @@
        "team": "MIA",
        "pos": "LB",
        "name": "Jacob Rodriguez",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "CB",
-       "name": "JuJu Brents",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIA",
-       "pos": "LB",
-       "name": "Jackson Woodard",
        "status": "Questionable"
       },
       {
@@ -5228,8 +5218,14 @@
       },
       {
        "team": "MIA",
-       "pos": "RB",
-       "name": "Ollie Gordon II",
+       "pos": "CB",
+       "name": "JuJu Brents",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIA",
+       "pos": "LB",
+       "name": "Jackson Woodard",
        "status": "Questionable"
       },
       {
@@ -5242,18 +5238,6 @@
        "team": "MIA",
        "pos": "S",
        "name": "Zayne Anderson",
-       "status": "Questionable"
-      },
-      {
-       "team": "BUF",
-       "pos": "TE",
-       "name": "Dawson Knox",
-       "status": "Questionable"
-      },
-      {
-       "team": "BUF",
-       "pos": "LB",
-       "name": "Greg Rousseau",
        "status": "Questionable"
       }
      ],
@@ -5966,6 +5950,12 @@
        "status": "Doubtful"
       },
       {
+       "team": "LAR",
+       "pos": "LB",
+       "name": "Myles Garrett",
+       "status": "Questionable"
+      },
+      {
        "team": "TB",
        "pos": "CB",
        "name": "Jacob Parrish",
@@ -5975,12 +5965,6 @@
        "team": "TB",
        "pos": "LB",
        "name": "Al-Quadin Muhammad",
-       "status": "Questionable"
-      },
-      {
-       "team": "LAR",
-       "pos": "DE",
-       "name": "Myles Garrett",
        "status": "Questionable"
       },
       {
@@ -6308,15 +6292,9 @@
       },
       {
        "team": "CAR",
-       "pos": "LT",
+       "pos": "LG",
        "name": "Ikem Ekwonu",
        "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "LG",
-       "name": "Damien Lewis",
-       "status": "Doubtful"
       },
       {
        "team": "CAR",
@@ -6329,6 +6307,12 @@
        "pos": "TE",
        "name": "Darren Waller",
        "status": "Questionable"
+      },
+      {
+       "team": "CAR",
+       "pos": "G",
+       "name": "Damien Lewis",
+       "status": "Doubtful"
       },
       {
        "team": "SEA",
@@ -6501,6 +6485,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "ARI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ARI TE Trey McBride listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "LV",
        "tone": "up",
@@ -6513,7 +6504,15 @@
        "text": "Carson Beck (ARI, QB): LV pressure 15% of dropbacks, his line allows 19% (lg 16%)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "ARI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "ARI TE Trey McBride listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "LV": {
        "n": 32,
@@ -6661,6 +6660,12 @@
       },
       {
        "team": "ARI",
+       "pos": "TE",
+       "name": "Trey McBride",
+       "status": "Questionable"
+      },
+      {
+       "team": "ARI",
        "pos": "DE",
        "name": "Josh Sweat",
        "status": "Questionable"
@@ -6694,6 +6699,22 @@
        "pos": "RB",
        "name": "Mike Washington Jr.",
        "status": "Questionable"
+      }
+     ],
+     "next": [
+      {
+       "team": "ARI",
+       "pos": "TE",
+       "out": "Trey McBride",
+       "status": "Questionable",
+       "backup": "Elijah Higgins",
+       "def": "LV",
+       "rank": 26,
+       "n": 32,
+       "v": 15.2,
+       "yds": 53.1,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -7019,8 +7040,8 @@
       },
       {
        "team": "DET",
-       "pos": "RB",
-       "name": "Jahmyr Gibbs",
+       "pos": "LT",
+       "name": "Larry Borom",
        "status": "Questionable"
       },
       {
@@ -7043,20 +7064,14 @@
       },
       {
        "team": "CHI",
-       "pos": "CB",
-       "name": "Kyler Gordon",
-       "status": "Doubtful"
-      },
-      {
-       "team": "CHI",
-       "pos": "TE",
-       "name": "Sam Roush",
+       "pos": "RT",
+       "name": "Darnell Wright",
        "status": "Questionable"
       },
       {
        "team": "CHI",
-       "pos": "OT",
-       "name": "Darnell Wright",
+       "pos": "CB",
+       "name": "Jaylon Johnson",
        "status": "Questionable"
       },
       {
@@ -7068,7 +7083,13 @@
       {
        "team": "CHI",
        "pos": "CB",
-       "name": "Jaylon Johnson",
+       "name": "Kyler Gordon",
+       "status": "Doubtful"
+      },
+      {
+       "team": "CHI",
+       "pos": "TE",
+       "name": "Sam Roush",
        "status": "Questionable"
       },
       {
@@ -7082,22 +7103,6 @@
        "pos": "LB",
        "name": "Buddy Johnson",
        "status": "Questionable"
-      }
-     ],
-     "next": [
-      {
-       "team": "DET",
-       "pos": "RB",
-       "out": "Jahmyr Gibbs",
-       "status": "Questionable",
-       "backup": "Sione Vaki",
-       "def": "CHI",
-       "rank": 11,
-       "n": 32,
-       "v": 20.8,
-       "yds": 119.1,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -7814,6 +7819,12 @@
       },
       {
        "team": "NE",
+       "pos": "RB",
+       "name": "Rhamondre Stevenson",
+       "status": "Questionable"
+      },
+      {
+       "team": "NE",
        "pos": "NT",
        "name": "Cory Durden",
        "status": "Questionable"
@@ -7822,12 +7833,6 @@
        "team": "NE",
        "pos": "LB",
        "name": "Christian Elliss",
-       "status": "Questionable"
-      },
-      {
-       "team": "NE",
-       "pos": "RB",
-       "name": "Rhamondre Stevenson",
        "status": "Questionable"
       },
       {
@@ -7849,6 +7854,20 @@
        "n": 32,
        "v": 17.7,
        "yds": 255.9,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "NE",
+       "pos": "RB",
+       "out": "Rhamondre Stevenson",
+       "status": "Questionable",
+       "backup": "Corey Kiner",
+       "def": "DEN",
+       "rank": 19,
+       "n": 32,
+       "v": 22.6,
+       "yds": 140.3,
        "unit": "pts",
        "sleeper": false
       }
