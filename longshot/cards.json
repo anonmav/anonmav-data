@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T14:05:38-07:00",
+ "updated_az": "2026-12-30T14:20:40-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -3370,10 +3370,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "ATL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "ATL RB Bijan Robinson listed Questionable on the injury report."
+       "team": "NO",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NO lost 45-24 to ATL on October 5."
       },
       {
        "kind": "mismatch",
@@ -3389,13 +3389,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "ATL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "ATL RB Bijan Robinson listed Questionable on the injury report."
-      },
       {
        "kind": "story",
        "team": "NO",
@@ -3954,6 +3947,24 @@
       },
       {
        "team": "CLE",
+       "pos": "DT",
+       "name": "Mason Graham",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "CB",
+       "name": "Myles Harden",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
+       "pos": "S",
+       "name": "Ronnie Hickman",
+       "status": "Questionable"
+      },
+      {
+       "team": "CLE",
        "pos": "S",
        "name": "Grant Delpit",
        "status": "Questionable"
@@ -3962,12 +3973,6 @@
        "team": "IND",
        "pos": "DE",
        "name": "Jaylahn Tuimoloau",
-       "status": "Questionable"
-      },
-      {
-       "team": "IND",
-       "pos": "C",
-       "name": "Tanor Bortolini",
        "status": "Questionable"
       }
      ]
@@ -4713,6 +4718,12 @@
        "team": "TEN",
        "pos": "CB",
        "name": "Cor'Dale Flott",
+       "status": "Questionable"
+      },
+      {
+       "team": "TEN",
+       "pos": "DT",
+       "name": "Solomon Thomas",
        "status": "Questionable"
       },
       {
@@ -8089,228 +8100,6 @@
   "nhl": {
    "day": "2026-12-30",
    "games": {
-    "WSH @ NYI": {
-     "trend": {
-      "WSH": {
-       "games": [
-        {
-         "d": "2026-12-18",
-         "opp": "DET",
-         "home": true,
-         "w": false,
-         "s": "1-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "STL",
-         "home": true,
-         "w": false,
-         "s": "2-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "TOR",
-         "home": false,
-         "w": true,
-         "s": "3-0",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "CBJ",
-         "home": true,
-         "w": true,
-         "s": "6-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-29",
-         "opp": "EDM",
-         "home": true,
-         "w": true,
-         "s": "4-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        3,
-        2
-       ],
-       "dog": [
-        0,
-        0
-       ]
-      },
-      "NYI": {
-       "games": [
-        {
-         "d": "2026-12-19",
-         "opp": "VGK",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-21",
-         "opp": "NYR",
-         "home": true,
-         "w": true,
-         "s": "4-3",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "BOS",
-         "home": true,
-         "w": true,
-         "s": "5-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "BOS",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-28",
-         "opp": "OTT",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        4,
-        1
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        1,
-        0
-       ],
-       "dog": [
-        3,
-        1
-       ]
-      }
-     },
-     "watch": [],
-     "stories": [],
-     "grid": {
-      "WSH": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.32,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 25.7,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "PK %",
-         "v": 79.0,
-         "rank": 16,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Logan Thompson 0.891 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "NYI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 2.76,
-         "rank": 7,
-         "tier": "red"
-        },
-        {
-         "k": "Shots",
-         "v": 29.0,
-         "rank": 24,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 84.0,
-         "rank": 4,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Ilya Sorokin 0.917 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "NYI",
-       "pos": "RW",
-       "name": "Mitchell Chaffee",
-       "status": "Out"
-      }
-     ]
-    },
     "BUF @ FLA": {
      "trend": {
       "BUF": {
