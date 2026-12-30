@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T15:35:59-07:00",
+ "updated_az": "2026-12-30T15:50:40-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -282,12 +282,6 @@
        "team": "NO",
        "pos": "SF",
        "name": "Michael Porter Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "DET",
-       "pos": "C",
-       "name": "Jalen Duren",
        "status": "Out"
       },
       {
@@ -7034,12 +7028,6 @@
       },
       {
        "team": "DET",
-       "pos": "OT",
-       "name": "Giovanni Manu",
-       "status": "Out"
-      },
-      {
-       "team": "DET",
        "pos": "LT",
        "name": "Larry Borom",
        "status": "Questionable"
@@ -7102,6 +7090,12 @@
        "team": "CHI",
        "pos": "LB",
        "name": "Buddy Johnson",
+       "status": "Questionable"
+      },
+      {
+       "team": "DET",
+       "pos": "RB",
+       "name": "Sione Vaki",
        "status": "Questionable"
       }
      ]
@@ -7253,6 +7247,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "PHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "SF",
        "tone": "up",
@@ -7265,7 +7266,15 @@
        "text": "Elijah Moore (PHI) draws Renardo Green on 55% of routes. ACE 38 est., tough draw."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "PHI",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "PHI WR DeVonta Smith listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "PHI": {
        "n": 32,
@@ -7445,6 +7454,12 @@
        "team": "SF",
        "pos": "DE",
        "name": "Mykel Williams",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "WR",
+       "name": "DeVonta Smith",
        "status": "Questionable"
       },
       {
