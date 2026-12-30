@@ -8,9 +8,9 @@
   "text": "Model beats the market on recent graded legs."
  },
  "weights_version": "default-2026-11-09",
- "graded": 13732,
- "hits": 6300,
- "hit_rate": 0.459,
+ "graded": 14034,
+ "hits": 6461,
+ "hit_rate": 0.46,
  "bands": [
   {
    "band": "90+",
@@ -23,36 +23,36 @@
   },
   {
    "band": "80-89",
-   "legs": 56,
-   "hits": 42,
-   "hit_rate": 0.75,
-   "avg_model": 0.699,
+   "legs": 57,
+   "hits": 43,
+   "hit_rate": 0.754,
+   "avg_model": 0.698,
    "avg_market": 0.664,
    "early": false
   },
   {
    "band": "70-79",
-   "legs": 512,
-   "hits": 306,
-   "hit_rate": 0.598,
+   "legs": 523,
+   "hits": 315,
+   "hit_rate": 0.602,
    "avg_model": 0.641,
-   "avg_market": 0.614,
+   "avg_market": 0.613,
    "early": false
   },
   {
    "band": "60-69",
-   "legs": 1494,
-   "hits": 835,
-   "hit_rate": 0.559,
+   "legs": 1530,
+   "hits": 857,
+   "hit_rate": 0.56,
    "avg_model": 0.577,
-   "avg_market": 0.558,
+   "avg_market": 0.559,
    "early": false
   },
   {
    "band": "<60",
-   "legs": 11669,
-   "hits": 5116,
-   "hit_rate": 0.438,
+   "legs": 11923,
+   "hits": 5245,
+   "hit_rate": 0.44,
    "avg_model": 0.438,
    "avg_market": 0.447,
    "early": false
@@ -116,7 +116,8 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "note": "Nov 3 to 8 are a back-fill: the players we rated those days, re-scored with our starting weights against that day's real consensus line, then graded from the box score."
 }
