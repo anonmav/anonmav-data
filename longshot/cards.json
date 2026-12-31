@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T11:30:51-07:00",
+ "updated_az": "2026-12-31T12:00:54-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -628,6 +628,12 @@
       },
       {
        "team": "LAC",
+       "pos": "F",
+       "name": "Baba Miller",
+       "status": "Out"
+      },
+      {
+       "team": "LAC",
        "pos": "G",
        "name": "Bradley Beal",
        "status": "Out"
@@ -642,12 +648,6 @@
        "team": "LAC",
        "pos": "PG",
        "name": "Keaton Wagler",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "LAC",
-       "pos": "F",
-       "name": "Baba Miller",
        "status": "Day-To-Day"
       }
      ],
@@ -922,13 +922,13 @@
       {
        "team": "IND",
        "pos": "G",
-       "name": "Tyrese Haliburton",
+       "name": "Quenton Jackson",
        "status": "Out"
       },
       {
        "team": "IND",
        "pos": "G",
-       "name": "Quenton Jackson",
+       "name": "Tyrese Haliburton",
        "status": "Out"
       },
       {
@@ -1472,13 +1472,6 @@
      },
      "watch": [
       {
-       "kind": "story",
-       "team": "SAC",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SAC F De'Andre Hunter listed Out on the injury report."
-      },
-      {
        "kind": "mismatch",
        "team": "BKN",
        "tone": "up",
@@ -1491,15 +1484,7 @@
        "text": "Domantas Sabonis (SAC, 12.6 reb): BKN allows 8.6 rebounds to SF/PF (-5% vs avg)."
       }
      ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "SAC",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "SAC F De'Andre Hunter listed Out on the injury report."
-      }
-     ],
+     "stories": [],
      "grid": {
       "BKN": {
        "n": 30,
@@ -1593,8 +1578,8 @@
      "changes": [
       {
        "team": "SAC",
-       "pos": "PF",
-       "name": "Keegan Murray",
+       "pos": "SF",
+       "name": "De'Andre Hunter",
        "status": "Out"
       },
       {
@@ -1620,28 +1605,22 @@
        "pos": "G",
        "name": "Nolan Traore",
        "status": "Out"
-      },
-      {
-       "team": "SAC",
-       "pos": "SF",
-       "name": "De'Andre Hunter",
-       "status": "Day-To-Day"
       }
      ],
      "next": [
       {
        "team": "SAC",
-       "pos": "PF",
-       "out": "Keegan Murray",
+       "pos": "SF",
+       "out": "De'Andre Hunter",
        "status": "Out",
-       "backup": "Precious Achiuwa",
+       "backup": "Malik Monk",
        "def": "BKN",
-       "rank": 22,
+       "rank": 20,
        "n": 30,
-       "v": 23.2,
+       "v": 22.3,
        "yds": null,
        "unit": "pts",
-       "sleeper": true
+       "sleeper": false
       }
      ]
     },
@@ -3079,10 +3058,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "WSH",
+       "team": "JAX",
        "effect": "hurts",
        "tone": "down",
-       "text": "WSH WR Treylon Burks listed Out on the injury report."
+       "text": "JAX WR Brian Thomas Jr. listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -3098,13 +3077,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "WSH",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "WSH WR Treylon Burks listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "JAX",
@@ -10522,7 +10494,15 @@
         }
        ]
       }
-     }
+     },
+     "changes": [
+      {
+       "team": "CGY",
+       "pos": "G",
+       "name": "Devin Cooley",
+       "status": "Out"
+      }
+     ]
     },
     "NYR @ DAL": {
      "trend": {
