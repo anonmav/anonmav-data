@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-31T05:00:01+00:00",
+ "pulled_utc": "2026-12-31T05:30:02+00:00",
  "sports": {
   "nba": {
    "label": "Thu Dec 31",
@@ -24,7 +24,7 @@
      "game": "MIL @ ATL",
      "start_utc": "2026-12-31T20:00Z",
      "line": "ATL -10.5",
-     "total": 228.5,
+     "total": 229.5,
      "teams": [
       "MIL",
       "ATL"
@@ -128,12 +128,14 @@
      "event_id": "401910234",
      "game": "NY @ PHX",
      "start_utc": "2027-01-01T02:00Z",
-     "line": null,
-     "total": null,
+     "line": "NY -2.5",
+     "total": 212.5,
      "teams": [
       "NY",
       "PHX"
      ],
+     "line_open": "NY -2.5",
+     "total_open": 212.5,
      "indoor": true,
      "city": "Phoenix, AZ"
     }
@@ -1655,7 +1657,7 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2026-12-31T05:00:05+00:00",
+   "roster_utc": "2026-12-31T05:30:05+00:00",
    "rosters_checked": 18,
    "teams": 18
   },
@@ -3300,7 +3302,7 @@
      "sog": 1.9189189189189189
     }
    ],
-   "roster_utc": "2026-12-31T05:00:09+00:00",
+   "roster_utc": "2026-12-31T05:30:10+00:00",
    "rosters_checked": 16,
    "teams": 16
   },
@@ -3373,8 +3375,9 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 60,
-      "wind_mph": 10,
-      "gust_mph": 13
+      "wind_mph": 15,
+      "gust_mph": 13,
+      "flag": "wind 15 mph"
      },
      "move": {
       "spread": -9.0
@@ -3415,7 +3418,7 @@
      "wx": {
       "cond": "Sunny",
       "temp_f": 41,
-      "wind_mph": 7,
+      "wind_mph": 5,
       "gust_mph": 10
      },
      "move": {
@@ -3482,7 +3485,7 @@
      "wx": {
       "cond": "Sunny",
       "temp_f": 74,
-      "wind_mph": 8,
+      "wind_mph": 9,
       "gust_mph": 7
      },
      "move": {
@@ -3507,7 +3510,7 @@
      "wx": {
       "cond": "Sunny",
       "temp_f": 41,
-      "wind_mph": 12,
+      "wind_mph": 13,
       "gust_mph": 21
      }
     },
@@ -3528,7 +3531,7 @@
      "wx": {
       "cond": "Sunny",
       "temp_f": 70,
-      "wind_mph": 6,
+      "wind_mph": 7,
       "gust_mph": 8
      },
      "move": {
@@ -3596,7 +3599,7 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 43,
-      "wind_mph": 12,
+      "wind_mph": 11,
       "gust_mph": 25,
       "flag": "gusts 25 mph"
      },
@@ -3621,7 +3624,7 @@
      "wx": {
       "cond": "Cloudy",
       "temp_f": 55,
-      "wind_mph": 1,
+      "wind_mph": 5,
       "gust_mph": 4
      },
      "move": {
@@ -3672,9 +3675,9 @@
      "wx": {
       "cond": "Showers",
       "temp_f": 37,
-      "wind_mph": 17,
+      "wind_mph": 16,
       "gust_mph": 34,
-      "flag": "wind 17 mph, gusts 34 mph"
+      "flag": "wind 16 mph, gusts 34 mph"
      }
     }
    ],
@@ -12334,7 +12337,7 @@
     }
    ],
    "week": 17,
-   "roster_utc": "2026-12-31T05:00:41+00:00",
+   "roster_utc": "2026-12-31T05:30:37+00:00",
    "rosters_checked": 32,
    "teams": 32
   }
