@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T13:30:45-07:00",
+ "updated_az": "2026-12-31T14:00:40-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2554,7 +2554,7 @@
        "team": "KC",
        "effect": "hurts",
        "tone": "down",
-       "text": "KC WR Xavier Worthy listed Questionable on the injury report."
+       "text": "KC WR Xavier Worthy listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -2575,7 +2575,7 @@
        "team": "KC",
        "effect": "hurts",
        "tone": "down",
-       "text": "KC WR Xavier Worthy listed Questionable on the injury report."
+       "text": "KC WR Xavier Worthy listed Out on the injury report."
       },
       {
        "kind": "story",
@@ -2714,6 +2714,18 @@
      "changes": [
       {
        "team": "KC",
+       "pos": "CB",
+       "name": "Jadon Canady",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
+       "pos": "DT",
+       "name": "Omarr Norman-Lott",
+       "status": "Out"
+      },
+      {
+       "team": "KC",
        "pos": "WR",
        "name": "Xavier Worthy",
        "status": "Questionable"
@@ -2744,20 +2756,8 @@
       },
       {
        "team": "KC",
-       "pos": "DT",
-       "name": "Omarr Norman-Lott",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
        "pos": "DE",
        "name": "R Mason Thomas",
-       "status": "Questionable"
-      },
-      {
-       "team": "KC",
-       "pos": "CB",
-       "name": "Jadon Canady",
        "status": "Questionable"
       }
      ],
@@ -3326,6 +3326,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "CLE",
        "tone": "up",
@@ -3338,7 +3345,15 @@
        "text": "Anthony Richardson (IND, QB): CLE pressure 19% of dropbacks, his line allows 16% (lg 16%)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "CLE",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "CLE WR Denzel Boston listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "IND": {
        "n": 32,
@@ -3540,14 +3555,14 @@
       },
       {
        "team": "CLE",
-       "pos": "S",
-       "name": "Emmanuel McNeil-Warren",
+       "pos": "CB",
+       "name": "Mekhi Blackmon",
        "status": "Questionable"
       },
       {
-       "team": "IND",
-       "pos": "DE",
-       "name": "Jaylahn Tuimoloau",
+       "team": "CLE",
+       "pos": "WR",
+       "name": "Denzel Boston",
        "status": "Questionable"
       }
      ]
@@ -6708,26 +6723,26 @@
       },
       {
        "team": "CHI",
-       "pos": "CB",
-       "name": "Clark Phillips III",
-       "status": "Questionable"
-      },
-      {
-       "team": "CHI",
        "pos": "TE",
        "name": "Sam Roush",
        "status": "Questionable"
       },
       {
        "team": "CHI",
-       "pos": "LB",
-       "name": "Buddy Johnson",
+       "pos": "C",
+       "name": "Garrett Bradbury",
        "status": "Questionable"
       },
       {
-       "team": "DET",
-       "pos": "RB",
-       "name": "Sione Vaki",
+       "team": "CHI",
+       "pos": "CB",
+       "name": "Cam Lewis",
+       "status": "Questionable"
+      },
+      {
+       "team": "CHI",
+       "pos": "CB",
+       "name": "Clark Phillips III",
        "status": "Questionable"
       }
      ]
