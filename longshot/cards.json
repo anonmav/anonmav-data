@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T22:30:41-07:00",
+ "updated_az": "2026-12-31T06:00:43-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -2184,7 +2184,7 @@
        "team": "NO",
        "pos": "SF",
        "name": "Michael Porter Jr.",
-       "status": "Out"
+       "status": "Day-To-Day"
       },
       {
        "team": "NO",
@@ -2197,22 +2197,6 @@
        "pos": "G",
        "name": "Cameron Carr",
        "status": "Day-To-Day"
-      }
-     ],
-     "next": [
-      {
-       "team": "NO",
-       "pos": "SF",
-       "out": "Michael Porter Jr.",
-       "status": "Out",
-       "backup": "Herbert Jones",
-       "def": "LAL",
-       "rank": 10,
-       "n": 30,
-       "v": 20.7,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
       }
      ]
     },
@@ -2659,7 +2643,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "up",
+       "text": "Karl-Anthony Towns (NY, 13.4 reb): PHX allows 16.3 rebounds to C (+11% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "PHX",
+       "tone": "down",
+       "text": "Devin Booker (PHX, 26.8 pts): NY allows 20.5 points to PG/SG (-14% vs avg), game pace -2%."
+      }
+     ],
      "stories": [],
      "grid": {
       "NY": {
