@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T20:30:52-07:00",
+ "updated_az": "2026-12-30T21:01:04-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -150,7 +150,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "CHA",
+       "tone": "down",
+       "text": "Brandon Miller (CHA, 19.9 pts): SA allows 18.4 points to SF/PF (-16% vs avg), game pace -2%."
+      }
+     ],
      "stories": [],
      "grid": {
       "SA": {
@@ -433,6 +440,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: MIL lost 113-106 to ATL on November 15."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ATL",
+       "tone": "up",
+       "text": "Dyson Daniels (ATL, 5.8 ast): MIL allows 7.2 assists to PG/SG (+7% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "down",
+       "text": "Brayden Burries (MIL, 5.5 reb): ATL allows 5.7 rebounds to PG/SG (-6% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -766,7 +785,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "up",
+       "text": "Brook Lopez (LAC, 13.2 pts): CLE allows 22.7 points to C (+10% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "down",
+       "text": "Max Strus (LAC, 4.6 reb): CLE allows 5.8 rebounds to PG/SG (-5% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "LAC": {
@@ -891,14 +923,14 @@
       },
       {
        "team": "LAC",
-       "pos": "F",
-       "name": "Baba Miller",
+       "pos": "PG",
+       "name": "Keaton Wagler",
        "status": "Day-To-Day"
       },
       {
        "team": "LAC",
-       "pos": "G",
-       "name": "Keaton Wagler",
+       "pos": "F",
+       "name": "Baba Miller",
        "status": "Day-To-Day"
       }
      ],
@@ -1064,7 +1096,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "up",
+       "text": "Wendell Carter Jr. (ORL, 8.5 reb): IND allows 15.6 rebounds to C (+6% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "down",
+       "text": "Aaron Nesmith (IND, 13.7 pts): ORL allows 22.0 points to PG/SG (-7% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "ORL": {
@@ -1365,6 +1410,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: DEN lost 113-101 to MIN on December 28."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Jaden McDaniels (MIN, 17.6 pts): DEN allows 23.9 points to SF/PF (+9% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "down",
+       "text": "Cameron Johnson (DEN, 11.5 pts): MIN allows 20.0 points to SF/PF (-8% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -1690,7 +1747,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "up",
+       "text": "Julius Randle (BKN, 22.6 pts): SAC allows 23.6 points to SF/PF (+9% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "down",
+       "text": "Domantas Sabonis (SAC, 12.6 reb): BKN allows 8.6 rebounds to SF/PF (-5% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "BKN": {
@@ -1991,11 +2061,16 @@
        "text": "NO on the second night of a back-to-back, LAL rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "NO",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "LAL",
        "tone": "up",
-       "text": "Revenge spot: NO lost 111-103 to LAL on December 14."
+       "text": "Luka Doncic (LAL, 36.2 pts): NO allows 26.5 points to PG/SG (+12% vs avg), game pace +2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "NO",
+       "tone": "down",
+       "text": "Herbert Jones (NO, 2.6 reb): LAL allows 8.5 rebounds to SF/PF (-6% vs avg), game pace +2%."
       }
      ],
      "stories": [
@@ -2293,6 +2368,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: OKC lost 123-113 to MIA on November 22."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "up",
+       "text": "Shai Gilgeous-Alexander (OKC, 31.0 pts): MIA allows 26.4 points to PG/SG (+12% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "down",
+       "text": "Pelle Larsson (MIA, 10.9 pts): OKC allows 21.9 points to PG/SG (-8% vs avg), game pace +1%."
       }
      ],
      "stories": [
@@ -5379,12 +5466,6 @@
        "team": "PIT",
        "pos": "QB",
        "name": "Mason Rudolph",
-       "status": "Out"
-      },
-      {
-       "team": "PIT",
-       "pos": "CB",
-       "name": "Donte Kent",
        "status": "Out"
       },
       {
