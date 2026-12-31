@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T15:00:38-07:00",
+ "updated_az": "2026-12-31T15:10:39-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -579,9 +579,15 @@
      "changes": [
       {
        "team": "NO",
-       "pos": "F",
+       "pos": "PF",
        "name": "Zion Williamson",
        "status": "Out"
+      },
+      {
+       "team": "LAL",
+       "pos": "C",
+       "name": "Walker Kessler",
+       "status": "Day-To-Day"
       },
       {
        "team": "NO",
@@ -597,14 +603,8 @@
       },
       {
        "team": "NO",
-       "pos": "F",
+       "pos": "SF",
        "name": "Herbert Jones",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "LAL",
-       "pos": "C",
-       "name": "Walker Kessler",
        "status": "Day-To-Day"
       },
       {
@@ -612,6 +612,22 @@
        "pos": "G",
        "name": "Chris Manon",
        "status": "Day-To-Day"
+      }
+     ],
+     "next": [
+      {
+       "team": "NO",
+       "pos": "PF",
+       "out": "Zion Williamson",
+       "status": "Out",
+       "backup": "Trendon Watford",
+       "def": "LAL",
+       "rank": 9,
+       "n": 30,
+       "v": 21.4,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -1171,6 +1187,12 @@
      },
      "changes": [
       {
+       "team": "NY",
+       "pos": "PF",
+       "name": "OG Anunoby",
+       "status": "Out"
+      },
+      {
        "team": "PHX",
        "pos": "SF",
        "name": "Dillon Brooks",
@@ -1196,12 +1218,6 @@
       },
       {
        "team": "NY",
-       "pos": "F",
-       "name": "OG Anunoby",
-       "status": "Out"
-      },
-      {
-       "team": "NY",
        "pos": "G",
        "name": "Miles McBride",
        "status": "Out"
@@ -1214,7 +1230,7 @@
       },
       {
        "team": "NY",
-       "pos": "G",
+       "pos": "PG",
        "name": "Jalen Brunson",
        "status": "Day-To-Day"
       },
@@ -1226,6 +1242,20 @@
       }
      ],
      "next": [
+      {
+       "team": "NY",
+       "pos": "PF",
+       "out": "OG Anunoby",
+       "status": "Out",
+       "backup": "Pacome Dadiet",
+       "def": "PHX",
+       "rank": 12,
+       "n": 30,
+       "v": 21.7,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "PHX",
        "pos": "SF",
@@ -1767,10 +1797,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "JAX",
+       "team": "WSH",
        "effect": "hurts",
        "tone": "down",
-       "text": "JAX WR Brian Thomas Jr. listed Out on the injury report."
+       "text": "WSH WR Stefon Diggs listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -1780,19 +1810,12 @@
       },
       {
        "kind": "mismatch",
-       "team": "JAX",
+       "team": "WSH",
        "tone": "down",
-       "text": "Brian Thomas Jr. (JAX) draws Rasul Douglas on 47% of routes. ACE 31 est., tough draw."
+       "text": "Jacory Croskey-Merritt (WSH, RB): JAX allows 3.59 yds/carry (-0.49 vs avg), RB share 64% L3."
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "JAX",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "JAX WR Brian Thomas Jr. listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "WSH",
@@ -2792,12 +2815,6 @@
        "pos": "WR",
        "name": "Barion Brown",
        "status": "Questionable"
-      },
-      {
-       "team": "NO",
-       "pos": "LB",
-       "name": "Anfernee Jennings",
-       "status": "Questionable"
       }
      ],
      "next": [
@@ -3395,6 +3412,13 @@
       },
       {
        "kind": "story",
+       "team": "NYG",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "NYG WR Darnell Mooney listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
        "team": "DAL",
        "effect": "helps",
        "tone": "up",
@@ -3608,8 +3632,8 @@
       },
       {
        "team": "NYG",
-       "pos": "LB",
-       "name": "Dawuane Smoot",
+       "pos": "WR",
+       "name": "Darnell Mooney",
        "status": "Questionable"
       }
      ],
@@ -4208,7 +4232,7 @@
        "team": "BUF",
        "effect": "hurts",
        "tone": "down",
-       "text": "BUF TE Dalton Kincaid listed Questionable on the injury report."
+       "text": "BUF WR DJ Moore listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -4229,14 +4253,14 @@
        "team": "BUF",
        "effect": "hurts",
        "tone": "down",
-       "text": "BUF TE Dalton Kincaid listed Questionable on the injury report."
+       "text": "BUF WR DJ Moore listed Questionable on the injury report."
       },
       {
        "kind": "story",
        "team": "BUF",
        "effect": "hurts",
        "tone": "down",
-       "text": "BUF WR DJ Moore listed Questionable on the injury report."
+       "text": "BUF TE Dalton Kincaid listed Questionable on the injury report."
       },
       {
        "kind": "story",
@@ -4442,20 +4466,20 @@
       },
       {
        "team": "MIA",
+       "pos": "OT",
+       "name": "Jarrett Kingston",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIA",
+       "pos": "S",
+       "name": "Major Burns",
+       "status": "Questionable"
+      },
+      {
+       "team": "MIA",
        "pos": "LB",
        "name": "Jackson Woodard",
-       "status": "Questionable"
-      },
-      {
-       "team": "BUF",
-       "pos": "DT",
-       "name": "DeWayne Carter",
-       "status": "Questionable"
-      },
-      {
-       "team": "BUF",
-       "pos": "TE",
-       "name": "Dawson Knox",
        "status": "Questionable"
       }
      ],
@@ -7405,10 +7429,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "HOU",
+       "team": "GB",
        "effect": "hurts",
        "tone": "down",
-       "text": "HOU RB Woody Marks listed Questionable on the injury report."
+       "text": "GB RB Josh Jacobs listed Questionable on the injury report."
       },
       {
        "kind": "mismatch",
@@ -7424,6 +7448,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "GB",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "GB RB Josh Jacobs listed Questionable on the injury report."
+      },
       {
        "kind": "story",
        "team": "HOU",
@@ -7593,6 +7624,12 @@
        "team": "GB",
        "pos": "CB",
        "name": "Brandon Cisse",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
+       "pos": "RB",
+       "name": "Josh Jacobs",
        "status": "Questionable"
       },
       {
