@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T18:30:42-07:00",
+ "updated_az": "2026-12-30T19:00:38-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -487,10 +487,10 @@
      "watch": [
       {
        "kind": "story",
-       "team": "UTAH",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "UTAH C Jaxson Hayes listed Out on the injury report."
+       "team": "NY",
+       "effect": "helps",
+       "tone": "up",
+       "text": "Revenge spot: NY lost 127-114 to UTAH on December 23."
       },
       {
        "kind": "mismatch",
@@ -506,13 +506,6 @@
       }
      ],
      "stories": [
-      {
-       "kind": "story",
-       "team": "UTAH",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "UTAH C Jaxson Hayes listed Out on the injury report."
-      },
       {
        "kind": "story",
        "team": "NY",
@@ -626,14 +619,14 @@
       },
       {
        "team": "UTAH",
-       "pos": "G",
-       "name": "Josh Green",
+       "pos": "C",
+       "name": "Jaxson Hayes",
        "status": "Out"
       },
       {
-       "team": "NY",
-       "pos": "F",
-       "name": "Mohamed Diawara",
+       "team": "UTAH",
+       "pos": "G",
+       "name": "Josh Green",
        "status": "Out"
       },
       {
@@ -643,10 +636,10 @@
        "status": "Out"
       },
       {
-       "team": "UTAH",
-       "pos": "C",
-       "name": "Jaxson Hayes",
-       "status": "Day-To-Day"
+       "team": "NY",
+       "pos": "F",
+       "name": "Mohamed Diawara",
+       "status": "Out"
       },
       {
        "team": "NY",
@@ -666,20 +659,6 @@
        "rank": 6,
        "n": 30,
        "v": 21.6,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      },
-      {
-       "team": "UTAH",
-       "pos": "C",
-       "out": "Jusuf Nurkic",
-       "status": "Out",
-       "backup": "Jaxson Hayes",
-       "def": "NY",
-       "rank": 5,
-       "n": 30,
-       "v": 19.1,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -837,7 +816,7 @@
        "team": "HOU",
        "effect": "hurts",
        "tone": "down",
-       "text": "HOU on the second night of a back-to-back, GS rested 1 day."
+       "text": "HOU F Tari Eason listed Out on the injury report."
       },
       {
        "kind": "mismatch",
@@ -853,6 +832,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "HOU",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "HOU F Tari Eason listed Out on the injury report."
+      },
       {
        "kind": "story",
        "team": "HOU",
@@ -972,6 +958,12 @@
        "status": "Out"
       },
       {
+       "team": "HOU",
+       "pos": "SF",
+       "name": "Tari Eason",
+       "status": "Out"
+      },
+      {
        "team": "GS",
        "pos": "PG",
        "name": "Stephen Curry",
@@ -1003,20 +995,8 @@
       },
       {
        "team": "HOU",
-       "pos": "SF",
-       "name": "Tari Eason",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "HOU",
        "pos": "PF",
        "name": "Alperen Sengun",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "Will Richard",
        "status": "Day-To-Day"
       },
       {
@@ -1046,7 +1026,7 @@
        "pos": "SF",
        "out": "Kevin Durant",
        "status": "Out",
-       "backup": "Tari Eason",
+       "backup": "Bogdan Bogdanovic",
        "def": "GS",
        "rank": 22,
        "n": 30,
@@ -3336,14 +3316,8 @@
       },
       {
        "team": "NYG",
-       "pos": "WR",
-       "name": "Darnell Mooney",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "LG",
-       "name": "Jon Runyan",
+       "pos": "RG",
+       "name": "Francis Mauigoa",
        "status": "Questionable"
       },
       {
@@ -3393,23 +3367,15 @@
        "pos": "RB",
        "name": "Tyler Goodson",
        "status": "Questionable"
+      },
+      {
+       "team": "DAL",
+       "pos": "LB",
+       "name": "Marist Liufau",
+       "status": "Questionable"
       }
      ],
      "next": [
-      {
-       "team": "NYG",
-       "pos": "WR",
-       "out": "Darnell Mooney",
-       "status": "Questionable",
-       "backup": "Calvin Austin III",
-       "def": "DAL",
-       "rank": 30,
-       "n": 32,
-       "v": 36.0,
-       "yds": 166.4,
-       "unit": "pts",
-       "sleeper": true
-      },
       {
        "team": "NYG",
        "pos": "QB",
@@ -3423,6 +3389,20 @@
        "yds": 258.6,
        "unit": "pts",
        "sleeper": true
+      },
+      {
+       "team": "DAL",
+       "pos": "WR",
+       "out": "CeeDee Lamb",
+       "status": "Questionable",
+       "backup": "KaVontae Turpin",
+       "def": "NYG",
+       "rank": 16,
+       "n": 32,
+       "v": 31.7,
+       "yds": 145.3,
+       "unit": "pts",
+       "sleeper": false
       }
      ]
     },
@@ -3760,6 +3740,12 @@
        "team": "TEN",
        "pos": "DT",
        "name": "Solomon Thomas",
+       "status": "Questionable"
+      },
+      {
+       "team": "TEN",
+       "pos": "S",
+       "name": "Kevin Winston Jr.",
        "status": "Questionable"
       },
       {
@@ -5298,14 +5284,32 @@
       },
       {
        "team": "SEA",
-       "pos": "CB",
-       "name": "Josh Jobe",
+       "pos": "RB",
+       "name": "Emanuel Wilson",
        "status": "Questionable"
       },
       {
-       "team": "CAR",
+       "team": "SEA",
        "pos": "LG",
-       "name": "Ikem Ekwonu",
+       "name": "Quenton Nelson",
+       "status": "Questionable"
+      },
+      {
+       "team": "SEA",
+       "pos": "RT",
+       "name": "Abraham Lucas",
+       "status": "Questionable"
+      },
+      {
+       "team": "SEA",
+       "pos": "LB",
+       "name": "DeMarcus Lawrence",
+       "status": "Questionable"
+      },
+      {
+       "team": "SEA",
+       "pos": "CB",
+       "name": "Josh Jobe",
        "status": "Questionable"
       },
       {
@@ -5334,32 +5338,8 @@
       },
       {
        "team": "SEA",
-       "pos": "G",
-       "name": "Quenton Nelson",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "OT",
-       "name": "Abraham Lucas",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "LB",
-       "name": "DeMarcus Lawrence",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
        "pos": "LB",
        "name": "Derick Hall",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "RB",
-       "name": "Emanuel Wilson",
        "status": "Questionable"
       },
       {
@@ -5690,6 +5670,12 @@
      "changes": [
       {
        "team": "LV",
+       "pos": "DE",
+       "name": "Folorunso Fatukasi",
+       "status": "Questionable"
+      },
+      {
+       "team": "LV",
        "pos": "LB",
        "name": "Maxx Crosby",
        "status": "Questionable"
@@ -5726,6 +5712,12 @@
       },
       {
        "team": "ARI",
+       "pos": "CB",
+       "name": "Denzel Burke",
+       "status": "Questionable"
+      },
+      {
+       "team": "ARI",
        "pos": "QB",
        "name": "Kedon Slovis",
        "status": "Questionable"
@@ -5744,12 +5736,6 @@
       },
       {
        "team": "ARI",
-       "pos": "CB",
-       "name": "Denzel Burke",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
        "pos": "S",
        "name": "Wydett Williams Jr.",
        "status": "Questionable"
@@ -5758,12 +5744,6 @@
        "team": "ARI",
        "pos": "LB",
        "name": "Karson Sharar",
-       "status": "Questionable"
-      },
-      {
-       "team": "LV",
-       "pos": "DT",
-       "name": "Folorunso Fatukasi",
        "status": "Questionable"
       },
       {
@@ -6154,14 +6134,14 @@
       },
       {
        "team": "CHI",
-       "pos": "TE",
-       "name": "Sam Roush",
+       "pos": "CB",
+       "name": "Clark Phillips III",
        "status": "Questionable"
       },
       {
        "team": "CHI",
-       "pos": "CB",
-       "name": "Clark Phillips III",
+       "pos": "TE",
+       "name": "Sam Roush",
        "status": "Questionable"
       },
       {
@@ -6483,13 +6463,73 @@
       {
        "team": "PHI",
        "pos": "WR",
+       "name": "DeVonta Smith",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "WR",
        "name": "Darius Cooper",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "LT",
+       "name": "Jordan Mailata",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "LG",
+       "name": "Landon Dickerson",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "RG",
+       "name": "Tyler Steen",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "NT",
+       "name": "Jalen Carter",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "DE",
+       "name": "Moro Ojomo",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "LB",
+       "name": "Nolan Smith Jr.",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "LB",
+       "name": "Jihaad Campbell",
        "status": "Questionable"
       },
       {
        "team": "PHI",
        "pos": "CB",
        "name": "Jonathan Jones",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "S",
+       "name": "Marcus Epps",
+       "status": "Questionable"
+      },
+      {
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Quinyon Mitchell",
        "status": "Questionable"
       },
       {
@@ -6503,89 +6543,29 @@
        "pos": "WR",
        "name": "Deebo Samuel Sr.",
        "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "RG",
-       "name": "Dominick Puni",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "S",
-       "name": "Ji'Ayir Brown",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "CB",
-       "name": "Deommodore Lenoir",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "CB",
-       "name": "Upton Stout",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "S",
-       "name": "Siran Neal",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "CB",
-       "name": "Nate Hobbs",
-       "status": "Questionable"
-      },
-      {
-       "team": "SF",
-       "pos": "DE",
-       "name": "Mykel Williams",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "DT",
-       "name": "Jalen Carter",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "LB",
-       "name": "Jihaad Campbell",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "RB",
-       "name": "Will Shipley",
-       "status": "Questionable"
       }
      ],
      "next": [
+      {
+       "team": "PHI",
+       "pos": "WR",
+       "out": "DeVonta Smith",
+       "status": "Questionable",
+       "backup": "Elijah Moore",
+       "def": "SF",
+       "rank": 19,
+       "n": 32,
+       "v": 33.1,
+       "yds": 150.0,
+       "unit": "pts",
+       "sleeper": false
+      },
       {
        "team": "SF",
        "pos": "WR",
        "out": "Mike Evans",
        "status": "Questionable",
        "backup": "Demarcus Robinson",
-       "def": "PHI",
-       "rank": 31,
-       "n": 32,
-       "v": 38.4,
-       "yds": 175.8,
-       "unit": "pts",
-       "sleeper": true
-      },
-      {
-       "team": "SF",
-       "pos": "WR",
-       "out": "Deebo Samuel Sr.",
-       "status": "Questionable",
-       "backup": "Jordan Watkins",
        "def": "PHI",
        "rank": 31,
        "n": 32,
@@ -6930,9 +6910,9 @@
        "status": "Questionable"
       },
       {
-       "team": "DEN",
-       "pos": "CB",
-       "name": "Riley Moss",
+       "team": "NE",
+       "pos": "QB",
+       "name": "Tommy DeVito",
        "status": "Questionable"
       },
       {
@@ -6943,26 +6923,14 @@
       },
       {
        "team": "NE",
-       "pos": "NT",
-       "name": "Cory Durden",
+       "pos": "RT",
+       "name": "Morgan Moses",
        "status": "Questionable"
       },
       {
        "team": "NE",
        "pos": "LB",
        "name": "Christian Elliss",
-       "status": "Questionable"
-      },
-      {
-       "team": "NE",
-       "pos": "QB",
-       "name": "Tommy DeVito",
-       "status": "Questionable"
-      },
-      {
-       "team": "NE",
-       "pos": "OT",
-       "name": "Morgan Moses",
        "status": "Questionable"
       },
       {
@@ -7001,15 +6969,15 @@
       },
       {
        "team": "NE",
-       "pos": "RB",
-       "out": "Rhamondre Stevenson",
+       "pos": "QB",
+       "out": "Tommy DeVito",
        "status": "Questionable",
-       "backup": "Corey Kiner",
+       "backup": "Behren Morton",
        "def": "DEN",
-       "rank": 19,
+       "rank": 20,
        "n": 32,
-       "v": 22.6,
-       "yds": 140.3,
+       "v": 17.7,
+       "yds": 255.9,
        "unit": "pts",
        "sleeper": false
       }
