@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-30T16:50:40-07:00",
+ "updated_az": "2026-12-30T17:00:39-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1964,6 +1964,12 @@
       {
        "team": "GS",
        "pos": "G",
+       "name": "Gary Payton II",
+       "status": "Out"
+      },
+      {
+       "team": "GS",
+       "pos": "G",
        "name": "De'Anthony Melton",
        "status": "Out"
       },
@@ -1983,12 +1989,6 @@
        "team": "HOU",
        "pos": "PF",
        "name": "Alperen Sengun",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "GS",
-       "pos": "G",
-       "name": "Gary Payton II",
        "status": "Day-To-Day"
       },
       {
@@ -6113,6 +6113,13 @@
      },
      "watch": [
       {
+       "kind": "story",
+       "team": "SEA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "SEA RB Emanuel Wilson listed Questionable on the injury report."
+      },
+      {
        "kind": "mismatch",
        "team": "SEA",
        "tone": "up",
@@ -6125,7 +6132,15 @@
        "text": "Bryce Young (CAR, QB): SEA pressure 20% of dropbacks, his line allows 17% (lg 16%)."
       }
      ],
-     "stories": [],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "SEA",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "SEA RB Emanuel Wilson listed Questionable on the injury report."
+      }
+     ],
      "grid": {
       "SEA": {
        "n": 32,
@@ -6294,6 +6309,12 @@
        "pos": "G",
        "name": "Damien Lewis",
        "status": "Doubtful"
+      },
+      {
+       "team": "SEA",
+       "pos": "RB",
+       "name": "Emanuel Wilson",
+       "status": "Questionable"
       },
       {
        "team": "SEA",
