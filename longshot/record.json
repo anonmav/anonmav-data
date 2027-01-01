@@ -1,5 +1,5 @@
 {
- "pulled_az": "2027-01-01T07:00:02-07:00",
+ "pulled_az": "2027-01-01T15:30:02-07:00",
  "slate": "2027-01-01",
  "tz": "Arizona (MST)",
  "methodology": "Legs are never swapped after posting.",
@@ -21,10 +21,48 @@
  "summary": {
   "wins": 130,
   "losses": 57,
-  "pending": 0,
+  "pending": 2,
   "void": 4
  },
  "picks": [
+  {
+   "id": "2027-01-01:nhl:5206628:assists",
+   "slate": "2027-01-01",
+   "sport": "nhl",
+   "event_id": "401893045",
+   "game": "PHI @ SJ",
+   "start_utc": "2027-01-01T21:00:00+00:00",
+   "start_az": "2:00 PM",
+   "athlete_id": "5206628",
+   "player": "Macklin Celebrini",
+   "team": "SJ",
+   "stat": "assists",
+   "label": "Over 0.5 assists",
+   "line": 0.5,
+   "score": 77.4,
+   "tier": "green",
+   "model": "default-2026-11-09",
+   "posted_az": "2027-01-01T07:00:02-07:00"
+  },
+  {
+   "id": "2027-01-01:nba:5105623:assists",
+   "slate": "2027-01-01",
+   "sport": "nba",
+   "event_id": "401910238",
+   "game": "PHI @ MIL",
+   "start_utc": "2027-01-02T01:00:00+00:00",
+   "start_az": "6:00 PM",
+   "athlete_id": "5105623",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "stat": "assists",
+   "label": "Over 1.5 assists",
+   "line": 1.5,
+   "score": 75.3,
+   "tier": "green",
+   "model": "default-2026-11-09",
+   "posted_az": "2027-01-01T07:00:02-07:00"
+  },
   {
    "id": "2026-12-31:nhl:3904173:points",
    "slate": "2026-12-31",
