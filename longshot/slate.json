@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2027-01-01T22:00:01+00:00",
+ "pulled_utc": "2027-01-01T22:05:02+00:00",
  "sports": {
   "nba": {
    "label": "Tonight",
@@ -1612,7 +1612,7 @@
      "fg3": 0.3
     }
    ],
-   "roster_utc": "2027-01-01T22:00:05+00:00",
+   "roster_utc": "2027-01-01T22:05:05+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
@@ -2327,7 +2327,7 @@
      "sog": 0.42857142857142855
     }
    ],
-   "roster_utc": "2027-01-01T22:00:09+00:00",
+   "roster_utc": "2027-01-01T22:05:10+00:00",
    "rosters_checked": 2,
    "teams": 2
   },
@@ -4961,7 +4961,7 @@
      "pos": "QB",
      "game": "NYG @ DAL",
      "start_utc": "2027-01-03T18:00Z",
-     "injury": "Out",
+     "injury": "Injured Reserve",
      "gp": 11.0,
      "pass_ypg": 188.6,
      "rush_ypg": 14.0,
@@ -4969,23 +4969,6 @@
      "rec_ypg": 0.0,
      "td": 9.0,
      "depth": "QB1"
-    },
-    {
-     "id": "2969939",
-     "player": "Jameis Winston",
-     "team": "NYG",
-     "pos": "QB",
-     "game": "NYG @ DAL",
-     "start_utc": "2027-01-03T18:00Z",
-     "injury": "Active",
-     "gp": 14.0,
-     "pass_ypg": 75.3,
-     "rush_ypg": 5.4,
-     "rec_pg": 0.0,
-     "rec_ypg": 0.0,
-     "td": 12.0,
-     "depth": "QB2",
-     "next_up": true
     },
     {
      "id": "4696981",
@@ -5078,7 +5061,7 @@
      "pos": "WR",
      "game": "NYG @ DAL",
      "start_utc": "2027-01-03T18:00Z",
-     "injury": "Active",
+     "injury": null,
      "gp": 15.0,
      "pass_ypg": null,
      "rush_ypg": 0.1,
@@ -9808,7 +9791,7 @@
      "pos": "RB",
      "game": "PHI @ SF",
      "start_utc": "2027-01-03T21:25Z",
-     "injury": "Doubtful",
+     "injury": "Out",
      "gp": 15.0,
      "pass_ypg": null,
      "rush_ypg": 56.4,
@@ -9977,7 +9960,7 @@
      "pos": "WR",
      "game": "PHI @ SF",
      "start_utc": "2027-01-03T21:25Z",
-     "injury": "Questionable",
+     "injury": "Out",
      "gp": 10.0,
      "pass_ypg": null,
      "rush_ypg": 21.1,
@@ -10053,6 +10036,49 @@
      "u_snap": 60.3,
      "u_tgt": 15.3,
      "u_ay": 14.6
+    },
+    {
+     "id": "3043116",
+     "player": "Demarcus Robinson",
+     "team": "SF",
+     "pos": "WR",
+     "game": "PHI @ SF",
+     "start_utc": "2027-01-03T21:25Z",
+     "injury": "Active",
+     "gp": 9.0,
+     "pass_ypg": null,
+     "rush_ypg": 0.0,
+     "rec_pg": 1.5555555555555556,
+     "rec_ypg": 21.8,
+     "td": 1.0,
+     "depth": "WR4",
+     "next_up": true,
+     "l3": [
+      {
+       "w": 14,
+       "snap": 29.0,
+       "tgt": 3.7,
+       "ay": 9.3,
+       "t": 1
+      },
+      {
+       "w": 15,
+       "snap": 39.0,
+       "tgt": 3.0,
+       "ay": 6.9,
+       "t": 1
+      },
+      {
+       "w": 16,
+       "snap": 73.0,
+       "tgt": 29.0,
+       "ay": 68.0,
+       "t": 9
+      }
+     ],
+     "u_snap": 47.0,
+     "u_tgt": 11.9,
+     "u_ay": 28.1
     },
     {
      "id": "3040151",
@@ -11187,7 +11213,7 @@
     }
    ],
    "week": 17,
-   "roster_utc": "2027-01-01T22:00:33+00:00",
+   "roster_utc": "2027-01-01T22:05:32+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
