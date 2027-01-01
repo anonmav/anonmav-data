@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T20:30:39-07:00",
+ "updated_az": "2026-12-31T21:00:41-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -870,11 +870,16 @@
        "text": "LAC on the second night of a back-to-back, TOR rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "LAC",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "TOR",
        "tone": "up",
-       "text": "Revenge spot: LAC lost 125-118 to TOR on November 2."
+       "text": "Ja'Kobe Walter (TOR, 10.8 pts): LAC allows 25.0 points to PG/SG (+6% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "LAC",
+       "tone": "down",
+       "text": "Aaron Gordon (LAC, 5.3 reb): TOR allows 8.3 rebounds to SF/PF (-9% vs avg)."
       }
      ],
      "stories": [
@@ -4400,6 +4405,12 @@
       }
      },
      "changes": [
+      {
+       "team": "PIT",
+       "pos": "CB",
+       "name": "Donte Kent",
+       "status": "Out"
+      },
       {
        "team": "PIT",
        "pos": "QB",
@@ -8054,6 +8065,18 @@
       },
       {
        "team": "HOU",
+       "pos": "TE",
+       "name": "Marlin Klein",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
+       "pos": "WR",
+       "name": "Nikko Remigio",
+       "status": "Questionable"
+      },
+      {
+       "team": "HOU",
        "pos": "WR",
        "name": "Tank Dell",
        "status": "Questionable"
@@ -8068,18 +8091,6 @@
        "team": "HOU",
        "pos": "DT",
        "name": "Christian Barmore",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "WR",
-       "name": "Nikko Remigio",
-       "status": "Questionable"
-      },
-      {
-       "team": "HOU",
-       "pos": "TE",
-       "name": "Marlin Klein",
        "status": "Questionable"
       }
      ],
