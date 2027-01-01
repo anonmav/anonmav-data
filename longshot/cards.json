@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T18:00:36-07:00",
+ "updated_az": "2026-12-31T18:10:38-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -3374,14 +3374,14 @@
       },
       {
        "team": "DAL",
-       "pos": "CB",
-       "name": "Ameer Speed",
+       "pos": "RB",
+       "name": "Tyler Goodson",
        "status": "Questionable"
       },
       {
        "team": "DAL",
-       "pos": "RB",
-       "name": "Tyler Goodson",
+       "pos": "CB",
+       "name": "Ameer Speed",
        "status": "Questionable"
       },
       {
@@ -7455,228 +7455,6 @@
   "nhl": {
    "day": "2026-12-31",
    "games": {
-    "WPG @ CGY": {
-     "trend": {
-      "WPG": {
-       "games": [
-        {
-         "d": "2026-12-20",
-         "opp": "DAL",
-         "home": true,
-         "w": true,
-         "s": "4-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "DAL",
-         "home": true,
-         "w": false,
-         "s": "3-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "NSH",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "MIN",
-         "home": false,
-         "w": true,
-         "s": "3-2",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-29",
-         "opp": "SJ",
-         "home": true,
-         "w": false,
-         "s": "0-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        3,
-        2,
-        0
-       ],
-       "fav": [
-        0,
-        1
-       ],
-       "dog": [
-        3,
-        1
-       ]
-      },
-      "CGY": {
-       "games": [
-        {
-         "d": "2026-12-18",
-         "opp": "TB",
-         "home": false,
-         "w": false,
-         "s": "3-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-19",
-         "opp": "FLA",
-         "home": false,
-         "w": false,
-         "s": "1-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "DAL",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "VAN",
-         "home": true,
-         "w": true,
-         "s": "2-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-30",
-         "opp": "SJ",
-         "home": true,
-         "w": true,
-         "s": "5-1",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        0,
-        3
-       ]
-      }
-     },
-     "watch": [],
-     "stories": [],
-     "grid": {
-      "WPG": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.11,
-         "rank": 17,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 29.1,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 77.0,
-         "rank": 20,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Stuart Skinner 0.891 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "CGY": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.57,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 30.0,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 81.0,
-         "rank": 9,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Dustin Wolf 0.878 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "CGY",
-       "pos": "G",
-       "name": "Devin Cooley",
-       "status": "Out"
-      }
-     ]
-    },
     "NYR @ DAL": {
      "trend": {
       "NYR": {
