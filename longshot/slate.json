@@ -1,15 +1,15 @@
 {
- "pulled_utc": "2027-01-01T05:30:02+00:00",
+ "pulled_utc": "2027-01-01T09:34:38+00:00",
  "sports": {
   "nba": {
-   "label": "Fri Jan 1",
+   "label": "Tonight",
    "games": [
     {
      "event_id": "401910235",
      "game": "SA @ WSH",
      "start_utc": "2027-01-01T22:00Z",
      "line": "SA -12.5",
-     "total": 218.5,
+     "total": 217.5,
      "teams": [
       "SA",
       "WSH"
@@ -69,7 +69,7 @@
      "game": "DAL @ HOU",
      "start_utc": "2027-01-02T01:30Z",
      "line": "HOU -14.5",
-     "total": 221.5,
+     "total": 220.5,
      "teams": [
       "DAL",
       "HOU"
@@ -83,8 +83,8 @@
      "event_id": "401910240",
      "game": "BOS @ UTAH",
      "start_utc": "2027-01-02T02:30Z",
-     "line": "BOS -7.5",
-     "total": 224.5,
+     "line": "BOS -8.5",
+     "total": 225.5,
      "teams": [
       "BOS",
       "UTAH"
@@ -1597,12 +1597,12 @@
      "fg3": 0.0
     }
    ],
-   "roster_utc": "2027-01-01T05:30:06+00:00",
+   "roster_utc": "2027-01-01T09:34:41+00:00",
    "rosters_checked": 12,
    "teams": 12
   },
   "nhl": {
-   "label": "Fri Jan 1",
+   "label": "Tonight",
    "games": [
     {
      "event_id": "401893042",
@@ -1668,7 +1668,7 @@
      "event_id": "401893046",
      "game": "MIN @ PIT",
      "start_utc": "2027-01-01T23:00Z",
-     "line": "MIN -192",
+     "line": "MIN -205",
      "total": 6.5,
      "teams": [
       "MIN",
@@ -1825,7 +1825,7 @@
      "start_utc": "2027-01-01T23:00Z",
      "injury": null,
      "gp": 40.0,
-     "toi": 22.866666666666667,
+     "toi": 22.916666666666668,
      "g": 0.15,
      "a": 0.675,
      "p": 0.825,
@@ -2192,6 +2192,21 @@
      "sog": 2.933333333333333
     },
     {
+     "id": "3539",
+     "player": "Kris Letang",
+     "team": "PIT",
+     "pos": "D",
+     "game": "MIN @ PIT",
+     "start_utc": "2027-01-01T23:00Z",
+     "injury": null,
+     "gp": 40.0,
+     "toi": 19.95,
+     "g": 0.075,
+     "a": 0.35,
+     "p": 0.425,
+     "sog": 1.9
+    },
+    {
      "id": "3942354",
      "player": "Niko Mikkola",
      "team": "FLA",
@@ -2222,21 +2237,6 @@
      "sog": 0.7368421052631579
     },
     {
-     "id": "3539",
-     "player": "Kris Letang",
-     "team": "PIT",
-     "pos": "D",
-     "game": "MIN @ PIT",
-     "start_utc": "2027-01-01T23:00Z",
-     "injury": null,
-     "gp": 40.0,
-     "toi": 19.916666666666668,
-     "g": 0.075,
-     "a": 0.35,
-     "p": 0.425,
-     "sog": 1.9
-    },
-    {
      "id": "5080173",
      "player": "Sam Rinzel",
      "team": "CHI",
@@ -2260,7 +2260,7 @@
      "start_utc": "2027-01-01T23:00Z",
      "injury": null,
      "gp": 34.0,
-     "toi": 19.816666666666666,
+     "toi": 19.883333333333333,
      "g": 0.14705882352941177,
      "a": 0.23529411764705882,
      "p": 0.38235294117647056,
@@ -2440,7 +2440,7 @@
      "start_utc": "2027-01-01T23:00Z",
      "injury": null,
      "gp": 40.0,
-     "toi": 19.35,
+     "toi": 19.416666666666668,
      "g": 0.35,
      "a": 0.35,
      "p": 0.7,
@@ -2620,26 +2620,11 @@
      "start_utc": "2027-01-01T23:00Z",
      "injury": null,
      "gp": 40.0,
-     "toi": 18.5,
+     "toi": 18.483333333333334,
      "g": 0.0,
      "a": 0.4,
      "p": 0.4,
      "sog": 1.175
-    },
-    {
-     "id": "3025524",
-     "player": "Trevor van Riemsdyk",
-     "team": "PIT",
-     "pos": "D",
-     "game": "MIN @ PIT",
-     "start_utc": "2027-01-01T23:00Z",
-     "injury": null,
-     "gp": 19.0,
-     "toi": 18.483333333333334,
-     "g": 0.0,
-     "a": 0.10526315789473684,
-     "p": 0.10526315789473684,
-     "sog": 0.7368421052631579
     },
     {
      "id": "5149155",
@@ -2672,6 +2657,36 @@
      "sog": 2.425
     },
     {
+     "id": "3025524",
+     "player": "Trevor van Riemsdyk",
+     "team": "PIT",
+     "pos": "D",
+     "game": "MIN @ PIT",
+     "start_utc": "2027-01-01T23:00Z",
+     "injury": null,
+     "gp": 19.0,
+     "toi": 18.266666666666666,
+     "g": 0.0,
+     "a": 0.10526315789473684,
+     "p": 0.10526315789473684,
+     "sog": 0.7368421052631579
+    },
+    {
+     "id": "2591155",
+     "player": "Bryan Rust",
+     "team": "PIT",
+     "pos": "RW",
+     "game": "MIN @ PIT",
+     "start_utc": "2027-01-01T23:00Z",
+     "injury": null,
+     "gp": 21.0,
+     "toi": 18.216666666666665,
+     "g": 0.19047619047619047,
+     "a": 0.2857142857142857,
+     "p": 0.47619047619047616,
+     "sog": 2.0
+    },
+    {
      "id": "4697461",
      "player": "Mason Lohrei",
      "team": "BOS",
@@ -2700,21 +2715,6 @@
      "a": 0.3157894736842105,
      "p": 0.7105263157894737,
      "sog": 1.736842105263158
-    },
-    {
-     "id": "2591155",
-     "player": "Bryan Rust",
-     "team": "PIT",
-     "pos": "RW",
-     "game": "MIN @ PIT",
-     "start_utc": "2027-01-01T23:00Z",
-     "injury": null,
-     "gp": 21.0,
-     "toi": 18.133333333333333,
-     "g": 0.19047619047619047,
-     "a": 0.2857142857142857,
-     "p": 0.47619047619047616,
-     "sog": 2.0
     },
     {
      "id": "5103825",
@@ -2792,6 +2792,36 @@
      "sog": 0.52
     },
     {
+     "id": "3124",
+     "player": "Evgeni Malkin",
+     "team": "PIT",
+     "pos": "C",
+     "game": "MIN @ PIT",
+     "start_utc": "2027-01-01T23:00Z",
+     "injury": null,
+     "gp": 33.0,
+     "toi": 17.933333333333334,
+     "g": 0.3333333333333333,
+     "a": 0.6666666666666666,
+     "p": 1.0,
+     "sog": 2.1515151515151514
+    },
+    {
+     "id": "5291947",
+     "player": "Ben Kindel",
+     "team": "PIT",
+     "pos": "C",
+     "game": "MIN @ PIT",
+     "start_utc": "2027-01-01T23:00Z",
+     "injury": null,
+     "gp": 37.0,
+     "toi": 17.916666666666668,
+     "g": 0.1891891891891892,
+     "a": 0.40540540540540543,
+     "p": 0.5945945945945946,
+     "sog": 2.2162162162162162
+    },
+    {
      "id": "5080154",
      "player": "Pavel Mintyukov",
      "team": "ANA",
@@ -2805,36 +2835,6 @@
      "a": 0.24324324324324326,
      "p": 0.32432432432432434,
      "sog": 1.1891891891891893
-    },
-    {
-     "id": "3124",
-     "player": "Evgeni Malkin",
-     "team": "PIT",
-     "pos": "C",
-     "game": "MIN @ PIT",
-     "start_utc": "2027-01-01T23:00Z",
-     "injury": null,
-     "gp": 33.0,
-     "toi": 17.883333333333333,
-     "g": 0.3333333333333333,
-     "a": 0.6666666666666666,
-     "p": 1.0,
-     "sog": 2.1515151515151514
-    },
-    {
-     "id": "4393406",
-     "player": "Spencer Stastney",
-     "team": "PIT",
-     "pos": "D",
-     "game": "MIN @ PIT",
-     "start_utc": "2027-01-01T23:00Z",
-     "injury": null,
-     "gp": 28.0,
-     "toi": 17.883333333333333,
-     "g": 0.07142857142857142,
-     "a": 0.14285714285714285,
-     "p": 0.21428571428571427,
-     "sog": 0.8214285714285714
     },
     {
      "id": "5188591",
@@ -2867,21 +2867,6 @@
      "sog": 0.7647058823529411
     },
     {
-     "id": "5291947",
-     "player": "Ben Kindel",
-     "team": "PIT",
-     "pos": "C",
-     "game": "MIN @ PIT",
-     "start_utc": "2027-01-01T23:00Z",
-     "injury": null,
-     "gp": 37.0,
-     "toi": 17.85,
-     "g": 0.1891891891891892,
-     "a": 0.40540540540540543,
-     "p": 0.5945945945945946,
-     "sog": 2.2162162162162162
-    },
-    {
      "id": "4565270",
      "player": "Drew Helleson",
      "team": "ANA",
@@ -2910,6 +2895,21 @@
      "a": 0.19230769230769232,
      "p": 0.19230769230769232,
      "sog": 1.0
+    },
+    {
+     "id": "4393406",
+     "player": "Spencer Stastney",
+     "team": "PIT",
+     "pos": "D",
+     "game": "MIN @ PIT",
+     "start_utc": "2027-01-01T23:00Z",
+     "injury": null,
+     "gp": 28.0,
+     "toi": 17.766666666666666,
+     "g": 0.07142857142857142,
+     "a": 0.14285714285714285,
+     "p": 0.21428571428571427,
+     "sog": 0.8214285714285714
     },
     {
      "id": "4392308",
@@ -3190,14 +3190,14 @@
      "start_utc": "2027-01-01T23:00Z",
      "injury": null,
      "gp": 40.0,
-     "toi": 16.083333333333332,
+     "toi": 16.15,
      "g": 0.35,
      "a": 0.275,
      "p": 0.625,
      "sog": 1.925
     }
    ],
-   "roster_utc": "2027-01-01T05:30:10+00:00",
+   "roster_utc": "2027-01-01T09:34:45+00:00",
    "rosters_checked": 10,
    "teams": 10
   },
@@ -3220,7 +3220,7 @@
      "city": "Jacksonville, FL",
      "wx": {
       "cond": "Mostly sunny",
-      "temp_f": 66,
+      "temp_f": 64,
       "wind_mph": 4,
       "gust_mph": 6
      },
@@ -3246,9 +3246,8 @@
      "wx": {
       "cond": "Intermittent clouds",
       "temp_f": 60,
-      "wind_mph": 16,
-      "gust_mph": 13,
-      "flag": "wind 16 mph"
+      "wind_mph": 6,
+      "gust_mph": 12
      },
      "move": {
       "spread": -9.0
@@ -3288,9 +3287,9 @@
      "city": "Cleveland, OH",
      "wx": {
       "cond": "Sunny",
-      "temp_f": 39,
+      "temp_f": 40,
       "wind_mph": 5,
-      "gust_mph": 10
+      "gust_mph": 8
      },
      "move": {
       "spread": -8.0
@@ -3318,7 +3317,7 @@
      "event_id": "401873166",
      "game": "PIT @ TEN",
      "start_utc": "2027-01-03T18:00Z",
-     "line": "PIT -3",
+     "line": "PIT -2.5",
      "total": 38.5,
      "teams": [
       "PIT",
@@ -3330,9 +3329,9 @@
      "city": "Nashville, TN",
      "wx": {
       "cond": "Cloudy",
-      "temp_f": 56,
+      "temp_f": 55,
       "wind_mph": 7,
-      "gust_mph": 23
+      "gust_mph": 12
      },
      "move": {
       "total": -4.0
@@ -3353,7 +3352,7 @@
      "indoor": false,
      "city": "Miami Gardens, FL",
      "wx": {
-      "cond": "Sunny",
+      "cond": "Mostly sunny",
       "temp_f": 75,
       "wind_mph": 9,
       "gust_mph": 9
@@ -3379,9 +3378,9 @@
      "city": "East Rutherford, NJ",
      "wx": {
       "cond": "Sunny",
-      "temp_f": 41,
+      "temp_f": 40,
       "wind_mph": 12,
-      "gust_mph": 18
+      "gust_mph": 17
      }
     },
     {
@@ -3399,10 +3398,10 @@
      "indoor": false,
      "city": "Tampa, FL",
      "wx": {
-      "cond": "Sunny",
-      "temp_f": 70,
+      "cond": "Mostly sunny",
+      "temp_f": 71,
       "wind_mph": 7,
-      "gust_mph": 10
+      "gust_mph": 9
      },
      "move": {
       "total": -8.0
@@ -3423,7 +3422,7 @@
      "indoor": false,
      "city": "Charlotte, NC",
      "wx": {
-      "cond": "Intermittent clouds",
+      "cond": "Partly sunny",
       "temp_f": 49,
       "wind_mph": 5,
       "gust_mph": 7
@@ -3470,8 +3469,8 @@
       "cond": "Mostly cloudy",
       "temp_f": 43,
       "wind_mph": 11,
-      "gust_mph": 31,
-      "flag": "gusts 31 mph"
+      "gust_mph": 29,
+      "flag": "gusts 29 mph"
      },
      "move": {
       "spread": -4.5
@@ -3492,10 +3491,10 @@
      "indoor": false,
      "city": "Santa Clara, CA",
      "wx": {
-      "cond": "Cloudy",
+      "cond": "Showers",
       "temp_f": 58,
       "wind_mph": 11,
-      "gust_mph": 7
+      "gust_mph": 24
      },
      "move": {
       "spread": -14.0,
@@ -3518,9 +3517,10 @@
      "city": "Foxborough, MA",
      "wx": {
       "cond": "Mostly clear",
-      "temp_f": 28,
+      "temp_f": 29,
       "wind_mph": 8,
-      "gust_mph": 22
+      "gust_mph": 25,
+      "flag": "gusts 25 mph"
      },
      "move": {
       "spread": -5.0,
@@ -3545,8 +3545,8 @@
       "cond": "Cloudy",
       "temp_f": 43,
       "wind_mph": 17,
-      "gust_mph": 38,
-      "flag": "wind 17 mph, gusts 38 mph"
+      "gust_mph": 35,
+      "flag": "wind 17 mph, gusts 35 mph"
      }
     }
    ],
@@ -11842,7 +11842,7 @@
     }
    ],
    "week": 17,
-   "roster_utc": "2027-01-01T05:30:38+00:00",
+   "roster_utc": "2027-01-01T09:35:09+00:00",
    "rosters_checked": 30,
    "teams": 30
   }
