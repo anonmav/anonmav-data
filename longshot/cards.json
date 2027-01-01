@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T20:00:42-07:00",
+ "updated_az": "2026-12-31T20:30:39-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,18 @@
        "effect": "hurts",
        "tone": "down",
        "text": "SA on the second night of a back-to-back, WSH rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SA",
+       "tone": "up",
+       "text": "Stephon Castle (SA, 6.9 ast): WSH allows 7.6 assists to PG/SG (+13% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "WSH",
+       "tone": "down",
+       "text": "Trae Young (WSH, 9.1 ast): SA allows 6.3 assists to PG/SG (-6% vs avg)."
       }
      ],
      "stories": [
@@ -523,11 +535,16 @@
        "text": "ORL on the second night of a back-to-back, DET rested 1 day."
       },
       {
-       "kind": "story",
-       "team": "DET",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "ORL",
        "tone": "up",
-       "text": "Revenge spot: DET lost 108-101 to ORL on November 29."
+       "text": "Wendell Carter Jr. (ORL, 8.5 reb): DET allows 15.5 rebounds to C (+5% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "ORL",
+       "tone": "down",
+       "text": "Desmond Bane (ORL, 19.3 pts): DET allows 20.9 points to PG/SG (-12% vs avg), game pace -2%."
       }
      ],
      "stories": [
