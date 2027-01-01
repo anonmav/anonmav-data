@@ -1,5 +1,5 @@
 {
- "updated_az": "2026-12-31T19:30:50-07:00",
+ "updated_az": "2026-12-31T20:00:42-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1171,6 +1171,12 @@
        "text": "MIL on the second night of a back-to-back, PHI rested 1 day."
       },
       {
+       "kind": "mismatch",
+       "team": "MIL",
+       "tone": "up",
+       "text": "Brayden Burries (MIL, 5.5 reb): PHI allows 7.0 rebounds to PG/SG (+16% vs avg)."
+      },
+      {
        "kind": "story",
        "team": "MIL",
        "effect": "helps",
@@ -1311,7 +1317,7 @@
       },
       {
        "team": "PHI",
-       "pos": "SG",
+       "pos": "PG",
        "name": "VJ Edgecombe",
        "status": "Day-To-Day"
       },
@@ -1511,6 +1517,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: HOU lost 116-111 to DAL on October 30."
+      },
+      {
+       "kind": "mismatch",
+       "team": "HOU",
+       "tone": "down",
+       "text": "Alperen Sengun (HOU, 7.3 ast): DAL allows 3.7 assists to C (-12% vs avg), game pace -1%."
       }
      ],
      "stories": [
@@ -1645,14 +1657,14 @@
       },
       {
        "team": "DAL",
-       "pos": "SG",
-       "name": "Caleb Martin",
+       "pos": "PG",
+       "name": "Cooper Flagg",
        "status": "Day-To-Day"
       },
       {
        "team": "DAL",
-       "pos": "SF",
-       "name": "Cooper Flagg",
+       "pos": "SG",
+       "name": "Caleb Martin",
        "status": "Day-To-Day"
       },
       {
@@ -1843,6 +1855,12 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: UTAH lost 144-129 to BOS on December 18."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Svi Mykhailiuk (UTAH, 7.4 pts): BOS allows 20.9 points to PG/SG (-12% vs avg)."
       }
      ],
      "stories": [
