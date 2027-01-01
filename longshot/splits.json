@@ -1,6 +1,6 @@
 {
- "pulled_az": "2026-12-31T16:45:01-07:00",
- "slate": "2026-12-31",
+ "pulled_az": "2027-01-01T07:00:02-07:00",
+ "slate": "2027-01-01",
  "tz": "Arizona (MST)",
  "methodology": "Legs are never swapped after posting.",
  "note": "Legs are never swapped after posting. Starting November 16, NBA threes are left out of the live model card. The November 15 card included Devin Booker and Naz Reid Over 1.5 threes, and the November 16 card included Davion Mitchell Over 1.5 threes and Donovan Clingan Over 0.5 threes. They count.",
@@ -20,58 +20,58 @@
  },
  "splits": {
   "nba": {
-   "pulled_az": "2026-12-31T16:45:01-07:00",
+   "pulled_az": "2027-01-01T07:00:02-07:00",
    "games": [
     {
-     "game": "SAS @ CHA",
-     "start_az": "11:00 AM",
+     "game": "SAS @ WAS",
+     "start_az": "3:00 PM",
      "markets": {
       "moneyline": [
        {
         "side": "SAS",
         "line": 0,
-        "odds": -377,
-        "bets_pct": 92,
-        "money_pct": 83
+        "odds": -710,
+        "bets_pct": 96,
+        "money_pct": 94
        },
        {
-        "side": "CHA",
+        "side": "WAS",
         "line": 0,
-        "odds": 305,
-        "bets_pct": 8,
-        "money_pct": 17
+        "odds": 510,
+        "bets_pct": 4,
+        "money_pct": 6
        }
       ],
       "spread": [
        {
-        "side": "CHA",
-        "line": 8.5,
-        "odds": -106,
-        "bets_pct": 45,
-        "money_pct": 54
+        "side": "SAS",
+        "line": -12.5,
+        "odds": -115,
+        "bets_pct": 79,
+        "money_pct": 77
        },
        {
-        "side": "SAS",
-        "line": -8.5,
-        "odds": -118,
-        "bets_pct": 55,
-        "money_pct": 46
+        "side": "WAS",
+        "line": 12.5,
+        "odds": -105,
+        "bets_pct": 21,
+        "money_pct": 23
        }
       ],
       "total": [
        {
-        "side": "under",
-        "line": 205.5,
-        "odds": -110,
-        "bets_pct": 22,
-        "money_pct": 22
+        "side": "over",
+        "line": 217.5,
+        "odds": -115,
+        "bets_pct": 86,
+        "money_pct": 83
        },
        {
-        "side": "over",
-        "line": 205.5,
+        "side": "under",
+        "line": 217.5,
         "odds": -108,
-        "bets_pct": 78,
-        "money_pct": 78
+        "bets_pct": 14,
+        "money_pct": 17
        }
       ]
      },
@@ -79,1066 +79,586 @@
      "notes": []
     },
     {
-     "game": "MIL @ ATL",
-     "start_az": "1:00 PM",
+     "game": "ORL @ DET",
+     "start_az": "5:30 PM",
      "markets": {
       "moneyline": [
        {
-        "side": "MIL",
+        "side": "ORL",
         "line": 0,
-        "odds": 391,
-        "bets_pct": 4,
-        "money_pct": 5
+        "odds": 227,
+        "bets_pct": 16,
+        "money_pct": 41
        },
        {
-        "side": "ATL",
+        "side": "DET",
         "line": 0,
-        "odds": -513,
-        "bets_pct": 96,
-        "money_pct": 95
+        "odds": -282,
+        "bets_pct": 84,
+        "money_pct": 59
        }
       ],
       "spread": [
        {
-        "side": "ATL",
-        "line": -11.5,
-        "odds": -110,
-        "bets_pct": 76,
-        "money_pct": 87
+        "side": "ORL",
+        "line": 7.5,
+        "odds": -114,
+        "bets_pct": 43,
+        "money_pct": 42
        },
+       {
+        "side": "DET",
+        "line": -7.5,
+        "odds": -108,
+        "bets_pct": 57,
+        "money_pct": 58
+       }
+      ],
+      "total": [
+       {
+        "side": "under",
+        "line": 210.5,
+        "odds": -110,
+        "bets_pct": 24,
+        "money_pct": 23
+       },
+       {
+        "side": "over",
+        "line": 210.5,
+        "odds": -112,
+        "bets_pct": 76,
+        "money_pct": 77
+       }
+      ]
+     },
+     "public_side": "DET",
+     "notes": [
+      "ORL: money well ahead of tickets"
+     ]
+    },
+    {
+     "game": "LAC @ TOR",
+     "start_az": "5:30 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "TOR",
+        "line": 0,
+        "odds": -342,
+        "bets_pct": 90,
+        "money_pct": 85
+       },
+       {
+        "side": "LAC",
+        "line": 0,
+        "odds": 273,
+        "bets_pct": 10,
+        "money_pct": 15
+       }
+      ],
+      "spread": [
+       {
+        "side": "TOR",
+        "line": -8.5,
+        "odds": -114,
+        "bets_pct": 53,
+        "money_pct": 52
+       },
+       {
+        "side": "LAC",
+        "line": 8.5,
+        "odds": -108,
+        "bets_pct": 47,
+        "money_pct": 48
+       }
+      ],
+      "total": [
+       {
+        "side": "under",
+        "line": 218.5,
+        "odds": -108,
+        "bets_pct": 27,
+        "money_pct": 11
+       },
+       {
+        "side": "over",
+        "line": 218.5,
+        "odds": -112,
+        "bets_pct": 73,
+        "money_pct": 89
+       }
+      ]
+     },
+     "public_side": "TOR",
+     "notes": []
+    },
+    {
+     "game": "PHI @ MIL",
+     "start_az": "6:00 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "PHI",
+        "line": 0,
+        "odds": -615,
+        "bets_pct": 96,
+        "money_pct": 97
+       },
+       {
+        "side": "MIL",
+        "line": 0,
+        "odds": 448,
+        "bets_pct": 4,
+        "money_pct": 3
+       }
+      ],
+      "spread": [
        {
         "side": "MIL",
         "line": 11.5,
-        "odds": -110,
-        "bets_pct": 24,
-        "money_pct": 13
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 228.5,
         "odds": -109,
-        "bets_pct": 58,
-        "money_pct": 48
-       },
-       {
-        "side": "over",
-        "line": 228.5,
-        "odds": -113,
-        "bets_pct": 42,
-        "money_pct": 52
-       }
-      ]
-     },
-     "public_side": "ATL",
-     "notes": []
-    },
-    {
-     "game": "ORL @ IND",
-     "start_az": "1:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "ORL",
-        "line": 0,
-        "odds": -102,
-        "bets_pct": 24,
+        "bets_pct": 30,
         "money_pct": 28
        },
        {
-        "side": "IND",
-        "line": 0,
-        "odds": -118,
-        "bets_pct": 76,
+        "side": "PHI",
+        "line": -11.5,
+        "odds": -110,
+        "bets_pct": 70,
         "money_pct": 72
        }
       ],
-      "spread": [
-       {
-        "side": "IND",
-        "line": -1.5,
-        "odds": -114,
-        "bets_pct": 67,
-        "money_pct": 66
-       },
-       {
-        "side": "ORL",
-        "line": 1.5,
-        "odds": -108,
-        "bets_pct": 33,
-        "money_pct": 34
-       }
-      ],
       "total": [
        {
-        "side": "over",
-        "line": 217.5,
-        "odds": -105,
-        "bets_pct": 67,
-        "money_pct": 74
+        "side": "under",
+        "line": 227.5,
+        "odds": -108,
+        "bets_pct": 39,
+        "money_pct": 27
        },
        {
-        "side": "under",
-        "line": 217.5,
+        "side": "over",
+        "line": 227.5,
         "odds": -115,
-        "bets_pct": 33,
-        "money_pct": 26
+        "bets_pct": 61,
+        "money_pct": 73
        }
       ]
      },
-     "public_side": "IND",
+     "public_side": "PHI",
      "notes": []
     },
     {
-     "game": "LAC @ CLE",
-     "start_az": "1:00 PM",
+     "game": "DAL @ HOU",
+     "start_az": "6:30 PM",
      "markets": {
       "moneyline": [
        {
-        "side": "CLE",
+        "side": "HOU",
         "line": 0,
-        "odds": -462,
-        "bets_pct": 95,
-        "money_pct": 94
+        "odds": -874,
+        "bets_pct": 77,
+        "money_pct": 33
        },
        {
-        "side": "LAC",
+        "side": "DAL",
         "line": 0,
-        "odds": 357,
-        "bets_pct": 5,
-        "money_pct": 6
+        "odds": 597,
+        "bets_pct": 23,
+        "money_pct": 67
        }
       ],
       "spread": [
        {
-        "side": "CLE",
-        "line": -10.5,
-        "odds": -110,
-        "bets_pct": 57,
-        "money_pct": 56
-       },
-       {
-        "side": "LAC",
-        "line": 10.5,
-        "odds": -110,
-        "bets_pct": 43,
-        "money_pct": 44
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 230.5,
-        "odds": -108,
-        "bets_pct": 53,
-        "money_pct": 44
-       },
-       {
-        "side": "over",
-        "line": 230.5,
-        "odds": -110,
-        "bets_pct": 47,
-        "money_pct": 56
-       }
-      ]
-     },
-     "public_side": "CLE",
-     "notes": []
-    },
-    {
-     "game": "DEN @ MIN",
-     "start_az": "2:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "MIN",
-        "line": 0,
-        "odds": 118,
-        "bets_pct": 40,
-        "money_pct": 53
-       },
-       {
-        "side": "DEN",
-        "line": 0,
-        "odds": -140,
-        "bets_pct": 60,
-        "money_pct": 47
-       }
-      ],
-      "spread": [
-       {
-        "side": "MIN",
-        "line": 2.5,
-        "odds": -115,
-        "bets_pct": 49,
-        "money_pct": 50
-       },
-       {
-        "side": "DEN",
-        "line": -2.5,
-        "odds": -107,
-        "bets_pct": 51,
-        "money_pct": 50
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 229.5,
-        "odds": -107,
-        "bets_pct": 55,
-        "money_pct": 43
-       },
-       {
-        "side": "over",
-        "line": 229.5,
+        "side": "HOU",
+        "line": -14.5,
         "odds": -114,
-        "bets_pct": 45,
-        "money_pct": 57
-       }
-      ]
-     },
-     "public_side": "DEN",
-     "notes": []
-    },
-    {
-     "game": "BKN @ SAC",
-     "start_az": "4:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "SAC",
-        "line": 0,
-        "odds": 175,
-        "bets_pct": 11,
-        "money_pct": 12
-       },
-       {
-        "side": "SAC",
-        "line": 0,
-        "odds": 103,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "BKN",
-        "line": 0,
-        "odds": -210,
-        "bets_pct": 89,
-        "money_pct": 88
-       },
-       {
-        "side": "BKN",
-        "line": 0,
-        "odds": -140,
-        "bets_pct": 0,
-        "money_pct": 0
-       }
-      ],
-      "spread": [
-       {
-        "side": "SAC",
-        "line": 5.5,
-        "odds": -113,
-        "bets_pct": 26,
-        "money_pct": 35
-       },
-       {
-        "side": "SAC",
-        "line": 2,
-        "odds": -110,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "BKN",
-        "line": -2,
-        "odds": -120,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "BKN",
-        "line": -5.5,
-        "odds": -108,
-        "bets_pct": 74,
-        "money_pct": 65
-       }
-      ],
-      "total": [
-       {
-        "side": "over",
-        "line": 223,
-        "odds": -127,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "under",
-        "line": 223,
-        "odds": -112,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "under",
-        "line": 224.5,
-        "odds": -106,
-        "bets_pct": 42,
-        "money_pct": 35
-       },
-       {
-        "side": "over",
-        "line": 224.5,
-        "odds": -114,
-        "bets_pct": 58,
-        "money_pct": 65
-       }
-      ]
-     },
-     "public_side": "BKN",
-     "notes": []
-    },
-    {
-     "game": "MIA @ OKC",
-     "start_az": "6:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "MIA",
-        "line": 0,
-        "odds": 110,
-        "bets_pct": 31,
-        "money_pct": 37
-       },
-       {
-        "side": "OKC",
-        "line": 0,
-        "odds": -132,
-        "bets_pct": 69,
-        "money_pct": 63
-       }
-      ],
-      "spread": [
-       {
-        "side": "OKC",
-        "line": -2.5,
-        "odds": -106,
-        "bets_pct": 58,
-        "money_pct": 59
-       },
-       {
-        "side": "MIA",
-        "line": 2.5,
-        "odds": -114,
-        "bets_pct": 42,
-        "money_pct": 41
-       }
-      ],
-      "total": [
-       {
-        "side": "over",
-        "line": 226.5,
-        "odds": -110,
-        "bets_pct": 71,
-        "money_pct": 68
-       },
-       {
-        "side": "under",
-        "line": 226.5,
-        "odds": -112,
         "bets_pct": 29,
-        "money_pct": 32
-       }
-      ]
-     },
-     "public_side": "OKC",
-     "notes": []
-    },
-    {
-     "game": "LAL @ NOP",
-     "start_az": "6:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "LAL",
-        "line": 0,
-        "odds": -527,
-        "bets_pct": 97,
-        "money_pct": 94
+        "money_pct": 27
        },
        {
-        "side": "NOP",
-        "line": 0,
-        "odds": 384,
-        "bets_pct": 3,
-        "money_pct": 6
-       }
-      ],
-      "spread": [
-       {
-        "side": "LAL",
-        "line": -10.5,
-        "odds": -108,
-        "bets_pct": 75,
-        "money_pct": 62
-       },
-       {
-        "side": "NOP",
-        "line": 10.5,
-        "odds": -112,
-        "bets_pct": 25,
-        "money_pct": 38
+        "side": "DAL",
+        "line": 14.5,
+        "odds": -106,
+        "bets_pct": 71,
+        "money_pct": 73
        }
       ],
       "total": [
-       {
-        "side": "over",
-        "line": 226.5,
-        "odds": -105,
-        "bets_pct": 69,
-        "money_pct": 74
-       },
        {
         "side": "under",
-        "line": 226.5,
-        "odds": -112,
-        "bets_pct": 31,
-        "money_pct": 26
-       }
-      ]
-     },
-     "public_side": "LAL",
-     "notes": []
-    },
-    {
-     "game": "NYK @ PHX",
-     "start_az": "7:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "PHX",
-        "line": 0,
-        "odds": -129,
-        "bets_pct": 38,
-        "money_pct": 53
-       },
-       {
-        "side": "NYK",
-        "line": 0,
-        "odds": 109,
-        "bets_pct": 62,
-        "money_pct": 47
-       }
-      ],
-      "spread": [
-       {
-        "side": "PHX",
-        "line": -1.5,
-        "odds": -112,
-        "bets_pct": 46,
-        "money_pct": 62
-       },
-       {
-        "side": "NYK",
-        "line": 1.5,
-        "odds": -109,
-        "bets_pct": 54,
-        "money_pct": 38
-       }
-      ],
-      "total": [
-       {
-        "side": "over",
-        "line": 212.5,
+        "line": 220.5,
         "odds": -110,
-        "bets_pct": 82,
-        "money_pct": 86
+        "bets_pct": 27,
+        "money_pct": 19
        },
        {
-        "side": "under",
-        "line": 212.5,
-        "odds": -111,
-        "bets_pct": 18,
-        "money_pct": 14
+        "side": "over",
+        "line": 220.5,
+        "odds": -110,
+        "bets_pct": 73,
+        "money_pct": 81
        }
       ]
      },
-     "public_side": "NYK",
+     "public_side": "HOU",
      "notes": [
-      "PHX: money well ahead of tickets"
+      "DAL: money well ahead of tickets"
      ]
+    },
+    {
+     "game": "BOS @ UTA",
+     "start_az": "7:30 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "BOS",
+        "line": 0,
+        "odds": -372,
+        "bets_pct": 96,
+        "money_pct": 95
+       },
+       {
+        "side": "UTA",
+        "line": 0,
+        "odds": 284,
+        "bets_pct": 4,
+        "money_pct": 5
+       }
+      ],
+      "spread": [
+       {
+        "side": "UTA",
+        "line": 8.5,
+        "odds": -112,
+        "bets_pct": 23,
+        "money_pct": 24
+       },
+       {
+        "side": "BOS",
+        "line": -8.5,
+        "odds": -109,
+        "bets_pct": 77,
+        "money_pct": 76
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 225.5,
+        "odds": -110,
+        "bets_pct": 69,
+        "money_pct": 84
+       },
+       {
+        "side": "under",
+        "line": 225.5,
+        "odds": -110,
+        "bets_pct": 31,
+        "money_pct": 16
+       }
+      ]
+     },
+     "public_side": "BOS",
+     "notes": []
     }
    ]
   },
   "nhl": {
-   "pulled_az": "2026-12-31T16:45:01-07:00",
+   "pulled_az": "2027-01-01T07:00:02-07:00",
    "games": [
     {
-     "game": "CAR @ DET",
+     "game": "FLA @ NSH",
      "start_az": "12:00 PM",
      "markets": {
       "moneyline": [
        {
-        "side": "CAR",
+        "side": "NSH",
         "line": 0,
-        "odds": -265,
-        "bets_pct": 97,
-        "money_pct": 96
+        "odds": 105,
+        "bets_pct": 16,
+        "money_pct": 36
        },
        {
-        "side": "DET",
+        "side": "FLA",
         "line": 0,
-        "odds": 215,
-        "bets_pct": 3,
-        "money_pct": 4
+        "odds": -125,
+        "bets_pct": 84,
+        "money_pct": 64
        }
       ],
       "spread": [
        {
-        "side": "CAR",
-        "line": -1.5,
-        "odds": -105,
-        "bets_pct": 75,
-        "money_pct": 96
+        "side": "NSH",
+        "line": 1.5,
+        "odds": -240,
+        "bets_pct": 41,
+        "money_pct": 13
        },
        {
-        "side": "DET",
-        "line": 1.5,
-        "odds": -121,
-        "bets_pct": 25,
-        "money_pct": 4
+        "side": "FLA",
+        "line": -1.5,
+        "odds": 190,
+        "bets_pct": 59,
+        "money_pct": 87
        }
       ],
       "total": [
+       {
+        "side": "under",
+        "line": 6.5,
+        "odds": -129,
+        "bets_pct": 17,
+        "money_pct": 20
+       },
        {
         "side": "over",
         "line": 6.5,
         "odds": 106,
-        "bets_pct": 76,
-        "money_pct": 92
-       },
-       {
-        "side": "under",
-        "line": 6.5,
-        "odds": -127,
-        "bets_pct": 24,
-        "money_pct": 8
+        "bets_pct": 83,
+        "money_pct": 80
        }
       ]
      },
-     "public_side": "CAR",
+     "public_side": "FLA",
      "notes": [
-      "CAR: money well ahead of tickets"
+      "FLA: money well ahead of tickets",
+      "NSH: money well ahead of tickets"
      ]
     },
     {
-     "game": "MTL @ TB",
-     "start_az": "12:00 PM",
+     "game": "BOS @ CHI",
+     "start_az": "1:00 PM",
      "markets": {
       "moneyline": [
        {
-        "side": "TB",
+        "side": "BOS",
         "line": 0,
-        "odds": -111,
-        "bets_pct": 39,
-        "money_pct": 22
+        "odds": -153,
+        "bets_pct": 91,
+        "money_pct": 98
        },
        {
-        "side": "MTL",
+        "side": "CHI",
         "line": 0,
-        "odds": -112,
-        "bets_pct": 61,
-        "money_pct": 78
+        "odds": 126,
+        "bets_pct": 9,
+        "money_pct": 2
        }
       ],
       "spread": [
        {
-        "side": "TB",
-        "line": -1.5,
-        "odds": 250,
-        "bets_pct": 50,
-        "money_pct": 38
+        "side": "CHI",
+        "line": 1.5,
+        "odds": -205,
+        "bets_pct": 33,
+        "money_pct": 2
        },
        {
-        "side": "MTL",
+        "side": "BOS",
+        "line": -1.5,
+        "odds": 170,
+        "bets_pct": 67,
+        "money_pct": 98
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 6.5,
+        "odds": 105,
+        "bets_pct": 82,
+        "money_pct": 81
+       },
+       {
+        "side": "under",
+        "line": 6.5,
+        "odds": -125,
+        "bets_pct": 18,
+        "money_pct": 19
+       }
+      ]
+     },
+     "public_side": "BOS",
+     "notes": [
+      "BOS: money well ahead of tickets"
+     ]
+    },
+    {
+     "game": "NJ @ ANA",
+     "start_az": "2:00 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "ANA",
+        "line": 0,
+        "odds": 123,
+        "bets_pct": 14,
+        "money_pct": 10
+       },
+       {
+        "side": "NJ",
+        "line": 0,
+        "odds": -141,
+        "bets_pct": 86,
+        "money_pct": 90
+       }
+      ],
+      "spread": [
+       {
+        "side": "ANA",
+        "line": 1.5,
+        "odds": -200,
+        "bets_pct": 44,
+        "money_pct": 30
+       },
+       {
+        "side": "NJ",
+        "line": -1.5,
+        "odds": 160,
+        "bets_pct": 56,
+        "money_pct": 70
+       }
+      ],
+      "total": [
+       {
+        "side": "over",
+        "line": 6.5,
+        "odds": -128,
+        "bets_pct": 76,
+        "money_pct": 86
+       },
+       {
+        "side": "under",
+        "line": 6.5,
+        "odds": 108,
+        "bets_pct": 24,
+        "money_pct": 14
+       }
+      ]
+     },
+     "public_side": "NJ",
+     "notes": []
+    },
+    {
+     "game": "PHI @ SJ",
+     "start_az": "2:00 PM",
+     "markets": {
+      "moneyline": [
+       {
+        "side": "SJ",
+        "line": 0,
+        "odds": -114,
+        "bets_pct": 70,
+        "money_pct": 68
+       },
+       {
+        "side": "PHI",
+        "line": 0,
+        "odds": -105,
+        "bets_pct": 30,
+        "money_pct": 32
+       }
+      ],
+      "spread": [
+       {
+        "side": "SJ",
+        "line": -1.5,
+        "odds": 210,
+        "bets_pct": 65,
+        "money_pct": 77
+       },
+       {
+        "side": "PHI",
         "line": 1.5,
         "odds": -275,
-        "bets_pct": 50,
-        "money_pct": 62
+        "bets_pct": 35,
+        "money_pct": 23
        }
       ],
       "total": [
        {
         "side": "under",
-        "line": 5.5,
-        "odds": -106,
-        "bets_pct": 58,
-        "money_pct": 43
+        "line": 6.5,
+        "odds": -122,
+        "bets_pct": 36,
+        "money_pct": 27
        },
        {
         "side": "over",
-        "line": 5.5,
-        "odds": -115,
-        "bets_pct": 42,
-        "money_pct": 57
+        "line": 6.5,
+        "odds": 105,
+        "bets_pct": 64,
+        "money_pct": 73
        }
       ]
      },
-     "public_side": "MTL",
-     "notes": [
-      "MTL: money well ahead of tickets"
-     ]
+     "public_side": "SJ",
+     "notes": []
     },
     {
-     "game": "PIT @ OTT",
-     "start_az": "12:00 PM",
+     "game": "MIN @ PIT",
+     "start_az": "4:00 PM",
      "markets": {
       "moneyline": [
        {
         "side": "PIT",
         "line": 0,
-        "odds": 172,
-        "bets_pct": 5,
+        "odds": 180,
+        "bets_pct": 6,
         "money_pct": 3
        },
        {
-        "side": "OTT",
+        "side": "MIN",
         "line": 0,
-        "odds": -210,
-        "bets_pct": 95,
+        "odds": -218,
+        "bets_pct": 94,
         "money_pct": 97
        }
       ],
       "spread": [
        {
-        "side": "OTT",
+        "side": "MIN",
         "line": -1.5,
-        "odds": 122,
-        "bets_pct": 66,
-        "money_pct": 85
+        "odds": 120,
+        "bets_pct": 67,
+        "money_pct": 93
        },
        {
         "side": "PIT",
         "line": 1.5,
-        "odds": -148,
-        "bets_pct": 34,
-        "money_pct": 15
+        "odds": -145,
+        "bets_pct": 33,
+        "money_pct": 7
        }
       ],
       "total": [
        {
         "side": "under",
         "line": 6.5,
-        "odds": -125,
-        "bets_pct": 35,
-        "money_pct": 25
+        "odds": -109,
+        "bets_pct": 11,
+        "money_pct": 4
        },
        {
         "side": "over",
         "line": 6.5,
-        "odds": 105,
-        "bets_pct": 65,
-        "money_pct": 75
+        "odds": -110,
+        "bets_pct": 89,
+        "money_pct": 96
        }
       ]
      },
-     "public_side": "OTT",
+     "public_side": "MIN",
      "notes": [
-      "OTT: money well ahead of tickets"
+      "MIN: money well ahead of tickets"
      ]
-    },
-    {
-     "game": "WSH @ CBJ",
-     "start_az": "12:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "WSH",
-        "line": 0,
-        "odds": -130,
-        "bets_pct": 70,
-        "money_pct": 71
-       },
-       {
-        "side": "CBJ",
-        "line": 0,
-        "odds": 110,
-        "bets_pct": 30,
-        "money_pct": 29
-       }
-      ],
-      "spread": [
-       {
-        "side": "CBJ",
-        "line": 1.5,
-        "odds": -230,
-        "bets_pct": 54,
-        "money_pct": 37
-       },
-       {
-        "side": "WSH",
-        "line": -1.5,
-        "odds": 185,
-        "bets_pct": 46,
-        "money_pct": 63
-       }
-      ],
-      "total": [
-       {
-        "side": "over",
-        "line": 6.5,
-        "odds": -130,
-        "bets_pct": 41,
-        "money_pct": 73
-       },
-       {
-        "side": "under",
-        "line": 6.5,
-        "odds": 110,
-        "bets_pct": 59,
-        "money_pct": 27
-       }
-      ]
-     },
-     "public_side": "WSH",
-     "notes": [
-      "WSH: money well ahead of tickets"
-     ]
-    },
-    {
-     "game": "STL @ VGK",
-     "start_az": "1:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "STL",
-        "line": 0,
-        "odds": 138,
-        "bets_pct": 8,
-        "money_pct": 5
-       },
-       {
-        "side": "VGK",
-        "line": 0,
-        "odds": -166,
-        "bets_pct": 92,
-        "money_pct": 95
-       }
-      ],
-      "spread": [
-       {
-        "side": "VGK",
-        "line": -1.5,
-        "odds": 146,
-        "bets_pct": 60,
-        "money_pct": 72
-       },
-       {
-        "side": "STL",
-        "line": 1.5,
-        "odds": -175,
-        "bets_pct": 40,
-        "money_pct": 28
-       }
-      ],
-      "total": [
-       {
-        "side": "over",
-        "line": 6.5,
-        "odds": -120,
-        "bets_pct": 53,
-        "money_pct": 76
-       },
-       {
-        "side": "under",
-        "line": 6.5,
-        "odds": -102,
-        "bets_pct": 47,
-        "money_pct": 24
-       }
-      ]
-     },
-     "public_side": "VGK",
-     "notes": []
-    },
-    {
-     "game": "COL @ UTA",
-     "start_az": "4:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "COL",
-        "line": 0,
-        "odds": -135,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "UTA",
-        "line": 0,
-        "odds": 111,
-        "bets_pct": 19,
-        "money_pct": 15
-       },
-       {
-        "side": "UTA",
-        "line": 0,
-        "odds": 105,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "COL",
-        "line": 0,
-        "odds": -133,
-        "bets_pct": 81,
-        "money_pct": 85
-       }
-      ],
-      "spread": [
-       {
-        "side": "COL",
-        "line": -1.5,
-        "odds": 185,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "UTA",
-        "line": 1.5,
-        "odds": -235,
-        "bets_pct": 48,
-        "money_pct": 13
-       },
-       {
-        "side": "UTA",
-        "line": 1.5,
-        "odds": -250,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "COL",
-        "line": -1.5,
-        "odds": 190,
-        "bets_pct": 52,
-        "money_pct": 87
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 5.5,
-        "odds": -113,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "over",
-        "line": 6.5,
-        "odds": -115,
-        "bets_pct": 75,
-        "money_pct": 77
-       },
-       {
-        "side": "over",
-        "line": 5.5,
-        "odds": -114,
-        "bets_pct": 0,
-        "money_pct": 0
-       },
-       {
-        "side": "under",
-        "line": 6.5,
-        "odds": -105,
-        "bets_pct": 25,
-        "money_pct": 23
-       }
-      ]
-     },
-     "public_side": "COL",
-     "notes": [
-      "COL: money well ahead of tickets"
-     ]
-    },
-    {
-     "game": "WPG @ CGY",
-     "start_az": "6:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "CGY",
-        "line": 0,
-        "odds": 114,
-        "bets_pct": 15,
-        "money_pct": 21
-       },
-       {
-        "side": "WPG",
-        "line": 0,
-        "odds": -135,
-        "bets_pct": 85,
-        "money_pct": 79
-       }
-      ],
-      "spread": [
-       {
-        "side": "WPG",
-        "line": -1.5,
-        "odds": 185,
-        "bets_pct": 54,
-        "money_pct": 56
-       },
-       {
-        "side": "CGY",
-        "line": 1.5,
-        "odds": -230,
-        "bets_pct": 46,
-        "money_pct": 44
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 6.5,
-        "odds": -125,
-        "bets_pct": 23,
-        "money_pct": 19
-       },
-       {
-        "side": "over",
-        "line": 6.5,
-        "odds": 104,
-        "bets_pct": 77,
-        "money_pct": 81
-       }
-      ]
-     },
-     "public_side": "WPG",
-     "notes": []
-    },
-    {
-     "game": "NYR @ DAL",
-     "start_az": "7:00 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "DAL",
-        "line": 0,
-        "odds": -135,
-        "bets_pct": 80,
-        "money_pct": 76
-       },
-       {
-        "side": "NYR",
-        "line": 0,
-        "odds": 115,
-        "bets_pct": 20,
-        "money_pct": 24
-       }
-      ],
-      "spread": [
-       {
-        "side": "NYR",
-        "line": 1.5,
-        "odds": -225,
-        "bets_pct": 54,
-        "money_pct": 45
-       },
-       {
-        "side": "DAL",
-        "line": -1.5,
-        "odds": 185,
-        "bets_pct": 46,
-        "money_pct": 55
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 6,
-        "odds": -105,
-        "bets_pct": 18,
-        "money_pct": 13
-       },
-       {
-        "side": "over",
-        "line": 6,
-        "odds": -115,
-        "bets_pct": 82,
-        "money_pct": 87
-       }
-      ]
-     },
-     "public_side": "DAL",
-     "notes": []
     }
    ]
   },
   "nfl": {
-   "pulled_az": "2026-12-31T16:45:01-07:00",
-   "games": [
-    {
-     "game": "BAL @ CIN",
-     "start_az": "6:15 PM",
-     "markets": {
-      "moneyline": [
-       {
-        "side": "CIN",
-        "line": 0,
-        "odds": -610,
-        "bets_pct": 95,
-        "money_pct": 58
-       },
-       {
-        "side": "BAL",
-        "line": 0,
-        "odds": 450,
-        "bets_pct": 5,
-        "money_pct": 42
-       }
-      ],
-      "spread": [
-       {
-        "side": "CIN",
-        "line": -11,
-        "odds": -105,
-        "bets_pct": 65,
-        "money_pct": 65
-       },
-       {
-        "side": "BAL",
-        "line": 11,
-        "odds": -105,
-        "bets_pct": 35,
-        "money_pct": 35
-       }
-      ],
-      "total": [
-       {
-        "side": "under",
-        "line": 51.5,
-        "odds": -109,
-        "bets_pct": 53,
-        "money_pct": 44
-       },
-       {
-        "side": "over",
-        "line": 51.5,
-        "odds": -110,
-        "bets_pct": 47,
-        "money_pct": 56
-       }
-      ]
-     },
-     "public_side": "CIN",
-     "notes": [
-      "BAL: money well ahead of tickets"
-     ]
-    }
-   ]
+   "pulled_az": "2027-01-01T07:00:02-07:00",
+   "games": []
   }
  }
 }
