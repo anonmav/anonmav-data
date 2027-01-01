@@ -1,5 +1,5 @@
 {
- "updated_az": "2027-01-01T13:05:58-07:00",
+ "updated_az": "2027-01-01T13:20:36-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -5189,18 +5189,6 @@
       },
       {
        "team": "MIN",
-       "pos": "DE",
-       "name": "Tyrion Ingram-Dawkins",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIN",
-       "pos": "RB",
-       "name": "DeeJay Dallas",
-       "status": "Questionable"
-      },
-      {
-       "team": "MIN",
        "pos": "OT",
        "name": "Ryan Van Demark",
        "status": "Questionable"
@@ -5518,6 +5506,12 @@
      "changes": [
       {
        "team": "TB",
+       "pos": "C",
+       "name": "Graham Barton",
+       "status": "Out"
+      },
+      {
+       "team": "TB",
        "pos": "RB",
        "name": "Bucky Irving",
        "status": "Out"
@@ -5550,6 +5544,18 @@
        "team": "TB",
        "pos": "CB",
        "name": "Jacob Parrish",
+       "status": "Questionable"
+      },
+      {
+       "team": "TB",
+       "pos": "DT",
+       "name": "Elijah Simmons",
+       "status": "Questionable"
+      },
+      {
+       "team": "TB",
+       "pos": "DT",
+       "name": "A'Shawn Robinson",
        "status": "Questionable"
       },
       {
@@ -6114,6 +6120,13 @@
        "effect": "hurts",
        "tone": "down",
        "text": "ARI TE Trey McBride listed Questionable on the injury report."
+      },
+      {
+       "kind": "story",
+       "team": "LV",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "LV WR Jalen Nailor listed Questionable on the injury report."
       }
      ],
      "grid": {
@@ -6245,6 +6258,24 @@
      "changes": [
       {
        "team": "LV",
+       "pos": "WR",
+       "name": "Dont'e Thornton Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "LV",
+       "pos": "TE",
+       "name": "Ian Thomas",
+       "status": "Out"
+      },
+      {
+       "team": "LV",
+       "pos": "RB",
+       "name": "Mike Washington Jr.",
+       "status": "Out"
+      },
+      {
+       "team": "LV",
        "pos": "DE",
        "name": "Folorunso Fatukasi",
        "status": "Questionable"
@@ -6307,24 +6338,6 @@
        "team": "ARI",
        "pos": "OT",
        "name": "Jedrick Wills Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "LB",
-       "name": "Cody Simon",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "S",
-       "name": "Wydett Williams Jr.",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "LB",
-       "name": "Karson Sharar",
        "status": "Questionable"
       }
      ],
@@ -8044,236 +8057,6 @@
   "nhl": {
    "day": "2027-01-01",
    "games": {
-    "BOS @ CHI": {
-     "trend": {
-      "BOS": {
-       "games": [
-        {
-         "d": "2026-12-20",
-         "opp": "PHI",
-         "home": true,
-         "w": false,
-         "s": "1-4",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-23",
-         "opp": "NYI",
-         "home": false,
-         "w": false,
-         "s": "2-5",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "NYI",
-         "home": true,
-         "w": true,
-         "s": "5-2",
-         "line": -1.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-28",
-         "opp": "NJ",
-         "home": false,
-         "w": true,
-         "s": "4-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-31",
-         "opp": "EDM",
-         "home": true,
-         "w": false,
-         "s": "1-4",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        1,
-        2
-       ],
-       "dog": [
-        1,
-        1
-       ]
-      },
-      "CHI": {
-       "games": [
-        {
-         "d": "2026-12-13",
-         "opp": "UTA",
-         "home": true,
-         "w": false,
-         "s": "1-7",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-18",
-         "opp": "OTT",
-         "home": false,
-         "w": true,
-         "s": "5-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-20",
-         "opp": "OTT",
-         "home": true,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "PHI",
-         "home": true,
-         "w": true,
-         "s": "3-1",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-30",
-         "opp": "VGK",
-         "home": true,
-         "w": false,
-         "s": "2-5",
-         "line": 1.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        2,
-        3
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        2,
-        3
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "CHI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: CHI lost 5-4 to BOS on October 31."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "CHI",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: CHI lost 5-4 to BOS on October 31."
-      }
-     ],
-     "grid": {
-      "BOS": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.03,
-         "rank": 14,
-         "tier": "yellow"
-        },
-        {
-         "k": "Shots",
-         "v": 28.5,
-         "rank": 21,
-         "tier": "yellow"
-        },
-        {
-         "k": "PK %",
-         "v": 80.0,
-         "rank": 13,
-         "tier": "yellow"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Jeremy Swayman 0.891 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "CHI": {
-       "n": 32,
-       "unit": "per game",
-       "cells": [
-        {
-         "k": "Goals",
-         "v": 3.85,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "Shots",
-         "v": 30.3,
-         "rank": 31,
-         "tier": "green"
-        },
-        {
-         "k": "PK %",
-         "v": 81.0,
-         "rank": 10,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Likely goalie",
-         "v": "Spencer Knight 0.884 sv%",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     }
-    },
     "NJ @ ANA": {
      "trend": {
       "NJ": {
