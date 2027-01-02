@@ -1,5 +1,5 @@
 {
- "updated_az": "2027-01-01T20:30:40-07:00",
+ "updated_az": "2027-01-01T21:00:40-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -157,6 +157,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: CLE lost 124-112 to CHA on November 9."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CHA",
+       "tone": "up",
+       "text": "Dennis Schroder (CHA, 4.2 ast): CLE allows 7.5 assists to PG/SG (+11% vs avg), game pace -2%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "CLE",
+       "tone": "down",
+       "text": "Evan Mobley (CLE, 8.0 reb): CHA allows 11.4 rebounds to C (-23% vs avg), game pace -2%."
       }
      ],
      "stories": [
@@ -442,7 +454,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "NY",
+       "tone": "up",
+       "text": "Karl-Anthony Towns (NY, 13.6 reb): DEN allows 16.2 rebounds to C (+10% vs avg), game pace -1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "DEN",
+       "tone": "down",
+       "text": "Jamal Murray (DEN, 26.5 pts): NY allows 20.6 points to PG/SG (-13% vs avg), game pace -1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "NY": {
@@ -736,7 +761,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MIN",
+       "tone": "up",
+       "text": "Rudy Gobert (MIN, 11.1 reb): IND allows 15.4 rebounds to C (+5% vs avg), game pace +1%."
+      },
+      {
+       "kind": "mismatch",
+       "team": "IND",
+       "tone": "down",
+       "text": "Pascal Siakam (IND, 21.6 pts): MIN allows 20.1 points to SF/PF (-8% vs avg), game pace +1%."
+      }
+     ],
      "stories": [],
      "grid": {
       "MIN": {
@@ -1046,7 +1084,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "MIA",
+       "tone": "up",
+       "text": "Pelle Larsson (MIA, 10.9 pts): NO allows 26.8 points to PG/SG (+13% vs avg), game pace +3%."
+      }
+     ],
      "stories": [],
      "grid": {
       "MIA": {
@@ -1147,6 +1192,12 @@
       },
       {
        "team": "NO",
+       "pos": "SG",
+       "name": "Saddiq Bey",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "NO",
        "pos": "SF",
        "name": "Michael Porter Jr.",
        "status": "Day-To-Day"
@@ -1164,12 +1215,6 @@
        "status": "Day-To-Day"
       },
       {
-       "team": "NO",
-       "pos": "F",
-       "name": "Saddiq Bey",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "MIA",
        "pos": "G",
        "name": "Tim Hardaway Jr.",
@@ -1181,16 +1226,6 @@
      "trend": {
       "DAL": {
        "games": [
-        {
-         "d": "2026-12-20",
-         "opp": "CHI",
-         "home": true,
-         "w": true,
-         "s": "128-107",
-         "line": -5.5,
-         "role": "fav",
-         "cov": "c"
-        },
         {
          "d": "2026-12-23",
          "opp": "GS",
@@ -1230,6 +1265,16 @@
          "line": 2.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2027-01-02",
+         "opp": "HOU",
+         "home": false,
+         "w": true,
+         "s": "114-104",
+         "line": 13.5,
+         "role": "dog",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -1242,11 +1287,11 @@
         0
        ],
        "fav": [
-        4,
+        3,
         0
        ],
        "dog": [
-        1,
+        2,
         0
        ]
       },
@@ -1322,8 +1367,24 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "DAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DAL on the second night of a back-to-back, ATL rested 1 day."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "DAL",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "DAL on the second night of a back-to-back, ATL rested 1 day."
+      }
+     ],
      "grid": {
       "DAL": {
        "n": 30,
@@ -1676,7 +1737,14 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "CHI",
+       "tone": "up",
+       "text": "Josh Giddey (CHI, 8.9 ast): LAL allows 7.4 assists to PG/SG (+10% vs avg), game pace +2%."
+      }
+     ],
      "stories": [],
      "grid": {
       "LAL": {
@@ -2290,7 +2358,20 @@
        ]
       }
      },
-     "watch": [],
+     "watch": [
+      {
+       "kind": "mismatch",
+       "team": "BKN",
+       "tone": "up",
+       "text": "Julius Randle (BKN, 22.5 pts): GS allows 23.1 points to SF/PF (+6% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "GS",
+       "tone": "down",
+       "text": "Charles Bassey (GS, 6.9 reb): BKN allows 13.5 rebounds to C (-8% vs avg)."
+      }
+     ],
      "stories": [],
      "grid": {
       "BKN": {
@@ -2589,6 +2670,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: SAC lost 116-101 to PHX on December 2."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "up",
+       "text": "Zach LaVine (SAC, 19.6 pts): PHX allows 25.5 points to PG/SG (+8% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "SAC",
+       "tone": "down",
+       "text": "De'Andre Hunter (SAC, 14.1 pts): PHX allows 19.4 points to SF/PF (-11% vs avg)."
       }
      ],
      "stories": [
@@ -2903,6 +2996,18 @@
        "effect": "helps",
        "tone": "up",
        "text": "Revenge spot: POR lost 107-104 to BOS on December 23."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "up",
+       "text": "Neemias Queta (BOS, 7.6 reb): POR allows 15.6 rebounds to C (+6% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "Derrick White (BOS, 5.1 ast): POR allows 5.6 assists to PG/SG (-17% vs avg)."
       }
      ],
      "stories": [
@@ -6985,14 +7090,14 @@
       },
       {
        "team": "ARI",
-       "pos": "QB",
-       "name": "Kedon Slovis",
+       "pos": "OT",
+       "name": "Jedrick Wills Jr.",
        "status": "Out"
       },
       {
        "team": "ARI",
-       "pos": "OT",
-       "name": "Jedrick Wills Jr.",
+       "pos": "QB",
+       "name": "Kedon Slovis",
        "status": "Out"
       },
       {
