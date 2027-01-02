@@ -1,358 +1,10 @@
 {
- "updated_az": "2027-01-01T18:00:55-07:00",
+ "updated_az": "2027-01-01T18:30:51-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
    "day": "2027-01-01",
    "games": {
-    "PHI @ MIL": {
-     "trend": {
-      "PHI": {
-       "games": [
-        {
-         "d": "2026-12-24",
-         "opp": "HOU",
-         "home": true,
-         "w": false,
-         "s": "97-124",
-         "line": 6.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-25",
-         "opp": "LAL",
-         "home": false,
-         "w": true,
-         "s": "126-104",
-         "line": 2.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-28",
-         "opp": "LAC",
-         "home": false,
-         "w": true,
-         "s": "119-117",
-         "line": -11.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-30",
-         "opp": "SAC",
-         "home": false,
-         "w": true,
-         "s": "128-85",
-         "line": -10.5,
-         "role": "fav",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-31",
-         "opp": "PHX",
-         "home": false,
-         "w": false,
-         "s": "117-123",
-         "line": 3.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        3,
-        2
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        2,
-        0
-       ],
-       "dog": [
-        1,
-        2
-       ]
-      },
-      "MIL": {
-       "games": [
-        {
-         "d": "2026-12-22",
-         "opp": "SA",
-         "home": false,
-         "w": false,
-         "s": "103-118",
-         "line": 12.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-24",
-         "opp": "MIN",
-         "home": true,
-         "w": false,
-         "s": "96-104",
-         "line": 11.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-27",
-         "opp": "ORL",
-         "home": false,
-         "w": false,
-         "s": "92-113",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "n"
-        },
-        {
-         "d": "2026-12-30",
-         "opp": "OKC",
-         "home": false,
-         "w": false,
-         "s": "104-116",
-         "line": 12.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
-         "d": "2026-12-31",
-         "opp": "ATL",
-         "home": false,
-         "w": false,
-         "s": "111-128",
-         "line": 11.5,
-         "role": "dog",
-         "cov": "n"
-        }
-       ],
-       "wl": [
-        0,
-        5
-       ],
-       "ats": [
-        2,
-        3,
-        0
-       ],
-       "fav": [
-        0,
-        0
-       ],
-       "dog": [
-        0,
-        5
-       ]
-      }
-     },
-     "watch": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL on the second night of a back-to-back, PHI rested 1 day."
-      },
-      {
-       "kind": "mismatch",
-       "team": "MIL",
-       "tone": "up",
-       "text": "Brayden Burries (MIL, 5.4 reb): PHI allows 7.0 rebounds to PG/SG (+16% vs avg)."
-      },
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIL lost 132-129 to PHI on November 21."
-      }
-     ],
-     "stories": [
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "hurts",
-       "tone": "down",
-       "text": "MIL on the second night of a back-to-back, PHI rested 1 day."
-      },
-      {
-       "kind": "story",
-       "team": "MIL",
-       "effect": "helps",
-       "tone": "up",
-       "text": "Revenge spot: MIL lost 132-129 to PHI on November 21."
-      }
-     ],
-     "grid": {
-      "PHI": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 23.4,
-         "rank": 8,
-         "tier": "red"
-        },
-        {
-         "k": "SG",
-         "v": 23.4,
-         "rank": 25,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 22.4,
-         "rank": 22,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 22.6,
-         "rank": 16,
-         "tier": "yellow"
-        },
-        {
-         "k": "C",
-         "v": 18.9,
-         "rank": 6,
-         "tier": "red"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "100.9 possessions (21st fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      },
-      "MIL": {
-       "n": 30,
-       "unit": "pts",
-       "cells": [
-        {
-         "k": "PG",
-         "v": 26.3,
-         "rank": 23,
-         "tier": "green"
-        },
-        {
-         "k": "SG",
-         "v": 23.7,
-         "rank": 27,
-         "tier": "green"
-        },
-        {
-         "k": "SF",
-         "v": 23.1,
-         "rank": 26,
-         "tier": "green"
-        },
-        {
-         "k": "PF",
-         "v": 24.1,
-         "rank": 28,
-         "tier": "green"
-        },
-        {
-         "k": "C",
-         "v": 22.0,
-         "rank": 26,
-         "tier": "green"
-        }
-       ],
-       "units": [
-        {
-         "k": "Pace",
-         "v": "102.3 possessions (14th fastest)",
-         "rank": null,
-         "tier": ""
-        }
-       ]
-      }
-     },
-     "changes": [
-      {
-       "team": "MIL",
-       "pos": "SF",
-       "name": "Jaime Jaquez Jr.",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "PF",
-       "name": "Kyle Kuzma",
-       "status": "Out"
-      },
-      {
-       "team": "MIL",
-       "pos": "C",
-       "name": "Myles Turner",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "G",
-       "name": "Kentavious Caldwell-Pope",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "C",
-       "name": "Ariel Hukporti",
-       "status": "Out"
-      },
-      {
-       "team": "PHI",
-       "pos": "SG",
-       "name": "VJ Edgecombe",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "MIL",
-       "pos": "PG",
-       "name": "Ryan Rollins",
-       "status": "Day-To-Day"
-      }
-     ],
-     "next": [
-      {
-       "team": "MIL",
-       "pos": "SF",
-       "out": "Jaime Jaquez Jr.",
-       "status": "Out",
-       "backup": "AJ Green",
-       "def": "PHI",
-       "rank": 22,
-       "n": 30,
-       "v": 22.4,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": true
-      },
-      {
-       "team": "MIL",
-       "pos": "PF",
-       "out": "Kyle Kuzma",
-       "status": "Out",
-       "backup": "Ousmane Dieng",
-       "def": "PHI",
-       "rank": 16,
-       "n": 30,
-       "v": 22.6,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
-      }
-     ]
-    },
     "DAL @ HOU": {
      "trend": {
       "DAL": {
@@ -620,6 +272,24 @@
        "status": "Out"
       },
       {
+       "team": "DAL",
+       "pos": "SG",
+       "name": "Caleb Martin",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "SF",
+       "name": "Cooper Flagg",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "C",
+       "name": "Daniel Gafford",
+       "status": "Out"
+      },
+      {
        "team": "HOU",
        "pos": "G",
        "name": "Marcus Smart",
@@ -650,24 +320,6 @@
        "status": "Out"
       },
       {
-       "team": "DAL",
-       "pos": "SG",
-       "name": "Caleb Martin",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DAL",
-       "pos": "SF",
-       "name": "Cooper Flagg",
-       "status": "Day-To-Day"
-      },
-      {
-       "team": "DAL",
-       "pos": "C",
-       "name": "Daniel Gafford",
-       "status": "Day-To-Day"
-      },
-      {
        "team": "HOU",
        "pos": "F",
        "name": "Julian Phillips",
@@ -688,6 +340,20 @@
        "yds": null,
        "unit": "pts",
        "sleeper": false
+      },
+      {
+       "team": "DAL",
+       "pos": "SG",
+       "out": "Caleb Martin",
+       "status": "Out",
+       "backup": "Max Christie",
+       "def": "HOU",
+       "rank": 24,
+       "n": 30,
+       "v": 23.2,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": true
       }
      ]
     },
@@ -1445,18 +1111,18 @@
        "sleeper": true
       },
       {
-       "team": "JAX",
+       "team": "WSH",
        "pos": "WR",
-       "out": "Brian Thomas Jr.",
+       "out": "Treylon Burks",
        "status": "Out",
-       "backup": "CJ Williams",
-       "def": "WSH",
-       "rank": 21,
+       "backup": "Jaden Bradley",
+       "def": "JAX",
+       "rank": 25,
        "n": 32,
-       "v": 34.1,
-       "yds": 152.7,
+       "v": 35.3,
+       "yds": 174.1,
        "unit": "pts",
-       "sleeper": false
+       "sleeper": true
       }
      ]
     },
@@ -2786,38 +2452,33 @@
      "changes": [
       {
        "team": "NYG",
+       "pos": "RG",
+       "name": "Francis Mauigoa",
+       "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "NT",
+       "name": "Otito Ogbonnia",
+       "status": "Out"
+      },
+      {
+       "team": "NYG",
        "pos": "CB",
        "name": "Korie Black",
        "status": "Out"
       },
       {
        "team": "NYG",
-       "pos": "WR",
-       "name": "Darnell Mooney",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "LG",
-       "name": "Jon Runyan",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "RG",
-       "name": "Francis Mauigoa",
-       "status": "Questionable"
+       "pos": "QB",
+       "name": "Jameis Winston",
+       "status": "New starter",
+       "prev": "J.J. McCarthy"
       },
       {
        "team": "NYG",
        "pos": "CB",
        "name": "Deonte Banks",
-       "status": "Questionable"
-      },
-      {
-       "team": "NYG",
-       "pos": "CB",
-       "name": "Paulson Adebo",
        "status": "Questionable"
       },
       {
@@ -2830,24 +2491,6 @@
        "team": "DAL",
        "pos": "LT",
        "name": "Tyler Guyton",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "DE",
-       "name": "Quinnen Williams",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "NT",
-       "name": "Otito Ogbonnia",
-       "status": "Questionable"
-      },
-      {
-       "team": "DAL",
-       "pos": "S",
-       "name": "Malik Hooker",
        "status": "Questionable"
       },
       {
@@ -2870,20 +2513,6 @@
       }
      ],
      "next": [
-      {
-       "team": "NYG",
-       "pos": "WR",
-       "out": "Darnell Mooney",
-       "status": "Questionable",
-       "backup": "Calvin Austin III",
-       "def": "DAL",
-       "rank": 29,
-       "n": 32,
-       "v": 36.0,
-       "yds": 166.4,
-       "unit": "pts",
-       "sleeper": true
-      },
       {
        "team": "DAL",
        "pos": "WR",
@@ -4647,6 +4276,24 @@
      },
      "changes": [
       {
+       "team": "SEA",
+       "pos": "LB",
+       "name": "DeMarcus Lawrence",
+       "status": "Out"
+      },
+      {
+       "team": "SEA",
+       "pos": "CB",
+       "name": "Josh Jobe",
+       "status": "Out"
+      },
+      {
+       "team": "CAR",
+       "pos": "LG",
+       "name": "Damien Lewis",
+       "status": "Out"
+      },
+      {
        "team": "CAR",
        "pos": "TE",
        "name": "Darren Waller",
@@ -4657,42 +4304,6 @@
        "pos": "G",
        "name": "Torricelli Simpkins III",
        "status": "Out"
-      },
-      {
-       "team": "SEA",
-       "pos": "LG",
-       "name": "Quenton Nelson",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "RT",
-       "name": "Abraham Lucas",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "LB",
-       "name": "DeMarcus Lawrence",
-       "status": "Questionable"
-      },
-      {
-       "team": "SEA",
-       "pos": "CB",
-       "name": "Josh Jobe",
-       "status": "Questionable"
-      },
-      {
-       "team": "CAR",
-       "pos": "LG",
-       "name": "Damien Lewis",
-       "status": "Doubtful"
-      },
-      {
-       "team": "CAR",
-       "pos": "LB",
-       "name": "Patrick Jones II",
-       "status": "Questionable"
       },
       {
        "team": "SEA",
@@ -5012,6 +4623,12 @@
      "changes": [
       {
        "team": "ARI",
+       "pos": "CB",
+       "name": "Denzel Burke",
+       "status": "Out"
+      },
+      {
+       "team": "ARI",
        "pos": "QB",
        "name": "Kedon Slovis",
        "status": "Out"
@@ -5074,12 +4691,6 @@
        "team": "ARI",
        "pos": "S",
        "name": "Andrew Wingard",
-       "status": "Questionable"
-      },
-      {
-       "team": "ARI",
-       "pos": "CB",
-       "name": "Denzel Burke",
        "status": "Questionable"
       }
      ],
@@ -5814,6 +5425,18 @@
        "status": "Out"
       },
       {
+       "team": "PHI",
+       "pos": "LT",
+       "name": "Jordan Mailata",
+       "status": "Out"
+      },
+      {
+       "team": "PHI",
+       "pos": "CB",
+       "name": "Quinyon Mitchell",
+       "status": "Out"
+      },
+      {
        "team": "SF",
        "pos": "WR",
        "name": "Mike Evans",
@@ -5829,6 +5452,12 @@
        "team": "SF",
        "pos": "RB",
        "name": "Christian McCaffrey",
+       "status": "Out"
+      },
+      {
+       "team": "SF",
+       "pos": "RG",
+       "name": "Dominick Puni",
        "status": "Out"
       },
       {
@@ -5863,32 +5492,14 @@
       },
       {
        "team": "PHI",
-       "pos": "LT",
-       "name": "Jordan Mailata",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "LG",
-       "name": "Landon Dickerson",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
        "pos": "NT",
        "name": "Jalen Carter",
-       "status": "Questionable"
+       "status": "Doubtful"
       },
       {
        "team": "PHI",
-       "pos": "DE",
-       "name": "Moro Ojomo",
-       "status": "Questionable"
-      },
-      {
-       "team": "PHI",
-       "pos": "LB",
-       "name": "Nolan Smith Jr.",
+       "pos": "CB",
+       "name": "Jonathan Jones",
        "status": "Questionable"
       }
      ],
@@ -6653,12 +6264,6 @@
      "changes": [
       {
        "team": "HOU",
-       "pos": "DT",
-       "name": "Tommy Togiai",
-       "status": "Out"
-      },
-      {
-       "team": "HOU",
        "pos": "RB",
        "name": "Woody Marks",
        "status": "Questionable"
@@ -6683,6 +6288,12 @@
       },
       {
        "team": "GB",
+       "pos": "C",
+       "name": "Sean Rhyan",
+       "status": "Questionable"
+      },
+      {
+       "team": "GB",
        "pos": "RG",
        "name": "Kevin Zeitler",
        "status": "Questionable"
@@ -6691,12 +6302,6 @@
        "team": "GB",
        "pos": "CB",
        "name": "Brandon Cisse",
-       "status": "Questionable"
-      },
-      {
-       "team": "GB",
-       "pos": "G",
-       "name": "Sean Rhyan",
        "status": "Questionable"
       },
       {
