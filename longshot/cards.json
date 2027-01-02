@@ -1,5 +1,5 @@
 {
- "updated_az": "2027-01-01T21:30:45-07:00",
+ "updated_az": "2027-01-01T22:00:51-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1890,16 +1890,6 @@
       "UTAH": {
        "games": [
         {
-         "d": "2026-12-20",
-         "opp": "CLE",
-         "home": false,
-         "w": false,
-         "s": "115-119",
-         "line": 8.5,
-         "role": "dog",
-         "cov": "c"
-        },
-        {
          "d": "2026-12-24",
          "opp": "NY",
          "home": false,
@@ -1938,6 +1928,16 @@
          "line": 5.5,
          "role": "dog",
          "cov": "c"
+        },
+        {
+         "d": "2027-01-02",
+         "opp": "BOS",
+         "home": true,
+         "w": false,
+         "s": "107-121",
+         "line": 9.5,
+         "role": "dog",
+         "cov": "n"
         }
        ],
        "wl": [
@@ -1945,8 +1945,8 @@
         3
        ],
        "ats": [
-        4,
-        1,
+        3,
+        2,
         0
        ],
        "fav": [
@@ -2030,8 +2030,36 @@
        ]
       }
      },
-     "watch": [],
-     "stories": [],
+     "watch": [
+      {
+       "kind": "story",
+       "team": "UTAH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "UTAH on the second night of a back-to-back, OKC rested 1 day."
+      },
+      {
+       "kind": "mismatch",
+       "team": "OKC",
+       "tone": "up",
+       "text": "Shai Gilgeous-Alexander (OKC, 31.3 pts): UTAH allows 25.6 points to PG/SG (+8% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "UTAH",
+       "tone": "down",
+       "text": "Keyonte George (UTAH, 7.4 ast): OKC allows 6.2 assists to PG/SG (-8% vs avg)."
+      }
+     ],
+     "stories": [
+      {
+       "kind": "story",
+       "team": "UTAH",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "UTAH on the second night of a back-to-back, OKC rested 1 day."
+      }
+     ],
      "grid": {
       "UTAH": {
        "n": 30,
@@ -2849,16 +2877,6 @@
       "BOS": {
        "games": [
         {
-         "d": "2026-12-21",
-         "opp": "DET",
-         "home": true,
-         "w": true,
-         "s": "118-115",
-         "line": -8.5,
-         "role": "fav",
-         "cov": "n"
-        },
-        {
          "d": "2026-12-24",
          "opp": "POR",
          "home": true,
@@ -2897,6 +2915,16 @@
          "line": -12.5,
          "role": "fav",
          "cov": "c"
+        },
+        {
+         "d": "2027-01-02",
+         "opp": "UTAH",
+         "home": false,
+         "w": true,
+         "s": "121-107",
+         "line": -9.5,
+         "role": "fav",
+         "cov": "c"
         }
        ],
        "wl": [
@@ -2904,8 +2932,8 @@
         0
        ],
        "ats": [
-        3,
-        2,
+        4,
+        1,
         0
        ],
        "fav": [
@@ -2992,6 +3020,13 @@
      "watch": [
       {
        "kind": "story",
+       "team": "BOS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BOS on the second night of a back-to-back, POR rested 3 days."
+      },
+      {
+       "kind": "story",
        "team": "POR",
        "effect": "helps",
        "tone": "up",
@@ -2999,6 +3034,13 @@
       }
      ],
      "stories": [
+      {
+       "kind": "story",
+       "team": "BOS",
+       "effect": "hurts",
+       "tone": "down",
+       "text": "BOS on the second night of a back-to-back, POR rested 3 days."
+      },
       {
        "kind": "story",
        "team": "POR",
