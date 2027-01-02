@@ -1,5 +1,5 @@
 {
- "updated_az": "2027-01-01T22:30:51-07:00",
+ "updated_az": "2027-01-02T06:00:46-07:00",
  "note": "Estimates from public scores, closing lines, play by play, depth charts, injury reports and our matchup engine. Not betting advice.",
  "sports": {
   "nba": {
@@ -1483,24 +1483,6 @@
        "status": "Out"
       },
       {
-       "team": "DAL",
-       "pos": "SG",
-       "name": "Caleb Martin",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "SF",
-       "name": "Cooper Flagg",
-       "status": "Out"
-      },
-      {
-       "team": "DAL",
-       "pos": "C",
-       "name": "Daniel Gafford",
-       "status": "Out"
-      },
-      {
        "team": "ATL",
        "pos": "PF",
        "name": "Jalen Johnson",
@@ -1559,6 +1541,24 @@
        "pos": "G",
        "name": "Jett Howard",
        "status": "Out"
+      },
+      {
+       "team": "DAL",
+       "pos": "SG",
+       "name": "Caleb Martin",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "DAL",
+       "pos": "SF",
+       "name": "Cooper Flagg",
+       "status": "Day-To-Day"
+      },
+      {
+       "team": "DAL",
+       "pos": "C",
+       "name": "Daniel Gafford",
+       "status": "Day-To-Day"
       }
      ],
      "next": [
@@ -1577,15 +1577,15 @@
        "sleeper": false
       },
       {
-       "team": "DAL",
-       "pos": "SG",
-       "out": "Caleb Martin",
+       "team": "ATL",
+       "pos": "PF",
+       "out": "Jalen Johnson",
        "status": "Out",
-       "backup": "Max Christie",
-       "def": "ATL",
-       "rank": 11,
+       "backup": "Zuby Ejiofor",
+       "def": "DAL",
+       "rank": 20,
        "n": 30,
-       "v": 22.0,
+       "v": 23.1,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -2203,7 +2203,7 @@
        "team": "UTAH",
        "pos": "C",
        "name": "Jaxson Hayes",
-       "status": "Out"
+       "status": "Day-To-Day"
       },
       {
        "team": "UTAH",
@@ -2235,6 +2235,20 @@
        "rank": 8,
        "n": 30,
        "v": 21.9,
+       "yds": null,
+       "unit": "pts",
+       "sleeper": false
+      },
+      {
+       "team": "UTAH",
+       "pos": "C",
+       "out": "Jusuf Nurkic",
+       "status": "Out",
+       "backup": "Jaxson Hayes",
+       "def": "OKC",
+       "rank": 20,
+       "n": 30,
+       "v": 21.3,
        "yds": null,
        "unit": "pts",
        "sleeper": false
@@ -3026,11 +3040,16 @@
        "text": "BOS on the second night of a back-to-back, POR rested 3 days."
       },
       {
-       "kind": "story",
-       "team": "POR",
-       "effect": "helps",
+       "kind": "mismatch",
+       "team": "BOS",
        "tone": "up",
-       "text": "Revenge spot: POR lost 107-104 to BOS on December 23."
+       "text": "Neemias Queta (BOS, 7.6 reb): POR allows 15.6 rebounds to C (+6% vs avg)."
+      },
+      {
+       "kind": "mismatch",
+       "team": "BOS",
+       "tone": "down",
+       "text": "Derrick White (BOS, 5.1 ast): POR allows 5.6 assists to PG/SG (-17% vs avg)."
       }
      ],
      "stories": [
@@ -3141,12 +3160,6 @@
      },
      "changes": [
       {
-       "team": "BOS",
-       "pos": "SF",
-       "name": "Jayson Tatum",
-       "status": "Out"
-      },
-      {
        "team": "POR",
        "pos": "G",
        "name": "Vit Krejci",
@@ -3160,15 +3173,15 @@
       },
       {
        "team": "BOS",
-       "pos": "G",
-       "name": "Devin Carter",
-       "status": "Out"
+       "pos": "SF",
+       "name": "Jayson Tatum",
+       "status": "Day-To-Day"
       },
       {
        "team": "BOS",
-       "pos": "C",
-       "name": "Mitchell Robinson",
-       "status": "Out"
+       "pos": "PF",
+       "name": "Paul George",
+       "status": "Day-To-Day"
       },
       {
        "team": "POR",
@@ -3184,25 +3197,15 @@
       },
       {
        "team": "BOS",
-       "pos": "F",
-       "name": "Paul George",
+       "pos": "C",
+       "name": "Mitchell Robinson",
        "status": "Day-To-Day"
-      }
-     ],
-     "next": [
+      },
       {
        "team": "BOS",
-       "pos": "SF",
-       "out": "Jayson Tatum",
-       "status": "Out",
-       "backup": "Baylor Scheierman",
-       "def": "POR",
-       "rank": 4,
-       "n": 30,
-       "v": 18.3,
-       "yds": null,
-       "unit": "pts",
-       "sleeper": false
+       "pos": "G",
+       "name": "Devin Carter",
+       "status": "Day-To-Day"
       }
      ]
     }
